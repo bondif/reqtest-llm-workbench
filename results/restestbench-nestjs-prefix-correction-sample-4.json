@@ -1,0 +1,60 @@
+{
+  "study": "restestbench-nestjs-server-prefix-correction-holdout-4",
+  "protocol": "evaluation/RESTESTBENCH_PREFIX_CORRECTION_HOLDOUT_PROTOCOL.md",
+  "frame": "All NestJS RealWorld precise requirement IDs remaining after IDs previously scored in this project",
+  "previously_scored_excluded_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    13,
+    14,
+    15,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    25,
+    26,
+    28,
+    29
+  ],
+  "requirements": [
+    {
+      "id": 12,
+      "mutant_count": 2,
+      "source_sha256": "1377569a77c75e88078bb132d354d5d97a4676b419c3466e10a55b15cf098716"
+    },
+    {
+      "id": 16,
+      "mutant_count": 3,
+      "source_sha256": "11af1fbd98bd116a1ca763941ef932ea4526f6d1219d7bdf9b67ebb0a8346ae9"
+    },
+    {
+      "id": 24,
+      "mutant_count": 1,
+      "source_sha256": "800a09e59573dc86a436ff86b4998846a62126a86aee64cf573fba01d03b08d3"
+    },
+    {
+      "id": 27,
+      "mutant_count": 2,
+      "source_sha256": "41469b278758ee61fc5024047a1cff21f60db34c39a549b1818a8ec2196dc250"
+    }
+  ],
+  "status": "IDs/source hashes/protocol frozen before generation",
+  "protocol_sha256": "eb528e58275e2a5e31fb5f2bd72a0ce429af39af10be077ac8a841e0e4fd5cee",
+  "benchmark_commit": "4decc1e36ea3dd41b64ce3e3ac6a85bc72df36ae",
+  "model": "openai/gpt-oss-20b via Groq",
+  "temperature": 0,
+  "timeout_seconds": 60
+}

@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ReqTest workbench</title>
+  <link rel="stylesheet" href="/app.css">
+  <style>:focus-visible{outline:3px solid #e5a77e;outline-offset:2px}</style>
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <div class="shell">
+    <aside class="rail" aria-label="Main navigation">
+      <div class="brand"><span class="brand-mark">R<span class="brand-dot"></span></span><div><strong>ReqTest</strong><small>Research workbench</small></div></div>
+      <nav>
+        <button class="nav active" data-view="requirements"><span class="nav-glyph">≡</span> Requirements</button>
+        <button class="nav" data-view="generate"><span class="nav-glyph">✳</span> Generate</button>
+        <button class="nav" data-view="evaluation"><span class="nav-glyph">▤</span> Evaluation</button>
+      </nav>
+      <div class="rail-foot"><span class="live-dot"></span> Local workspace<br><span class="rail-sub">Inference only · version 0.1.0</span></div>
+    </aside>
+    <main class="main">
+      <header class="topbar"><div><span class="section-label">ReqTest / <span id="breadcrumb">Requirements</span></span><h1 id="page-title">Requirements</h1></div><span class="top-note">Source records and test evidence</span></header>
+      <div id="notice" class="notice" role="status" hidden></div>
+      <section id="requirements" class="view active" aria-label="Requirements">
+        <div class="toolbar"><label>Dataset <select id="dataset-select"></select></label><button id="refresh-files" class="quiet">Refresh files</button><span id="dataset-count" class="count"></span></div>
+        <div class="workspace-grid">
+          <div class="panel list-panel"><div class="panel-head"><h2>Source requirements</h2><input id="search" type="search" placeholder="Find a requirement" aria-label="Find a requirement"></div><div id="requirement-list" class="requirement-list"><p class="empty">Choose a dataset to inspect records.</p></div></div>
+          <div class="panel detail-panel"><div class="panel-head"><h2>Record detail</h2><span id="detail-id" class="record-id"></span></div><div id="detail"><p class="empty">Select a requirement on the left.</p></div></div>
+        </div>
+      </section>
+      <section id="generate" class="view" aria-label="Generate">
+        <div class="intro"><h2>Generate test specifications</h2><p>Run an existing ReqTest prompt against selected requirement records. Each run writes a saved JSONL artifact for evaluation.</p></div>
+        <div class="form-grid"><form id="generate-form" class="panel form-panel"><h3>Run settings</h3><label>Dataset<select name="dataset" id="generate-dataset"></select></label><div class="two"><label>Strategy<select name="strategy" id="strategy"><option>traceable</option><option>basic</option><option>rag</option><option>cot</option><option>contract</option><option>ghl</option></select></label><label>Language<select name="language"><option>java</option><option>php</option><option>typescript</option><option>csharp</option></select></label></div><label id="corpus-field" hidden>Retrieval corpus<select name="corpus" id="corpus"></select><small>Use a separate training partition to avoid leaking reference tests.</small></label><div class="two"><label>Groq model<select name="model"><option>openai/gpt-oss-20b</option><option>openai/gpt-oss-120b</option></select></label><label>Requirements<input name="limit" type="number" min="1" max="20" value="1" required></label></div><p class="form-help">The run uses the project’s existing Groq guard. Your key stays on this computer.</p><button class="primary" type="submit">Start generation</button></form><div class="panel side-panel"><h3>What is saved</h3><p>Each output includes the requirement ID, generated text, strategy, model response metadata, and prompt digest.</p><div class="process-line"><span>Requirement</span><i></i><span>Inference</span><i></i><span>Saved output</span></div><div class="callout">Generation proposes tests. Review their assertions and execute them before treating them as evidence of correctness.</div><div id="generation-result" hidden><h3>Generated artifact</h3><p id="generated-requirement"></p><pre id="generated-code"></pre></div></div></div>
+      </section>
+      <section id="evaluation" class="view" aria-label="Evaluation">
+        <div class="intro"><h2>Evaluate saved outputs</h2><p>Inspect structural metrics and compare paired reports. These checks do not certify test behavior.</p></div>
+        <div class="evaluation-grid"><form id="evaluate-form" class="panel form-panel"><h3>Score an output file</h3><label>Saved JSONL outputs<select name="outputs" id="output-select"></select></label><button class="primary" type="submit">Run evaluation</button><hr><h3>Open a report</h3><label>Evaluation report<select id="report-select"></select></label><button class="quiet" id="open-report" type="button">View report</button></form><div class="panel report-panel"><div class="panel-head"><h3>Report summary</h3><span id="report-name" class="record-id"></span></div><div id="report-content"><p class="empty">Select an evaluation report to see its metrics.</p></div></div></div>
+        <form id="compare-form" class="panel compare-panel"><div><h3>Compare two reports</h3><p>Paired bootstrap differences for shared requirement IDs.</p></div><label>Report A<select name="report_a" id="compare-a"></select></label><label>Report B<select name="report_b" id="compare-b"></select></label><button class="quiet" type="submit">Run comparison</button></form>
+        <div id="comparison-result" class="panel comparison-result" hidden></div>
+      </section>
+      <section class="job-strip" id="job-strip" aria-live="polite" hidden><div><strong id="job-title">Run in progress</strong><p id="job-message"></p></div><span id="job-state" class="job-state">Running</span></section>
+    </main>
+  </div>
+</body>
+</html>

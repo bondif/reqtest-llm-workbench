@@ -1,0 +1,161 @@
+item_id,requirement_coverage_1_5,test_correctness_1_5,unsupported_claims_1_5,actionability_1_5,reviewer_id,comments
+R00001,4,5,2,5,groq_qwen38_27b,The tests are executable Python scripts using the standard Flask test client and assert specific JSON payloads and status codes.
+R00002,5,5,1,5,groq_qwen38_27b,"The test code is executable and directly verifies that GET requests to the delete endpoint return HTTP 405, matching the requirement."
+R00003,5,4,3,4,groq_qwen38_27b,"The test is executable but relies on an undocumented POST endpoint and assumes a specific JSON response structure, which may cause setup failures."
+R00004,5,4,2,5,groq_qwen38_27b,"The tests are executable using standard FastAPI TestClient and cover the specified endpoint, success, and error pathways."
+R00005,2,4,4,4,groq_qwen38_27b,"The test is executable but assumes an undocumented `/echo` endpoint instead of testing the specified `/get`, `/post`, etc. endpoints."
+R00006,5,5,1,5,groq_qwen38_27b,"The tests are executable using the standard Flask test client and cover the required keys, status codes, and payload reflection without unsupported assumptions."
+R00007,4,5,1,5,groq_qwen38_27b,The test is executable and correctly asserts the sub-second latency requirement without making unsupported claims about external dependencies.
+R00008,5,5,1,5,groq_qwen38_27b,The tests are executable Python scripts using the httpbin test client that directly verify the 405 status code for non-PATCH methods and 200 for PATCH.
+R00009,5,5,2,5,groq_qwen38_27b,The tests are executable Python scripts that correctly instantiate the Flask app and verify the GET /auth/register endpoint returns a 200 status with HTML content.
+R00010,5,5,1,5,groq_qwen38_27b,"The tests are self-contained, executable Python scripts that directly verify the required JSON keys and HTTP status codes for the POST /post endpoint."
+R00011,5,5,1,5,groq_qwen38_27b,"The tests are self-contained, use standard Flask testing utilities, and directly verify the persistence and clearing of session['user_id'] as specified."
+R00012,5,5,1,5,groq_qwen38_27b,"The test is executable with standard libraries and clearly defines the endpoint, parameters, and assertions."
+R00013,4,4,2,5,groq_qwen38_27b,The test is executable with standard libraries and clearly defines the expected behavior for both relative and absolute redirects.
+R00014,5,5,1,5,groq_qwen38_27b,The test is executable and directly verifies the 405 status code for non-PATCH methods on the /patch endpoint.
+R00015,5,4,3,5,groq_qwen38_27b,The tests are executable using standard FastAPI TestClient and cover the required unicode acceptance and error pathways.
+R00016,5,5,1,5,groq_qwen38_27b,"The tests are executable using standard FastAPI TestClient and cover multiple malformed payload scenarios including missing fields, type errors, and null values."
+R00017,5,5,2,5,groq_qwen38_27b,The tests are executable using the standard Flask test client and cover all specified endpoints and logic branches.
+R00018,2,2,3,4,groq_qwen38_27b,"The test is executable but incorrectly asserts a non-2xx status code, contradicting the requirement's expected 2xx response."
+R00019,5,4,3,5,groq_qwen38_27b,The tests are executable using standard FastAPI TestClient and cover the required endpoint and optional field behavior.
+R00020,5,5,1,5,groq_qwen38_27b,"The tests are executable, correctly assert the 403 status code for non-authors, and verify that the post remains in the database."
+R00021,2,2,4,2,groq_qwen38_27b,"The test uses the wrong HTTP method (DELETE instead of POST) and endpoint path (/posts/{id} instead of /<id>/delete) specified in the requirement, and relies on undocumented authentication and payload structures."
+R00022,4,4,2,5,groq_qwen38_27b,"The tests are executable using standard FastAPI TestClient and cover the specified endpoint, latency, and status codes."
+R00023,4,4,2,4,groq_qwen38_27b,"The tests are executable and cover the requirement, but the first block executes at import time rather than being a proper test function, and the assertions check for byte substrings rather than verifying the specific JSON payload structure."
+R00024,4,4,2,5,groq_qwen38_27b,The test is executable and directly targets the specified endpoint with a malformed payload to verify the 422 status code.
+R00025,5,5,1,5,groq_qwen38_27b,"The test suite is executable and correctly verifies that URL-encoded special characters in the path are decoded before comparing against Basic credentials, covering positive and negative cases."
+R00026,4,4,3,4,groq_qwen38_27b,"The tests are executable but rely on specific, unverified application details like the exact API title, version, and path structure."
+R00027,5,5,2,5,groq_qwen38_27b,The test is executable with standard libraries and clearly verifies that the 'args' field mirrors the query parameters as required.
+R00028,5,5,1,5,groq_qwen38_27b,"The tests are executable and correctly verify that non-integer segments return HTTP 422, aligning with the requirement despite the conflicting expected_outcomes field."
+R00029,4,4,2,5,groq_qwen38_27b,The test is executable with standard libraries and clearly defines the boundary conditions for the redirect endpoint.
+R00030,5,4,3,4,groq_qwen38_27b,The tests are executable but rely on specific module paths and database setup that may not match the target environment.
+R00031,5,5,1,5,groq_qwen38_27b,"The tests are self-contained, use a temporary database, and directly verify the required update behavior, redirect, and error pathways."
+R00032,4,4,2,5,groq_qwen38_27b,The test is executable and robustly handles various JSON response structures to verify the presence of the 'squadNumber' field.
+R00033,2,1,5,2,groq_qwen38_27b,"The tests are not executable as written because they rely on undefined imports (e.g., `databases.player_database`) and use deprecated `asyncio.get_event_loop()` calls outside of an event loop context."
+R00034,5,5,1,5,groq_qwen38_27b,The test suite is executable and directly verifies the requirement by asserting the specific error message 'Password is required.' is present in the response when the password is omitted or empty.
+R00035,5,4,2,5,groq_qwen38_27b,The tests are executable using the standard Flask test client and cover the specified endpoints and error pathways.
+R00036,5,5,1,5,groq_qwen38_27b,The tests are executable using the standard Flask test client and cover all specified requirements including error pathways.
+R00037,4,4,2,5,groq_qwen38_27b,The test is executable with standard libraries and clearly defines the 60-request loop and assertions.
+R00038,4,3,3,4,groq_qwen38_27b,The test is executable but relies on undocumented endpoints and assumes a specific response structure without verifying the HTTP status code required by the specification.
+R00039,5,5,1,5,groq_qwen38_27b,The test is executable with standard dependencies and clearly validates the OpenAPI 3.x version and JSON content type.
+R00040,4,3,4,2,groq_qwen38_27b,"The tests are not executable as-is because they rely on undefined imports (e.g., `databases.player_database`) and use deprecated `asyncio.get_event_loop()` calls outside of an event loop context."
+R00041,5,5,1,5,groq_qwen38_27b,The test is executable with standard libraries and clearly defines the target endpoint and expected status code.
+R00042,5,5,2,5,groq_qwen38_27b,The tests are executable Python scripts that directly verify the configuration logic and endpoint behavior without external dependencies.
+R00043,4,3,2,4,groq_qwen38_27b,"The test is executable but relies on a potentially non-existent POST /tasks endpoint to generate a valid task ID, which may cause false failures if the service does not support task creation."
+R00044,5,5,1,5,groq_qwen38_27b,The tests are executable Python scripts that directly import the httpbin application and use its test client to verify the specified HTTP 200 response and JSON body fields.
+R00045,5,5,2,4,groq_qwen38_27b,"The tests are executable but rely on specific module paths and lack a database cleanup strategy, which may cause state conflicts in a shared environment."
+R00046,5,5,1,5,groq_qwen38_27b,The test is a self-contained Python script using standard FastAPI testing tools that can be executed directly against the application.
+R00047,4,4,2,5,groq_qwen38_27b,The test is executable with standard libraries and clearly defines the URL construction logic for missing segments.
+R00048,5,5,2,5,groq_qwen38_27b,"The tests are executable using standard FastAPI TestClient and cover the specified trimming behavior, including edge cases like tabs and newlines."
+R00049,2,2,2,5,groq_qwen38_27b,"The test is executable but fails to verify the required 2xx status code, leaving the primary success condition unasserted."
+R00050,3,3,4,2,groq_qwen38_27b,"The test is executable but relies on a hardcoded assumption that post ID 1 exists and is owned by the test client, which is not guaranteed by the requirement or setup."
+R00051,4,4,3,4,groq_qwen38_27b,The test is executable but assumes a specific response schema and endpoint path not fully defined in the requirement.
+R00052,5,5,1,5,groq_qwen38_27b,"The tests are executable Python scripts using the standard Flask test client and base64 encoding, directly targeting the specified httpbin endpoints."
+R00053,2,2,4,2,groq_qwen38_27b,"The test targets the wrong endpoints ('/items' instead of '/tasks') and relies on undocumented response structures, making it non-executable against the specified service without significant modification."
+R00054,4,3,2,4,groq_qwen38_27b,"The test is executable but relies on an external server running at a hardcoded URL and does not verify the HTTP status code, which is part of the expected outcomes."
+R00055,5,5,1,5,groq_qwen38_27b,"The tests are executable Python scripts that use the Flask test client and a temporary database to verify the specified delete behavior, including authorization and state changes."
+R00056,5,4,4,5,groq_qwen38_27b,"The tests are executable using standard FastAPI TestClient and cover the required endpoint, status codes, and schema structure."
+R00057,5,5,2,5,groq_qwen38_27b,The test is executable with standard libraries and clearly validates the OpenAPI 3.x structure and status code.
+R00058,5,5,1,5,groq_qwen38_27b,"The tests are executable Python scripts that correctly set up the Flask application, database, and user session to verify the specific error message and status codes defined in the requirement."
+R00059,5,5,1,5,groq_qwen38_27b,"The test correctly asserts the HTTP 404 status and the specific 'Task not found' detail message as required, though it assumes a running server instance."
+R00060,3,3,3,4,groq_qwen38_27b,The test is executable but relies on a hardcoded local URL and assumes a specific JSON field name ('squadNumber') that is not explicitly defined in the provided requirement statement.
+R00061,4,5,1,5,groq_qwen38_27b,The test correctly validates the specified HTTP 200 status and authenticated=true JSON field without asserting undocumented response fields.
+R00062,5,5,1,5,groq_qwen38_27b,"The test is executable using the standard Flask test client and covers the specified boundary values (1, 30, 31, 0) and error pathways."
+R00063,1,1,1,1,groq_qwen38_27b,The test is marked as skipped and contains no executable code to verify the requirement.
+R00064,5,5,1,5,groq_qwen38_27b,"The tests are executable and directly verify that the update form pre-populates with the existing post's title and body, along with relevant error handling."
+R00065,4,2,3,4,groq_qwen38_27b,The test correctly verifies the 404 status code but asserts a specific detail message ('Task with id X not found') that contradicts the requirement's specified detail ('Task not found').
+R00066,3,4,2,5,groq_qwen38_27b,"The test is executable and correctly verifies the replacement behavior, but it fails to assert the specific HTTP 204 status code mandated by the requirement, instead accepting any 2xx response."
+R00067,5,3,4,2,groq_qwen38_27b,"The test relies on undocumented internal modules like `simple_memory_cache` and specific headers like `x-cache`, making it difficult to execute without the exact source code context."
+R00068,5,5,1,5,groq_qwen38_27b,The test is executable and correctly asserts HTTP 404 for all specified method/path combinations using a non-existent ID.
+R00069,5,4,3,5,groq_qwen38_27b,The tests are executable using standard FastAPI TestClient and cover the 404 requirement with specific payload assertions.
+R00070,4,4,3,4,groq_qwen38_27b,"The test is executable but assumes specific validation constraints (e.g., limit max 1000, skip >= 0) and a 'completed' filter that are not explicitly defined in the provided requirement statement."
+R00071,5,4,2,4,groq_qwen38_27b,The test is executable but relies on a hardcoded local IP and assumes a specific payload structure that may not match the actual API schema.
+R00072,5,5,1,5,groq_qwen38_27b,"The test correctly asserts HTTP 200 and an empty JSON array for the specified endpoint, though it assumes a local server is running."
+R00073,5,4,2,5,groq_qwen38_27b,The tests are executable using standard FastAPI TestClient and cover the required 405 responses for unsupported methods on the specified endpoint.
+R00074,5,5,1,5,groq_qwen38_27b,"The test is fully executable, correctly verifies the 302 redirect and session update, and includes robust negative and edge-case scenarios."
+R00075,5,5,1,5,groq_qwen38_27b,"The test is executable with standard libraries and clearly defines the endpoint, payload, and success criteria."
+R00076,5,5,1,4,groq_qwen38_27b,The tests are executable and correctly verify that the squadNumber field is present in the response body for valid players and that 4xx errors are returned for invalid or missing players.
+R00077,5,5,2,5,groq_qwen38_27b,"The test is executable and correctly asserts the 404 status code for a non-existent player ID, though it assumes a specific endpoint path and payload structure not explicitly defined in the requirement."
+R00078,5,5,2,5,groq_qwen38_27b,The tests are executable Python scripts using the standard Flask test client and assert specific JSON structures.
+R00079,5,5,1,5,groq_qwen38_27b,The tests are executable using standard FastAPI TestClient and cover multiple non-string types for the title field.
+R00080,4,4,2,4,groq_qwen38_27b,The test is executable but relies on hardcoded credentials and a hardcoded base URL that must be manually adjusted to match the test environment.
+R00081,5,4,3,4,groq_qwen38_27b,The tests are executable but rely on specific implementation details like the delete endpoint path and UUID validation behavior that are not explicitly defined in the requirement.
+R00082,5,4,3,4,groq_qwen38_27b,"The tests are executable and cover the core requirement, but they assume specific response details (like 204 status and empty body) that are not explicitly defined in the provided requirement statement."
+R00083,5,5,1,5,groq_qwen38_27b,"The test is executable with standard libraries and clearly defines the setup, execution, and assertions for the specified endpoint and outcomes."
+R00084,2,1,2,2,groq_qwen38_27b,"The tests use an incorrect endpoint path (`/players/squadnumber/{id}`) instead of the required `/players/{playerId}`, making them fail against the specified API."
+R00085,5,4,2,4,groq_qwen38_27b,"The test correctly validates the 2xx status, JSON format, and empty list structure, but assumes a clean database state without providing setup or teardown logic to ensure the 'no tasks exist' precondition."
+R00086,2,3,4,2,groq_qwen38_27b,"The test targets GET /posts and /posts/{id} instead of the specified GET / endpoint, and relies on undocumented POST /users and POST /posts endpoints to create data."
+R00087,5,4,2,5,groq_qwen38_27b,The tests are executable using standard FastAPI TestClient and cover the specified 422 error pathway for invalid ISO-8601 dates.
+R00088,5,5,1,5,groq_qwen38_27b,The tests are executable using the standard Flask test client and cover all specified endpoints with clear assertions.
+R00089,5,5,1,5,groq_qwen38_27b,The tests are executable using the standard Flask test client and directly verify the 405 status code for non-GET methods on the /get endpoint.
+R00090,1,1,1,1,groq_qwen38_27b,"The test is marked with @pytest.mark.skip and contains only a 'pass' statement, making it impossible to execute or verify the requirement."
+R00091,4,4,2,5,groq_qwen38_27b,The test is executable and directly verifies the 2xx status and non-empty body for the specified endpoint.
+R00092,5,4,3,4,groq_qwen38_27b,"The tests are executable and cover the primary requirement, but they assume specific endpoint behaviors (like 422 for invalid limits) that are not explicitly defined in the provided requirement statement."
+R00093,2,3,4,2,groq_qwen38_27b,"The test targets an undocumented endpoint `/parse-date` instead of the required `POST /players/`, making it non-executable against the specified service without significant modification."
+R00094,5,5,1,5,groq_qwen38_27b,"The tests are executable Python scripts using FastAPI's TestClient, covering the required 422 rejection for negative, zero, and non-integer squad numbers, as well as valid positive cases."
+R00095,5,5,2,5,groq_qwen38_27b,"The tests are fully executable, covering the primary requirement and several edge cases with clear assertions."
+R00096,5,4,3,5,groq_qwen38_27b,The tests are executable using standard FastAPI TestClient and directly verify the presence of the specified schemas in the OpenAPI JSON response.
+R00097,5,4,2,4,groq_qwen38_27b,The test correctly verifies the 409 Conflict response for duplicate IDs but assumes a specific payload structure and 2xx success for the initial creation without explicit specification.
+R00098,5,5,1,5,groq_qwen38_27b,"The tests are self-contained, use standard Flask testing utilities, and directly verify the 403 response for non-authors and 2xx/302 for authors."
+R00099,4,4,3,4,groq_qwen38_27b,"The test is executable but relies on undocumented endpoint paths and response structures, requiring manual adjustment if the service deviates from standard REST conventions."
+R00100,5,4,2,4,groq_qwen38_27b,"The test correctly targets the specified endpoint and asserts the required 404 status code, though it assumes a specific base URL and task ID format."
+R00101,5,4,2,4,groq_qwen38_27b,The test correctly verifies the presence of the required schemas in the OpenAPI spec but assumes a specific local base URL and endpoint paths that may not match the actual service configuration.
+R00102,5,5,2,5,groq_qwen38_27b,"The test suite is fully executable using standard FastAPI and SQLAlchemy testing patterns, with clear assertions and setup."
+R00103,5,5,1,5,groq_qwen38_27b,The test correctly asserts the HTTP 200 status and the specific 'status': 'ok' JSON body required by the specification.
+R00104,3,3,3,4,groq_qwen38_27b,The test is executable but relies on undocumented response structures and omits assertions for the required 2xx status code.
+R00105,2,2,4,2,groq_qwen38_27b,The test uses an incorrect endpoint path (/login/...) instead of the specified /basic-auth/... and relies on an undocumented assumption about the service's behavior.
+R00106,5,4,3,5,groq_qwen38_27b,"The tests are executable using standard FastAPI TestClient and cover the core requirement of partial updates preserving omitted fields, along with boundary and error cases."
+R00107,5,5,2,5,groq_qwen38_27b,The tests are executable using standard FastAPI TestClient and directly verify the required HTTP 200 status and JSON body.
+R00108,5,5,1,5,groq_qwen38_27b,The tests are executable using the standard httpbin test client and cover the specified 302 redirect and cookie expiration behaviors.
+R00109,5,4,3,4,groq_qwen38_27b,The tests are executable but assume a specific error message string and a GET endpoint that are not defined in the requirement.
+R00110,3,4,2,3,groq_qwen38_27b,"The test is executable but relies on a hardcoded assumption that a player with ID 1 exists, which is not guaranteed by the provided requirement or setup."
+R00111,3,2,2,2,groq_qwen38_27b,"The test contains explicit TODOs for authentication and post creation, making it non-executable without significant manual adaptation."
+R00112,2,3,2,4,groq_qwen38_27b,"The test is executable but fails to verify the required post titles or ordering, leaving the core functional requirement untested."
+R00113,5,4,2,4,groq_qwen38_27b,"The test is executable but relies on an undocumented POST /players endpoint to set up the state, which may cause setup failures if the actual API differs."
+R00114,3,4,2,3,groq_qwen38_27b,"The test is executable but relies on a hardcoded local IP and leaves the critical authentication step commented out, making it fail in a real environment without manual adaptation."
+R00115,3,2,4,2,groq_qwen38_27b,"The test code is not executable as-is because it relies on undefined imports (main, databases.player_database) and uses deprecated asyncio patterns, while also failing to verify the 'same terminal state' required by the specification."
+R00116,2,2,4,5,groq_qwen38_27b,The test is executable but fails to verify the specific error message 'Password is required.' or the 2xx status code mandated by the requirement.
+R00117,2,2,2,2,groq_qwen38_27b,"The test targets the wrong endpoint ('/items' instead of '/tasks/') and relies on manual configuration, making it non-executable against the specified service without modification."
+R00118,5,2,3,2,groq_qwen38_27b,The test code is not executable as-is due to a syntax error in the first async engine initialization block and the use of deprecated asyncio.get_event_loop() patterns.
+R00119,4,5,2,5,groq_qwen38_27b,"The test correctly isolates the 302 response and validates the Location header path, though it omits the expected 2xx outcome from the specification."
+R00120,2,2,4,2,groq_qwen38_27b,"The test relies on an undocumented `/config` endpoint and heuristic path checks, making it difficult to execute reliably against the actual service."
+R00121,4,4,3,5,groq_qwen38_27b,"The tests are executable using standard FastAPI TestClient and verify the schema creation indirectly by successfully creating and retrieving tasks, which requires the table to exist."
+R00122,3,4,2,4,groq_qwen38_27b,"The test is executable but relies on a hardcoded player ID and a running local server, lacking setup for the required data state."
+R00123,5,4,2,5,groq_qwen38_27b,"The tests are executable using standard FastAPI TestClient and verify the 200 status, HTML content type, and specific Swagger UI markers."
+R00124,2,3,4,4,groq_qwen38_27b,"The test assumes an undocumented '/echo' endpoint instead of the specified '/get', '/post', etc., and hardcodes the expected remote address, limiting its applicability to the actual requirement."
+R00125,5,5,1,5,groq_qwen38_27b,"The tests are self-contained, use standard Flask testing utilities, and directly verify the 404 status codes for the specified endpoints and methods."
+R00126,5,4,2,4,groq_qwen38_27b,"The test is executable but relies on a hardcoded cookie name and a running server instance, which may require manual setup or configuration adjustments."
+R00127,4,4,2,4,groq_qwen38_27b,"The tests are executable but rely on a specific endpoint format (`/players/squadnumber/{id}`) that may not match the requirement's generic `{playerId}` placeholder, and they assume a specific JSON structure for error responses."
+R00128,5,5,1,5,groq_qwen38_27b,"The test correctly asserts HTTP 405 for a GET request to the specified endpoint, aligning with the requirement's error pathway despite the conflicting expected outcome field."
+R00129,5,5,2,5,groq_qwen38_27b,The test is executable and directly verifies the requirement by asserting the trimmed title in the response.
+R00130,2,2,4,2,groq_qwen38_27b,"The test is executable but fails to verify the 'row deleted' outcome or the 'post's author' trigger, relying on a non-existent ID and assuming a 3xx response for an invalid resource."
+R00131,5,5,1,5,groq_qwen38_27b,"The tests are executable Python functions using the standard Flask test client, covering zero, negative, and positive redirect counts with clear assertions."
+R00132,2,2,4,2,groq_qwen38_27b,"The tests target the endpoint '/players/squadnumber/{id}' instead of the required '/players/{playerId}', and the first test is executed immediately upon import, causing side effects."
+R00133,5,5,2,5,groq_qwen38_27b,"The test is executable with standard libraries and clearly defines the setup, execution, and assertion steps for the specified endpoint."
+R00134,4,4,3,4,groq_qwen38_27b,The test is executable but relies on a hardcoded local URL and an assumed payload schema that may not match the actual API.
+R00135,5,5,2,5,groq_qwen38_27b,"The test is executable with standard libraries and clearly defines the endpoint, payload, and assertions."
+R00136,5,4,2,5,groq_qwen38_27b,"The test is executable and directly verifies that the POST /tasks/ endpoint accepts and returns a UTF-8 title intact, aligning with the requirement."
+R00137,4,3,2,2,groq_qwen38_27b,"The test code is highly repetitive, lacks proper test isolation (using a shared in-memory database without cleanup between tests), and relies on specific implementation details like the 'squadnumber' path parameter rather than the standard 'playerId' mentioned in the requirement, making it fragile and difficult to maintain."
+R00138,5,5,1,5,groq_qwen38_27b,The tests are executable using the standard Flask test client and clearly verify the required CORS headers and status codes.
+R00139,2,2,4,2,groq_qwen38_27b,"The test assumes a PUT /posts/{id} endpoint and X-User-Id header, which contradicts the requirement's specified POST /<id>/update endpoint and standard authentication methods."
+R00140,4,5,1,5,groq_qwen38_27b,"The test correctly asserts HTTP 422 for a non-integer path parameter, aligning with the requirement, though it ignores the conflicting 'expected_outcomes' field in the specification."
+R00141,4,4,2,5,groq_qwen38_27b,"The test is executable with standard libraries and clearly defines the endpoint, parameters, and assertions."
+R00142,2,2,4,2,groq_qwen38_27b,"The test assumes a JSON API structure and specific endpoints (e.g., `/posts/{id}/edit`) that contradict the requirement's target `GET /<id>/update` and the typical HTML form nature of 'pre-populating a form', making it non-executable without significant modification."
+R00143,4,4,2,5,groq_qwen38_27b,"The test is executable with standard libraries and clearly defines the endpoint, parameters, and assertions."
+R00144,3,4,1,5,groq_qwen38_27b,The test is executable with standard libraries and clearly defines the endpoint and assertions.
+R00145,5,5,1,5,groq_qwen38_27b,"The tests are self-contained, use standard Flask testing utilities, and clearly verify the required HTTP status, HTML content, and descending order of posts."
+R00146,3,2,2,2,groq_qwen38_27b,"The test targets the wrong endpoint ('/squad' instead of '/players/') and uses the 'requests' library instead of the standard 'TestClient' for FastAPI, making it difficult to execute without significant modification."
+R00147,3,4,2,4,groq_qwen38_27b,"The tests are executable but rely on a specific file path for the schema and do not directly assert the value of flask.g.user, instead inferring it from HTTP redirects."
+R00148,2,2,4,2,groq_qwen38_27b,"The test relies on undocumented endpoints (/register, /login, /protected) and assumes specific behaviors that are not guaranteed by the requirement, making it difficult to execute without significant modification."
+R00149,5,4,2,5,groq_qwen38_27b,"The tests are executable using standard FastAPI TestClient and cover the 60/min threshold, boundary conditions, and error pathways without unsupported assumptions."
+R00150,4,4,2,5,groq_qwen38_27b,The test is executable with standard libraries and clearly defines the endpoint and assertions.
+R00151,2,2,4,2,groq_qwen38_27b,"The test uses a POST request to a generic /redirect endpoint with a JSON body, which contradicts the requirement's specified GET /redirect/0 endpoint and assumes an undefined payload structure."
+R00152,5,5,2,5,groq_qwen38_27b,The tests are executable using standard Flask testing utilities and directly verify the specified error message and status code.
+R00153,5,5,1,5,groq_qwen38_27b,"The tests are executable using the standard Flask test client and cover the requirement's core behavior, including single/multiple cookies, redirects, and edge cases like empty values."
+R00154,4,4,2,5,groq_qwen38_27b,"The test is executable with standard libraries and clearly defines the setup, execution, and assertions for the specified endpoint."
+R00155,4,5,1,5,groq_qwen38_27b,The test is executable and correctly validates the presence of required CORS headers and 2xx status without assuming specific values.
+R00156,1,1,1,1,groq_qwen38_27b,"The test is explicitly skipped and contains no executable assertions, making it impossible to verify the requirement."
+R00157,5,4,4,5,groq_qwen38_27b,"The tests are executable using the standard Flask test client and cover the specified status code range, boundary values, and error pathways."
+R00158,5,4,2,5,groq_qwen38_27b,The tests are executable Python scripts that use the Flask test client and a temporary database to verify the specified behaviors.
+R00159,5,5,2,5,groq_qwen38_27b,The tests are executable using the standard Flask test client and directly verify the 302 status and Location header as specified.
+R00160,5,5,1,5,groq_qwen38_27b,"The tests are executable, correctly verify the 302 redirect to '/' and session clearing, and include a valid edge case for repeated logouts."

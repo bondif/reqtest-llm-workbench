@@ -1,0 +1,29 @@
+{
+  "tool_name": "reqtest_traceable20",
+  "interactive": false,
+  "service": "todoapp",
+  "requirements": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+  ],
+  "phases": [
+    "generate",
+    "execute",
+    "evaluate"
+  ],
+  "use_precise": true,
+  "port": 5000,
+  "timestamp": "2026-10-10T17:54:50.615890"
+}

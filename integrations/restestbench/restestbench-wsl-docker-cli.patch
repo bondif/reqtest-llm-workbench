@@ -1,0 +1,15 @@
+diff --git a/services/fastapi/start.sh b/services/fastapi/start.sh
+--- a/services/fastapi/start.sh
++++ b/services/fastapi/start.sh
+@@ -2,2 +2,3 @@
+ set -e
++docker() { /Docker/host/bin/docker.exe "$@"; }
+ SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+diff --git a/services/fastapi/stop.sh b/services/fastapi/stop.sh
+--- a/services/fastapi/stop.sh
++++ b/services/fastapi/stop.sh
+@@ -6,3 +6,4 @@
+ set -e
++docker() { /Docker/host/bin/docker.exe "$@"; }
+ 
+ SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"

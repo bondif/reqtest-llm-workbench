@@ -1,0 +1,127 @@
+{
+  "analysis": "Exploratory association; no causal interpretation.",
+  "rating_source": "Automated Groq GPT-OSS 20B judge",
+  "rating_metric": "test_correctness_1_5",
+  "outcome_sources": {
+    "validity": "execution on original service",
+    "mutation_score": "requirement-attributed named mutant kills / all listed service mutants"
+  },
+  "artifacts_joined": 160,
+  "requirements_joined": 80,
+  "correlations": {
+    "original_service_validity:all": {
+      "spearman_rho": 0.12295566014094074,
+      "raw_pooled_cluster_bootstrap_95_percentile_ci": [
+        -0.021832001662132415,
+        0.2641910508194796
+      ],
+      "service_method_adjusted_rank_correlation": 0.030010448143681017,
+      "adjusted_cluster_bootstrap_95_percentile_ci": [
+        -0.13135009629329275,
+        0.19222151491122402
+      ],
+      "artifact_count": 160,
+      "requirements": 80,
+      "bootstrap_replicates": 10000
+    },
+    "original_service_validity:reqtest_traceable": {
+      "spearman_rho": -0.00535162002271174,
+      "raw_pooled_cluster_bootstrap_95_percentile_ci": [
+        -0.23337876410574046,
+        0.22172561335740623
+      ],
+      "service_method_adjusted_rank_correlation": -0.003922479773741307,
+      "adjusted_cluster_bootstrap_95_percentile_ci": [
+        -0.22953327611890922,
+        0.21947864912520706
+      ],
+      "artifact_count": 80,
+      "requirements": 80,
+      "bootstrap_replicates": 10000
+    },
+    "original_service_validity:raitg_published_full": {
+      "spearman_rho": 0.20609822568340672,
+      "raw_pooled_cluster_bootstrap_95_percentile_ci": [
+        0.0052394655977017835,
+        0.36859118147241493
+      ],
+      "service_method_adjusted_rank_correlation": 0.05221372064519921,
+      "adjusted_cluster_bootstrap_95_percentile_ci": [
+        -0.19142313008690195,
+        0.2612873265124422
+      ],
+      "artifact_count": 80,
+      "requirements": 80,
+      "bootstrap_replicates": 10000
+    },
+    "requirement_mutant_score:all": {
+      "spearman_rho": 0.1723110800280455,
+      "raw_pooled_cluster_bootstrap_95_percentile_ci": [
+        0.04766415549515965,
+        0.28501032088626893
+      ],
+      "service_method_adjusted_rank_correlation": 0.059952757108235756,
+      "adjusted_cluster_bootstrap_95_percentile_ci": [
+        -0.07479470090513402,
+        0.1922878103986583
+      ],
+      "artifact_count": 160,
+      "requirements": 80,
+      "bootstrap_replicates": 10000
+    },
+    "requirement_mutant_score:reqtest_traceable": {
+      "spearman_rho": 0.13347358196992234,
+      "raw_pooled_cluster_bootstrap_95_percentile_ci": [
+        -0.06341159200821467,
+        0.3039451365939106
+      ],
+      "service_method_adjusted_rank_correlation": 0.14273048605369618,
+      "adjusted_cluster_bootstrap_95_percentile_ci": [
+        -0.05008116403144421,
+        0.317628807266017
+      ],
+      "artifact_count": 80,
+      "requirements": 80,
+      "bootstrap_replicates": 10000
+    },
+    "requirement_mutant_score:raitg_published_full": {
+      "spearman_rho": 0.1363729977145712,
+      "raw_pooled_cluster_bootstrap_95_percentile_ci": [
+        -0.04879328990693283,
+        0.28169595612428283
+      ],
+      "service_method_adjusted_rank_correlation": -0.04186045573783326,
+      "adjusted_cluster_bootstrap_95_percentile_ci": [
+        -0.24375927296515973,
+        0.1322297364483934
+      ],
+      "artifact_count": 80,
+      "requirements": 80,
+      "bootstrap_replicates": 10000
+    }
+  },
+  "mean_correctness_by_execution_status": {
+    "original_pass": {
+      "n": 64,
+      "mean": 4.625
+    },
+    "original_fail": {
+      "n": 96,
+      "mean": 4.520833333333333
+    },
+    "at_least_one_named_mutant_killed": {
+      "n": 44,
+      "mean": 4.818181818181818
+    },
+    "no_named_mutants_killed": {
+      "n": 116,
+      "mean": 4.4655172413793105
+    }
+  },
+  "limitations": [
+    "This sample contains one generated artifact per requirement and method; bootstrap intervals cover within-corpus requirement variation, not projects or model seeds.",
+    "Mutation score and original-service validity are operational proxies, not an independent oracle for all requirement semantics.",
+    "The adjusted rank association is descriptive and controls only the observed service and artifact-condition strata.",
+    "Automated ratings are one model judge, not human labels. Use two-rater human CSV as input when available."
+  ]
+}

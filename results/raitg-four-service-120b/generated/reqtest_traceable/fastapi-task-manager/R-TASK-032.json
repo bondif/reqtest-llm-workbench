@@ -1,0 +1,15 @@
+{
+  "arm": "reqtest_traceable",
+  "app": "fastapi-task-manager",
+  "requirement_id": "R-TASK-032",
+  "strategy": "traceable",
+  "provider": "Groq",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0,
+  "max_completion_tokens": 8000,
+  "status": "complete",
+  "reported_cost_delta": 0.00045675,
+  "ledger_cost_delta": 0.0004567500000005609,
+  "source_sha256": "f05f107df0a4d3bdcf8976c1a8f7ccadbdffce92968cf180d92fa0c22c17180c",
+  "elapsed_seconds": 2.1745397999184206
+}

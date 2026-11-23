@@ -1,0 +1,98 @@
+{
+  "study": "restestbench-todoapp-full-census-14-comparison",
+  "protocol": "evaluation/RESTESTBENCH_TODOAPP_PROTOCOL.md",
+  "benchmark_commit": "4decc1e36ea3dd41b64ce3e3ac6a85bc72df36ae",
+  "model": "openai/gpt-oss-20b via Groq",
+  "temperature": 0,
+  "timeout_seconds": 60,
+  "spec_sha256": "e024d9a78a29690c54c3bec65d1792ba4262d5697c233761d35a07cf7128cd74",
+  "requirements": [
+    {
+      "id": 1,
+      "mutant_count": 2,
+      "requirement_sha256": "f34d9c5657fd2a72a6fda30864d22c3018827ae8100b35e7ce8aae759951098f",
+      "golden_test_sha256": "27b57f7fd4a2762985c8cddede351250b84bf92eaf5487192187a451dac262fc"
+    },
+    {
+      "id": 2,
+      "mutant_count": 2,
+      "requirement_sha256": "fec79438009b0257273dc2d4a58cf91fbd2bdca93d2cd2ae301e0647425cf725",
+      "golden_test_sha256": "e33f36ffc9c34b9c78aa26c9c6c8906f53a18e1523d8cab1d9941d5c7573d02f"
+    },
+    {
+      "id": 3,
+      "mutant_count": 2,
+      "requirement_sha256": "40dd53fcb7bb62ecd06614509e9d9c7fa48e7d61a55ed79528312bd199192378",
+      "golden_test_sha256": "234735d5f0872bb12f7a3819cbec031f9d518d1a25280ce575453bad0010c103"
+    },
+    {
+      "id": 4,
+      "mutant_count": 1,
+      "requirement_sha256": "d0187e631f6d6c00e465cfa4e190216439afef83dff965e5511317f72caee166",
+      "golden_test_sha256": "92aa107ab85ed095eb6cdbdb236a1cf73b925fde5cfd4d6d7df4c975f370c882"
+    },
+    {
+      "id": 5,
+      "mutant_count": 1,
+      "requirement_sha256": "b0822215f7c53bdf2e48837073ca4b2f55ea5228992047ab2e50b7fbee089ed1",
+      "golden_test_sha256": "e963ba5ca57cc7493d1636aa14d08bbfeb99d8da66b02ff31285298aa6e35679"
+    },
+    {
+      "id": 6,
+      "mutant_count": 2,
+      "requirement_sha256": "4244a6946842a3dd60f321ace4aa22be69398b9f98b8e20d808eaf052ce8874b",
+      "golden_test_sha256": "2388894611f12aba4a8cff2610713f5bdadd28e770fc931e47c1752e71bc99ae"
+    },
+    {
+      "id": 7,
+      "mutant_count": 1,
+      "requirement_sha256": "b67fb7f6f1facd191e783a75e0349d39f551b8a8e85db7e6de670641250a6325",
+      "golden_test_sha256": "f79adbef1bb8a56076117e22d20221bdebc339e3ed88733fe5354ce06c736f9a"
+    },
+    {
+      "id": 8,
+      "mutant_count": 2,
+      "requirement_sha256": "89f182445e8f8a8fc347cf10bf0f1eede9b6f893fe5eb7b72861a7223090a9f5",
+      "golden_test_sha256": "6c8a08386dea4bfa9ac4f44695babe036b32afb7c9147095b234d3d07cdc50c9"
+    },
+    {
+      "id": 9,
+      "mutant_count": 3,
+      "requirement_sha256": "9e420ec3953993585c00a483d463f595d9d091ea666398b061173d5f045543ff",
+      "golden_test_sha256": "2527597504b537af33c18de2223fe7791516bbf2ac9d1a89872c744b8abd60fa"
+    },
+    {
+      "id": 10,
+      "mutant_count": 1,
+      "requirement_sha256": "59e9e715dfcf625fca0c438a071879019792955e0dc58cafa071b64c5be74b8f",
+      "golden_test_sha256": "7b38ff59dd6a6c3142aa39ca3983bc32caae84ea43c09d0aacaa5707ec1f61da"
+    },
+    {
+      "id": 11,
+      "mutant_count": 1,
+      "requirement_sha256": "14d82d2f6b78c84a6952334a9e52ad4ed1e6c1cabc25e5d5bf083b8d201331ea",
+      "golden_test_sha256": "5d40f9094e1c7c26427d358c0483f7d98d3de4bbb2ff248d001bdf7eae69326e"
+    },
+    {
+      "id": 12,
+      "mutant_count": 2,
+      "requirement_sha256": "108cbe840e4ea8c1de71ed6c5a6f076bb78d0a64d1d117a7c41b3429c665ec3c",
+      "golden_test_sha256": "11233030de17c83415725778e4452917bfa934adf2d45cdeabadd7fc0e632b78"
+    },
+    {
+      "id": 13,
+      "mutant_count": 1,
+      "requirement_sha256": "2dd415f4d166beafb85729ddeb45b2c72a07de601a17586d6ebeebedd398f3b2",
+      "golden_test_sha256": "9432f2d44a02395d79e6622381dca50e586ece42f627b72760cec8e91cf83a25"
+    },
+    {
+      "id": 14,
+      "mutant_count": 1,
+      "requirement_sha256": "660c120d0302ca03091196c9a79caebfae1b7b973680689cb7acb664717a96c8",
+      "golden_test_sha256": "6e40c261e1a4744398b977559568c42cfbfeb24b076db20946d5f7c1cbde2ffc"
+    }
+  ],
+  "status": "full 14-requirement service census frozen before ReqTest inference",
+  "protocol_sha256": "2c5c46f4d6b238500aeaae24c41e363e37fc5e884a081dba243d5c7bf87eb1c8",
+  "windows_transport_patch_sha256": "a7acf8f6e8c0023d2becf6a26024ae1d5f46866c4bd0b3a12b98d1e068932c16"
+}

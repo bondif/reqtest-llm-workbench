@@ -1,0 +1,4513 @@
+{
+  "study": "RESTestBench fastapi contract-vs-traceable paired extension",
+  "protocol_sha256": "4e9715a3725935f6e8029365ab3b4865905426dafcc7d9812b440b7267d904e8",
+  "sample_sha256": "ea32e7a0572d25d55d8f9ab6c886b132451653e9c896cc7b69fc34a426101e0c",
+  "model": "openai/gpt-oss-20b via Groq",
+  "temperature": 0,
+  "sampled_requirements": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    13,
+    14,
+    15,
+    16,
+    17,
+    20,
+    21,
+    22,
+    24,
+    27,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    36,
+    38,
+    39,
+    41,
+    42,
+    43,
+    46,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    55,
+    56,
+    60,
+    61,
+    62
+  ],
+  "arms": {
+    "reqtest_contract20": {
+      "valid_passes": 34,
+      "requirements": 40,
+      "valid_pass_rate": 0.85,
+      "valid_pass_wilson_95": [
+        0.709276756335103,
+        0.9293881228267964
+      ],
+      "mutants_listed": 91,
+      "mutants_attempted": 73,
+      "mutants_killed": 70,
+      "mutation_score_over_listed": 0.7692307692307693,
+      "conditional_mutation_score": 0.958904109589041,
+      "generation_cost_usd": 0.048854475,
+      "generation_manifest_sha256": "92d361686ffed82a4188a6a52f56dd343acc0fdb0123c48cac256a68d5e3b8a3",
+      "evaluation_sha256": "383f257a6d25280e0643e38c3e89e34bbba1c7c8feb89d216a4584fc0b8df273",
+      "execution_sha256": "08b7f26f304d7563088631f352dd4f603535163980b3397d1aaef35e2b47a625",
+      "generated_source_sha256": {
+        "req_10/test_api.py": "e994ef56345d237024f103d2e43cfb4854646d430ce3b77623c088ec7e8f5859",
+        "req_11/test_api.py": "1771a10705acda9b01ec71167b8857c7936af2a8ab7cac665f0cbfdcba6d46ed",
+        "req_13/test_api.py": "989521613d0a954988d05c9966a5165e35890412afede363989d14a931ae93f7",
+        "req_14/test_api.py": "65b31f5a963d2c40e4c2f311549cd54d4b06d8e902202fb2f268561a0d65838b",
+        "req_15/test_api.py": "99f15ccf84f2c3bb2810b99831b5e9ca2cc64ecc41906e5096dbecd45ee69acf",
+        "req_16/test_api.py": "71a72070e0ddde1c52ec7b702bd286f9fa0c76cff3e85ced472413f874a9e953",
+        "req_17/test_api.py": "ae6a4dd426f21891584715441e21a93a4840006c33222df668a5f22aa04eaad8",
+        "req_20/test_api.py": "9376768fbcb089c8b36d03d39acd1f65d379e75976b42b73c2f13361e0b87030",
+        "req_21/test_api.py": "055704ffeec6cf4b49de72ee005ef64b986f84660142e99054e5cc26f768fc0b",
+        "req_22/test_api.py": "a784fc9be53fb0995084b58f05eb9f378b78ae3901b671dae69db330ea158324",
+        "req_24/test_api.py": "30ebc648447acb4badef4ee086e3b6f3748a56e8f91c460ba830e9c82bade435",
+        "req_27/test_api.py": "4734c6d5fee795de66fca2570448bf0243194a858ad2d8a88868bb4bf11f5bc1",
+        "req_29/test_api.py": "ee5ee650a31d44efdce037fc6d25a31c9d8f7d0e0de1532520d9bf6fe633c554",
+        "req_30/test_api.py": "437c740d4e13c872820173993dd210d7e76f591f86e6acfeac18d7d72bd83689",
+        "req_31/test_api.py": "363470ed3d7ff31d1a71dbdd029c8fd07fa3808250c4223ee664ab4f2a6e4d8e",
+        "req_32/test_api.py": "108b5c5a3797451725993a2c67966ea26a91651e53404b00c9c646ab25435a06",
+        "req_33/test_api.py": "fcf444c23250348603b2a6aa55a097e1205a61de54213a6dabb7566904575850",
+        "req_34/test_api.py": "47f03682b6f7aeb80dc02770ff5df3b3920a5423ea0b7592fb5fe88705c2e107",
+        "req_36/test_api.py": "3abd6c3227694593b964755011d38e32a1228eef5722b603f94392c09a272318",
+        "req_38/test_api.py": "a8b3ce8b1c72850c471d532519314146fa219480dd36ceb60f9a9f0a122b794d",
+        "req_39/test_api.py": "fa3fe331204eccf418bfac1c8a018b494f65e330d221617c3867a3d9d4b8bd20",
+        "req_41/test_api.py": "7231acffab5603975ef9f5c45b280f6f93f7c5be49f649aa451a66b18215f385",
+        "req_42/test_api.py": "8a45eabeac89b392024ab08170c7acf1ef50719ff39cd40ca48e8e70d87734f4",
+        "req_43/test_api.py": "5928be4626791a5bc697814117381e3d3289cafc66b21d132c09a7c0c0020f78",
+        "req_46/test_api.py": "3c58a3b9c54a1453c51959541278a173461111c13d8afca92e7b77d699c388e4",
+        "req_48/test_api.py": "7d8223852e371e4188887996d2c987e47e9a9986ebf023828d6e7f5ada8e8f5e",
+        "req_49/test_api.py": "b81feac2f770df358f732baedd0cee69e059ada64f2abfbe142924bf4d439182",
+        "req_50/test_api.py": "7733fc0b46c2a23039ea2278f5faacced121d8a4b232d576ccd9c7f746885636",
+        "req_51/test_api.py": "c44e38bfe7816799beb09c56528bd7ba103cbc506ff6b4b636c198c431599d7b",
+        "req_52/test_api.py": "d2161a9d7af956de576032dcbe95507b05fd1200d3c3235999518068ab67b64d",
+        "req_53/test_api.py": "31b83e931b9ccd46afdace1cb47b60883632081f0aaf26fd87241dd6e2214b92",
+        "req_55/test_api.py": "8c6b7d9bd93b6afebc62307bb9f43b9386f10d99be5d5fdf51edeb6e958ff888",
+        "req_56/test_api.py": "796618491bbe3cba41eab75055f463e484fd79d158a2b06a886e8166c23a2422",
+        "req_6/test_api.py": "0dc6826f5c52a10f7fb31e4a2e40a0d78a1aff71212a6e1e1569a802022503df",
+        "req_60/test_api.py": "174115571611fea7c3ea9fa140971c080afc0e570d7678629eec81771c643573",
+        "req_61/test_api.py": "fa458671e56036d4f3d2ff1e5de132aacaaf5a20ba26684758794584e16d52d6",
+        "req_62/test_api.py": "9e90c603b49e462adf9d009b725f4b3c5629f3809249118f7068c5c5ba3d95eb",
+        "req_7/test_api.py": "07ad6f4c014620b45d1dc83a4c1d4b01241b767b53706a77b1401bf389c3e411",
+        "req_8/test_api.py": "ef7df68044db26f451aed4554fa3854dc5728351373804307005ec72d357cd84",
+        "req_9/test_api.py": "057ef046b29f35fe00e99a686ca6cfc838bb2fcf57eee3105beb544aea061d67"
+      },
+      "contract_audits": [
+        {
+          "path": "req_10/test_api.contract.json",
+          "sha256": "5f80761adef79fafbe667f92d581809004d91c64b9ce77d0976e9911c7bfb0ef",
+          "initial_findings": 0,
+          "repair_attempts": 0,
+          "remaining_findings": 0,
+          "spec_source": "live service OpenAPI",
+          "cached_spec_sha256": "cda6bfd5a9bb6b6b94432a8c4d70f0337d811825227076b94235dc1c32a66bc9",
+          "runtime_spec_sha256": "525f5b95081a683a8982a255bc39b12f4fa1e00e009c55b00ddfa4b042c0840c"
+        },
+        {
+          "path": "req_11/test_api.contract.json",
+          "sha256": "245b6470e7141095b0f7400793da7307293657943c38749070a6bbbc6b45f3bc",
+          "initial_findings": 1,
+          "repair_attempts": 1,
+          "remaining_findings": 0,
+          "spec_source": "live service OpenAPI",
+          "cached_spec_sha256": "cda6bfd5a9bb6b6b94432a8c4d70f0337d811825227076b94235dc1c32a66bc9",
+          "runtime_spec_sha256": "525f5b95081a683a8982a255bc39b12f4fa1e00e009c55b00ddfa4b042c0840c"
+        },
+        {
+          "path": "req_13/test_api.contract.json",
+          "sha256": "8c58b34adb060e6473cc3737e41709e53c603cbd8075b510bd4f8b673e517945",
+          "initial_findings": 0,
+          "repair_attempts": 0,
+          "remaining_findings": 0,
+          "spec_source": "live service OpenAPI",
+          "cached_spec_sha256": "cda6bfd5a9bb6b6b94432a8c4d70f0337d811825227076b94235dc1c32a66bc9",
+          "runtime_spec_sha256": "525f5b95081a683a8982a255bc39b12f4fa1e00e009c55b00ddfa4b042c0840c"
+        },
+        {
+          "path": "req_14/test_api.contract.json",
+          "sha256": "d1cef2b00f67411b3e25b1630f5cc3f0ff5deb73cdff2fe6ed2c00272d8bcda3",
+          "initial_findings": 0,
+          "repair_attempts": 0,
+          "remaining_findings": 0,
+          "spec_source": "live service OpenAPI",
+          "cached_spec_sha256": "cda6bfd5a9bb6b6b94432a8c4d70f0337d811825227076b94235dc1c32a66bc9",
+          "runtime_spec_sha256": "525f5b95081a683a8982a255bc39b12f4fa1e00e009c55b00ddfa4b042c0840c"
+        },
+        {
+          "path": "req_15/test_api.contract.json",
+          "sha256": "eff9593e07a51197da7c165a4bf823dbebea04235faa7accaa832d4e28a3364b",
+          "initial_findings": 1,
+          "repair_attempts": 1,
+          "remaining_findings": 1,
+          "spec_source": "live service OpenAPI",
+          "cached_spec_sha256": "cda6bfd5a9bb6b6b94432a8c4d70f0337d811825227076b94235dc1c32a66bc9",
+          "runtime_spec_sha256": "525f5b95081a683a8982a255bc39b12f4fa1e00e009c55b00ddfa4b042c0840c"
+        },
+        {
+          "path": "req_16/test_api.contract.json",
+          "sha256": "943800a2e775d9b1ae205c5e861d54631178316c598b35437d092c9e49d5ccbf",
+          "initial_findings": 0,
+          "repair_attempts": 0,
+          "remaining_findings": 0,
+          "spec_source": "live service OpenAPI",
+          "cached_spec_sha256": "cda6bfd5a9bb6b6b94432a8c4d70f0337d811825227076b94235dc1c32a66bc9",
+          "runtime_spec_sha256": "525f5b95081a683a8982a255bc39b12f4fa1e00e009c55b00ddfa4b042c0840c"
+        },
+        {
+          "path": "req_17/test_api.contract.json",
+          "sha256": "ee45104a957e7494bbe6a28d392fc890f37582f96501a6daf4cb213c50bb47a1",
+          "initial_findings": 1,
+          "repair_attempts": 1,
+          "remaining_findings": 1,
+          "spec_source": "live service OpenAPI",
+          "cached_spec_sha256": "cda6bfd5a9bb6b6b94432a8c4d70f0337d811825227076b94235dc1c32a66bc9",
+          "runtime_spec_sha256": "525f5b95081a683a8982a255bc39b12f4fa1e00e009c55b00ddfa4b042c0840c"
+        },
+        {
+          "path": "req_20/test_api.contract.json",
+          "sha256": "deb3eede35eb90c5a9908645677ad7f7f098e275c2fa711c2d15e2c55dc6f629",
+          "initial_findings": 3,
+          "repair_attempts": 1,
+          "remaining_findings": 0,
+          "spec_source": "live service OpenAPI",
+          "cached_spec_sha256": "cda6bfd5a9bb6b6b94432a8c4d70f0337d811825227076b94235dc1c32a66bc9",
+          "runtime_spec_sha256": "525f5b95081a683a8982a255bc39b12f4fa1e00e009c55b00ddfa4b042c0840c"
+        },
+        {
+          "path": "req_21/test_api.contract.json",
+          "sha256": "3aa8733e0614c22229da517ded2326983e915039266eb2e974fa3af8f096b29a",
+          "initial_findings": 1,
+          "repair_attempts": 1,
+          "remaining_findings": 0,
+          "spec_source": "live service OpenAPI",
+          "cached_spec_sha256": "cda6bfd5a9bb6b6b94432a8c4d70f0337d811825227076b94235dc1c32a66bc9",
+          "runtime_spec_sha256": "525f5b95081a683a8982a255bc39b12f4fa1e00e009c55b00ddfa4b042c0840c"
+        },
+        {
+          "path": "req_22/test_api.contract.json",
+          "sha256": "3bf6711b10262ec60de17e76d2ffffb6bf48038e2d628bdafbe400abfe469d58",
+          "initial_findings": 0,
+          "repair_attempts": 0,
+          "remaining_findings": 0,
+          "spec_source": "live service OpenAPI",
+          "cached_spec_sha256": "cda6bfd5a9bb6b6b94432a8c4d70f0337d811825227076b94235dc1c32a66bc9",
+          "runtime_spec_sha256": "525f5b95081a683a8982a255bc39b12f4fa1e00e009c55b00ddfa4b042c0840c"
+        },
+        {
+          "path": "req_24/test_api.contract.json",
+          "sha256": "e6cbe6747e02967d8f060eb4dded0a4eed4fac06fe9515f35da39b80b6bb0f4e",
+          "initial_findings": 1,
+          "repair_attempts": 1,
+          "remaining_findings": 1,
+          "spec_source": "live service OpenAPI",
+          "cached_spec_sha256": "cda6bfd5a9bb6b6b94432a8c4d70f0337d811825227076b94235dc1c32a66bc9",
+          "runtime_spec_sha256": "525f5b95081a683a8982a255bc39b12f4fa1e00e009c55b00ddfa4b042c0840c"
+        },
+        {
+          "path": "req_27/test_api.contract.json",
+          "sha256": "86a56e012643271723ba8811575c1976ee0e38259f50d053dabd9a007f859b0d",
+          "initial_findings": 2,
+          "repair_attempts": 1,
+          "remaining_findings": 1,
+          "spec_source": "live service OpenAPI",
+          "cached_spec_sha256": "cda6bfd5a9bb6b6b94432a8c4d70f0337d811825227076b94235dc1c32a66bc9",
+          "runtime_spec_sha256": "525f5b95081a683a8982a255bc39b12f4fa1e00e009c55b00ddfa4b042c0840c"
+        },
+        {
+          "path": "req_29/test_api.contract.json",
+          "sha256": "0a9fd99c42d7a1f8243f6c2c35ae9146845a26546f2c31c2f940823481ea40f1",
+          "initial_findings": 0,
+          "repair_attempts": 0,
+          "remaining_findings": 0,
+          "spec_source": "live service OpenAPI",
+          "cached_spec_sha256": "cda6bfd5a9bb6b6b94432a8c4d70f0337d811825227076b94235dc1c32a66bc9",
+          "runtime_spec_sha256": "525f5b95081a683a8982a255bc39b12f4fa1e00e009c55b00ddfa4b042c0840c"
+        },
+        {
+          "path": "req_30/test_api.contract.json",
+          "sha256": "d679d33fd2167190c6eba1571ba90d0757378d7be9ecc1b96828168f3f75604d",
+          "initial_findings": 0,
+          "repair_attempts": 0,
+          "remaining_findings": 0,
+          "spec_source": "live service OpenAPI",
+          "cached_spec_sha256": "cda6bfd5a9bb6b6b94432a8c4d70f0337d811825227076b94235dc1c32a66bc9",
+          "runtime_spec_sha256": "525f5b95081a683a8982a255bc39b12f4fa1e00e009c55b00ddfa4b042c0840c"
+        },
+        {
+          "path": "req_31/test_api.contract.json",
+          "sha256": "3e9b6b8ade6fb1652910d05c15373fd10268b4cb2c3654a89d3dc1585f7f83ff",
+          "initial_findings": 0,
+          "repair_attempts": 0,
+          "remaining_findings": 0,
+          "spec_source": "live service OpenAPI",
+          "cached_spec_sha256": "cda6bfd5a9bb6b6b94432a8c4d70f0337d811825227076b94235dc1c32a66bc9",
+          "runtime_spec_sha256": "525f5b95081a683a8982a255bc39b12f4fa1e00e009c55b00ddfa4b042c0840c"
+        },
+        {
+          "path": "req_32/test_api.contract.json",
+          "sha256": "c8386c76fa5098b51e497f3fee5c33716dca77d2463c99cffe36203ac5b538fd",
+          "initial_findings": 0,
+          "repair_attempts": 0,
+          "remaining_findings": 0,
+          "spec_source": "live service OpenAPI",
+          "cached_spec_sha256": "cda6bfd5a9bb6b6b94432a8c4d70f0337d811825227076b94235dc1c32a66bc9",
+          "runtime_spec_sha256": "525f5b95081a683a8982a255bc39b12f4fa1e00e009c55b00ddfa4b042c0840c"
+        },
+        {
+          "path": "req_33/test_api.contract.json",
+          "sha256": "41158dc93e3df15560ff8d31fbf77cbb047c12e978afdc849b5f11cbcdbd8a77",
+          "initial_findings": 0,
+          "repair_attempts": 0,
+          "remaining_findings": 0,
+          "spec_source": "live service OpenAPI",
+          "cached_spec_sha256": "cda6bfd5a9bb6b6b94432a8c4d70f0337d811825227076b94235dc1c32a66bc9",
+          "runtime_spec_sha256": "525f5b95081a683a8982a255bc39b12f4fa1e00e009c55b00ddfa4b042c0840c"
+        },
+        {
+          "path": "req_34/test_api.contract.json",
+          "sha256": "e7e601c64f4398ad55d624ddcccc13b4a93ad9c172a9d7e1852dd7f745510e3f",
+          "initial_findings": 1,
+          "repair_attempts": 1,
+          "remaining_findings": 1,
+          "spec_source": "live service OpenAPI",
+          "cached_spec_sha256": "cda6bfd5a9bb6b6b94432a8c4d70f0337d811825227076b94235dc1c32a66bc9",
+          "runtime_spec_sha256": "525f5b95081a683a8982a255bc39b12f4fa1e00e009c55b00ddfa4b042c0840c"
+        },
+        {
+          "path": "req_36/test_api.contract.json",
+          "sha256": "79b89e0621fb2a553ad4b5caf970851e77afb9ee95e087df5e53f97279051c90",
+          "initial_findings": 1,
+          "repair_attempts": 1,
+          "remaining_findings": 1,
+          "spec_source": "live service OpenAPI",
+          "cached_spec_sha256": "cda6bfd5a9bb6b6b94432a8c4d70f0337d811825227076b94235dc1c32a66bc9",
+          "runtime_spec_sha256": "525f5b95081a683a8982a255bc39b12f4fa1e00e009c55b00ddfa4b042c0840c"
+        },
+        {
+          "path": "req_38/test_api.contract.json",
+          "sha256": "d2db35d56615dde1dcb59ba9e06c567d939f9db869be0553f816a37ddec114f6",
+          "initial_findings": 1,
+          "repair_attempts": 1,
+          "remaining_findings": 0,
+          "spec_source": "live service OpenAPI",
+          "cached_spec_sha256": "cda6bfd5a9bb6b6b94432a8c4d70f0337d811825227076b94235dc1c32a66bc9",
+          "runtime_spec_sha256": "525f5b95081a683a8982a255bc39b12f4fa1e00e009c55b00ddfa4b042c0840c"
+        },
+        {
+          "path": "req_39/test_api.contract.json",
+          "sha256": "539a0130ede75caeb3d74a14ae5d72b5a8154c2686fa63aa06e91a6953570ad1",
+          "initial_findings": 0,
+          "repair_attempts": 0,
+          "remaining_findings": 0,
+          "spec_source": "live service OpenAPI",
+          "cached_spec_sha256": "cda6bfd5a9bb6b6b94432a8c4d70f0337d811825227076b94235dc1c32a66bc9",
+          "runtime_spec_sha256": "525f5b95081a683a8982a255bc39b12f4fa1e00e009c55b00ddfa4b042c0840c"
+        },
+        {
+          "path": "req_41/test_api.contract.json",
+          "sha256": "19382f27e53699e13e3245110ca1d6603e7cb3866b068345ee514f4ea77d24d4",
+          "initial_findings": 1,
+          "repair_attempts": 1,
+          "remaining_findings": 0,
+          "spec_source": "live service OpenAPI",
+          "cached_spec_sha256": "cda6bfd5a9bb6b6b94432a8c4d70f0337d811825227076b94235dc1c32a66bc9",
+          "runtime_spec_sha256": "525f5b95081a683a8982a255bc39b12f4fa1e00e009c55b00ddfa4b042c0840c"
+        },
+        {
+          "path": "req_42/test_api.contract.json",
+          "sha256": "c67a4a92829ca9571a9de35a88d30024269fa2bc4d49065fa19626db4261d63f",
+          "initial_findings": 1,
+          "repair_attempts": 1,
+          "remaining_findings": 0,
+          "spec_source": "live service OpenAPI",
+          "cached_spec_sha256": "cda6bfd5a9bb6b6b94432a8c4d70f0337d811825227076b94235dc1c32a66bc9",
+          "runtime_spec_sha256": "525f5b95081a683a8982a255bc39b12f4fa1e00e009c55b00ddfa4b042c0840c"
+        },
+        {
+          "path": "req_43/test_api.contract.json",
+          "sha256": "329f844a419afaee0b0ace0cbcf719f4fb4c968a592d54ef2fd6d9adcb332518",
+          "initial_findings": 0,
+          "repair_attempts": 0,
+          "remaining_findings": 0,
+          "spec_source": "live service OpenAPI",
+          "cached_spec_sha256": "cda6bfd5a9bb6b6b94432a8c4d70f0337d811825227076b94235dc1c32a66bc9",
+          "runtime_spec_sha256": "525f5b95081a683a8982a255bc39b12f4fa1e00e009c55b00ddfa4b042c0840c"
+        },
+        {
+          "path": "req_46/test_api.contract.json",
+          "sha256": "0450fd9d38f7ccbf8768edf5f9020cd8f1ab84795fccc2cc52a271b4319629d8",
+          "initial_findings": 0,
+          "repair_attempts": 0,
+          "remaining_findings": 0,
+          "spec_source": "live service OpenAPI",
+          "cached_spec_sha256": "cda6bfd5a9bb6b6b94432a8c4d70f0337d811825227076b94235dc1c32a66bc9",
+          "runtime_spec_sha256": "525f5b95081a683a8982a255bc39b12f4fa1e00e009c55b00ddfa4b042c0840c"
+        },
+        {
+          "path": "req_48/test_api.contract.json",
+          "sha256": "9e254966fd064f509d60bd40ceb24b46eab32c7f9e6f5a07523b0743233a916d",
+          "initial_findings": 0,
+          "repair_attempts": 0,
+          "remaining_findings": 0,
+          "spec_source": "live service OpenAPI",
+          "cached_spec_sha256": "cda6bfd5a9bb6b6b94432a8c4d70f0337d811825227076b94235dc1c32a66bc9",
+          "runtime_spec_sha256": "525f5b95081a683a8982a255bc39b12f4fa1e00e009c55b00ddfa4b042c0840c"
+        },
+        {
+          "path": "req_49/test_api.contract.json",
+          "sha256": "6d4a92bd07410fb5dbe269fa698ea106be67d4234d3e56d9b8c95d3a270069ad",
+          "initial_findings": 0,
+          "repair_attempts": 0,
+          "remaining_findings": 0,
+          "spec_source": "live service OpenAPI",
+          "cached_spec_sha256": "cda6bfd5a9bb6b6b94432a8c4d70f0337d811825227076b94235dc1c32a66bc9",
+          "runtime_spec_sha256": "525f5b95081a683a8982a255bc39b12f4fa1e00e009c55b00ddfa4b042c0840c"
+        },
+        {
+          "path": "req_50/test_api.contract.json",
+          "sha256": "f0dcd014ae9ddd966d77d246c8f0ae1c0d3c008d155e558cb966c653b9adeeb9",
+          "initial_findings": 1,
+          "repair_attempts": 1,
+          "remaining_findings": 1,
+          "spec_source": "live service OpenAPI",
+          "cached_spec_sha256": "cda6bfd5a9bb6b6b94432a8c4d70f0337d811825227076b94235dc1c32a66bc9",
+          "runtime_spec_sha256": "525f5b95081a683a8982a255bc39b12f4fa1e00e009c55b00ddfa4b042c0840c"
+        },
+        {
+          "path": "req_51/test_api.contract.json",
+          "sha256": "f0dcd014ae9ddd966d77d246c8f0ae1c0d3c008d155e558cb966c653b9adeeb9",
+          "initial_findings": 1,
+          "repair_attempts": 1,
+          "remaining_findings": 1,
+          "spec_source": "live service OpenAPI",
+          "cached_spec_sha256": "cda6bfd5a9bb6b6b94432a8c4d70f0337d811825227076b94235dc1c32a66bc9",
+          "runtime_spec_sha256": "525f5b95081a683a8982a255bc39b12f4fa1e00e009c55b00ddfa4b042c0840c"
+        },
+        {
+          "path": "req_52/test_api.contract.json",
+          "sha256": "f0dcd014ae9ddd966d77d246c8f0ae1c0d3c008d155e558cb966c653b9adeeb9",
+          "initial_findings": 1,
+          "repair_attempts": 1,
+          "remaining_findings": 1,
+          "spec_source": "live service OpenAPI",
+          "cached_spec_sha256": "cda6bfd5a9bb6b6b94432a8c4d70f0337d811825227076b94235dc1c32a66bc9",
+          "runtime_spec_sha256": "525f5b95081a683a8982a255bc39b12f4fa1e00e009c55b00ddfa4b042c0840c"
+        },
+        {
+          "path": "req_53/test_api.contract.json",
+          "sha256": "95f2d73ee0ca9cadfb70bd0695a22f395a48ac1fefd0cfebca8e95c653ffc357",
+          "initial_findings": 1,
+          "repair_attempts": 1,
+          "remaining_findings": 1,
+          "spec_source": "live service OpenAPI",
+          "cached_spec_sha256": "cda6bfd5a9bb6b6b94432a8c4d70f0337d811825227076b94235dc1c32a66bc9",
+          "runtime_spec_sha256": "525f5b95081a683a8982a255bc39b12f4fa1e00e009c55b00ddfa4b042c0840c"
+        },
+        {
+          "path": "req_55/test_api.contract.json",
+          "sha256": "e59067763ade46623f0805c4655a855e050c70f311204072681f93412b50c745",
+          "initial_findings": 1,
+          "repair_attempts": 1,
+          "remaining_findings": 1,
+          "spec_source": "live service OpenAPI",
+          "cached_spec_sha256": "cda6bfd5a9bb6b6b94432a8c4d70f0337d811825227076b94235dc1c32a66bc9",
+          "runtime_spec_sha256": "525f5b95081a683a8982a255bc39b12f4fa1e00e009c55b00ddfa4b042c0840c"
+        },
+        {
+          "path": "req_56/test_api.contract.json",
+          "sha256": "0e7d5d2234d78e1f60d57d979efdd32452804334bdbf6ab0ff3b51a41b7dbc3b",
+          "initial_findings": 0,
+          "repair_attempts": 0,
+          "remaining_findings": 0,
+          "spec_source": "live service OpenAPI",
+          "cached_spec_sha256": "cda6bfd5a9bb6b6b94432a8c4d70f0337d811825227076b94235dc1c32a66bc9",
+          "runtime_spec_sha256": "525f5b95081a683a8982a255bc39b12f4fa1e00e009c55b00ddfa4b042c0840c"
+        },
+        {
+          "path": "req_6/test_api.contract.json",
+          "sha256": "b9257522f3a7653221f1be0f81069a0d5180f99a3432168e9c32199e7ab08fbd",
+          "initial_findings": 0,
+          "repair_attempts": 0,
+          "remaining_findings": 0,
+          "spec_source": "live service OpenAPI",
+          "cached_spec_sha256": "cda6bfd5a9bb6b6b94432a8c4d70f0337d811825227076b94235dc1c32a66bc9",
+          "runtime_spec_sha256": "525f5b95081a683a8982a255bc39b12f4fa1e00e009c55b00ddfa4b042c0840c"
+        },
+        {
+          "path": "req_60/test_api.contract.json",
+          "sha256": "87186914d5f2bb87efb98a9478dee43bfcc384dcf10f245290a312594404f965",
+          "initial_findings": 3,
+          "repair_attempts": 1,
+          "remaining_findings": 2,
+          "spec_source": "live service OpenAPI",
+          "cached_spec_sha256": "cda6bfd5a9bb6b6b94432a8c4d70f0337d811825227076b94235dc1c32a66bc9",
+          "runtime_spec_sha256": "525f5b95081a683a8982a255bc39b12f4fa1e00e009c55b00ddfa4b042c0840c"
+        },
+        {
+          "path": "req_61/test_api.contract.json",
+          "sha256": "97f178764f5d745258abb2882eb599e3635cba303c76ff8550440ebde6f07346",
+          "initial_findings": 0,
+          "repair_attempts": 0,
+          "remaining_findings": 0,
+          "spec_source": "live service OpenAPI",
+          "cached_spec_sha256": "cda6bfd5a9bb6b6b94432a8c4d70f0337d811825227076b94235dc1c32a66bc9",
+          "runtime_spec_sha256": "525f5b95081a683a8982a255bc39b12f4fa1e00e009c55b00ddfa4b042c0840c"
+        },
+        {
+          "path": "req_62/test_api.contract.json",
+          "sha256": "97f178764f5d745258abb2882eb599e3635cba303c76ff8550440ebde6f07346",
+          "initial_findings": 0,
+          "repair_attempts": 0,
+          "remaining_findings": 0,
+          "spec_source": "live service OpenAPI",
+          "cached_spec_sha256": "cda6bfd5a9bb6b6b94432a8c4d70f0337d811825227076b94235dc1c32a66bc9",
+          "runtime_spec_sha256": "525f5b95081a683a8982a255bc39b12f4fa1e00e009c55b00ddfa4b042c0840c"
+        },
+        {
+          "path": "req_7/test_api.contract.json",
+          "sha256": "89d2b8e32edac1dbed4ad561adbe5e0cd7ff169fd5b826429c35d6f2493d2e5c",
+          "initial_findings": 0,
+          "repair_attempts": 0,
+          "remaining_findings": 0,
+          "spec_source": "live service OpenAPI",
+          "cached_spec_sha256": "cda6bfd5a9bb6b6b94432a8c4d70f0337d811825227076b94235dc1c32a66bc9",
+          "runtime_spec_sha256": "525f5b95081a683a8982a255bc39b12f4fa1e00e009c55b00ddfa4b042c0840c"
+        },
+        {
+          "path": "req_8/test_api.contract.json",
+          "sha256": "e255c488159aad40b6f09cf2890855a1161de9204fe40cdab193e203687eff93",
+          "initial_findings": 1,
+          "repair_attempts": 1,
+          "remaining_findings": 0,
+          "spec_source": "live service OpenAPI",
+          "cached_spec_sha256": "cda6bfd5a9bb6b6b94432a8c4d70f0337d811825227076b94235dc1c32a66bc9",
+          "runtime_spec_sha256": "525f5b95081a683a8982a255bc39b12f4fa1e00e009c55b00ddfa4b042c0840c"
+        },
+        {
+          "path": "req_9/test_api.contract.json",
+          "sha256": "88b91292c23455b1b113873678526f51aaff1db53331aefb42295aa1423897dc",
+          "initial_findings": 0,
+          "repair_attempts": 0,
+          "remaining_findings": 0,
+          "spec_source": "live service OpenAPI",
+          "cached_spec_sha256": "cda6bfd5a9bb6b6b94432a8c4d70f0337d811825227076b94235dc1c32a66bc9",
+          "runtime_spec_sha256": "525f5b95081a683a8982a255bc39b12f4fa1e00e009c55b00ddfa4b042c0840c"
+        }
+      ]
+    },
+    "reqtest_traceable20": {
+      "valid_passes": 37,
+      "requirements": 40,
+      "valid_pass_rate": 0.925,
+      "valid_pass_wilson_95": [
+        0.8013576647568946,
+        0.9741639742254119
+      ],
+      "mutants_listed": 91,
+      "mutants_attempted": 85,
+      "mutants_killed": 83,
+      "mutation_score_over_listed": 0.9120879120879121,
+      "conditional_mutation_score": 0.9764705882352941,
+      "generation_cost_usd": 0.044349,
+      "generation_manifest_sha256": "0c3bf9fa6fa3f9c5672bfa01193ba2c997b5da8e2accd9875d1e559c1b9ad828",
+      "evaluation_sha256": "309ac4168fa381b808a95bbd691f72bd98c5b4f0e3d6587d1feceb0655704420",
+      "execution_sha256": "5a02e17a640ab5aaae2e8b2c25f3624b4498001001d310d6630fbcbdf3fd6863",
+      "generated_source_sha256": {
+        "req_10/test_api.py": "3160fef2c114385002bf806bd5c0dd26caa60960bfd03d797bcc8abeb703612c",
+        "req_11/test_api.py": "693e38f699c4482b171bcee79d0375641f2a43507c22b1b02e6b0f255f447a61",
+        "req_13/test_api.py": "5748d4e6cfae4109a87cba4af540756ccbf453c47368cd61ecbb879ce00ce64c",
+        "req_14/test_api.py": "a97893e86322551af79f405fe110836109817bc416333d4dde8c53ea9a473047",
+        "req_15/test_api.py": "a9e4faadec587c309d16f0ca17c92eb72e7cc49bb5909f797c54d937ba5ffe0f",
+        "req_16/test_api.py": "3720d3e4930e1de90d58de45df616f05f8b24f17c925c9ed587e6a5a0b16ae13",
+        "req_17/test_api.py": "66fbec5943721779ab8e9da14df684ae7de5c11626650bf68efb1f519c547126",
+        "req_20/test_api.py": "647a142db2e3dac00c29ce20718e60f4bf3dcf5a1e63279a1456571903d2beb9",
+        "req_21/test_api.py": "462212900730d2407ae52491ed78095ccae629eddad74ffc757cd2d84bb3bc44",
+        "req_22/test_api.py": "a58848d3d74b9faf5d122c101430ce3312c7304577c359f209aec1626b10eb1d",
+        "req_24/test_api.py": "a5996ea113a4ca99abc84e517db267838a104c892c0e89457caeac8718311c76",
+        "req_27/test_api.py": "36b58b516580242ac7fdfeac0cafdc95a3441d5b62b8a685847a6fef212e8910",
+        "req_29/test_api.py": "3f1b0c61b313d3256b91d3b1a01f680e359fcc34ab06510e02751fe96fe0add3",
+        "req_30/test_api.py": "abac657b3eb04925d8c29aeaf92de21d8e9ecbeb40bc73f17a17f06ad6161ead",
+        "req_31/test_api.py": "8174929f2e497d1bd10881659312e0b772f0313c9be0025cf0b98d3a5a6a3eab",
+        "req_32/test_api.py": "2130c0edcc1d55cfe998577fa424d5bd64dbe564ac8b7d4a9547305a299a705e",
+        "req_33/test_api.py": "8daef3737eeb78008fd1786c8fe7b7e3a8e453bd82e7aa0523980adacfc7e37b",
+        "req_34/test_api.py": "e0a58cee3666a970e28964233b300734b35d55ad0ec4a75dd79043f1d00c6a72",
+        "req_36/test_api.py": "f0884bab63cc780a4e6c2475edcdf04a5f034b92188f11c102712eaa89e8c5b3",
+        "req_38/test_api.py": "e4c670c03cae050084a628d7162a355606c6d4467b638debfc05d2f30c140605",
+        "req_39/test_api.py": "f1007c384a0489853d5b7a87477419deb06528ceca1cb9c81913d75b966bf329",
+        "req_41/test_api.py": "423acaca01d827719facc109cda8ff90f697ada583d5e74b914976d0f1d4c526",
+        "req_42/test_api.py": "3742be36e1c309d0f41e412abdd2d5f8bab913f0071c96c88ab4e3cdcd909def",
+        "req_43/test_api.py": "a97ba1bc4d18e5b4f3efa582bc9de7113ab51cb561113b8910ae593ef348b394",
+        "req_46/test_api.py": "94d2ce4a9fee37dde2a37127280a00197b8f44b1b4b4a4a3089584e232461101",
+        "req_48/test_api.py": "d22c48969e64e9e7b0ff4743a01a136f2653c3ecd6e98af96ff80b113c53147c",
+        "req_49/test_api.py": "82a5424061c07541d24cbd24f675844b6c3a34c377a0c41aa7a670425048a147",
+        "req_50/test_api.py": "ef40ae83c95d6ae0339e69991ad9791cb232c8cc0f1482613e4466f1698a2c41",
+        "req_51/test_api.py": "a2c7c94ec77fb1f9cea941b4f3d3c382dc9a7984707b50eba51336e712836104",
+        "req_52/test_api.py": "fcb7ad82bbb9006515407a8ae0b089f33b933a293da7939f682f2a4c91bade68",
+        "req_53/test_api.py": "d0cbdd8ce0027c127a75d66d8d520f0881e0fe5ac66640face9f3631d6156e7a",
+        "req_55/test_api.py": "9cd755bb6dcfcbc177374e91a164af84511140942ef830f6d20a2a0458c73dec",
+        "req_56/test_api.py": "8b5fb8f581b86905a957726946215b5a8f488468322c1145ab0dcdcfcb311725",
+        "req_6/test_api.py": "94ed64b3d4ab84c64f1435fee779c81514aa4ac71af774543528c67af57774ac",
+        "req_60/test_api.py": "4c1e5e036a682c61bfb4bb25aea97c82f25993d9406233db438d4642417363eb",
+        "req_61/test_api.py": "91f421de464e4a07ca2848dfe68b02d3b6e3df38d3c0753ea05898153584ad62",
+        "req_62/test_api.py": "bf2bfc91f255958e822bf59361fa8df8bf1e511df2f7624ceebf41b3735f7ad7",
+        "req_7/test_api.py": "9e3ab8d7450ac9302b4cf120a0363d7571d9a333f775bb9bf9df4018e3caef31",
+        "req_8/test_api.py": "5fcfbdead082d1fa70f911690d9a327bfbb415f7c54403a9a777caf81b755419",
+        "req_9/test_api.py": "5554f0b071692a7e7d2140bb1f49990767b29bdd1f9fed191de51898b83570dc"
+      },
+      "contract_audits": []
+    },
+    "golden_tests": {
+      "valid_passes": 39,
+      "requirements": 40,
+      "valid_pass_rate": 0.975,
+      "valid_pass_wilson_95": [
+        0.8711863103652591,
+        0.9955731684973186
+      ],
+      "mutants_listed": 91,
+      "mutants_attempted": 88,
+      "mutants_killed": 88,
+      "mutation_score_over_listed": 0.967032967032967,
+      "conditional_mutation_score": 1.0,
+      "generation_cost_usd": 0.0,
+      "generation_manifest_sha256": "32eacc86f50ccfb30368ea0db50e7d5a957da7aaffed04ad434148b2fc418120",
+      "evaluation_sha256": "8adc7d09af1bacf231bf595a99dab5e51ae3b195dc6bdcce4bc09d2bde1615df",
+      "execution_sha256": "79ba40714ade3759435d125f1a3fdd3707dbb09dddf8784a865bb7c0adbd42ef",
+      "generated_source_sha256": {
+        "req_10/test.py": "59d04ef5bb405f6bec6747a71852e977576e43e21897001b3a4d3f2b802897d9",
+        "req_11/test.py": "a0a5841b8852e9cf247f42f5758ac094d250671be6d99b1f88c75db4ce4b7be4",
+        "req_13/test.py": "40b3eef80ecc697b26874666b3c345ae1e4e6ec04d963ce751b56633154e2de6",
+        "req_14/test.py": "cfae68e87248024072a6b36f39bebd38a425f29dbe45a6b59d4e0521d2c330e4",
+        "req_15/test.py": "7096c3182b40c3aafa62fc97502ef8dfcd854ebf5df667123d1b87f41938545b",
+        "req_16/test.py": "e4fd434a1b5a0e9066bcf796e63d1bf2cd2e73540f98793364cbad15b583a66b",
+        "req_17/test.py": "ccc4de1a389f8a0e927a361a66424a658e0725d383b9ea348ff722fa530e31e5",
+        "req_20/test.py": "3cab7a7d100d689d0787de5a1ef0152aa7f1e40c4edc8d322540200be0a4d52e",
+        "req_21/test.py": "d1fdfe86a3abfee20439388ae36d4a1e67824c6aebc9db9edddd386c92959176",
+        "req_22/test.py": "2893ec3b9adf10be2bc3b01bb52f4f1f1058c5a0a99f53a3a8d3fe047b5b4f00",
+        "req_24/test.py": "442ecbead1ac838544ef66995583ca7ea169673070bb0a587b5cd691723e8dc1",
+        "req_27/test.py": "51149b579a8dd7d3b08e1e3cffbf57a9e3eb3a64df9bbb4d2c4bfac7aa056956",
+        "req_29/test.py": "68fa165af77b04521fefd52ffe17e259676a3f4fb8ec825ed91c8793c9190b52",
+        "req_30/test.py": "076aea924367d8391838d68406a4cd0879db14a5e6e370a6719fd5c58a4bcd38",
+        "req_31/test.py": "a29360d6b6d290f5ae742a4281237475d882f50b523b9b32c137e2bb80cacb9f",
+        "req_32/test.py": "eed51b7799a7774ce9904cba22ea867ea318f745dfaabbcaa4481611b7fb37ea",
+        "req_33/test.py": "3ed235e20569b3979148f416dc11877b58204d682b3dd82057a81ec3023c2fc9",
+        "req_34/test.py": "edb8d56d039ebaa0cecda0ead8bc7ef525458918d3862d40ed69fdbdf5216aa4",
+        "req_36/test.py": "b2326d06e8c7240fa385e3b1f3e3d3a8dea8c20be94cea6a8c18bd9e2ce6fad3",
+        "req_38/test.py": "2b82d2ba0b4a82d82737e85a880ade3608aac21aa4d2f029a7b0016ead1b8226",
+        "req_39/test.py": "8cf1150383c48ed6302ad7cba8a10cece7014c5995751c7d4ddd5bea5841782b",
+        "req_41/test.py": "d8509dfc25f7e97fcf81ab7d351395377f21e9ef2efb7e203b8f5a39e9f167dd",
+        "req_42/test.py": "51c2c423652a4b209d117d74a3b6f479ca3776357a816af613535abfe27adbfd",
+        "req_43/test.py": "091a3cecfb0a6159c3cf5f8371443e9b93a2f5eae0187eb54f325c7bbbc5b496",
+        "req_46/test.py": "846690d81f3fd00b0694a1526480dc390e7f415c8c0f24863ec146e79d571467",
+        "req_48/test.py": "d399256b08a98e41c1746850be2bf1bd095084f2887f6a421d11225e99c9c1f1",
+        "req_49/test.py": "a33ad9bcc0b143d081dda2272d23ec955f0d4fb6b0faceb4c65b7563f31e7ddf",
+        "req_50/test.py": "d5561ebdcb681e583a56aefdfbdf59ed1a46ee839b5594289c0b38f640cc73d0",
+        "req_51/test.py": "92dcc1704d03fb4558e2085d93b60bf0a2106333e43270326805a6504236e264",
+        "req_52/test.py": "a149f39b34f3a9470d1e126324e9882c459527c1740197f5c7f0733c14effa23",
+        "req_53/test.py": "fee54d98483c65861290bdf81004bc085918085eed4ed1ce93ff9ad606815468",
+        "req_55/test.py": "d50c76de63da9d39adcce62006f6c206dcc39769e7405f8f2e87a546d5785eb9",
+        "req_56/test.py": "e60e251900bf8646196ec560425e1fc054093e5c4f75d7d273f3190e38261d74",
+        "req_6/test.py": "e7f0a80b7f99ceb44c67ee4e3fd4bcfa59156fb018078591eaf4505d15b962b5",
+        "req_60/test.py": "1130a5ae7b2128bb2acfecad47904c9cd60d8800fd4f829f5e2c3ee42789ef6f",
+        "req_61/test.py": "e3bc02592b2032346fe89fa71f7be5b19a1421d21873d287122b3f2dc0ba7712",
+        "req_62/test.py": "ca87ee42910bf04a28274ad48c44a19f08d8484eb66efd2fa06f3c1d8f44d238",
+        "req_7/test.py": "64eeb265dde369e09b2b7282e043a602c17e19de4b3d5f951da999e76d523467",
+        "req_8/test.py": "836476a4e4d39d5f863a2d4215eb36e3eb1ede270824e99a14e2e2262f205d3c",
+        "req_9/test.py": "93f51097f481de6cd02408424c1f0c416c029db2239c6ee9e06c8504be114e08"
+      },
+      "contract_audits": []
+    }
+  },
+  "paired": {
+    "valid_pass_wins_ties_losses": {
+      "contract_wins": 1,
+      "ties": 35,
+      "contract_losses": 4
+    },
+    "mean_requirement_clustered_kill_rate_difference_contract_minus_traceable": -0.0875,
+    "bootstrap_95_percentile_interval": [
+      -0.2,
+      0.0125
+    ],
+    "bootstrap_resamples": 10000,
+    "bootstrap_seed": 20261010,
+    "note": "Requirement is the cluster unit. Invalid-on-valid cases contribute zero to mutation score over listed mutants; conditional score is reported separately."
+  },
+  "per_requirement": [
+    {
+      "requirement_id": 6,
+      "mutant_count": 3,
+      "contract": {
+        "valid_pass": true,
+        "mutants_listed": 3,
+        "mutants_attempted": 3,
+        "mutants_killed": 3,
+        "mutant_ids_killed": [
+          0,
+          1,
+          2
+        ],
+        "kill_rate_over_listed": 1.0,
+        "kill_rate_if_valid_test_passes": 1.0,
+        "valid_duration_ms": 1057.2426319122314,
+        "execution_outcomes": {
+          "valid": {
+            "passed": true,
+            "duration_ms": 1057.2426319122314,
+            "return_code": 0
+          },
+          "mutated_0": {
+            "passed": false,
+            "duration_ms": 1158.7810516357422,
+            "return_code": 1
+          },
+          "mutated_1": {
+            "passed": false,
+            "duration_ms": 1203.3932209014893,
+            "return_code": 1
+          },
+          "mutated_2": {
+            "passed": false,
+            "duration_ms": 1165.6427383422852,
+            "return_code": 1
+          }
+        }
+      },
+      "traceable": {
+        "valid_pass": true,
+        "mutants_listed": 3,
+        "mutants_attempted": 3,
+        "mutants_killed": 3,
+        "mutant_ids_killed": [
+          0,
+          1,
+          2
+        ],
+        "kill_rate_over_listed": 1.0,
+        "kill_rate_if_valid_test_passes": 1.0,
+        "valid_duration_ms": 1112.9159927368164,
+        "execution_outcomes": {
+          "valid": {
+            "passed": true,
+            "duration_ms": 1112.9159927368164,
+            "return_code": 0
+          },
+          "mutated_0": {
+            "passed": false,
+            "duration_ms": 1212.6507759094238,
+            "return_code": 1
+          },
+          "mutated_1": {
+            "passed": false,
+            "duration_ms": 1169.4986820220947,
+            "return_code": 1
+          },
+          "mutated_2": {
+            "passed": false,
+            "duration_ms": 1155.6527614593506,
+            "return_code": 1
+          }
+        }
+      },
+      "kill_rate_difference_contract_minus_traceable": 0.0,
+      "valid_pass_outcome": "tie",
+      "golden_tests": {
+        "valid_pass": true,
+        "mutants_listed": 3,
+        "mutants_attempted": 3,
+        "mutants_killed": 3,
+        "mutant_ids_killed": [
+          0,
+          1,
+          2
+        ],
+        "kill_rate_over_listed": 1.0,
+        "kill_rate_if_valid_test_passes": 1.0,
+        "valid_duration_ms": 991.008996963501,
+        "execution_outcomes": {
+          "valid": {
+            "passed": true,
+            "duration_ms": 991.008996963501,
+            "return_code": 0
+          },
+          "mutated_0": {
+            "passed": false,
+            "duration_ms": 1097.2347259521484,
+            "return_code": 1
+          },
+          "mutated_1": {
+            "passed": false,
+            "duration_ms": 1113.9380931854248,
+            "return_code": 1
+          },
+          "mutated_2": {
+            "passed": false,
+            "duration_ms": 1094.5103168487549,
+            "return_code": 1
+          }
+        }
+      }
+    },
+    {
+      "requirement_id": 7,
+      "mutant_count": 3,
+      "contract": {
+        "valid_pass": true,
+        "mutants_listed": 3,
+        "mutants_attempted": 3,
+        "mutants_killed": 3,
+        "mutant_ids_killed": [
+          0,
+          1,
+          2
+        ],
+        "kill_rate_over_listed": 1.0,
+        "kill_rate_if_valid_test_passes": 1.0,
+        "valid_duration_ms": 1070.4991817474365,
+        "execution_outcomes": {
+          "valid": {
+            "passed": true,
+            "duration_ms": 1070.4991817474365,
+            "return_code": 0
+          },
+          "mutated_0": {
+            "passed": false,
+            "duration_ms": 1192.162275314331,
+            "return_code": 1
+          },
+          "mutated_1": {
+            "passed": false,
+            "duration_ms": 1192.613124847412,
+            "return_code": 1
+          },
+          "mutated_2": {
+            "passed": false,
+            "duration_ms": 1103.9807796478271,
+            "return_code": 1
+          }
+        }
+      },
+      "traceable": {
+        "valid_pass": true,
+        "mutants_listed": 3,
+        "mutants_attempted": 3,
+        "mutants_killed": 3,
+        "mutant_ids_killed": [
+          0,
+          1,
+          2
+        ],
+        "kill_rate_over_listed": 1.0,
+        "kill_rate_if_valid_test_passes": 1.0,
+        "valid_duration_ms": 1091.4392471313477,
+        "execution_outcomes": {
+          "valid": {
+            "passed": true,
+            "duration_ms": 1091.4392471313477,
+            "return_code": 0
+          },
+          "mutated_0": {
+            "passed": false,
+            "duration_ms": 1166.884183883667,
+            "return_code": 1
+          },
+          "mutated_1": {
+            "passed": false,
+            "duration_ms": 1117.8810596466064,
+            "return_code": 1
+          },
+          "mutated_2": {
+            "passed": false,
+            "duration_ms": 1177.2782802581787,
+            "return_code": 1
+          }
+        }
+      },
+      "kill_rate_difference_contract_minus_traceable": 0.0,
+      "valid_pass_outcome": "tie",
+      "golden_tests": {
+        "valid_pass": true,
+        "mutants_listed": 3,
+        "mutants_attempted": 3,
+        "mutants_killed": 3,
+        "mutant_ids_killed": [
+          0,
+          1,
+          2
+        ],
+        "kill_rate_over_listed": 1.0,
+        "kill_rate_if_valid_test_passes": 1.0,
+        "valid_duration_ms": 997.0569610595703,
+        "execution_outcomes": {
+          "valid": {
+            "passed": true,
+            "duration_ms": 997.0569610595703,
+            "return_code": 0
+          },
+          "mutated_0": {
+            "passed": false,
+            "duration_ms": 1120.9015846252441,
+            "return_code": 1
+          },
+          "mutated_1": {
+            "passed": false,
+            "duration_ms": 988.3699417114258,
+            "return_code": 1
+          },
+          "mutated_2": {
+            "passed": false,
+            "duration_ms": 1149.0352153778076,
+            "return_code": 1
+          }
+        }
+      }
+    },
+    {
+      "requirement_id": 8,
+      "mutant_count": 3,
+      "contract": {
+        "valid_pass": true,
+        "mutants_listed": 3,
+        "mutants_attempted": 3,
+        "mutants_killed": 3,
+        "mutant_ids_killed": [
+          0,
+          1,
+          2
+        ],
+        "kill_rate_over_listed": 1.0,
+        "kill_rate_if_valid_test_passes": 1.0,
+        "valid_duration_ms": 1693.7332153320312,
+        "execution_outcomes": {
+          "valid": {
+            "passed": true,
+            "duration_ms": 1693.7332153320312,
+            "return_code": 0
+          },
+          "mutated_0": {
+            "passed": false,
+            "duration_ms": 1731.7800521850586,
+            "return_code": 1
+          },
+          "mutated_1": {
+            "passed": false,
+            "duration_ms": 1813.86399269104,
+            "return_code": 1
+          },
+          "mutated_2": {
+            "passed": false,
+            "duration_ms": 1722.1651077270508,
+            "return_code": 1
+          }
+        }
+      },
+      "traceable": {
+        "valid_pass": true,
+        "mutants_listed": 3,
+        "mutants_attempted": 3,
+        "mutants_killed": 3,
+        "mutant_ids_killed": [
+          0,
+          1,
+          2
+        ],
+        "kill_rate_over_listed": 1.0,
+        "kill_rate_if_valid_test_passes": 1.0,
+        "valid_duration_ms": 2603.158473968506,
+        "execution_outcomes": {
+          "valid": {
+            "passed": true,
+            "duration_ms": 2603.158473968506,
+            "return_code": 0
+          },
+          "mutated_0": {
+            "passed": false,
+            "duration_ms": 2629.6398639678955,
+            "return_code": 1
+          },
+          "mutated_1": {
+            "passed": false,
+            "duration_ms": 2579.4026851654053,
+            "return_code": 1
+          },
+          "mutated_2": {
+            "passed": false,
+            "duration_ms": 2483.964204788208,
+            "return_code": 1
+          }
+        }
+      },
+      "kill_rate_difference_contract_minus_traceable": 0.0,
+      "valid_pass_outcome": "tie",
+      "golden_tests": {
+        "valid_pass": true,
+        "mutants_listed": 3,
+        "mutants_attempted": 3,
+        "mutants_killed": 3,
+        "mutant_ids_killed": [
+          0,
+          1,
+          2
+        ],
+        "kill_rate_over_listed": 1.0,
+        "kill_rate_if_valid_test_passes": 1.0,
+        "valid_duration_ms": 1617.363691329956,
+        "execution_outcomes": {
+          "valid": {
+            "passed": true,
+            "duration_ms": 1617.363691329956,
+            "return_code": 0
+          },
+          "mutated_0": {
+            "passed": false,
+            "duration_ms": 1736.6137504577637,
+            "return_code": 1
+          },
+          "mutated_1": {
+            "passed": false,
+            "duration_ms": 1628.1676292419434,
+            "return_code": 1
+          },
+          "mutated_2": {
+            "passed": false,
+            "duration_ms": 1614.4156455993652,
+            "return_code": 1
+          }
+        }
+      }
+    },
+    {
+      "requirement_id": 9,
+      "mutant_count": 3,
+      "contract": {
+        "valid_pass": true,
+        "mutants_listed": 3,
+        "mutants_attempted": 3,
+        "mutants_killed": 3,
+        "mutant_ids_killed": [
+          0,
+          1,
+          2
+        ],
+        "kill_rate_over_listed": 1.0,
+        "kill_rate_if_valid_test_passes": 1.0,
+        "valid_duration_ms": 1048.6104488372803,
+        "execution_outcomes": {
+          "valid": {
+            "passed": true,
+            "duration_ms": 1048.6104488372803,
+            "return_code": 0
+          },
+          "mutated_0": {
+            "passed": false,
+            "duration_ms": 1225.8033752441406,
+            "return_code": 1
+          },
+          "mutated_1": {
+            "passed": false,
+            "duration_ms": 1144.5190906524658,
+            "return_code": 1
+          },
+          "mutated_2": {
+            "passed": false,
+            "duration_ms": 1186.5575313568115,
+            "return_code": 1
+          }
+        }
+      },
+      "traceable": {
+        "valid_pass": true,
+        "mutants_listed": 3,
+        "mutants_attempted": 3,
+        "mutants_killed": 3,
+        "mutant_ids_killed": [
+          0,
+          1,
+          2
+        ],
+        "kill_rate_over_listed": 1.0,
+        "kill_rate_if_valid_test_passes": 1.0,
+        "valid_duration_ms": 1113.9683723449707,
+        "execution_outcomes": {
+          "valid": {
+            "passed": true,
+            "duration_ms": 1113.9683723449707,
+            "return_code": 0
+          },
+          "mutated_0": {
+            "passed": false,
+            "duration_ms": 1181.274652481079,
+            "return_code": 1
+          },
+          "mutated_1": {
+            "passed": false,
+            "duration_ms": 1118.9169883728027,
+            "return_code": 1
+          },
+          "mutated_2": {
+            "passed": false,
+            "duration_ms": 1223.1225967407227,
+            "return_code": 1
+          }
+        }
+      },
+      "kill_rate_difference_contract_minus_traceable": 0.0,
+      "valid_pass_outcome": "tie",
+      "golden_tests": {
+        "valid_pass": true,
+        "mutants_listed": 3,
+        "mutants_attempted": 3,
+        "mutants_killed": 3,
+        "mutant_ids_killed": [
+          0,
+          1,
+          2
+        ],
+        "kill_rate_over_listed": 1.0,
+        "kill_rate_if_valid_test_passes": 1.0,
+        "valid_duration_ms": 1032.4947834014893,
+        "execution_outcomes": {
+          "valid": {
+            "passed": true,
+            "duration_ms": 1032.4947834014893,
+            "return_code": 0
+          },
+          "mutated_0": {
+            "passed": false,
+            "duration_ms": 1053.7467002868652,
+            "return_code": 1
+          },
+          "mutated_1": {
+            "passed": false,
+            "duration_ms": 1062.476634979248,
+            "return_code": 1
+          },
+          "mutated_2": {
+            "passed": false,
+            "duration_ms": 1128.7062168121338,
+            "return_code": 1
+          }
+        }
+      }
+    },
+    {
+      "requirement_id": 10,
+      "mutant_count": 3,
+      "contract": {
+        "valid_pass": true,
+        "mutants_listed": 3,
+        "mutants_attempted": 3,
+        "mutants_killed": 3,
+        "mutant_ids_killed": [
+          0,
+          1,
+          2
+        ],
+        "kill_rate_over_listed": 1.0,
+        "kill_rate_if_valid_test_passes": 1.0,
+        "valid_duration_ms": 1020.796537399292,
+        "execution_outcomes": {
+          "valid": {
+            "passed": true,
+            "duration_ms": 1020.796537399292,
+            "return_code": 0
+          },
+          "mutated_0": {
+            "passed": false,
+            "duration_ms": 1097.9368686676025,
+            "return_code": 1
+          },
+          "mutated_1": {
+            "passed": false,
+            "duration_ms": 1104.280710220337,
+            "return_code": 1
+          },
+          "mutated_2": {
+            "passed": false,
+            "duration_ms": 1172.2848415374756,
+            "return_code": 1
+          }
+        }
+      },
+      "traceable": {
+        "valid_pass": true,
+        "mutants_listed": 3,
+        "mutants_attempted": 3,
+        "mutants_killed": 3,
+        "mutant_ids_killed": [
+          0,
+          1,
+          2
+        ],
+        "kill_rate_over_listed": 1.0,
+        "kill_rate_if_valid_test_passes": 1.0,
+        "valid_duration_ms": 976.2628078460693,
+        "execution_outcomes": {
+          "valid": {
+            "passed": true,
+            "duration_ms": 976.2628078460693,
+            "return_code": 0
+          },
+          "mutated_0": {
+            "passed": false,
+            "duration_ms": 1091.2506580352783,
+            "return_code": 1
+          },
+          "mutated_1": {
+            "passed": false,
+            "duration_ms": 1202.3637294769287,
+            "return_code": 1
+          },
+          "mutated_2": {
+            "passed": false,
+            "duration_ms": 1112.3378276824951,
+            "return_code": 1
+          }
+        }
+      },
+      "kill_rate_difference_contract_minus_traceable": 0.0,
+      "valid_pass_outcome": "tie",
+      "golden_tests": {
+        "valid_pass": true,
+        "mutants_listed": 3,
+        "mutants_attempted": 3,
+        "mutants_killed": 3,
+        "mutant_ids_killed": [
+          0,
+          1,
+          2
+        ],
+        "kill_rate_over_listed": 1.0,
+        "kill_rate_if_valid_test_passes": 1.0,
+        "valid_duration_ms": 981.1866283416748,
+        "execution_outcomes": {
+          "valid": {
+            "passed": true,
+            "duration_ms": 981.1866283416748,
+            "return_code": 0
+          },
+          "mutated_0": {
+            "passed": false,
+            "duration_ms": 1077.2569179534912,
+            "return_code": 1
+          },
+          "mutated_1": {
+            "passed": false,
+            "duration_ms": 1129.1956901550293,
+            "return_code": 1
+          },
+          "mutated_2": {
+            "passed": false,
+            "duration_ms": 1074.7196674346924,
+            "return_code": 1
+          }
+        }
+      }
+    },
+    {
+      "requirement_id": 11,
+      "mutant_count": 2,
+      "contract": {
+        "valid_pass": true,
+        "mutants_listed": 2,
+        "mutants_attempted": 2,
+        "mutants_killed": 0,
+        "mutant_ids_killed": [],
+        "kill_rate_over_listed": 0.0,
+        "kill_rate_if_valid_test_passes": 0.0,
+        "valid_duration_ms": 781.815767288208,
+        "execution_outcomes": {
+          "valid": {
+            "passed": true,
+            "duration_ms": 781.815767288208,
+            "return_code": 0
+          },
+          "mutated_0": {
+            "passed": true,
+            "duration_ms": 798.7425327301025,
+            "return_code": 0
+          },
+          "mutated_1": {
+            "passed": true,
+            "duration_ms": 792.7932739257812,
+            "return_code": 0
+          }
+        }
+      },
+      "traceable": {
+        "valid_pass": true,
+        "mutants_listed": 2,
+        "mutants_attempted": 2,
+        "mutants_killed": 2,
+        "mutant_ids_killed": [
+          0,
+          1
+        ],
+        "kill_rate_over_listed": 1.0,
+        "kill_rate_if_valid_test_passes": 1.0,
+        "valid_duration_ms": 2597.6316928863525,
+        "execution_outcomes": {
+          "valid": {
+            "passed": true,
+            "duration_ms": 2597.6316928863525,
+            "return_code": 0
+          },
+          "mutated_0": {
+            "passed": false,
+            "duration_ms": 2589.7059440612793,
+            "return_code": 1
+          },
+          "mutated_1": {
+            "passed": false,
+            "duration_ms": 2559.71097946167,
+            "return_code": 1
+          }
+        }
+      },
+      "kill_rate_difference_contract_minus_traceable": -1.0,
+      "valid_pass_outcome": "tie",
+      "golden_tests": {
+        "valid_pass": true,
+        "mutants_listed": 2,
+        "mutants_attempted": 2,
+        "mutants_killed": 2,
+        "mutant_ids_killed": [
+          0,
+          1
+        ],
+        "kill_rate_over_listed": 1.0,
+        "kill_rate_if_valid_test_passes": 1.0,
+        "valid_duration_ms": 1505.356788635254,
+        "execution_outcomes": {
+          "valid": {
+            "passed": true,
+            "duration_ms": 1505.356788635254,
+            "return_code": 0
+          },
+          "mutated_0": {
+            "passed": false,
+            "duration_ms": 1634.5062255859375,
+            "return_code": 1
+          },
+          "mutated_1": {
+            "passed": false,
+            "duration_ms": 1621.715784072876,
+            "return_code": 1
+          }
+        }
+      }
+    },
+    {
+      "requirement_id": 13,
+      "mutant_count": 3,
+      "contract": {
+        "valid_pass": true,
+        "mutants_listed": 3,
+        "mutants_attempted": 3,
+        "mutants_killed": 3,
+        "mutant_ids_killed": [
+          0,
+          1,
+          2
+        ],
+        "kill_rate_over_listed": 1.0,
+        "kill_rate_if_valid_test_passes": 1.0,
+        "valid_duration_ms": 1232.5494289398193,
+        "execution_outcomes": {
+          "valid": {
+            "passed": true,
+            "duration_ms": 1232.5494289398193,
+            "return_code": 0
+          },
+          "mutated_0": {
+            "passed": false,
+            "duration_ms": 1080.0933837890625,
+            "return_code": 1
+          },
+          "mutated_1": {
+            "passed": false,
+            "duration_ms": 1333.6145877838135,
+            "return_code": 1
+          },
+          "mutated_2": {
+            "passed": false,
+            "duration_ms": 1301.5401363372803,
+            "return_code": 1
+          }
+        }
+      },
+      "traceable": {
+        "valid_pass": true,
+        "mutants_listed": 3,
+        "mutants_attempted": 3,
+        "mutants_killed": 3,
+        "mutant_ids_killed": [
+          0,
+          1,
+          2
+        ],
+        "kill_rate_over_listed": 1.0,
+        "kill_rate_if_valid_test_passes": 1.0,
+        "valid_duration_ms": 1318.8159465789795,
+        "execution_outcomes": {
+          "valid": {
+            "passed": true,
+            "duration_ms": 1318.8159465789795,
+            "return_code": 0
+          },
+          "mutated_0": {
+            "passed": false,
+            "duration_ms": 1115.2589321136475,
+            "return_code": 1
+          },
+          "mutated_1": {
+            "passed": false,
+            "duration_ms": 1229.7801971435547,
+            "return_code": 1
+          },
+          "mutated_2": {
+            "passed": false,
+            "duration_ms": 1281.1999320983887,
+            "return_code": 1
+          }
+        }
+      },
+      "kill_rate_difference_contract_minus_traceable": 0.0,
+      "valid_pass_outcome": "tie",
+      "golden_tests": {
+        "valid_pass": true,
+        "mutants_listed": 3,
+        "mutants_attempted": 3,
+        "mutants_killed": 3,
+        "mutant_ids_killed": [
+          0,
+          1,
+          2
+        ],
+        "kill_rate_over_listed": 1.0,
+        "kill_rate_if_valid_test_passes": 1.0,
+        "valid_duration_ms": 1186.3799095153809,
+        "execution_outcomes": {
+          "valid": {
+            "passed": true,
+            "duration_ms": 1186.3799095153809,
+            "return_code": 0
+          },
+          "mutated_0": {
+            "passed": false,
+            "duration_ms": 1037.0421409606934,
+            "return_code": 1
+          },
+          "mutated_1": {
+            "passed": false,
+            "duration_ms": 1280.6532382965088,
+            "return_code": 1
+          },
+          "mutated_2": {
+            "passed": false,
+            "duration_ms": 1283.5111618041992,
+            "return_code": 1
+          }
+        }
+      }
+    },
+    {
+      "requirement_id": 14,
+      "mutant_count": 2,
+      "contract": {
+        "valid_pass": true,
+        "mutants_listed": 2,
+        "mutants_attempted": 2,
+        "mutants_killed": 2,
+        "mutant_ids_killed": [
+          0,
+          1
+        ],
+        "kill_rate_over_listed": 1.0,
+        "kill_rate_if_valid_test_passes": 1.0,
+        "valid_duration_ms": 1016.9129371643066,
+        "execution_outcomes": {
+          "valid": {
+            "passed": true,
+            "duration_ms": 1016.9129371643066,
+            "return_code": 0
+          },
+          "mutated_0": {
+            "passed": false,
+            "duration_ms": 1144.3417072296143,
+            "return_code": 1
+          },
+          "mutated_1": {
+            "passed": false,
+            "duration_ms": 1229.0337085723877,
+            "return_code": 1
+          }
+        }
+      },
+      "traceable": {
+        "valid_pass": true,
+        "mutants_listed": 2,
+        "mutants_attempted": 2,
+        "mutants_killed": 2,
+        "mutant_ids_killed": [
+          0,
+          1
+        ],
+        "kill_rate_over_listed": 1.0,
+        "kill_rate_if_valid_test_passes": 1.0,
+        "valid_duration_ms": 1025.8588790893555,
+        "execution_outcomes": {
+          "valid": {
+            "passed": true,
+            "duration_ms": 1025.8588790893555,
+            "return_code": 0
+          },
+          "mutated_0": {
+            "passed": false,
+            "duration_ms": 1046.6134548187256,
+            "return_code": 1
+          },
+          "mutated_1": {
+            "passed": false,
+            "duration_ms": 1093.8808917999268,
+            "return_code": 1
+          }
+        }
+      },
+      "kill_rate_difference_contract_minus_traceable": 0.0,
+      "valid_pass_outcome": "tie",
+      "golden_tests": {
+        "valid_pass": true,
+        "mutants_listed": 2,
+        "mutants_attempted": 2,
+        "mutants_killed": 2,
+        "mutant_ids_killed": [
+          0,
+          1
+        ],
+        "kill_rate_over_listed": 1.0,
+        "kill_rate_if_valid_test_passes": 1.0,
+        "valid_duration_ms": 966.7038917541504,
+        "execution_outcomes": {
+          "valid": {
+            "passed": true,
+            "duration_ms": 966.7038917541504,
+            "return_code": 0
+          },
+          "mutated_0": {
+            "passed": false,
+            "duration_ms": 1127.0110607147217,
+            "return_code": 1
+          },
+          "mutated_1": {
+            "passed": false,
+            "duration_ms": 1152.7280807495117,
+            "return_code": 1
+          }
+        }
+      }
+    },
+    {
+      "requirement_id": 15,
+      "mutant_count": 3,
+      "contract": {
+        "valid_pass": false,
+        "mutants_listed": 3,
+        "mutants_attempted": 0,
+        "mutants_killed": 0,
+        "mutant_ids_killed": [],
+        "kill_rate_over_listed": 0.0,
+        "kill_rate_if_valid_test_passes": null,
+        "valid_duration_ms": 9400.75945854187,
+        "execution_outcomes": {
+          "valid": {
+            "passed": false,
+            "duration_ms": 9400.75945854187,
+            "return_code": 1
+          }
+        }
+      },
+      "traceable": {
+        "valid_pass": false,
+        "mutants_listed": 3,
+        "mutants_attempted": 0,
+        "mutants_killed": 0,
+        "mutant_ids_killed": [],
+        "kill_rate_over_listed": 0.0,
+        "kill_rate_if_valid_test_passes": null,
+        "valid_duration_ms": 5283.670425415039,
+        "execution_outcomes": {
+          "valid": {
+            "passed": false,
+            "duration_ms": 5283.670425415039,
+            "return_code": 1
+          }
+        }
+      },
+      "kill_rate_difference_contract_minus_traceable": 0.0,
+      "valid_pass_outcome": "tie",
+      "golden_tests": {
+        "valid_pass": false,
+        "mutants_listed": 3,
+        "mutants_attempted": 0,
+        "mutants_killed": 0,
+        "mutant_ids_killed": [],
+        "kill_rate_over_listed": 0.0,
+        "kill_rate_if_valid_test_passes": null,
+        "valid_duration_ms": 2979.1157245635986,
+        "execution_outcomes": {
+          "valid": {
+            "passed": false,
+            "duration_ms": 2979.1157245635986,
+            "return_code": 1
+          }
+        }
+      }
+    },
+    {
+      "requirement_id": 16,
+      "mutant_count": 2,
+      "contract": {
+        "valid_pass": true,
+        "mutants_listed": 2,
+        "mutants_attempted": 2,
+        "mutants_killed": 1,
+        "mutant_ids_killed": [
+          0
+        ],
+        "kill_rate_over_listed": 0.5,
+        "kill_rate_if_valid_test_passes": 0.5,
+        "valid_duration_ms": 849.3540287017822,
+        "execution_outcomes": {
+          "valid": {
+            "passed": true,
+            "duration_ms": 849.3540287017822,
+            "return_code": 0
+          },
+          "mutated_0": {
+            "passed": false,
+            "duration_ms": 940.0887489318848,
+            "return_code": 1
+          },
+          "mutated_1": {
+            "passed": true,
+            "duration_ms": 790.1017665863037,
+            "return_code": 0
+          }
+        }
+      },
+      "traceable": {
+        "valid_pass": true,
+        "mutants_listed": 2,
+        "mutants_attempted": 2,
+        "mutants_killed": 1,
+        "mutant_ids_killed": [
+          0
+        ],
+        "kill_rate_over_listed": 0.5,
+        "kill_rate_if_valid_test_passes": 0.5,
+        "valid_duration_ms": 909.3098640441895,
+        "execution_outcomes": {
+          "valid": {
+            "passed": true,
+            "duration_ms": 909.3098640441895,
+            "return_code": 0
+          },
+          "mutated_0": {
+            "passed": false,
+            "duration_ms": 921.4844703674316,
+            "return_code": 1
+          },
+          "mutated_1": {
+            "passed": true,
+            "duration_ms": 858.2813739776611,
+            "return_code": 0
+          }
+        }
+      },
+      "kill_rate_difference_contract_minus_traceable": 0.0,
+      "valid_pass_outcome": "tie",
+      "golden_tests": {
+        "valid_pass": true,
+        "mutants_listed": 2,
+        "mutants_attempted": 2,
+        "mutants_killed": 2,
+        "mutant_ids_killed": [
+          0,
+          1
+        ],
+        "kill_rate_over_listed": 1.0,
+        "kill_rate_if_valid_test_passes": 1.0,
+        "valid_duration_ms": 754.3025016784668,
+        "execution_outcomes": {
+          "valid": {
+            "passed": true,
+            "duration_ms": 754.3025016784668,
+            "return_code": 0
+          },
+          "mutated_0": {
+            "passed": false,
+            "duration_ms": 829.0064334869385,
+            "return_code": 1
+          },
+          "mutated_1": {
+            "passed": false,
+            "duration_ms": 871.7317581176758,
+            "return_code": 1
+          }
+        }
+      }
+    },
+    {
+      "requirement_id": 17,
+      "mutant_count": 2,
+      "contract": {
+        "valid_pass": false,
+        "mutants_listed": 2,
+        "mutants_attempted": 0,
+        "mutants_killed": 0,
+        "mutant_ids_killed": [],
+        "kill_rate_over_listed": 0.0,
+        "kill_rate_if_valid_test_passes": null,
+        "valid_duration_ms": 1318.753957748413,
+        "execution_outcomes": {
+          "valid": {
+            "passed": false,
+            "duration_ms": 1318.753957748413,
+            "return_code": 1
+          }
+        }
+      },
+      "traceable": {
+        "valid_pass": false,
+        "mutants_listed": 2,
+        "mutants_attempted": 0,
+        "mutants_killed": 0,
+        "mutant_ids_killed": [],
+        "kill_rate_over_listed": 0.0,
+        "kill_rate_if_valid_test_passes": null,
+        "valid_duration_ms": 5548.574924468994,
+        "execution_outcomes": {
+          "valid": {
+            "passed": false,
+            "duration_ms": 5548.574924468994,
+            "return_code": 1
+          }
+        }
+      },
+      "kill_rate_difference_contract_minus_traceable": 0.0,
+      "valid_pass_outcome": "tie",
+      "golden_tests": {
+        "valid_pass": true,
+        "mutants_listed": 2,
+        "mutants_attempted": 2,
+        "mutants_killed": 2,
+        "mutant_ids_killed": [
+          0,
+          1
+        ],
+        "kill_rate_over_listed": 1.0,
+        "kill_rate_if_valid_test_passes": 1.0,
+        "valid_duration_ms": 1557.664394378662,
+        "execution_outcomes": {
+          "valid": {
+            "passed": true,
+            "duration_ms": 1557.664394378662,
+            "return_code": 0
+          },
+          "mutated_0": {
+            "passed": false,
+            "duration_ms": 1542.910099029541,
+            "return_code": 1
+          },
+          "mutated_1": {
+            "passed": false,
+            "duration_ms": 1442.8646564483643,
+            "return_code": 1
+          }
+        }
+      }
+    },
+    {
+      "requirement_id": 20,
+      "mutant_count": 3,
+      "contract": {
+        "valid_pass": true,
+        "mutants_listed": 3,
+        "mutants_attempted": 3,
+        "mutants_killed": 3,
+        "mutant_ids_killed": [
+          0,
+          1,
+          2
+        ],
+        "kill_rate_over_listed": 1.0,
+        "kill_rate_if_valid_test_passes": 1.0,
+        "valid_duration_ms": 1043.3440208435059,
+        "execution_outcomes": {
+          "valid": {
+            "passed": true,
+            "duration_ms": 1043.3440208435059,
+            "return_code": 0
+          },
+          "mutated_0": {
+            "passed": false,
+            "duration_ms": 1121.4492321014404,
+            "return_code": 1
+          },
+          "mutated_1": {
+            "passed": false,
+            "duration_ms": 1081.9876194000244,
+            "return_code": 1
+          },
+          "mutated_2": {
+            "passed": false,
+            "duration_ms": 1137.4080181121826,
+            "return_code": 1
+          }
+        }
+      },
+      "traceable": {
+        "valid_pass": true,
+        "mutants_listed": 3,
+        "mutants_attempted": 3,
+        "mutants_killed": 3,
+        "mutant_ids_killed": [
+          0,
+          1,
+          2
+        ],
+        "kill_rate_over_listed": 1.0,
+        "kill_rate_if_valid_test_passes": 1.0,
+        "valid_duration_ms": 1026.724100112915,
+        "execution_outcomes": {
+          "valid": {
+            "passed": true,
+            "duration_ms": 1026.724100112915,
+            "return_code": 0
+          },
+          "mutated_0": {
+            "passed": false,
+            "duration_ms": 1175.4369735717773,
+            "return_code": 1
+          },
+          "mutated_1": {
+            "passed": false,
+            "duration_ms": 1099.4880199432373,
+            "return_code": 1
+          },
+          "mutated_2": {
+            "passed": false,
+            "duration_ms": 1078.0389308929443,
+            "return_code": 1
+          }
+        }
+      },
+      "kill_rate_difference_contract_minus_traceable": 0.0,
+      "valid_pass_outcome": "tie",
+      "golden_tests": {
+        "valid_pass": true,
+        "mutants_listed": 3,
+        "mutants_attempted": 3,
+        "mutants_killed": 3,
+        "mutant_ids_killed": [
+          0,
+          1,
+          2
+        ],
+        "kill_rate_over_listed": 1.0,
+        "kill_rate_if_valid_test_passes": 1.0,
+        "valid_duration_ms": 1043.4634685516357,
+        "execution_outcomes": {
+          "valid": {
+            "passed": true,
+            "duration_ms": 1043.4634685516357,
+            "return_code": 0
+          },
+          "mutated_0": {
+            "passed": false,
+            "duration_ms": 1063.4455680847168,
+            "return_code": 1
+          },
+          "mutated_1": {
+            "passed": false,
+            "duration_ms": 1089.7736549377441,
+            "return_code": 1
+          },
+          "mutated_2": {
+            "passed": false,
+            "duration_ms": 998.0227947235107,
+            "return_code": 1
+          }
+        }
+      }
+    },
+    {
+      "requirement_id": 21,
+      "mutant_count": 3,
+      "contract": {
+        "valid_pass": true,
+        "mutants_listed": 3,
+        "mutants_attempted": 3,
+        "mutants_killed": 3,
+        "mutant_ids_killed": [
+          0,
+          1,
+          2
+        ],
+        "kill_rate_over_listed": 1.0,
+        "kill_rate_if_valid_test_passes": 1.0,
+        "valid_duration_ms": 1241.8005466461182,
+        "execution_outcomes": {
+          "valid": {
+            "passed": true,
+            "duration_ms": 1241.8005466461182,
+            "return_code": 0
+          },
+          "mutated_0": {
+            "passed": false,
+            "duration_ms": 1434.7801208496094,
+            "return_code": 1
+          },
+          "mutated_1": {
+            "passed": false,
+            "duration_ms": 1332.7929973602295,
+            "return_code": 1
+          },
+          "mutated_2": {
+            "passed": false,
+            "duration_ms": 1464.5981788635254,
+            "return_code": 1
+          }
+        }
+      },
+      "traceable": {
+        "valid_pass": true,
+        "mutants_listed": 3,
+        "mutants_attempted": 3,
+        "mutants_killed": 3,
+        "mutant_ids_killed": [
+          0,
+          1,
+          2
+        ],
+        "kill_rate_over_listed": 1.0,
+        "kill_rate_if_valid_test_passes": 1.0,
+        "valid_duration_ms": 1125.6449222564697,
+        "execution_outcomes": {
+          "valid": {
+            "passed": true,
+            "duration_ms": 1125.6449222564697,
+            "return_code": 0
+          },
+          "mutated_0": {
+            "passed": false,
+            "duration_ms": 1331.7337036132812,
+            "return_code": 1
+          },
+          "mutated_1": {
+            "passed": false,
+            "duration_ms": 1283.8342189788818,
+            "return_code": 1
+          },
+          "mutated_2": {
+            "passed": false,
+            "duration_ms": 1294.9354648590088,
+            "return_code": 1
+          }
+        }
+      },
+      "kill_rate_difference_contract_minus_traceable": 0.0,
+      "valid_pass_outcome": "tie",
+      "golden_tests": {
+        "valid_pass": true,
+        "mutants_listed": 3,
+        "mutants_attempted": 3,
+        "mutants_killed": 3,
+        "mutant_ids_killed": [
+          0,
+          1,
+          2
+        ],
+        "kill_rate_over_listed": 1.0,
+        "kill_rate_if_valid_test_passes": 1.0,
+        "valid_duration_ms": 1247.5922107696533,
+        "execution_outcomes": {
+          "valid": {
+            "passed": true,
+            "duration_ms": 1247.5922107696533,
+            "return_code": 0
+          },
+          "mutated_0": {
+            "passed": false,
+            "duration_ms": 1290.9324169158936,
+            "return_code": 1
+          },
+          "mutated_1": {
+            "passed": false,
+            "duration_ms": 1199.859619140625,
+            "return_code": 1
+          },
+          "mutated_2": {
+            "passed": false,
+            "duration_ms": 1335.289478302002,
+            "return_code": 1
+          }
+        }
+      }
+    },
+    {
+      "requirement_id": 22,
+      "mutant_count": 3,
+      "contract": {
+        "valid_pass": true,
+        "mutants_listed": 3,
+        "mutants_attempted": 3,
+        "mutants_killed": 3,
+        "mutant_ids_killed": [
+          0,
+          1,
+          2
+        ],
+        "kill_rate_over_listed": 1.0,
+        "kill_rate_if_valid_test_passes": 1.0,
+        "valid_duration_ms": 5332.333326339722,
+        "execution_outcomes": {
+          "valid": {
+            "passed": true,
+            "duration_ms": 5332.333326339722,
+            "return_code": 0
+          },
+          "mutated_0": {
+            "passed": false,
+            "duration_ms": 5300.432920455933,
+            "return_code": 1
+          },
+          "mutated_1": {
+            "passed": false,
+            "duration_ms": 5334.558725357056,
+            "return_code": 1
+          },
+          "mutated_2": {
+            "passed": false,
+            "duration_ms": 5396.774053573608,
+            "return_code": 1
+          }
+        }
+      },
+      "traceable": {
+        "valid_pass": true,
+        "mutants_listed": 3,
+        "mutants_attempted": 3,
+        "mutants_killed": 3,
+        "mutant_ids_killed": [
+          0,
+          1,
+          2
+        ],
+        "kill_rate_over_listed": 1.0,
+        "kill_rate_if_valid_test_passes": 1.0,
+        "valid_duration_ms": 5365.326642990112,
+        "execution_outcomes": {
+          "valid": {
+            "passed": true,
+            "duration_ms": 5365.326642990112,
+            "return_code": 0
+          },
+          "mutated_0": {
+            "passed": false,
+            "duration_ms": 5407.795429229736,
+            "return_code": 1
+          },
+          "mutated_1": {
+            "passed": false,
+            "duration_ms": 5266.766548156738,
+            "return_code": 1
+          },
+          "mutated_2": {
+            "passed": false,
+            "duration_ms": 5309.947967529297,
+            "return_code": 1
+          }
+        }
+      },
+      "kill_rate_difference_contract_minus_traceable": 0.0,
+      "valid_pass_outcome": "tie",
+      "golden_tests": {
+        "valid_pass": true,
+        "mutants_listed": 3,
+        "mutants_attempted": 3,
+        "mutants_killed": 3,
+        "mutant_ids_killed": [
+          0,
+          1,
+          2
+        ],
+        "kill_rate_over_listed": 1.0,
+        "kill_rate_if_valid_test_passes": 1.0,
+        "valid_duration_ms": 5201.535224914551,
+        "execution_outcomes": {
+          "valid": {
+            "passed": true,
+            "duration_ms": 5201.535224914551,
+            "return_code": 0
+          },
+          "mutated_0": {
+            "passed": false,
+            "duration_ms": 5372.550010681152,
+            "return_code": 1
+          },
+          "mutated_1": {
+            "passed": false,
+            "duration_ms": 5278.39732170105,
+            "return_code": 1
+          },
+          "mutated_2": {
+            "passed": false,
+            "duration_ms": 5259.9852085113525,
+            "return_code": 1
+          }
+        }
+      }
+    },
+    {
+      "requirement_id": 24,
+      "mutant_count": 3,
+      "contract": {
+        "valid_pass": true,
+        "mutants_listed": 3,
+        "mutants_attempted": 3,
+        "mutants_killed": 3,
+        "mutant_ids_killed": [
+          0,
+          1,
+          2
+        ],
+        "kill_rate_over_listed": 1.0,
+        "kill_rate_if_valid_test_passes": 1.0,
+        "valid_duration_ms": 1194.324016571045,
+        "execution_outcomes": {
+          "valid": {
+            "passed": true,
+            "duration_ms": 1194.324016571045,
+            "return_code": 0
+          },
+          "mutated_0": {
+            "passed": false,
+            "duration_ms": 1384.3741416931152,
+            "return_code": 1
+          },
+          "mutated_1": {
+            "passed": false,
+            "duration_ms": 1398.669719696045,
+            "return_code": 1
+          },
+          "mutated_2": {
+            "passed": false,
+            "duration_ms": 1215.9523963928223,
+            "return_code": 1
+          }
+        }
+      },
+      "traceable": {
+        "valid_pass": true,
+        "mutants_listed": 3,
+        "mutants_attempted": 3,
+        "mutants_killed": 3,
+        "mutant_ids_killed": [
+          0,
+          1,
+          2
+        ],
+        "kill_rate_over_listed": 1.0,
+        "kill_rate_if_valid_test_passes": 1.0,
+        "valid_duration_ms": 1270.2279090881348,
+        "execution_outcomes": {
+          "valid": {
+            "passed": true,
+            "duration_ms": 1270.2279090881348,
+            "return_code": 0
+          },
+          "mutated_0": {
+            "passed": false,
+            "duration_ms": 1357.9795360565186,
+            "return_code": 1
+          },
+          "mutated_1": {
+            "passed": false,
+            "duration_ms": 1363.5289669036865,
+            "return_code": 1
+          },
+          "mutated_2": {
+            "passed": false,
+            "duration_ms": 1246.748924255371,
+            "return_code": 1
+          }
+        }
+      },
+      "kill_rate_difference_contract_minus_traceable": 0.0,
+      "valid_pass_outcome": "tie",
+      "golden_tests": {
+        "valid_pass": true,
+        "mutants_listed": 3,
+        "mutants_attempted": 3,
+        "mutants_killed": 3,
+        "mutant_ids_killed": [
+          0,
+          1,
+          2
+        ],
+        "kill_rate_over_listed": 1.0,
+        "kill_rate_if_valid_test_passes": 1.0,
+        "valid_duration_ms": 1175.3764152526855,
+        "execution_outcomes": {
+          "valid": {
+            "passed": true,
+            "duration_ms": 1175.3764152526855,
+            "return_code": 0
+          },
+          "mutated_0": {
+            "passed": false,
+            "duration_ms": 1275.423288345337,
+            "return_code": 1
+          },
+          "mutated_1": {
+            "passed": false,
+            "duration_ms": 1373.3980655670166,
+            "return_code": 1
+          },
+          "mutated_2": {
+            "passed": false,
+            "duration_ms": 1206.770896911621,
+            "return_code": 1
+          }
+        }
+      }
+    },
+    {
+      "requirement_id": 27,
+      "mutant_count": 2,
+      "contract": {
+        "valid_pass": false,
+        "mutants_listed": 2,
+        "mutants_attempted": 0,
+        "mutants_killed": 0,
+        "mutant_ids_killed": [],
+        "kill_rate_over_listed": 0.0,
+        "kill_rate_if_valid_test_passes": null,
+        "valid_duration_ms": 1512.2621059417725,
+        "execution_outcomes": {
+          "valid": {
+            "passed": false,
+            "duration_ms": 1512.2621059417725,
+            "return_code": 1
+          }
+        }
+      },
+      "traceable": {
+        "valid_pass": true,
+        "mutants_listed": 2,
+        "mutants_attempted": 2,
+        "mutants_killed": 1,
+        "mutant_ids_killed": [
+          0
+        ],
+        "kill_rate_over_listed": 0.5,
+        "kill_rate_if_valid_test_passes": 0.5,
+        "valid_duration_ms": 1266.2954330444336,
+        "execution_outcomes": {
+          "valid": {
+            "passed": true,
+            "duration_ms": 1266.2954330444336,
+            "return_code": 0
+          },
+          "mutated_0": {
+            "passed": false,
+            "duration_ms": 5512.596130371094,
+            "return_code": 1
+          },
+          "mutated_1": {
+            "passed": true,
+            "duration_ms": 1284.672737121582,
+            "return_code": 0
+          }
+        }
+      },
+      "kill_rate_difference_contract_minus_traceable": -0.5,
+      "valid_pass_outcome": "loss",
+      "golden_tests": {
+        "valid_pass": true,
+        "mutants_listed": 2,
+        "mutants_attempted": 2,
+        "mutants_killed": 2,
+        "mutant_ids_killed": [
+          0,
+          1
+        ],
+        "kill_rate_over_listed": 1.0,
+        "kill_rate_if_valid_test_passes": 1.0,
+        "valid_duration_ms": 1114.664077758789,
+        "execution_outcomes": {
+          "valid": {
+            "passed": true,
+            "duration_ms": 1114.664077758789,
+            "return_code": 0
+          },
+          "mutated_0": {
+            "passed": false,
+            "duration_ms": 5588.558673858643,
+            "return_code": 1
+          },
+          "mutated_1": {
+            "passed": false,
+            "duration_ms": 1277.8644561767578,
+            "return_code": 1
+          }
+        }
+      }
+    },
+    {
+      "requirement_id": 29,
+      "mutant_count": 2,
+      "contract": {
+        "valid_pass": true,
+        "mutants_listed": 2,
+        "mutants_attempted": 2,
+        "mutants_killed": 2,
+        "mutant_ids_killed": [
+          0,
+          1
+        ],
+        "kill_rate_over_listed": 1.0,
+        "kill_rate_if_valid_test_passes": 1.0,
+        "valid_duration_ms": 1296.79274559021,
+        "execution_outcomes": {
+          "valid": {
+            "passed": true,
+            "duration_ms": 1296.79274559021,
+            "return_code": 0
+          },
+          "mutated_0": {
+            "passed": false,
+            "duration_ms": 1361.9186878204346,
+            "return_code": 1
+          },
+          "mutated_1": {
+            "passed": false,
+            "duration_ms": 1288.691759109497,
+            "return_code": 1
+          }
+        }
+      },
+      "traceable": {
+        "valid_pass": true,
+        "mutants_listed": 2,
+        "mutants_attempted": 2,
+        "mutants_killed": 2,
+        "mutant_ids_killed": [
+          0,
+          1
+        ],
+        "kill_rate_over_listed": 1.0,
+        "kill_rate_if_valid_test_passes": 1.0,
+        "valid_duration_ms": 1335.6335163116455,
+        "execution_outcomes": {
+          "valid": {
+            "passed": true,
+            "duration_ms": 1335.6335163116455,
+            "return_code": 0
+          },
+          "mutated_0": {
+            "passed": false,
+            "duration_ms": 1242.0337200164795,
+            "return_code": 1
+          },
+          "mutated_1": {
+            "passed": false,
+            "duration_ms": 1458.4672451019287,
+            "return_code": 1
+          }
+        }
+      },
+      "kill_rate_difference_contract_minus_traceable": 0.0,
+      "valid_pass_outcome": "tie",
+      "golden_tests": {
+        "valid_pass": true,
+        "mutants_listed": 2,
+        "mutants_attempted": 2,
+        "mutants_killed": 2,
+        "mutant_ids_killed": [
+          0,
+          1
+        ],
+        "kill_rate_over_listed": 1.0,
+        "kill_rate_if_valid_test_passes": 1.0,
+        "valid_duration_ms": 1149.0716934204102,
+        "execution_outcomes": {
+          "valid": {
+            "passed": true,
+            "duration_ms": 1149.0716934204102,
+            "return_code": 0
+          },
+          "mutated_0": {
+            "passed": false,
+            "duration_ms": 1353.0402183532715,
+            "return_code": 1
+          },
+          "mutated_1": {
+            "passed": false,
+            "duration_ms": 1252.1989345550537,
+            "return_code": 1
+          }
+        }
+      }
+    },
+    {
+      "requirement_id": 30,
+      "mutant_count": 5,
+      "contract": {
+        "valid_pass": false,
+        "mutants_listed": 5,
+        "mutants_attempted": 0,
+        "mutants_killed": 0,
+        "mutant_ids_killed": [],
+        "kill_rate_over_listed": 0.0,
+        "kill_rate_if_valid_test_passes": null,
+        "valid_duration_ms": 2304.7282695770264,
+        "execution_outcomes": {
+          "valid": {
+            "passed": false,
+            "duration_ms": 2304.7282695770264,
+            "return_code": 1
+          }
+        }
+      },
+      "traceable": {
+        "valid_pass": true,
+        "mutants_listed": 5,
+        "mutants_attempted": 5,
+        "mutants_killed": 5,
+        "mutant_ids_killed": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "kill_rate_over_listed": 1.0,
+        "kill_rate_if_valid_test_passes": 1.0,
+        "valid_duration_ms": 2172.2769737243652,
+        "execution_outcomes": {
+          "valid": {
+            "passed": true,
+            "duration_ms": 2172.2769737243652,
+            "return_code": 0
+          },
+          "mutated_0": {
+            "passed": false,
+            "duration_ms": 1504.2228698730469,
+            "return_code": 1
+          },
+          "mutated_1": {
+            "passed": false,
+            "duration_ms": 1395.883321762085,
+            "return_code": 1
+          },
+          "mutated_2": {
+            "passed": false,
+            "duration_ms": 1417.7827835083008,
+            "return_code": 1
+          },
+          "mutated_3": {
+            "passed": false,
+            "duration_ms": 1920.3786849975586,
+            "return_code": 1
+          },
+          "mutated_4": {
+            "passed": false,
+            "duration_ms": 2096.5662002563477,
+            "return_code": 1
+          }
+        }
+      },
+      "kill_rate_difference_contract_minus_traceable": -1.0,
+      "valid_pass_outcome": "loss",
+      "golden_tests": {
+        "valid_pass": true,
+        "mutants_listed": 5,
+        "mutants_attempted": 5,
+        "mutants_killed": 5,
+        "mutant_ids_killed": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "kill_rate_over_listed": 1.0,
+        "kill_rate_if_valid_test_passes": 1.0,
+        "valid_duration_ms": 2134.0770721435547,
+        "execution_outcomes": {
+          "valid": {
+            "passed": true,
+            "duration_ms": 2134.0770721435547,
+            "return_code": 0
+          },
+          "mutated_0": {
+            "passed": false,
+            "duration_ms": 1488.2431030273438,
+            "return_code": 1
+          },
+          "mutated_1": {
+            "passed": false,
+            "duration_ms": 1426.5832901000977,
+            "return_code": 1
+          },
+          "mutated_2": {
+            "passed": false,
+            "duration_ms": 1406.2211513519287,
+            "return_code": 1
+          },
+          "mutated_3": {
+            "passed": false,
+            "duration_ms": 1751.3256072998047,
+            "return_code": 1
+          },
+          "mutated_4": {
+            "passed": false,
+            "duration_ms": 1953.6445140838623,
+            "return_code": 1
+          }
+        }
+      }
+    },
+    {
+      "requirement_id": 31,
+      "mutant_count": 3,
+      "contract": {
+        "valid_pass": true,
+        "mutants_listed": 3,
+        "mutants_attempted": 3,
+        "mutants_killed": 3,
+        "mutant_ids_killed": [
+          0,
+          1,
+          2
+        ],
+        "kill_rate_over_listed": 1.0,
+        "kill_rate_if_valid_test_passes": 1.0,
+        "valid_duration_ms": 1226.7661094665527,
+        "execution_outcomes": {
+          "valid": {
+            "passed": true,
+            "duration_ms": 1226.7661094665527,
+            "return_code": 0
+          },
+          "mutated_0": {
+            "passed": false,
+            "duration_ms": 1117.5432205200195,
+            "return_code": 1
+          },
+          "mutated_1": {
+            "passed": false,
+            "duration_ms": 1294.051170349121,
+            "return_code": 1
+          },
+          "mutated_2": {
+            "passed": false,
+            "duration_ms": 1312.1302127838135,
+            "return_code": 1
+          }
+        }
+      },
+      "traceable": {
+        "valid_pass": true,
+        "mutants_listed": 3,
+        "mutants_attempted": 3,
+        "mutants_killed": 3,
+        "mutant_ids_killed": [
+          0,
+          1,
+          2
+        ],
+        "kill_rate_over_listed": 1.0,
+        "kill_rate_if_valid_test_passes": 1.0,
+        "valid_duration_ms": 1225.266456604004,
+        "execution_outcomes": {
+          "valid": {
+            "passed": true,
+            "duration_ms": 1225.266456604004,
+            "return_code": 0
+          },
+          "mutated_0": {
+            "passed": false,
+            "duration_ms": 1037.2862815856934,
+            "return_code": 1
+          },
+          "mutated_1": {
+            "passed": false,
+            "duration_ms": 1263.6988162994385,
+            "return_code": 1
+          },
+          "mutated_2": {
+            "passed": false,
+            "duration_ms": 1196.0210800170898,
+            "return_code": 1
+          }
+        }
+      },
+      "kill_rate_difference_contract_minus_traceable": 0.0,
+      "valid_pass_outcome": "tie",
+      "golden_tests": {
+        "valid_pass": true,
+        "mutants_listed": 3,
+        "mutants_attempted": 3,
+        "mutants_killed": 3,
+        "mutant_ids_killed": [
+          0,
+          1,
+          2
+        ],
+        "kill_rate_over_listed": 1.0,
+        "kill_rate_if_valid_test_passes": 1.0,
+        "valid_duration_ms": 1140.678882598877,
+        "execution_outcomes": {
+          "valid": {
+            "passed": true,
+            "duration_ms": 1140.678882598877,
+            "return_code": 0
+          },
+          "mutated_0": {
+            "passed": false,
+            "duration_ms": 1083.4856033325195,
+            "return_code": 1
+          },
+          "mutated_1": {
+            "passed": false,
+            "duration_ms": 1303.6503791809082,
+            "return_code": 1
+          },
+          "mutated_2": {
+            "passed": false,
+            "duration_ms": 1219.1953659057617,
+            "return_code": 1
+          }
+        }
+      }
+    },
+    {
+      "requirement_id": 32,
+      "mutant_count": 3,
+      "contract": {
+        "valid_pass": false,
+        "mutants_listed": 3,
+        "mutants_attempted": 0,
+        "mutants_killed": 0,
+        "mutant_ids_killed": [],
+        "kill_rate_over_listed": 0.0,
+        "kill_rate_if_valid_test_passes": null,
+        "valid_duration_ms": 1451.1911869049072,
+        "execution_outcomes": {
+          "valid": {
+            "passed": false,
+            "duration_ms": 1451.1911869049072,
+            "return_code": 1
+          }
+        }
+      },
+      "traceable": {
+        "valid_pass": true,
+        "mutants_listed": 3,
+        "mutants_attempted": 3,
+        "mutants_killed": 3,
+        "mutant_ids_killed": [
+          0,
+          1,
+          2
+        ],
+        "kill_rate_over_listed": 1.0,
+        "kill_rate_if_valid_test_passes": 1.0,
+        "valid_duration_ms": 1407.3596000671387,
+        "execution_outcomes": {
+          "valid": {
+            "passed": true,
+            "duration_ms": 1407.3596000671387,
+            "return_code": 0
+          },
+          "mutated_0": {
+            "passed": false,
+            "duration_ms": 1815.398931503296,
+            "return_code": 1
+          },
+          "mutated_1": {
+            "passed": false,
+            "duration_ms": 1496.814489364624,
+            "return_code": 1
+          },
+          "mutated_2": {
+            "passed": false,
+            "duration_ms": 1557.1379661560059,
+            "return_code": 1
+          }
+        }
+      },
+      "kill_rate_difference_contract_minus_traceable": -1.0,
+      "valid_pass_outcome": "loss",
+      "golden_tests": {
+        "valid_pass": true,
+        "mutants_listed": 3,
+        "mutants_attempted": 3,
+        "mutants_killed": 3,
+        "mutant_ids_killed": [
+          0,
+          1,
+          2
+        ],
+        "kill_rate_over_listed": 1.0,
+        "kill_rate_if_valid_test_passes": 1.0,
+        "valid_duration_ms": 1341.2108421325684,
+        "execution_outcomes": {
+          "valid": {
+            "passed": true,
+            "duration_ms": 1341.2108421325684,
+            "return_code": 0
+          },
+          "mutated_0": {
+            "passed": false,
+            "duration_ms": 1539.3853187561035,
+            "return_code": 1
+          },
+          "mutated_1": {
+            "passed": false,
+            "duration_ms": 1387.7880573272705,
+            "return_code": 1
+          },
+          "mutated_2": {
+            "passed": false,
+            "duration_ms": 1509.8047256469727,
+            "return_code": 1
+          }
+        }
+      }
+    },
+    {
+      "requirement_id": 33,
+      "mutant_count": 3,
+      "contract": {
+        "valid_pass": true,
+        "mutants_listed": 3,
+        "mutants_attempted": 3,
+        "mutants_killed": 3,
+        "mutant_ids_killed": [
+          0,
+          1,
+          2
+        ],
+        "kill_rate_over_listed": 1.0,
+        "kill_rate_if_valid_test_passes": 1.0,
+        "valid_duration_ms": 1170.269250869751,
+        "execution_outcomes": {
+          "valid": {
+            "passed": true,
+            "duration_ms": 1170.269250869751,
+            "return_code": 0
+          },
+          "mutated_0": {
+            "passed": false,
+            "duration_ms": 1469.3243503570557,
+            "return_code": 1
+          },
+          "mutated_1": {
+            "passed": false,
+            "duration_ms": 1296.086311340332,
+            "return_code": 1
+          },
+          "mutated_2": {
+            "passed": false,
+            "duration_ms": 1303.9286136627197,
+            "return_code": 1
+          }
+        }
+      },
+      "traceable": {
+        "valid_pass": true,
+        "mutants_listed": 3,
+        "mutants_attempted": 3,
+        "mutants_killed": 3,
+        "mutant_ids_killed": [
+          0,
+          1,
+          2
+        ],
+        "kill_rate_over_listed": 1.0,
+        "kill_rate_if_valid_test_passes": 1.0,
+        "valid_duration_ms": 1144.603967666626,
+        "execution_outcomes": {
+          "valid": {
+            "passed": true,
+            "duration_ms": 1144.603967666626,
+            "return_code": 0
+          },
+          "mutated_0": {
+            "passed": false,
+            "duration_ms": 1532.8891277313232,
+            "return_code": 1
+          },
+          "mutated_1": {
+            "passed": false,
+            "duration_ms": 1299.3242740631104,
+            "return_code": 1
+          },
+          "mutated_2": {
+            "passed": false,
+            "duration_ms": 1220.0684547424316,
+            "return_code": 1
+          }
+        }
+      },
+      "kill_rate_difference_contract_minus_traceable": 0.0,
+      "valid_pass_outcome": "tie",
+      "golden_tests": {
+        "valid_pass": true,
+        "mutants_listed": 3,
+        "mutants_attempted": 3,
+        "mutants_killed": 3,
+        "mutant_ids_killed": [
+          0,
+          1,
+          2
+        ],
+        "kill_rate_over_listed": 1.0,
+        "kill_rate_if_valid_test_passes": 1.0,
+        "valid_duration_ms": 1236.755609512329,
+        "execution_outcomes": {
+          "valid": {
+            "passed": true,
+            "duration_ms": 1236.755609512329,
+            "return_code": 0
+          },
+          "mutated_0": {
+            "passed": false,
+            "duration_ms": 1573.122501373291,
+            "return_code": 1
+          },
+          "mutated_1": {
+            "passed": false,
+            "duration_ms": 1218.5707092285156,
+            "return_code": 1
+          },
+          "mutated_2": {
+            "passed": false,
+            "duration_ms": 1286.0217094421387,
+            "return_code": 1
+          }
+        }
+      }
+    },
+    {
+      "requirement_id": 34,
+      "mutant_count": 3,
+      "contract": {
+        "valid_pass": true,
+        "mutants_listed": 3,
+        "mutants_attempted": 3,
+        "mutants_killed": 3,
+        "mutant_ids_killed": [
+          0,
+          1,
+          2
+        ],
+        "kill_rate_over_listed": 1.0,
+        "kill_rate_if_valid_test_passes": 1.0,
+        "valid_duration_ms": 1218.9900875091553,
+        "execution_outcomes": {
+          "valid": {
+            "passed": true,
+            "duration_ms": 1218.9900875091553,
+            "return_code": 0
+          },
+          "mutated_0": {
+            "passed": false,
+            "duration_ms": 1133.1977844238281,
+            "return_code": 1
+          },
+          "mutated_1": {
+            "passed": false,
+            "duration_ms": 880.9585571289062,
+            "return_code": 1
+          },
+          "mutated_2": {
+            "passed": false,
+            "duration_ms": 1181.9310188293457,
+            "return_code": 1
+          }
+        }
+      },
+      "traceable": {
+        "valid_pass": true,
+        "mutants_listed": 3,
+        "mutants_attempted": 3,
+        "mutants_killed": 3,
+        "mutant_ids_killed": [
+          0,
+          1,
+          2
+        ],
+        "kill_rate_over_listed": 1.0,
+        "kill_rate_if_valid_test_passes": 1.0,
+        "valid_duration_ms": 1206.451177597046,
+        "execution_outcomes": {
+          "valid": {
+            "passed": true,
+            "duration_ms": 1206.451177597046,
+            "return_code": 0
+          },
+          "mutated_0": {
+            "passed": false,
+            "duration_ms": 1034.9135398864746,
+            "return_code": 1
+          },
+          "mutated_1": {
+            "passed": false,
+            "duration_ms": 881.1130523681641,
+            "return_code": 1
+          },
+          "mutated_2": {
+            "passed": false,
+            "duration_ms": 1065.2329921722412,
+            "return_code": 1
+          }
+        }
+      },
+      "kill_rate_difference_contract_minus_traceable": 0.0,
+      "valid_pass_outcome": "tie",
+      "golden_tests": {
+        "valid_pass": true,
+        "mutants_listed": 3,
+        "mutants_attempted": 3,
+        "mutants_killed": 3,
+        "mutant_ids_killed": [
+          0,
+          1,
+          2
+        ],
+        "kill_rate_over_listed": 1.0,
+        "kill_rate_if_valid_test_passes": 1.0,
+        "valid_duration_ms": 1243.9205646514893,
+        "execution_outcomes": {
+          "valid": {
+            "passed": true,
+            "duration_ms": 1243.9205646514893,
+            "return_code": 0
+          },
+          "mutated_0": {
+            "passed": false,
+            "duration_ms": 1126.1653900146484,
+            "return_code": 1
+          },
+          "mutated_1": {
+            "passed": false,
+            "duration_ms": 966.2742614746094,
+            "return_code": 1
+          },
+          "mutated_2": {
+            "passed": false,
+            "duration_ms": 1061.9208812713623,
+            "return_code": 1
+          }
+        }
+      }
+    },
+    {
+      "requirement_id": 36,
+      "mutant_count": 2,
+      "contract": {
+        "valid_pass": true,
+        "mutants_listed": 2,
+        "mutants_attempted": 2,
+        "mutants_killed": 2,
+        "mutant_ids_killed": [
+          0,
+          1
+        ],
+        "kill_rate_over_listed": 1.0,
+        "kill_rate_if_valid_test_passes": 1.0,
+        "valid_duration_ms": 1268.9082622528076,
+        "execution_outcomes": {
+          "valid": {
+            "passed": true,
+            "duration_ms": 1268.9082622528076,
+            "return_code": 0
+          },
+          "mutated_0": {
+            "passed": false,
+            "duration_ms": 1246.8607425689697,
+            "return_code": 1
+          },
+          "mutated_1": {
+            "passed": false,
+            "duration_ms": 1450.2837657928467,
+            "return_code": 1
+          }
+        }
+      },
+      "traceable": {
+        "valid_pass": true,
+        "mutants_listed": 2,
+        "mutants_attempted": 2,
+        "mutants_killed": 2,
+        "mutant_ids_killed": [
+          0,
+          1
+        ],
+        "kill_rate_over_listed": 1.0,
+        "kill_rate_if_valid_test_passes": 1.0,
+        "valid_duration_ms": 1270.7040309906006,
+        "execution_outcomes": {
+          "valid": {
+            "passed": true,
+            "duration_ms": 1270.7040309906006,
+            "return_code": 0
+          },
+          "mutated_0": {
+            "passed": false,
+            "duration_ms": 1377.8231143951416,
+            "return_code": 1
+          },
+          "mutated_1": {
+            "passed": false,
+            "duration_ms": 1336.0393047332764,
+            "return_code": 1
+          }
+        }
+      },
+      "kill_rate_difference_contract_minus_traceable": 0.0,
+      "valid_pass_outcome": "tie",
+      "golden_tests": {
+        "valid_pass": true,
+        "mutants_listed": 2,
+        "mutants_attempted": 2,
+        "mutants_killed": 2,
+        "mutant_ids_killed": [
+          0,
+          1
+        ],
+        "kill_rate_over_listed": 1.0,
+        "kill_rate_if_valid_test_passes": 1.0,
+        "valid_duration_ms": 1183.0463409423828,
+        "execution_outcomes": {
+          "valid": {
+            "passed": true,
+            "duration_ms": 1183.0463409423828,
+            "return_code": 0
+          },
+          "mutated_0": {
+            "passed": false,
+            "duration_ms": 1237.8385066986084,
+            "return_code": 1
+          },
+          "mutated_1": {
+            "passed": false,
+            "duration_ms": 1381.42728805542,
+            "return_code": 1
+          }
+        }
+      }
+    },
+    {
+      "requirement_id": 38,
+      "mutant_count": 3,
+      "contract": {
+        "valid_pass": true,
+        "mutants_listed": 3,
+        "mutants_attempted": 3,
+        "mutants_killed": 3,
+        "mutant_ids_killed": [
+          0,
+          1,
+          2
+        ],
+        "kill_rate_over_listed": 1.0,
+        "kill_rate_if_valid_test_passes": 1.0,
+        "valid_duration_ms": 1531.0072898864746,
+        "execution_outcomes": {
+          "valid": {
+            "passed": true,
+            "duration_ms": 1531.0072898864746,
+            "return_code": 0
+          },
+          "mutated_0": {
+            "passed": false,
+            "duration_ms": 2001.3012886047363,
+            "return_code": 1
+          },
+          "mutated_1": {
+            "passed": false,
+            "duration_ms": 1539.5169258117676,
+            "return_code": 1
+          },
+          "mutated_2": {
+            "passed": false,
+            "duration_ms": 1570.082664489746,
+            "return_code": 1
+          }
+        }
+      },
+      "traceable": {
+        "valid_pass": true,
+        "mutants_listed": 3,
+        "mutants_attempted": 3,
+        "mutants_killed": 3,
+        "mutant_ids_killed": [
+          0,
+          1,
+          2
+        ],
+        "kill_rate_over_listed": 1.0,
+        "kill_rate_if_valid_test_passes": 1.0,
+        "valid_duration_ms": 1412.473440170288,
+        "execution_outcomes": {
+          "valid": {
+            "passed": true,
+            "duration_ms": 1412.473440170288,
+            "return_code": 0
+          },
+          "mutated_0": {
+            "passed": false,
+            "duration_ms": 1566.8458938598633,
+            "return_code": 1
+          },
+          "mutated_1": {
+            "passed": false,
+            "duration_ms": 1575.3331184387207,
+            "return_code": 1
+          },
+          "mutated_2": {
+            "passed": false,
+            "duration_ms": 1631.7923069000244,
+            "return_code": 1
+          }
+        }
+      },
+      "kill_rate_difference_contract_minus_traceable": 0.0,
+      "valid_pass_outcome": "tie",
+      "golden_tests": {
+        "valid_pass": true,
+        "mutants_listed": 3,
+        "mutants_attempted": 3,
+        "mutants_killed": 3,
+        "mutant_ids_killed": [
+          0,
+          1,
+          2
+        ],
+        "kill_rate_over_listed": 1.0,
+        "kill_rate_if_valid_test_passes": 1.0,
+        "valid_duration_ms": 1310.2045059204102,
+        "execution_outcomes": {
+          "valid": {
+            "passed": true,
+            "duration_ms": 1310.2045059204102,
+            "return_code": 0
+          },
+          "mutated_0": {
+            "passed": false,
+            "duration_ms": 1424.9732494354248,
+            "return_code": 1
+          },
+          "mutated_1": {
+            "passed": false,
+            "duration_ms": 1495.5456256866455,
+            "return_code": 1
+          },
+          "mutated_2": {
+            "passed": false,
+            "duration_ms": 1382.9185962677002,
+            "return_code": 1
+          }
+        }
+      }
+    },
+    {
+      "requirement_id": 39,
+      "mutant_count": 3,
+      "contract": {
+        "valid_pass": true,
+        "mutants_listed": 3,
+        "mutants_attempted": 3,
+        "mutants_killed": 3,
+        "mutant_ids_killed": [
+          0,
+          1,
+          2
+        ],
+        "kill_rate_over_listed": 1.0,
+        "kill_rate_if_valid_test_passes": 1.0,
+        "valid_duration_ms": 1353.7883758544922,
+        "execution_outcomes": {
+          "valid": {
+            "passed": true,
+            "duration_ms": 1353.7883758544922,
+            "return_code": 0
+          },
+          "mutated_0": {
+            "passed": false,
+            "duration_ms": 1396.733283996582,
+            "return_code": 1
+          },
+          "mutated_1": {
+            "passed": false,
+            "duration_ms": 1587.8574848175049,
+            "return_code": 1
+          },
+          "mutated_2": {
+            "passed": false,
+            "duration_ms": 1574.6326446533203,
+            "return_code": 1
+          }
+        }
+      },
+      "traceable": {
+        "valid_pass": true,
+        "mutants_listed": 3,
+        "mutants_attempted": 3,
+        "mutants_killed": 3,
+        "mutant_ids_killed": [
+          0,
+          1,
+          2
+        ],
+        "kill_rate_over_listed": 1.0,
+        "kill_rate_if_valid_test_passes": 1.0,
+        "valid_duration_ms": 1211.0192775726318,
+        "execution_outcomes": {
+          "valid": {
+            "passed": true,
+            "duration_ms": 1211.0192775726318,
+            "return_code": 0
+          },
+          "mutated_0": {
+            "passed": false,
+            "duration_ms": 1347.4864959716797,
+            "return_code": 1
+          },
+          "mutated_1": {
+            "passed": false,
+            "duration_ms": 1284.9364280700684,
+            "return_code": 1
+          },
+          "mutated_2": {
+            "passed": false,
+            "duration_ms": 1539.4723415374756,
+            "return_code": 1
+          }
+        }
+      },
+      "kill_rate_difference_contract_minus_traceable": 0.0,
+      "valid_pass_outcome": "tie",
+      "golden_tests": {
+        "valid_pass": true,
+        "mutants_listed": 3,
+        "mutants_attempted": 3,
+        "mutants_killed": 3,
+        "mutant_ids_killed": [
+          0,
+          1,
+          2
+        ],
+        "kill_rate_over_listed": 1.0,
+        "kill_rate_if_valid_test_passes": 1.0,
+        "valid_duration_ms": 1184.6108436584473,
+        "execution_outcomes": {
+          "valid": {
+            "passed": true,
+            "duration_ms": 1184.6108436584473,
+            "return_code": 0
+          },
+          "mutated_0": {
+            "passed": false,
+            "duration_ms": 1275.0542163848877,
+            "return_code": 1
+          },
+          "mutated_1": {
+            "passed": false,
+            "duration_ms": 1316.4639472961426,
+            "return_code": 1
+          },
+          "mutated_2": {
+            "passed": false,
+            "duration_ms": 1473.7188816070557,
+            "return_code": 1
+          }
+        }
+      }
+    },
+    {
+      "requirement_id": 41,
+      "mutant_count": 3,
+      "contract": {
+        "valid_pass": false,
+        "mutants_listed": 3,
+        "mutants_attempted": 0,
+        "mutants_killed": 0,
+        "mutant_ids_killed": [],
+        "kill_rate_over_listed": 0.0,
+        "kill_rate_if_valid_test_passes": null,
+        "valid_duration_ms": 1460.7036113739014,
+        "execution_outcomes": {
+          "valid": {
+            "passed": false,
+            "duration_ms": 1460.7036113739014,
+            "return_code": 1
+          }
+        }
+      },
+      "traceable": {
+        "valid_pass": true,
+        "mutants_listed": 3,
+        "mutants_attempted": 3,
+        "mutants_killed": 3,
+        "mutant_ids_killed": [
+          0,
+          1,
+          2
+        ],
+        "kill_rate_over_listed": 1.0,
+        "kill_rate_if_valid_test_passes": 1.0,
+        "valid_duration_ms": 1303.673267364502,
+        "execution_outcomes": {
+          "valid": {
+            "passed": true,
+            "duration_ms": 1303.673267364502,
+            "return_code": 0
+          },
+          "mutated_0": {
+            "passed": false,
+            "duration_ms": 1371.0334300994873,
+            "return_code": 1
+          },
+          "mutated_1": {
+            "passed": false,
+            "duration_ms": 1305.8230876922607,
+            "return_code": 1
+          },
+          "mutated_2": {
+            "passed": false,
+            "duration_ms": 1529.1438102722168,
+            "return_code": 1
+          }
+        }
+      },
+      "kill_rate_difference_contract_minus_traceable": -1.0,
+      "valid_pass_outcome": "loss",
+      "golden_tests": {
+        "valid_pass": true,
+        "mutants_listed": 3,
+        "mutants_attempted": 3,
+        "mutants_killed": 3,
+        "mutant_ids_killed": [
+          0,
+          1,
+          2
+        ],
+        "kill_rate_over_listed": 1.0,
+        "kill_rate_if_valid_test_passes": 1.0,
+        "valid_duration_ms": 1237.368106842041,
+        "execution_outcomes": {
+          "valid": {
+            "passed": true,
+            "duration_ms": 1237.368106842041,
+            "return_code": 0
+          },
+          "mutated_0": {
+            "passed": false,
+            "duration_ms": 1283.7154865264893,
+            "return_code": 1
+          },
+          "mutated_1": {
+            "passed": false,
+            "duration_ms": 1278.5224914550781,
+            "return_code": 1
+          },
+          "mutated_2": {
+            "passed": false,
+            "duration_ms": 1401.0651111602783,
+            "return_code": 1
+          }
+        }
+      }
+    },
+    {
+      "requirement_id": 42,
+      "mutant_count": 2,
+      "contract": {
+        "valid_pass": true,
+        "mutants_listed": 2,
+        "mutants_attempted": 2,
+        "mutants_killed": 2,
+        "mutant_ids_killed": [
+          0,
+          1
+        ],
+        "kill_rate_over_listed": 1.0,
+        "kill_rate_if_valid_test_passes": 1.0,
+        "valid_duration_ms": 1091.5939807891846,
+        "execution_outcomes": {
+          "valid": {
+            "passed": true,
+            "duration_ms": 1091.5939807891846,
+            "return_code": 0
+          },
+          "mutated_0": {
+            "passed": false,
+            "duration_ms": 1200.958251953125,
+            "return_code": 1
+          },
+          "mutated_1": {
+            "passed": false,
+            "duration_ms": 1202.0339965820312,
+            "return_code": 1
+          }
+        }
+      },
+      "traceable": {
+        "valid_pass": true,
+        "mutants_listed": 2,
+        "mutants_attempted": 2,
+        "mutants_killed": 2,
+        "mutant_ids_killed": [
+          0,
+          1
+        ],
+        "kill_rate_over_listed": 1.0,
+        "kill_rate_if_valid_test_passes": 1.0,
+        "valid_duration_ms": 994.5025444030762,
+        "execution_outcomes": {
+          "valid": {
+            "passed": true,
+            "duration_ms": 994.5025444030762,
+            "return_code": 0
+          },
+          "mutated_0": {
+            "passed": false,
+            "duration_ms": 1106.1527729034424,
+            "return_code": 1
+          },
+          "mutated_1": {
+            "passed": false,
+            "duration_ms": 1138.6144161224365,
+            "return_code": 1
+          }
+        }
+      },
+      "kill_rate_difference_contract_minus_traceable": 0.0,
+      "valid_pass_outcome": "tie",
+      "golden_tests": {
+        "valid_pass": true,
+        "mutants_listed": 2,
+        "mutants_attempted": 2,
+        "mutants_killed": 2,
+        "mutant_ids_killed": [
+          0,
+          1
+        ],
+        "kill_rate_over_listed": 1.0,
+        "kill_rate_if_valid_test_passes": 1.0,
+        "valid_duration_ms": 999.2129802703857,
+        "execution_outcomes": {
+          "valid": {
+            "passed": true,
+            "duration_ms": 999.2129802703857,
+            "return_code": 0
+          },
+          "mutated_0": {
+            "passed": false,
+            "duration_ms": 1089.9980068206787,
+            "return_code": 1
+          },
+          "mutated_1": {
+            "passed": false,
+            "duration_ms": 1080.7788372039795,
+            "return_code": 1
+          }
+        }
+      }
+    },
+    {
+      "requirement_id": 43,
+      "mutant_count": 3,
+      "contract": {
+        "valid_pass": true,
+        "mutants_listed": 3,
+        "mutants_attempted": 3,
+        "mutants_killed": 3,
+        "mutant_ids_killed": [
+          0,
+          1,
+          2
+        ],
+        "kill_rate_over_listed": 1.0,
+        "kill_rate_if_valid_test_passes": 1.0,
+        "valid_duration_ms": 1203.0372619628906,
+        "execution_outcomes": {
+          "valid": {
+            "passed": true,
+            "duration_ms": 1203.0372619628906,
+            "return_code": 0
+          },
+          "mutated_0": {
+            "passed": false,
+            "duration_ms": 1533.4625244140625,
+            "return_code": 1
+          },
+          "mutated_1": {
+            "passed": false,
+            "duration_ms": 1324.4197368621826,
+            "return_code": 1
+          },
+          "mutated_2": {
+            "passed": false,
+            "duration_ms": 1241.0929203033447,
+            "return_code": 1
+          }
+        }
+      },
+      "traceable": {
+        "valid_pass": true,
+        "mutants_listed": 3,
+        "mutants_attempted": 3,
+        "mutants_killed": 3,
+        "mutant_ids_killed": [
+          0,
+          1,
+          2
+        ],
+        "kill_rate_over_listed": 1.0,
+        "kill_rate_if_valid_test_passes": 1.0,
+        "valid_duration_ms": 1161.8921756744385,
+        "execution_outcomes": {
+          "valid": {
+            "passed": true,
+            "duration_ms": 1161.8921756744385,
+            "return_code": 0
+          },
+          "mutated_0": {
+            "passed": false,
+            "duration_ms": 1118.2923316955566,
+            "return_code": 1
+          },
+          "mutated_1": {
+            "passed": false,
+            "duration_ms": 1095.8797931671143,
+            "return_code": 1
+          },
+          "mutated_2": {
+            "passed": false,
+            "duration_ms": 1099.5256900787354,
+            "return_code": 1
+          }
+        }
+      },
+      "kill_rate_difference_contract_minus_traceable": 0.0,
+      "valid_pass_outcome": "tie",
+      "golden_tests": {
+        "valid_pass": true,
+        "mutants_listed": 3,
+        "mutants_attempted": 3,
+        "mutants_killed": 3,
+        "mutant_ids_killed": [
+          0,
+          1,
+          2
+        ],
+        "kill_rate_over_listed": 1.0,
+        "kill_rate_if_valid_test_passes": 1.0,
+        "valid_duration_ms": 995.3823089599609,
+        "execution_outcomes": {
+          "valid": {
+            "passed": true,
+            "duration_ms": 995.3823089599609,
+            "return_code": 0
+          },
+          "mutated_0": {
+            "passed": false,
+            "duration_ms": 1115.6084537506104,
+            "return_code": 1
+          },
+          "mutated_1": {
+            "passed": false,
+            "duration_ms": 1147.057056427002,
+            "return_code": 1
+          },
+          "mutated_2": {
+            "passed": false,
+            "duration_ms": 1041.680097579956,
+            "return_code": 1
+          }
+        }
+      }
+    },
+    {
+      "requirement_id": 46,
+      "mutant_count": 2,
+      "contract": {
+        "valid_pass": true,
+        "mutants_listed": 2,
+        "mutants_attempted": 2,
+        "mutants_killed": 2,
+        "mutant_ids_killed": [
+          0,
+          1
+        ],
+        "kill_rate_over_listed": 1.0,
+        "kill_rate_if_valid_test_passes": 1.0,
+        "valid_duration_ms": 1629.3699741363525,
+        "execution_outcomes": {
+          "valid": {
+            "passed": true,
+            "duration_ms": 1629.3699741363525,
+            "return_code": 0
+          },
+          "mutated_0": {
+            "passed": false,
+            "duration_ms": 1838.4528160095215,
+            "return_code": 1
+          },
+          "mutated_1": {
+            "passed": false,
+            "duration_ms": 1542.3130989074707,
+            "return_code": 1
+          }
+        }
+      },
+      "traceable": {
+        "valid_pass": true,
+        "mutants_listed": 2,
+        "mutants_attempted": 2,
+        "mutants_killed": 2,
+        "mutant_ids_killed": [
+          0,
+          1
+        ],
+        "kill_rate_over_listed": 1.0,
+        "kill_rate_if_valid_test_passes": 1.0,
+        "valid_duration_ms": 1434.748649597168,
+        "execution_outcomes": {
+          "valid": {
+            "passed": true,
+            "duration_ms": 1434.748649597168,
+            "return_code": 0
+          },
+          "mutated_0": {
+            "passed": false,
+            "duration_ms": 1565.624713897705,
+            "return_code": 1
+          },
+          "mutated_1": {
+            "passed": false,
+            "duration_ms": 1310.6560707092285,
+            "return_code": 1
+          }
+        }
+      },
+      "kill_rate_difference_contract_minus_traceable": 0.0,
+      "valid_pass_outcome": "tie",
+      "golden_tests": {
+        "valid_pass": true,
+        "mutants_listed": 2,
+        "mutants_attempted": 2,
+        "mutants_killed": 2,
+        "mutant_ids_killed": [
+          0,
+          1
+        ],
+        "kill_rate_over_listed": 1.0,
+        "kill_rate_if_valid_test_passes": 1.0,
+        "valid_duration_ms": 1377.474069595337,
+        "execution_outcomes": {
+          "valid": {
+            "passed": true,
+            "duration_ms": 1377.474069595337,
+            "return_code": 0
+          },
+          "mutated_0": {
+            "passed": false,
+            "duration_ms": 1402.2245407104492,
+            "return_code": 1
+          },
+          "mutated_1": {
+            "passed": false,
+            "duration_ms": 1341.979742050171,
+            "return_code": 1
+          }
+        }
+      }
+    },
+    {
+      "requirement_id": 48,
+      "mutant_count": 1,
+      "contract": {
+        "valid_pass": true,
+        "mutants_listed": 1,
+        "mutants_attempted": 1,
+        "mutants_killed": 1,
+        "mutant_ids_killed": [
+          0
+        ],
+        "kill_rate_over_listed": 1.0,
+        "kill_rate_if_valid_test_passes": 1.0,
+        "valid_duration_ms": 802.546501159668,
+        "execution_outcomes": {
+          "valid": {
+            "passed": true,
+            "duration_ms": 802.546501159668,
+            "return_code": 0
+          },
+          "mutated_0": {
+            "passed": false,
+            "duration_ms": 1123.978614807129,
+            "return_code": 1
+          }
+        }
+      },
+      "traceable": {
+        "valid_pass": true,
+        "mutants_listed": 1,
+        "mutants_attempted": 1,
+        "mutants_killed": 1,
+        "mutant_ids_killed": [
+          0
+        ],
+        "kill_rate_over_listed": 1.0,
+        "kill_rate_if_valid_test_passes": 1.0,
+        "valid_duration_ms": 782.9732894897461,
+        "execution_outcomes": {
+          "valid": {
+            "passed": true,
+            "duration_ms": 782.9732894897461,
+            "return_code": 0
+          },
+          "mutated_0": {
+            "passed": false,
+            "duration_ms": 903.1500816345215,
+            "return_code": 1
+          }
+        }
+      },
+      "kill_rate_difference_contract_minus_traceable": 0.0,
+      "valid_pass_outcome": "tie",
+      "golden_tests": {
+        "valid_pass": true,
+        "mutants_listed": 1,
+        "mutants_attempted": 1,
+        "mutants_killed": 1,
+        "mutant_ids_killed": [
+          0
+        ],
+        "kill_rate_over_listed": 1.0,
+        "kill_rate_if_valid_test_passes": 1.0,
+        "valid_duration_ms": 740.5228614807129,
+        "execution_outcomes": {
+          "valid": {
+            "passed": true,
+            "duration_ms": 740.5228614807129,
+            "return_code": 0
+          },
+          "mutated_0": {
+            "passed": false,
+            "duration_ms": 925.1844882965088,
+            "return_code": 1
+          }
+        }
+      }
+    },
+    {
+      "requirement_id": 49,
+      "mutant_count": 1,
+      "contract": {
+        "valid_pass": true,
+        "mutants_listed": 1,
+        "mutants_attempted": 1,
+        "mutants_killed": 1,
+        "mutant_ids_killed": [
+          0
+        ],
+        "kill_rate_over_listed": 1.0,
+        "kill_rate_if_valid_test_passes": 1.0,
+        "valid_duration_ms": 1019.8309421539307,
+        "execution_outcomes": {
+          "valid": {
+            "passed": true,
+            "duration_ms": 1019.8309421539307,
+            "return_code": 0
+          },
+          "mutated_0": {
+            "passed": false,
+            "duration_ms": 1072.232961654663,
+            "return_code": 1
+          }
+        }
+      },
+      "traceable": {
+        "valid_pass": true,
+        "mutants_listed": 1,
+        "mutants_attempted": 1,
+        "mutants_killed": 1,
+        "mutant_ids_killed": [
+          0
+        ],
+        "kill_rate_over_listed": 1.0,
+        "kill_rate_if_valid_test_passes": 1.0,
+        "valid_duration_ms": 829.4327259063721,
+        "execution_outcomes": {
+          "valid": {
+            "passed": true,
+            "duration_ms": 829.4327259063721,
+            "return_code": 0
+          },
+          "mutated_0": {
+            "passed": false,
+            "duration_ms": 964.7865295410156,
+            "return_code": 1
+          }
+        }
+      },
+      "kill_rate_difference_contract_minus_traceable": 0.0,
+      "valid_pass_outcome": "tie",
+      "golden_tests": {
+        "valid_pass": true,
+        "mutants_listed": 1,
+        "mutants_attempted": 1,
+        "mutants_killed": 1,
+        "mutant_ids_killed": [
+          0
+        ],
+        "kill_rate_over_listed": 1.0,
+        "kill_rate_if_valid_test_passes": 1.0,
+        "valid_duration_ms": 809.7758293151855,
+        "execution_outcomes": {
+          "valid": {
+            "passed": true,
+            "duration_ms": 809.7758293151855,
+            "return_code": 0
+          },
+          "mutated_0": {
+            "passed": false,
+            "duration_ms": 872.7626800537109,
+            "return_code": 1
+          }
+        }
+      }
+    },
+    {
+      "requirement_id": 50,
+      "mutant_count": 1,
+      "contract": {
+        "valid_pass": true,
+        "mutants_listed": 1,
+        "mutants_attempted": 1,
+        "mutants_killed": 1,
+        "mutant_ids_killed": [
+          0
+        ],
+        "kill_rate_over_listed": 1.0,
+        "kill_rate_if_valid_test_passes": 1.0,
+        "valid_duration_ms": 1332.2668075561523,
+        "execution_outcomes": {
+          "valid": {
+            "passed": true,
+            "duration_ms": 1332.2668075561523,
+            "return_code": 0
+          },
+          "mutated_0": {
+            "passed": false,
+            "duration_ms": 1667.7312850952148,
+            "return_code": 1
+          }
+        }
+      },
+      "traceable": {
+        "valid_pass": true,
+        "mutants_listed": 1,
+        "mutants_attempted": 1,
+        "mutants_killed": 1,
+        "mutant_ids_killed": [
+          0
+        ],
+        "kill_rate_over_listed": 1.0,
+        "kill_rate_if_valid_test_passes": 1.0,
+        "valid_duration_ms": 1181.6802024841309,
+        "execution_outcomes": {
+          "valid": {
+            "passed": true,
+            "duration_ms": 1181.6802024841309,
+            "return_code": 0
+          },
+          "mutated_0": {
+            "passed": false,
+            "duration_ms": 1768.0871486663818,
+            "return_code": 1
+          }
+        }
+      },
+      "kill_rate_difference_contract_minus_traceable": 0.0,
+      "valid_pass_outcome": "tie",
+      "golden_tests": {
+        "valid_pass": true,
+        "mutants_listed": 1,
+        "mutants_attempted": 1,
+        "mutants_killed": 1,
+        "mutant_ids_killed": [
+          0
+        ],
+        "kill_rate_over_listed": 1.0,
+        "kill_rate_if_valid_test_passes": 1.0,
+        "valid_duration_ms": 1223.8085269927979,
+        "execution_outcomes": {
+          "valid": {
+            "passed": true,
+            "duration_ms": 1223.8085269927979,
+            "return_code": 0
+          },
+          "mutated_0": {
+            "passed": false,
+            "duration_ms": 1606.1255931854248,
+            "return_code": 1
+          }
+        }
+      }
+    },
+    {
+      "requirement_id": 51,
+      "mutant_count": 1,
+      "contract": {
+        "valid_pass": true,
+        "mutants_listed": 1,
+        "mutants_attempted": 1,
+        "mutants_killed": 1,
+        "mutant_ids_killed": [
+          0
+        ],
+        "kill_rate_over_listed": 1.0,
+        "kill_rate_if_valid_test_passes": 1.0,
+        "valid_duration_ms": 1364.250659942627,
+        "execution_outcomes": {
+          "valid": {
+            "passed": true,
+            "duration_ms": 1364.250659942627,
+            "return_code": 0
+          },
+          "mutated_0": {
+            "passed": false,
+            "duration_ms": 1738.4839057922363,
+            "return_code": 1
+          }
+        }
+      },
+      "traceable": {
+        "valid_pass": true,
+        "mutants_listed": 1,
+        "mutants_attempted": 1,
+        "mutants_killed": 1,
+        "mutant_ids_killed": [
+          0
+        ],
+        "kill_rate_over_listed": 1.0,
+        "kill_rate_if_valid_test_passes": 1.0,
+        "valid_duration_ms": 1323.3366012573242,
+        "execution_outcomes": {
+          "valid": {
+            "passed": true,
+            "duration_ms": 1323.3366012573242,
+            "return_code": 0
+          },
+          "mutated_0": {
+            "passed": false,
+            "duration_ms": 1675.8568286895752,
+            "return_code": 1
+          }
+        }
+      },
+      "kill_rate_difference_contract_minus_traceable": 0.0,
+      "valid_pass_outcome": "tie",
+      "golden_tests": {
+        "valid_pass": true,
+        "mutants_listed": 1,
+        "mutants_attempted": 1,
+        "mutants_killed": 1,
+        "mutant_ids_killed": [
+          0
+        ],
+        "kill_rate_over_listed": 1.0,
+        "kill_rate_if_valid_test_passes": 1.0,
+        "valid_duration_ms": 1200.3655433654785,
+        "execution_outcomes": {
+          "valid": {
+            "passed": true,
+            "duration_ms": 1200.3655433654785,
+            "return_code": 0
+          },
+          "mutated_0": {
+            "passed": false,
+            "duration_ms": 1640.5024528503418,
+            "return_code": 1
+          }
+        }
+      }
+    },
+    {
+      "requirement_id": 52,
+      "mutant_count": 1,
+      "contract": {
+        "valid_pass": true,
+        "mutants_listed": 1,
+        "mutants_attempted": 1,
+        "mutants_killed": 1,
+        "mutant_ids_killed": [
+          0
+        ],
+        "kill_rate_over_listed": 1.0,
+        "kill_rate_if_valid_test_passes": 1.0,
+        "valid_duration_ms": 1254.7945976257324,
+        "execution_outcomes": {
+          "valid": {
+            "passed": true,
+            "duration_ms": 1254.7945976257324,
+            "return_code": 0
+          },
+          "mutated_0": {
+            "passed": false,
+            "duration_ms": 1551.6114234924316,
+            "return_code": 1
+          }
+        }
+      },
+      "traceable": {
+        "valid_pass": true,
+        "mutants_listed": 1,
+        "mutants_attempted": 1,
+        "mutants_killed": 1,
+        "mutant_ids_killed": [
+          0
+        ],
+        "kill_rate_over_listed": 1.0,
+        "kill_rate_if_valid_test_passes": 1.0,
+        "valid_duration_ms": 1291.6338443756104,
+        "execution_outcomes": {
+          "valid": {
+            "passed": true,
+            "duration_ms": 1291.6338443756104,
+            "return_code": 0
+          },
+          "mutated_0": {
+            "passed": false,
+            "duration_ms": 1418.9918041229248,
+            "return_code": 1
+          }
+        }
+      },
+      "kill_rate_difference_contract_minus_traceable": 0.0,
+      "valid_pass_outcome": "tie",
+      "golden_tests": {
+        "valid_pass": true,
+        "mutants_listed": 1,
+        "mutants_attempted": 1,
+        "mutants_killed": 1,
+        "mutant_ids_killed": [
+          0
+        ],
+        "kill_rate_over_listed": 1.0,
+        "kill_rate_if_valid_test_passes": 1.0,
+        "valid_duration_ms": 1234.532356262207,
+        "execution_outcomes": {
+          "valid": {
+            "passed": true,
+            "duration_ms": 1234.532356262207,
+            "return_code": 0
+          },
+          "mutated_0": {
+            "passed": false,
+            "duration_ms": 1512.6843452453613,
+            "return_code": 1
+          }
+        }
+      }
+    },
+    {
+      "requirement_id": 53,
+      "mutant_count": 1,
+      "contract": {
+        "valid_pass": true,
+        "mutants_listed": 1,
+        "mutants_attempted": 1,
+        "mutants_killed": 1,
+        "mutant_ids_killed": [
+          0
+        ],
+        "kill_rate_over_listed": 1.0,
+        "kill_rate_if_valid_test_passes": 1.0,
+        "valid_duration_ms": 1416.0127639770508,
+        "execution_outcomes": {
+          "valid": {
+            "passed": true,
+            "duration_ms": 1416.0127639770508,
+            "return_code": 0
+          },
+          "mutated_0": {
+            "passed": false,
+            "duration_ms": 1518.7921524047852,
+            "return_code": 1
+          }
+        }
+      },
+      "traceable": {
+        "valid_pass": true,
+        "mutants_listed": 1,
+        "mutants_attempted": 1,
+        "mutants_killed": 1,
+        "mutant_ids_killed": [
+          0
+        ],
+        "kill_rate_over_listed": 1.0,
+        "kill_rate_if_valid_test_passes": 1.0,
+        "valid_duration_ms": 1319.3445205688477,
+        "execution_outcomes": {
+          "valid": {
+            "passed": true,
+            "duration_ms": 1319.3445205688477,
+            "return_code": 0
+          },
+          "mutated_0": {
+            "passed": false,
+            "duration_ms": 1385.988473892212,
+            "return_code": 1
+          }
+        }
+      },
+      "kill_rate_difference_contract_minus_traceable": 0.0,
+      "valid_pass_outcome": "tie",
+      "golden_tests": {
+        "valid_pass": true,
+        "mutants_listed": 1,
+        "mutants_attempted": 1,
+        "mutants_killed": 1,
+        "mutant_ids_killed": [
+          0
+        ],
+        "kill_rate_over_listed": 1.0,
+        "kill_rate_if_valid_test_passes": 1.0,
+        "valid_duration_ms": 1182.0244789123535,
+        "execution_outcomes": {
+          "valid": {
+            "passed": true,
+            "duration_ms": 1182.0244789123535,
+            "return_code": 0
+          },
+          "mutated_0": {
+            "passed": false,
+            "duration_ms": 1284.2702865600586,
+            "return_code": 1
+          }
+        }
+      }
+    },
+    {
+      "requirement_id": 55,
+      "mutant_count": 1,
+      "contract": {
+        "valid_pass": true,
+        "mutants_listed": 1,
+        "mutants_attempted": 1,
+        "mutants_killed": 1,
+        "mutant_ids_killed": [
+          0
+        ],
+        "kill_rate_over_listed": 1.0,
+        "kill_rate_if_valid_test_passes": 1.0,
+        "valid_duration_ms": 1284.6150398254395,
+        "execution_outcomes": {
+          "valid": {
+            "passed": true,
+            "duration_ms": 1284.6150398254395,
+            "return_code": 0
+          },
+          "mutated_0": {
+            "passed": false,
+            "duration_ms": 1372.7455139160156,
+            "return_code": 1
+          }
+        }
+      },
+      "traceable": {
+        "valid_pass": true,
+        "mutants_listed": 1,
+        "mutants_attempted": 1,
+        "mutants_killed": 1,
+        "mutant_ids_killed": [
+          0
+        ],
+        "kill_rate_over_listed": 1.0,
+        "kill_rate_if_valid_test_passes": 1.0,
+        "valid_duration_ms": 1241.9934272766113,
+        "execution_outcomes": {
+          "valid": {
+            "passed": true,
+            "duration_ms": 1241.9934272766113,
+            "return_code": 0
+          },
+          "mutated_0": {
+            "passed": false,
+            "duration_ms": 1251.121997833252,
+            "return_code": 1
+          }
+        }
+      },
+      "kill_rate_difference_contract_minus_traceable": 0.0,
+      "valid_pass_outcome": "tie",
+      "golden_tests": {
+        "valid_pass": true,
+        "mutants_listed": 1,
+        "mutants_attempted": 1,
+        "mutants_killed": 1,
+        "mutant_ids_killed": [
+          0
+        ],
+        "kill_rate_over_listed": 1.0,
+        "kill_rate_if_valid_test_passes": 1.0,
+        "valid_duration_ms": 1142.2131061553955,
+        "execution_outcomes": {
+          "valid": {
+            "passed": true,
+            "duration_ms": 1142.2131061553955,
+            "return_code": 0
+          },
+          "mutated_0": {
+            "passed": false,
+            "duration_ms": 1236.567497253418,
+            "return_code": 1
+          }
+        }
+      }
+    },
+    {
+      "requirement_id": 56,
+      "mutant_count": 1,
+      "contract": {
+        "valid_pass": true,
+        "mutants_listed": 1,
+        "mutants_attempted": 1,
+        "mutants_killed": 1,
+        "mutant_ids_killed": [
+          0
+        ],
+        "kill_rate_over_listed": 1.0,
+        "kill_rate_if_valid_test_passes": 1.0,
+        "valid_duration_ms": 841.7584896087646,
+        "execution_outcomes": {
+          "valid": {
+            "passed": true,
+            "duration_ms": 841.7584896087646,
+            "return_code": 0
+          },
+          "mutated_0": {
+            "passed": false,
+            "duration_ms": 863.2185459136963,
+            "return_code": 1
+          }
+        }
+      },
+      "traceable": {
+        "valid_pass": true,
+        "mutants_listed": 1,
+        "mutants_attempted": 1,
+        "mutants_killed": 1,
+        "mutant_ids_killed": [
+          0
+        ],
+        "kill_rate_over_listed": 1.0,
+        "kill_rate_if_valid_test_passes": 1.0,
+        "valid_duration_ms": 912.67991065979,
+        "execution_outcomes": {
+          "valid": {
+            "passed": true,
+            "duration_ms": 912.67991065979,
+            "return_code": 0
+          },
+          "mutated_0": {
+            "passed": false,
+            "duration_ms": 825.0596523284912,
+            "return_code": 1
+          }
+        }
+      },
+      "kill_rate_difference_contract_minus_traceable": 0.0,
+      "valid_pass_outcome": "tie",
+      "golden_tests": {
+        "valid_pass": true,
+        "mutants_listed": 1,
+        "mutants_attempted": 1,
+        "mutants_killed": 1,
+        "mutant_ids_killed": [
+          0
+        ],
+        "kill_rate_over_listed": 1.0,
+        "kill_rate_if_valid_test_passes": 1.0,
+        "valid_duration_ms": 845.705509185791,
+        "execution_outcomes": {
+          "valid": {
+            "passed": true,
+            "duration_ms": 845.705509185791,
+            "return_code": 0
+          },
+          "mutated_0": {
+            "passed": false,
+            "duration_ms": 848.8905429840088,
+            "return_code": 1
+          }
+        }
+      }
+    },
+    {
+      "requirement_id": 60,
+      "mutant_count": 1,
+      "contract": {
+        "valid_pass": true,
+        "mutants_listed": 1,
+        "mutants_attempted": 1,
+        "mutants_killed": 1,
+        "mutant_ids_killed": [
+          0
+        ],
+        "kill_rate_over_listed": 1.0,
+        "kill_rate_if_valid_test_passes": 1.0,
+        "valid_duration_ms": 1236.5450859069824,
+        "execution_outcomes": {
+          "valid": {
+            "passed": true,
+            "duration_ms": 1236.5450859069824,
+            "return_code": 0
+          },
+          "mutated_0": {
+            "passed": false,
+            "duration_ms": 1363.6054992675781,
+            "return_code": 1
+          }
+        }
+      },
+      "traceable": {
+        "valid_pass": false,
+        "mutants_listed": 1,
+        "mutants_attempted": 0,
+        "mutants_killed": 0,
+        "mutant_ids_killed": [],
+        "kill_rate_over_listed": 0.0,
+        "kill_rate_if_valid_test_passes": null,
+        "valid_duration_ms": 1368.9460754394531,
+        "execution_outcomes": {
+          "valid": {
+            "passed": false,
+            "duration_ms": 1368.9460754394531,
+            "return_code": 1
+          }
+        }
+      },
+      "kill_rate_difference_contract_minus_traceable": 1.0,
+      "valid_pass_outcome": "win",
+      "golden_tests": {
+        "valid_pass": true,
+        "mutants_listed": 1,
+        "mutants_attempted": 1,
+        "mutants_killed": 1,
+        "mutant_ids_killed": [
+          0
+        ],
+        "kill_rate_over_listed": 1.0,
+        "kill_rate_if_valid_test_passes": 1.0,
+        "valid_duration_ms": 1174.9522686004639,
+        "execution_outcomes": {
+          "valid": {
+            "passed": true,
+            "duration_ms": 1174.9522686004639,
+            "return_code": 0
+          },
+          "mutated_0": {
+            "passed": false,
+            "duration_ms": 1246.5355396270752,
+            "return_code": 1
+          }
+        }
+      }
+    },
+    {
+      "requirement_id": 61,
+      "mutant_count": 1,
+      "contract": {
+        "valid_pass": true,
+        "mutants_listed": 1,
+        "mutants_attempted": 1,
+        "mutants_killed": 1,
+        "mutant_ids_killed": [
+          0
+        ],
+        "kill_rate_over_listed": 1.0,
+        "kill_rate_if_valid_test_passes": 1.0,
+        "valid_duration_ms": 799.0002632141113,
+        "execution_outcomes": {
+          "valid": {
+            "passed": true,
+            "duration_ms": 799.0002632141113,
+            "return_code": 0
+          },
+          "mutated_0": {
+            "passed": false,
+            "duration_ms": 891.9150829315186,
+            "return_code": 1
+          }
+        }
+      },
+      "traceable": {
+        "valid_pass": true,
+        "mutants_listed": 1,
+        "mutants_attempted": 1,
+        "mutants_killed": 1,
+        "mutant_ids_killed": [
+          0
+        ],
+        "kill_rate_over_listed": 1.0,
+        "kill_rate_if_valid_test_passes": 1.0,
+        "valid_duration_ms": 874.4826316833496,
+        "execution_outcomes": {
+          "valid": {
+            "passed": true,
+            "duration_ms": 874.4826316833496,
+            "return_code": 0
+          },
+          "mutated_0": {
+            "passed": false,
+            "duration_ms": 1022.5968360900879,
+            "return_code": 1
+          }
+        }
+      },
+      "kill_rate_difference_contract_minus_traceable": 0.0,
+      "valid_pass_outcome": "tie",
+      "golden_tests": {
+        "valid_pass": true,
+        "mutants_listed": 1,
+        "mutants_attempted": 1,
+        "mutants_killed": 1,
+        "mutant_ids_killed": [
+          0
+        ],
+        "kill_rate_over_listed": 1.0,
+        "kill_rate_if_valid_test_passes": 1.0,
+        "valid_duration_ms": 813.3320808410645,
+        "execution_outcomes": {
+          "valid": {
+            "passed": true,
+            "duration_ms": 813.3320808410645,
+            "return_code": 0
+          },
+          "mutated_0": {
+            "passed": false,
+            "duration_ms": 844.6693420410156,
+            "return_code": 1
+          }
+        }
+      }
+    },
+    {
+      "requirement_id": 62,
+      "mutant_count": 1,
+      "contract": {
+        "valid_pass": true,
+        "mutants_listed": 1,
+        "mutants_attempted": 1,
+        "mutants_killed": 1,
+        "mutant_ids_killed": [
+          0
+        ],
+        "kill_rate_over_listed": 1.0,
+        "kill_rate_if_valid_test_passes": 1.0,
+        "valid_duration_ms": 860.7423305511475,
+        "execution_outcomes": {
+          "valid": {
+            "passed": true,
+            "duration_ms": 860.7423305511475,
+            "return_code": 0
+          },
+          "mutated_0": {
+            "passed": false,
+            "duration_ms": 862.1947765350342,
+            "return_code": 1
+          }
+        }
+      },
+      "traceable": {
+        "valid_pass": true,
+        "mutants_listed": 1,
+        "mutants_attempted": 1,
+        "mutants_killed": 1,
+        "mutant_ids_killed": [
+          0
+        ],
+        "kill_rate_over_listed": 1.0,
+        "kill_rate_if_valid_test_passes": 1.0,
+        "valid_duration_ms": 880.6817531585693,
+        "execution_outcomes": {
+          "valid": {
+            "passed": true,
+            "duration_ms": 880.6817531585693,
+            "return_code": 0
+          },
+          "mutated_0": {
+            "passed": false,
+            "duration_ms": 917.518138885498,
+            "return_code": 1
+          }
+        }
+      },
+      "kill_rate_difference_contract_minus_traceable": 0.0,
+      "valid_pass_outcome": "tie",
+      "golden_tests": {
+        "valid_pass": true,
+        "mutants_listed": 1,
+        "mutants_attempted": 1,
+        "mutants_killed": 1,
+        "mutant_ids_killed": [
+          0
+        ],
+        "kill_rate_over_listed": 1.0,
+        "kill_rate_if_valid_test_passes": 1.0,
+        "valid_duration_ms": 844.7272777557373,
+        "execution_outcomes": {
+          "valid": {
+            "passed": true,
+            "duration_ms": 844.7272777557373,
+            "return_code": 0
+          },
+          "mutated_0": {
+            "passed": false,
+            "duration_ms": 916.0811901092529,
+            "return_code": 1
+          }
+        }
+      }
+    }
+  ],
+  "interpretation": "The predeclared narrow workflow-advantage criterion is not met in this sample; this supports neither superiority nor field-wide inferiority."
+}

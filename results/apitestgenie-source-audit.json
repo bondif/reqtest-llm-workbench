@@ -1,0 +1,41 @@
+{
+  "repository": "https://github.com/Andrepereira2001/ApiTestGenie",
+  "commit": "9204e88ed3378a441b656b56686bd8c4c003889c",
+  "license": "GPL-3.0",
+  "sha256": {
+    "README.md": "b48f407b14a7661aafc6c518de7b436a611fc31c0db06467f2a4abaf0df40dad",
+    "src/main.py": "b26fa177889665d21079f3ed126c74424d6be066dace717d0a9cc3bc700a8036",
+    "src/generate.py": "2421c05f0c4d847a254eb1685db2e563cc65af43985142b01bf0dfefa54c8af5",
+    "src/utils.py": "2fbf61c32f7a71fb1d15dc8ed8148c5ab411fc2bfea824a90fb2bb6f2623af84",
+    "src/execute.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Dockerfile": "37ec08f903d116a204caac04ec560c7fa3240126482a7e16e869d8e81eb216cb",
+    "compose.yaml": "4807ea4d08adbacd4accfc1f9d80909848bbdce037bb9e8eb2d19d7d3dc0a7c6",
+    "package.json": "33db0a8f4c0b7f9b362095b42d31eb8c9a2332db4b16825ed2ec9bc354e114a2",
+    "requirements.txt": "36d8cdd772f5007267a05a68d000870453aa66ca9011b1f129946aece3a6ec69"
+  },
+  "source_findings": {
+    "hardcoded_example_apis": true,
+    "live_api_spec_fetch": true,
+    "fixed_gpt4o": true,
+    "openai_env_key": true,
+    "no_retrieval_component_in_generator_source": true,
+    "file_writes_overwrite": true,
+    "docker_compose_setup_documented": true,
+    "node_stage_runs_npm_test": true,
+    "src_execute_is_empty": true
+  },
+  "paper_reported": {
+    "api_count": 10,
+    "requirement_count": 25,
+    "generation_attempts": 75,
+    "valid_attempt_fraction": 0.693,
+    "requirements_with_valid_within_three_attempts": 0.886,
+    "workshop_participants": 15,
+    "survey_responses": 11
+  },
+  "limits": [
+    "Source review covers only the public replication package, not the full industrial system.",
+    "ReqTest comparison covers two public API examples and one generation per arm/case.",
+    "Do not infer absent features from this replication package for the full APITestGenie system."
+  ]
+}

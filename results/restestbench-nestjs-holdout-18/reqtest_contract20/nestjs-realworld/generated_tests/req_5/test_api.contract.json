@@ -1,0 +1,828 @@
+{
+  "strategy": "contract",
+  "static_linter": "reqtest.api_contract.lint_generated_test",
+  "spec_sha256": "60f289dd20f6906193d52033ae9fda880d0c6664586338fae07c39dd5bacab89",
+  "retrieval": {
+    "servers": [
+      "http://127.0.0.1:3000/api"
+    ],
+    "securitySchemes": {
+      "Token": {
+        "type": "apiKey",
+        "in": "header",
+        "name": "Authorization"
+      }
+    },
+    "operations": [
+      {
+        "method": "POST",
+        "path": "/articles/{slug}/comments",
+        "operationId": "CreateArticleComment",
+        "summary": "Create a comment for an article",
+        "description": "Create a comment for an article. Auth is required",
+        "tags": [
+          "Comments"
+        ],
+        "parameters": [
+          {
+            "name": "slug",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "type": "object",
+              "required": [
+                "comment"
+              ],
+              "properties": {
+                "comment": {
+                  "type": "object",
+                  "properties": {
+                    "body": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "body"
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "successResponses": {
+          "201": {
+            "description": "Article object with embedded comments array (used by POST/DELETE comment)",
+            "content": {
+              "application/json": {
+                "type": "object",
+                "properties": {
+                  "article": {
+                    "type": "object",
+                    "properties": {
+                      "id": {
+                        "type": "integer"
+                      },
+                      "slug": {
+                        "type": "string"
+                      },
+                      "title": {
+                        "type": "string"
+                      },
+                      "description": {
+                        "type": "string"
+                      },
+                      "body": {
+                        "type": "string"
+                      },
+                      "created": {
+                        "type": "string",
+                        "format": "date-time"
+                      },
+                      "updated": {
+                        "type": "string",
+                        "format": "date-time"
+                      },
+                      "tagList": {
+                        "type": "array"
+                      },
+                      "favoriteCount": {
+                        "type": "integer"
+                      },
+                      "comments": {
+                        "type": "array"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "200": {
+            "description": "Article object with embedded comments array (used by POST/DELETE comment)",
+            "content": {
+              "application/json": {
+                "type": "object",
+                "properties": {
+                  "article": {
+                    "type": "object",
+                    "properties": {
+                      "id": {
+                        "type": "integer"
+                      },
+                      "slug": {
+                        "type": "string"
+                      },
+                      "title": {
+                        "type": "string"
+                      },
+                      "description": {
+                        "type": "string"
+                      },
+                      "body": {
+                        "type": "string"
+                      },
+                      "created": {
+                        "type": "string",
+                        "format": "date-time"
+                      },
+                      "updated": {
+                        "type": "string",
+                        "format": "date-time"
+                      },
+                      "tagList": {
+                        "type": "array"
+                      },
+                      "favoriteCount": {
+                        "type": "integer"
+                      },
+                      "comments": {
+                        "type": "array"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "authenticationRequired": true,
+        "security": [
+          {
+            "Token": []
+          }
+        ]
+      },
+      {
+        "method": "GET",
+        "path": "/articles/{slug}/comments",
+        "operationId": "GetArticleComments",
+        "summary": "Get comments for an article",
+        "description": "Get the comments for an article. Auth is optional",
+        "tags": [
+          "Comments"
+        ],
+        "parameters": [
+          {
+            "name": "slug",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "successResponses": {
+          "200": {
+            "description": "Multiple comments",
+            "content": {
+              "application/json": {
+                "type": "object",
+                "required": [
+                  "comments"
+                ],
+                "properties": {
+                  "comments": {
+                    "type": "array"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "method": "DELETE",
+        "path": "/articles/{slug}/comments/{id}",
+        "operationId": "DeleteArticleComment",
+        "summary": "Delete a comment for an article",
+        "description": "Delete a comment for an article. Auth is required",
+        "tags": [
+          "Comments"
+        ],
+        "parameters": [
+          {
+            "name": "slug",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer"
+            }
+          }
+        ],
+        "successResponses": {
+          "200": {
+            "description": "Article object with embedded comments array (used by POST/DELETE comment)",
+            "content": {
+              "application/json": {
+                "type": "object",
+                "properties": {
+                  "article": {
+                    "type": "object",
+                    "properties": {
+                      "id": {
+                        "type": "integer"
+                      },
+                      "slug": {
+                        "type": "string"
+                      },
+                      "title": {
+                        "type": "string"
+                      },
+                      "description": {
+                        "type": "string"
+                      },
+                      "body": {
+                        "type": "string"
+                      },
+                      "created": {
+                        "type": "string",
+                        "format": "date-time"
+                      },
+                      "updated": {
+                        "type": "string",
+                        "format": "date-time"
+                      },
+                      "tagList": {
+                        "type": "array"
+                      },
+                      "favoriteCount": {
+                        "type": "integer"
+                      },
+                      "comments": {
+                        "type": "array"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "authenticationRequired": true,
+        "security": [
+          {
+            "Token": []
+          }
+        ]
+      },
+      {
+        "method": "DELETE",
+        "path": "/articles/{slug}",
+        "operationId": "DeleteArticle",
+        "summary": "Delete an article",
+        "description": "Delete an article. Auth is required",
+        "tags": [
+          "Articles"
+        ],
+        "parameters": [
+          {
+            "name": "slug",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "successResponses": {
+          "200": {
+            "description": "No content"
+          }
+        },
+        "authenticationRequired": true,
+        "security": [
+          {
+            "Token": []
+          }
+        ]
+      },
+      {
+        "method": "DELETE",
+        "path": "/articles/{slug}/favorite",
+        "operationId": "DeleteArticleFavorite",
+        "summary": "Unfavorite an article",
+        "description": "Unfavorite an article. Auth is required",
+        "tags": [
+          "Favorites"
+        ],
+        "parameters": [
+          {
+            "name": "slug",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "successResponses": {
+          "200": {
+            "description": "Single article wrapped in article property (used by GET, PUT)",
+            "content": {
+              "application/json": {
+                "type": "object",
+                "required": [
+                  "article"
+                ],
+                "properties": {
+                  "article": {
+                    "type": "object",
+                    "properties": {
+                      "slug": {
+                        "type": "string"
+                      },
+                      "title": {
+                        "type": "string"
+                      },
+                      "description": {
+                        "type": "string"
+                      },
+                      "body": {
+                        "type": "string"
+                      },
+                      "tagList": {
+                        "type": "array"
+                      },
+                      "created": {
+                        "type": "string",
+                        "format": "date-time"
+                      },
+                      "updated": {
+                        "type": "string",
+                        "format": "date-time"
+                      },
+                      "favorited": {
+                        "type": "boolean"
+                      },
+                      "favoriteCount": {
+                        "type": "integer"
+                      },
+                      "author": {
+                        "type": "object"
+                      }
+                    },
+                    "required": [
+                      "author",
+                      "body",
+                      "created",
+                      "description",
+                      "favoriteCount",
+                      "slug",
+                      "tagList",
+                      "title",
+                      "updated"
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        },
+        "authenticationRequired": true,
+        "security": [
+          {
+            "Token": []
+          }
+        ]
+      },
+      {
+        "method": "POST",
+        "path": "/articles",
+        "operationId": "CreateArticle",
+        "summary": "Create an article",
+        "description": "Create an article. Auth is required",
+        "tags": [
+          "Articles"
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "type": "object",
+              "required": [
+                "article"
+              ],
+              "properties": {
+                "article": {
+                  "type": "object",
+                  "properties": {
+                    "title": {
+                      "type": "string"
+                    },
+                    "description": {
+                      "type": "string"
+                    },
+                    "body": {
+                      "type": "string"
+                    },
+                    "tagList": {
+                      "type": "array"
+                    }
+                  },
+                  "required": [
+                    "body",
+                    "description",
+                    "title"
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "successResponses": {
+          "201": {
+            "description": "Article object returned directly (used by POST create)",
+            "content": {
+              "application/json": {
+                "type": "object",
+                "properties": {
+                  "id": {
+                    "type": "integer"
+                  },
+                  "slug": {
+                    "type": "string"
+                  },
+                  "title": {
+                    "type": "string"
+                  },
+                  "description": {
+                    "type": "string"
+                  },
+                  "body": {
+                    "type": "string"
+                  },
+                  "tagList": {
+                    "type": "array"
+                  },
+                  "created": {
+                    "type": "string",
+                    "format": "date-time"
+                  },
+                  "updated": {
+                    "type": "string",
+                    "format": "date-time"
+                  },
+                  "favoriteCount": {
+                    "type": "integer"
+                  },
+                  "comments": {
+                    "type": "array"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "authenticationRequired": true,
+        "security": [
+          {
+            "Token": []
+          }
+        ]
+      },
+      {
+        "method": "GET",
+        "path": "/articles/{slug}",
+        "operationId": "GetArticle",
+        "summary": "Get an article",
+        "description": "Get an article. Auth not required",
+        "tags": [
+          "Articles"
+        ],
+        "parameters": [
+          {
+            "name": "slug",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "successResponses": {
+          "200": {
+            "description": "Single article wrapped in article property (used by GET, PUT)",
+            "content": {
+              "application/json": {
+                "type": "object",
+                "required": [
+                  "article"
+                ],
+                "properties": {
+                  "article": {
+                    "type": "object",
+                    "properties": {
+                      "slug": {
+                        "type": "string"
+                      },
+                      "title": {
+                        "type": "string"
+                      },
+                      "description": {
+                        "type": "string"
+                      },
+                      "body": {
+                        "type": "string"
+                      },
+                      "tagList": {
+                        "type": "array"
+                      },
+                      "created": {
+                        "type": "string",
+                        "format": "date-time"
+                      },
+                      "updated": {
+                        "type": "string",
+                        "format": "date-time"
+                      },
+                      "favorited": {
+                        "type": "boolean"
+                      },
+                      "favoriteCount": {
+                        "type": "integer"
+                      },
+                      "author": {
+                        "type": "object"
+                      }
+                    },
+                    "required": [
+                      "author",
+                      "body",
+                      "created",
+                      "description",
+                      "favoriteCount",
+                      "slug",
+                      "tagList",
+                      "title",
+                      "updated"
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "method": "PUT",
+        "path": "/articles/{slug}",
+        "operationId": "UpdateArticle",
+        "summary": "Update an article",
+        "description": "Update an article. Auth is required",
+        "tags": [
+          "Articles"
+        ],
+        "parameters": [
+          {
+            "name": "slug",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "type": "object",
+              "required": [
+                "article"
+              ],
+              "properties": {
+                "article": {
+                  "type": "object",
+                  "properties": {
+                    "title": {
+                      "type": "string"
+                    },
+                    "description": {
+                      "type": "string"
+                    },
+                    "body": {
+                      "type": "string"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "successResponses": {
+          "200": {
+            "description": "Single article wrapped in article property (used by GET, PUT)",
+            "content": {
+              "application/json": {
+                "type": "object",
+                "required": [
+                  "article"
+                ],
+                "properties": {
+                  "article": {
+                    "type": "object",
+                    "properties": {
+                      "slug": {
+                        "type": "string"
+                      },
+                      "title": {
+                        "type": "string"
+                      },
+                      "description": {
+                        "type": "string"
+                      },
+                      "body": {
+                        "type": "string"
+                      },
+                      "tagList": {
+                        "type": "array"
+                      },
+                      "created": {
+                        "type": "string",
+                        "format": "date-time"
+                      },
+                      "updated": {
+                        "type": "string",
+                        "format": "date-time"
+                      },
+                      "favorited": {
+                        "type": "boolean"
+                      },
+                      "favoriteCount": {
+                        "type": "integer"
+                      },
+                      "author": {
+                        "type": "object"
+                      }
+                    },
+                    "required": [
+                      "author",
+                      "body",
+                      "created",
+                      "description",
+                      "favoriteCount",
+                      "slug",
+                      "tagList",
+                      "title",
+                      "updated"
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        },
+        "authenticationRequired": true,
+        "security": [
+          {
+            "Token": []
+          }
+        ]
+      },
+      {
+        "method": "POST",
+        "path": "/users/login",
+        "operationId": "Login",
+        "summary": "Existing user login",
+        "description": "Login for existing user",
+        "tags": [
+          "User and Authentication"
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "type": "object",
+              "required": [
+                "user"
+              ],
+              "properties": {
+                "user": {
+                  "type": "object",
+                  "properties": {
+                    "email": {
+                      "type": "string"
+                    },
+                    "password": {
+                      "type": "string",
+                      "format": "password"
+                    }
+                  },
+                  "required": [
+                    "email",
+                    "password"
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "successResponses": {
+          "201": {
+            "description": "User wrapped in user property",
+            "content": {
+              "application/json": {
+                "type": "object",
+                "required": [
+                  "user"
+                ],
+                "properties": {
+                  "user": {
+                    "type": "object",
+                    "properties": {
+                      "email": {
+                        "type": "string"
+                      },
+                      "token": {
+                        "type": "string"
+                      },
+                      "username": {
+                        "type": "string"
+                      },
+                      "bio": {
+                        "type": "string"
+                      },
+                      "image": {
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "bio",
+                      "email",
+                      "image",
+                      "token",
+                      "username"
+                    ]
+                  }
+                }
+              }
+            }
+          },
+          "200": {
+            "description": "User wrapped in user property",
+            "content": {
+              "application/json": {
+                "type": "object",
+                "required": [
+                  "user"
+                ],
+                "properties": {
+                  "user": {
+                    "type": "object",
+                    "properties": {
+                      "email": {
+                        "type": "string"
+                      },
+                      "token": {
+                        "type": "string"
+                      },
+                      "username": {
+                        "type": "string"
+                      },
+                      "bio": {
+                        "type": "string"
+                      },
+                      "image": {
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "bio",
+                      "email",
+                      "image",
+                      "token",
+                      "username"
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    ],
+    "spec_source": "cached specification",
+    "cached_spec_sha256": "88c9bafb08f07eb859c41280a01525e3e0a4ba8a302a6e7c9923126bdfc171be"
+  },
+  "prompt_context_sha256": "5699fb9fa29fb6c95d2c46735454ee44ea1f8d44fe82816547fc993fef217330",
+  "initial_findings": [],
+  "repair_attempts": 0,
+  "remaining_findings": [],
+  "interpretation": "Static triage only; not a semantic correctness or execution guarantee."
+}

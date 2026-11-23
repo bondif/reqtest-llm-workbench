@@ -1,0 +1,199 @@
+{
+  "assessment": "Groq Qwen 3.8 27B with reasoning disabled; automated judge, not human ratings",
+  "ratings_file": "results\\raitg-four-service-120b\\human-review\\auto-judge-qwen38\\ratings.csv",
+  "rated_artifacts": 160,
+  "paired_requirements": 80,
+  "conditions": {
+    "candidate": "reqtest_traceable_120b",
+    "baseline": "raitg_published_full"
+  },
+  "primary_metric": "test_correctness_1_5",
+  "comparisons": {
+    "requirement_coverage_1_5": {
+      "interpretation": "reqtest_minus_raitg; positive favors ReqTest",
+      "equal_service_oriented_difference": -1.075,
+      "bootstrap_95_percentile_ci": [
+        -1.3499999999999999,
+        -0.8125
+      ],
+      "per_service": {
+        "httpbin": {
+          "paired_requirements": 20,
+          "paired_reviewer_requirement_ratings": 20,
+          "reqtest_mean": 3.85,
+          "raitg_mean": 4.95,
+          "oriented_difference": -1.1
+        },
+        "fastapi-restful": {
+          "paired_requirements": 20,
+          "paired_reviewer_requirement_ratings": 20,
+          "reqtest_mean": 3.85,
+          "raitg_mean": 4.25,
+          "oriented_difference": -0.4
+        },
+        "flaskr": {
+          "paired_requirements": 20,
+          "paired_reviewer_requirement_ratings": 20,
+          "reqtest_mean": 2.85,
+          "raitg_mean": 4.85,
+          "oriented_difference": -2.0
+        },
+        "fastapi-task-manager": {
+          "paired_requirements": 20,
+          "paired_reviewer_requirement_ratings": 20,
+          "reqtest_mean": 4.0,
+          "raitg_mean": 4.8,
+          "oriented_difference": -0.8
+        }
+      },
+      "paired_requirement_win_tie_loss": [
+        7,
+        24,
+        49
+      ],
+      "bootstrap_replicates": 10000,
+      "bootstrap_seed": 20261011
+    },
+    "test_correctness_1_5": {
+      "interpretation": "reqtest_minus_raitg; positive favors ReqTest (primary)",
+      "equal_service_oriented_difference": -0.6875,
+      "bootstrap_95_percentile_ci": [
+        -0.9625,
+        -0.41250000000000003
+      ],
+      "per_service": {
+        "httpbin": {
+          "paired_requirements": 20,
+          "paired_reviewer_requirement_ratings": 20,
+          "reqtest_mean": 4.2,
+          "raitg_mean": 4.9,
+          "oriented_difference": -0.7
+        },
+        "fastapi-restful": {
+          "paired_requirements": 20,
+          "paired_reviewer_requirement_ratings": 20,
+          "reqtest_mean": 3.95,
+          "raitg_mean": 3.5,
+          "oriented_difference": 0.45
+        },
+        "flaskr": {
+          "paired_requirements": 20,
+          "paired_reviewer_requirement_ratings": 20,
+          "reqtest_mean": 2.85,
+          "raitg_mean": 4.85,
+          "oriented_difference": -2.0
+        },
+        "fastapi-task-manager": {
+          "paired_requirements": 20,
+          "paired_reviewer_requirement_ratings": 20,
+          "reqtest_mean": 3.65,
+          "raitg_mean": 4.15,
+          "oriented_difference": -0.5
+        }
+      },
+      "paired_requirement_win_tie_loss": [
+        12,
+        29,
+        39
+      ],
+      "bootstrap_replicates": 10000,
+      "bootstrap_seed": 20261011
+    },
+    "unsupported_claims_1_5": {
+      "interpretation": "raitg_minus_reqtest; positive means fewer unsupported claims for ReqTest",
+      "equal_service_oriented_difference": -0.275,
+      "bootstrap_95_percentile_ci": [
+        -0.55,
+        2.7755575615628914e-17
+      ],
+      "per_service": {
+        "httpbin": {
+          "paired_requirements": 20,
+          "paired_reviewer_requirement_ratings": 20,
+          "reqtest_mean": 2.05,
+          "raitg_mean": 1.4,
+          "oriented_difference": -0.65
+        },
+        "fastapi-restful": {
+          "paired_requirements": 20,
+          "paired_reviewer_requirement_ratings": 20,
+          "reqtest_mean": 1.95,
+          "raitg_mean": 2.6,
+          "oriented_difference": 0.65
+        },
+        "flaskr": {
+          "paired_requirements": 20,
+          "paired_reviewer_requirement_ratings": 20,
+          "reqtest_mean": 2.8,
+          "raitg_mean": 1.35,
+          "oriented_difference": -1.45
+        },
+        "fastapi-task-manager": {
+          "paired_requirements": 20,
+          "paired_reviewer_requirement_ratings": 20,
+          "reqtest_mean": 2.15,
+          "raitg_mean": 2.5,
+          "oriented_difference": 0.35
+        }
+      },
+      "paired_requirement_win_tie_loss": [
+        21,
+        27,
+        32
+      ],
+      "bootstrap_replicates": 10000,
+      "bootstrap_seed": 20261011
+    },
+    "actionability_1_5": {
+      "interpretation": "reqtest_minus_raitg; positive favors ReqTest",
+      "equal_service_oriented_difference": -0.5750000000000001,
+      "bootstrap_95_percentile_ci": [
+        -0.8625,
+        -0.28750000000000003
+      ],
+      "per_service": {
+        "httpbin": {
+          "paired_requirements": 20,
+          "paired_reviewer_requirement_ratings": 20,
+          "reqtest_mean": 4.6,
+          "raitg_mean": 5.0,
+          "oriented_difference": -0.4
+        },
+        "fastapi-restful": {
+          "paired_requirements": 20,
+          "paired_reviewer_requirement_ratings": 20,
+          "reqtest_mean": 4.05,
+          "raitg_mean": 3.6,
+          "oriented_difference": 0.45
+        },
+        "flaskr": {
+          "paired_requirements": 20,
+          "paired_reviewer_requirement_ratings": 20,
+          "reqtest_mean": 3.1,
+          "raitg_mean": 4.9,
+          "oriented_difference": -1.8
+        },
+        "fastapi-task-manager": {
+          "paired_requirements": 20,
+          "paired_reviewer_requirement_ratings": 20,
+          "reqtest_mean": 4.1,
+          "raitg_mean": 4.65,
+          "oriented_difference": -0.55
+        }
+      },
+      "paired_requirement_win_tie_loss": [
+        12,
+        34,
+        34
+      ],
+      "bootstrap_replicates": 10000,
+      "bootstrap_seed": 20261011
+    }
+  },
+  "limitations": [
+    "One automated judge pass; no inter-rater reliability estimate.",
+    "Potential model and rubric bias; artifact condition was hidden but style may reveal source.",
+    "Exploratory post-hoc sample of 80 requirements from four services; not confirmatory.",
+    "Scores measure perceived artifact quality, not executable mutation score."
+  ]
+}

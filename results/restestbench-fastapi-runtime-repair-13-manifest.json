@@ -1,0 +1,160 @@
+{
+  "study": "RESTestBench FastAPI runtime-feedback repair, 13 originally invalid vague contract tests",
+  "protocol_sha256": "f0c8e021c21de98e8f72c85d41d812ee9d9438b48cbb15007454779a6854efa1",
+  "baseline_sample_manifest_sha256": "6e51d0c2f7b4f913730921729e45a9b3a7e92a84116afbc90729fefb1c6e90c0",
+  "baseline_evaluation_sha256": "1b5faf8378076dabcd326401fdf55bddf800af3f62a78ba7cd3f7c88b500b991",
+  "baseline_generation_manifest_sha256": "69f56f8beb02fe696e5512d46ca91e2e3b15400e844b16575d436e7772fb09d1",
+  "benchmark_commit": "4decc1e36ea3dd41b64ce3e3ac6a85bc72df36ae",
+  "source_sha256": {
+    "reqtest/restestbench.py": "70341a56a9d92b55c44e8fab00145e54ccd557b0fe4b78db29bcff7d082d532b",
+    "data/cache/RESTestBench/src/executor.py": "34e25cbc588bd61715ace479a0558389a502215f5ed9a51e76a005482820976d",
+    "data/cache/RESTestBench/scripts/run_mutation_benchmark.py": "0af6439c7f5509e7a2420c75f3eafaff9d24adb3d2ef19cd604b4dc80f005eaa",
+    "data/cache/RESTestBench/src/evaluator.py": "d2d679ea90232be092eb5dd7335e04f476fb75d0f2c88db75f8a473d73456791",
+    "tests/test_runtime_repair.py": "bf3baab101d63948af814c501f8c847ef84dbfad894eeb104984bbab4ccada91"
+  },
+  "treated_requirements": [
+    8,
+    9,
+    10,
+    11,
+    13,
+    15,
+    16,
+    31,
+    32,
+    33,
+    38,
+    48,
+    60
+  ],
+  "requirement_source_sha256": {
+    "generated_tests\\req_8\\test_api.py": "2eb4d6bf1be7512a88f05cfcddb31fbaee30d1e1e0d0766bf9601d41ec941aa2",
+    "generated_tests\\req_9\\test_api.py": "c4950453363a7cf65d8b4106f231fe5805b7cfad33d48507f20ff787e38ec6f8",
+    "generated_tests\\req_10\\test_api.py": "738c46233c57cd7709c2c429672992fa694d78ca91d19e760895e603d30a19ae",
+    "generated_tests\\req_11\\test_api.py": "2e9e3d7a3bde52ea80c866f07dbb6efd2c85ceb74cd5af021052209bbfa17b60",
+    "generated_tests\\req_13\\test_api.py": "1ae21acf881acd4c310d3481c6016794a77f0c00f70bd0c0834c22291f9a0a05",
+    "generated_tests\\req_15\\test_api.py": "3c7be0c4359762601a16196230e829862e14d8c83b1b0ab202b744ce4b2109aa",
+    "generated_tests\\req_16\\test_api.py": "48da709b90c361d59cada4d43c462a0983e6563dcbda7a25e4315563f330469a",
+    "generated_tests\\req_31\\test_api.py": "c4950453363a7cf65d8b4106f231fe5805b7cfad33d48507f20ff787e38ec6f8",
+    "generated_tests\\req_32\\test_api.py": "0475b3d6aab227a7e022f2b9ec5c1d25da5d04db818dadbb261c116a751f6bd7",
+    "generated_tests\\req_33\\test_api.py": "d16535ccf6f5ee007e1fb4322b7e8fe4f6888247a4ced0e5d8cf9999ce41930b",
+    "generated_tests\\req_38\\test_api.py": "6c8bb48b57af945d06c7c469c30931ad2f52b5a95cc78d610ac1d77a75d3837f",
+    "generated_tests\\req_48\\test_api.py": "990c6813a3bf0bb9e943e8ff34e8deaa268ceb556ef388df0912bd1a55cb31c6",
+    "generated_tests\\req_60\\test_api.py": "e962552df930bbc0a77176d28c5d98a0524124259bffd9bef824dc6401db638d"
+  },
+  "total_requirements": 40,
+  "listed_mutants": 91,
+  "baseline_summary": {
+    "valid_score": 39,
+    "valid_max_score": 91,
+    "valid_percentage": 42.86,
+    "mutated_score": 0.0,
+    "mutated_max_score": 0,
+    "mutated_percentage": 0.0,
+    "total_requirements": 40,
+    "total_tests": 40
+  },
+  "baseline_failed_ids": [
+    8,
+    9,
+    10,
+    11,
+    13,
+    15,
+    16,
+    31,
+    32,
+    33,
+    38,
+    48,
+    60
+  ],
+  "model": "openai/gpt-oss-20b via Groq",
+  "temperature": 0,
+  "chain_of_thought": false,
+  "rag": false,
+  "incremental_model_budget_usd": 0.5,
+  "model_spend_before_usd": 2.8199583,
+  "model_cap_usd": 3.3199583,
+  "project_spend_before_usd": 6.12268095,
+  "project_cap_usd": 20.0,
+  "initial_frozen_source_sha256": {
+    "reqtest/restestbench.py": "c5e7d29d054093b3b6772674eabf3267aed04d56682282ceb9857b16c8bfa6db",
+    "data/cache/RESTestBench/src/executor.py": "f894adce37b7c7d3935c7f51e737deb2b3a9b97570d1b69f54bfcba9758b2b4b",
+    "data/cache/RESTestBench/scripts/run_mutation_benchmark.py": "0af6439c7f5509e7a2420c75f3eafaff9d24adb3d2ef19cd604b4dc80f005eaa",
+    "data/cache/RESTestBench/src/evaluator.py": "d2d679ea90232be092eb5dd7335e04f476fb75d0f2c88db75f8a473d73456791"
+  },
+  "project_spend_before_resume_usd": 6.13631985,
+  "model_spend_before_resume_usd": 2.8335972,
+  "local_ledger_reconciled_usd": 0.0136389,
+  "resume_amendment": "Four initial repair calls were recorded in checkout-local ledgers and reconciled before resuming. The executor resume guard skips test cases with an existing repair_attempted audit, enforcing at most one call per test.",
+  "model_cap_remaining_usd": 0.4849862,
+  "updated_protocol_sha256": "8660c45eda8bb4749ef5392638891cd3ecddf5ed8ba0a5c0d42546951eddf0c3",
+  "eligible_repair_ids_after_amendment": [
+    13,
+    16,
+    31,
+    32,
+    33,
+    38,
+    48,
+    60
+  ],
+  "previous_attempted_ids_not_retried": [
+    8,
+    9,
+    10,
+    11,
+    15
+  ],
+  "excluded_from_repair_ids_reason": {
+    "15": "MailCatcher dependency is absent; first repair introduced pytest.skip and was rejected."
+  },
+  "proxy_fixed_control_execution_sha256": "eaaada15f8d114f4c91c308c55e6fce253e552fa621c928501e4e46a2bd4f9e4",
+  "proxy_fixed_control_evaluation_subset_sha256": "405aee2a35892cbfa0044b8917660ca5a91578f7c59e824c09220672aa72de4a",
+  "pre_remaining_inference_project_spend_usd": 6.13770735,
+  "pre_remaining_inference_model_spend_usd": 2.8349721,
+  "final_treatment": {
+    "eligible_ids": [
+      13,
+      16,
+      31,
+      32,
+      33,
+      38,
+      48,
+      60
+    ],
+    "calls": 8,
+    "reference_service_pass_ids": [
+      13,
+      16,
+      32,
+      33
+    ],
+    "source_rejected_ids": [
+      31,
+      38,
+      48
+    ],
+    "validation_failed_ids": [
+      60
+    ],
+    "treatment_execution_results_sha256": "b2f7d09395418a220632e2685e29760f6c5c784f64fc2f7f38bf36e2aff2fd28",
+    "treatment_evaluation_results_sha256": "a3e99333129436038e9354f34c169a5ea6dd4600fc0b3842efddb10c059a3834",
+    "paired_analysis_sha256": "b34ee14a661b1c8c8cfbe27da608751dbcdb126df8e776dbe0bc04cacc67bc96",
+    "repair_sidecar_cost_usd": 0.005445975,
+    "project_ledger_end_usd": 6.143157525,
+    "project_budget_cap_usd": 20.0,
+    "model_ledger_end_usd": 2.840418075,
+    "model_budget_cap_usd": 3.3199583,
+    "remaining_under_project_cap_usd": 13.85684248,
+    "golden_evaluation_sha256": "8adc7d09af1bacf231bf595a99dab5e51ae3b195dc6bdcce4bc09d2bde1615df"
+  },
+  "final_source_sha256": {
+    "reqtest/restestbench.py": "70341a56a9d92b55c44e8fab00145e54ccd557b0fe4b78db29bcff7d082d532b",
+    "data/cache/RESTestBench/src/executor.py": "34e25cbc588bd61715ace479a0558389a502215f5ed9a51e76a005482820976d",
+    "data/cache/RESTestBench/scripts/run_mutation_benchmark.py": "0af6439c7f5509e7a2420c75f3eafaff9d24adb3d2ef19cd604b4dc80f005eaa",
+    "tests/test_runtime_repair.py": "bf3baab101d63948af814c501f8c847ef84dbfad894eeb104984bbab4ccada91"
+  }
+}

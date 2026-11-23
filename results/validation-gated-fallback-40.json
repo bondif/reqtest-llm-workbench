@@ -1,0 +1,551 @@
+{
+  "study": "post-hoc exploratory validation-gated traceable-to-contract fallback",
+  "selection_rule": "select traceable if it passes on the valid service; else contract if it passes; else zero kills; no mutant outcomes used in selection",
+  "n_requirements": 40,
+  "selected_counts": {
+    "traceable": 37,
+    "contract_fallback": 1,
+    "invalid": 2
+  },
+  "valid_suite_rate": 0.95,
+  "requirement_equal_weighted_kill_rate": 0.925,
+  "pooled_mutants_killed": 84,
+  "pooled_mutants_listed": 91,
+  "pooled_kill_rate": 0.9230769230769231,
+  "comparison_with_traceable": {
+    "paired_mean_difference_fallback_minus_traceable": 0.025,
+    "requirement_clustered_bootstrap_95_ci": [
+      0.0,
+      0.075
+    ],
+    "resamples": 10000,
+    "seed": 20261012
+  },
+  "per_requirement": [
+    {
+      "requirement_id": 6,
+      "selected": "traceable",
+      "mutants_listed": 3,
+      "mutants_killed": 3,
+      "kill_fraction": 1.0,
+      "killed_mutant_ids": [
+        0,
+        1,
+        2
+      ],
+      "traceable_valid_pass": true,
+      "contract_valid_pass": true
+    },
+    {
+      "requirement_id": 7,
+      "selected": "traceable",
+      "mutants_listed": 3,
+      "mutants_killed": 3,
+      "kill_fraction": 1.0,
+      "killed_mutant_ids": [
+        0,
+        1,
+        2
+      ],
+      "traceable_valid_pass": true,
+      "contract_valid_pass": true
+    },
+    {
+      "requirement_id": 8,
+      "selected": "traceable",
+      "mutants_listed": 3,
+      "mutants_killed": 3,
+      "kill_fraction": 1.0,
+      "killed_mutant_ids": [
+        0,
+        1,
+        2
+      ],
+      "traceable_valid_pass": true,
+      "contract_valid_pass": true
+    },
+    {
+      "requirement_id": 9,
+      "selected": "traceable",
+      "mutants_listed": 3,
+      "mutants_killed": 3,
+      "kill_fraction": 1.0,
+      "killed_mutant_ids": [
+        0,
+        1,
+        2
+      ],
+      "traceable_valid_pass": true,
+      "contract_valid_pass": true
+    },
+    {
+      "requirement_id": 10,
+      "selected": "traceable",
+      "mutants_listed": 3,
+      "mutants_killed": 3,
+      "kill_fraction": 1.0,
+      "killed_mutant_ids": [
+        0,
+        1,
+        2
+      ],
+      "traceable_valid_pass": true,
+      "contract_valid_pass": true
+    },
+    {
+      "requirement_id": 11,
+      "selected": "traceable",
+      "mutants_listed": 2,
+      "mutants_killed": 2,
+      "kill_fraction": 1.0,
+      "killed_mutant_ids": [
+        0,
+        1
+      ],
+      "traceable_valid_pass": true,
+      "contract_valid_pass": true
+    },
+    {
+      "requirement_id": 13,
+      "selected": "traceable",
+      "mutants_listed": 3,
+      "mutants_killed": 3,
+      "kill_fraction": 1.0,
+      "killed_mutant_ids": [
+        0,
+        1,
+        2
+      ],
+      "traceable_valid_pass": true,
+      "contract_valid_pass": true
+    },
+    {
+      "requirement_id": 14,
+      "selected": "traceable",
+      "mutants_listed": 2,
+      "mutants_killed": 2,
+      "kill_fraction": 1.0,
+      "killed_mutant_ids": [
+        0,
+        1
+      ],
+      "traceable_valid_pass": true,
+      "contract_valid_pass": true
+    },
+    {
+      "requirement_id": 15,
+      "selected": "invalid",
+      "mutants_listed": 3,
+      "mutants_killed": 0,
+      "kill_fraction": 0.0,
+      "killed_mutant_ids": [],
+      "traceable_valid_pass": false,
+      "contract_valid_pass": false
+    },
+    {
+      "requirement_id": 16,
+      "selected": "traceable",
+      "mutants_listed": 2,
+      "mutants_killed": 1,
+      "kill_fraction": 0.5,
+      "killed_mutant_ids": [
+        0
+      ],
+      "traceable_valid_pass": true,
+      "contract_valid_pass": true
+    },
+    {
+      "requirement_id": 17,
+      "selected": "invalid",
+      "mutants_listed": 2,
+      "mutants_killed": 0,
+      "kill_fraction": 0.0,
+      "killed_mutant_ids": [],
+      "traceable_valid_pass": false,
+      "contract_valid_pass": false
+    },
+    {
+      "requirement_id": 20,
+      "selected": "traceable",
+      "mutants_listed": 3,
+      "mutants_killed": 3,
+      "kill_fraction": 1.0,
+      "killed_mutant_ids": [
+        0,
+        1,
+        2
+      ],
+      "traceable_valid_pass": true,
+      "contract_valid_pass": true
+    },
+    {
+      "requirement_id": 21,
+      "selected": "traceable",
+      "mutants_listed": 3,
+      "mutants_killed": 3,
+      "kill_fraction": 1.0,
+      "killed_mutant_ids": [
+        0,
+        1,
+        2
+      ],
+      "traceable_valid_pass": true,
+      "contract_valid_pass": true
+    },
+    {
+      "requirement_id": 22,
+      "selected": "traceable",
+      "mutants_listed": 3,
+      "mutants_killed": 3,
+      "kill_fraction": 1.0,
+      "killed_mutant_ids": [
+        0,
+        1,
+        2
+      ],
+      "traceable_valid_pass": true,
+      "contract_valid_pass": true
+    },
+    {
+      "requirement_id": 24,
+      "selected": "traceable",
+      "mutants_listed": 3,
+      "mutants_killed": 3,
+      "kill_fraction": 1.0,
+      "killed_mutant_ids": [
+        0,
+        1,
+        2
+      ],
+      "traceable_valid_pass": true,
+      "contract_valid_pass": true
+    },
+    {
+      "requirement_id": 27,
+      "selected": "traceable",
+      "mutants_listed": 2,
+      "mutants_killed": 1,
+      "kill_fraction": 0.5,
+      "killed_mutant_ids": [
+        0
+      ],
+      "traceable_valid_pass": true,
+      "contract_valid_pass": false
+    },
+    {
+      "requirement_id": 29,
+      "selected": "traceable",
+      "mutants_listed": 2,
+      "mutants_killed": 2,
+      "kill_fraction": 1.0,
+      "killed_mutant_ids": [
+        0,
+        1
+      ],
+      "traceable_valid_pass": true,
+      "contract_valid_pass": true
+    },
+    {
+      "requirement_id": 30,
+      "selected": "traceable",
+      "mutants_listed": 5,
+      "mutants_killed": 5,
+      "kill_fraction": 1.0,
+      "killed_mutant_ids": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "traceable_valid_pass": true,
+      "contract_valid_pass": false
+    },
+    {
+      "requirement_id": 31,
+      "selected": "traceable",
+      "mutants_listed": 3,
+      "mutants_killed": 3,
+      "kill_fraction": 1.0,
+      "killed_mutant_ids": [
+        0,
+        1,
+        2
+      ],
+      "traceable_valid_pass": true,
+      "contract_valid_pass": true
+    },
+    {
+      "requirement_id": 32,
+      "selected": "traceable",
+      "mutants_listed": 3,
+      "mutants_killed": 3,
+      "kill_fraction": 1.0,
+      "killed_mutant_ids": [
+        0,
+        1,
+        2
+      ],
+      "traceable_valid_pass": true,
+      "contract_valid_pass": false
+    },
+    {
+      "requirement_id": 33,
+      "selected": "traceable",
+      "mutants_listed": 3,
+      "mutants_killed": 3,
+      "kill_fraction": 1.0,
+      "killed_mutant_ids": [
+        0,
+        1,
+        2
+      ],
+      "traceable_valid_pass": true,
+      "contract_valid_pass": true
+    },
+    {
+      "requirement_id": 34,
+      "selected": "traceable",
+      "mutants_listed": 3,
+      "mutants_killed": 3,
+      "kill_fraction": 1.0,
+      "killed_mutant_ids": [
+        0,
+        1,
+        2
+      ],
+      "traceable_valid_pass": true,
+      "contract_valid_pass": true
+    },
+    {
+      "requirement_id": 36,
+      "selected": "traceable",
+      "mutants_listed": 2,
+      "mutants_killed": 2,
+      "kill_fraction": 1.0,
+      "killed_mutant_ids": [
+        0,
+        1
+      ],
+      "traceable_valid_pass": true,
+      "contract_valid_pass": true
+    },
+    {
+      "requirement_id": 38,
+      "selected": "traceable",
+      "mutants_listed": 3,
+      "mutants_killed": 3,
+      "kill_fraction": 1.0,
+      "killed_mutant_ids": [
+        0,
+        1,
+        2
+      ],
+      "traceable_valid_pass": true,
+      "contract_valid_pass": true
+    },
+    {
+      "requirement_id": 39,
+      "selected": "traceable",
+      "mutants_listed": 3,
+      "mutants_killed": 3,
+      "kill_fraction": 1.0,
+      "killed_mutant_ids": [
+        0,
+        1,
+        2
+      ],
+      "traceable_valid_pass": true,
+      "contract_valid_pass": true
+    },
+    {
+      "requirement_id": 41,
+      "selected": "traceable",
+      "mutants_listed": 3,
+      "mutants_killed": 3,
+      "kill_fraction": 1.0,
+      "killed_mutant_ids": [
+        0,
+        1,
+        2
+      ],
+      "traceable_valid_pass": true,
+      "contract_valid_pass": false
+    },
+    {
+      "requirement_id": 42,
+      "selected": "traceable",
+      "mutants_listed": 2,
+      "mutants_killed": 2,
+      "kill_fraction": 1.0,
+      "killed_mutant_ids": [
+        0,
+        1
+      ],
+      "traceable_valid_pass": true,
+      "contract_valid_pass": true
+    },
+    {
+      "requirement_id": 43,
+      "selected": "traceable",
+      "mutants_listed": 3,
+      "mutants_killed": 3,
+      "kill_fraction": 1.0,
+      "killed_mutant_ids": [
+        0,
+        1,
+        2
+      ],
+      "traceable_valid_pass": true,
+      "contract_valid_pass": true
+    },
+    {
+      "requirement_id": 46,
+      "selected": "traceable",
+      "mutants_listed": 2,
+      "mutants_killed": 2,
+      "kill_fraction": 1.0,
+      "killed_mutant_ids": [
+        0,
+        1
+      ],
+      "traceable_valid_pass": true,
+      "contract_valid_pass": true
+    },
+    {
+      "requirement_id": 48,
+      "selected": "traceable",
+      "mutants_listed": 1,
+      "mutants_killed": 1,
+      "kill_fraction": 1.0,
+      "killed_mutant_ids": [
+        0
+      ],
+      "traceable_valid_pass": true,
+      "contract_valid_pass": true
+    },
+    {
+      "requirement_id": 49,
+      "selected": "traceable",
+      "mutants_listed": 1,
+      "mutants_killed": 1,
+      "kill_fraction": 1.0,
+      "killed_mutant_ids": [
+        0
+      ],
+      "traceable_valid_pass": true,
+      "contract_valid_pass": true
+    },
+    {
+      "requirement_id": 50,
+      "selected": "traceable",
+      "mutants_listed": 1,
+      "mutants_killed": 1,
+      "kill_fraction": 1.0,
+      "killed_mutant_ids": [
+        0
+      ],
+      "traceable_valid_pass": true,
+      "contract_valid_pass": true
+    },
+    {
+      "requirement_id": 51,
+      "selected": "traceable",
+      "mutants_listed": 1,
+      "mutants_killed": 1,
+      "kill_fraction": 1.0,
+      "killed_mutant_ids": [
+        0
+      ],
+      "traceable_valid_pass": true,
+      "contract_valid_pass": true
+    },
+    {
+      "requirement_id": 52,
+      "selected": "traceable",
+      "mutants_listed": 1,
+      "mutants_killed": 1,
+      "kill_fraction": 1.0,
+      "killed_mutant_ids": [
+        0
+      ],
+      "traceable_valid_pass": true,
+      "contract_valid_pass": true
+    },
+    {
+      "requirement_id": 53,
+      "selected": "traceable",
+      "mutants_listed": 1,
+      "mutants_killed": 1,
+      "kill_fraction": 1.0,
+      "killed_mutant_ids": [
+        0
+      ],
+      "traceable_valid_pass": true,
+      "contract_valid_pass": true
+    },
+    {
+      "requirement_id": 55,
+      "selected": "traceable",
+      "mutants_listed": 1,
+      "mutants_killed": 1,
+      "kill_fraction": 1.0,
+      "killed_mutant_ids": [
+        0
+      ],
+      "traceable_valid_pass": true,
+      "contract_valid_pass": true
+    },
+    {
+      "requirement_id": 56,
+      "selected": "traceable",
+      "mutants_listed": 1,
+      "mutants_killed": 1,
+      "kill_fraction": 1.0,
+      "killed_mutant_ids": [
+        0
+      ],
+      "traceable_valid_pass": true,
+      "contract_valid_pass": true
+    },
+    {
+      "requirement_id": 60,
+      "selected": "contract_fallback",
+      "mutants_listed": 1,
+      "mutants_killed": 1,
+      "kill_fraction": 1.0,
+      "killed_mutant_ids": [
+        0
+      ],
+      "traceable_valid_pass": false,
+      "contract_valid_pass": true
+    },
+    {
+      "requirement_id": 61,
+      "selected": "traceable",
+      "mutants_listed": 1,
+      "mutants_killed": 1,
+      "kill_fraction": 1.0,
+      "killed_mutant_ids": [
+        0
+      ],
+      "traceable_valid_pass": true,
+      "contract_valid_pass": true
+    },
+    {
+      "requirement_id": 62,
+      "selected": "traceable",
+      "mutants_listed": 1,
+      "mutants_killed": 1,
+      "kill_fraction": 1.0,
+      "killed_mutant_ids": [
+        0
+      ],
+      "traceable_valid_pass": true,
+      "contract_valid_pass": true
+    }
+  ],
+  "source_sha256": "0ef1a6bb42f84b44b7e6285a80a13646f8e5115eb40f9e78b9dfd30dcd05605a",
+  "protocol_sha256": "887324d92d66de99b30e098e30ee6f0171a641bd0f232e4f865ffefcfb937649",
+  "limitation": "Post-hoc analysis on known artifacts; cannot support confirmatory superiority or originality. A new held-out generation is required."
+}

@@ -1,0 +1,84 @@
+diff --git a/src/service_manager.py b/src/service_manager.py
+index fe6a7868..c4bdab1b 100644
+--- a/src/service_manager.py
++++ b/src/service_manager.py
+@@ -25,6 +25,7 @@ from .config import get_service_config
+ 
+ # Configuration
+ SHOW_OUTPUT = False  # Set to True to show script output during execution
++LOOPBACK_HOST = "127.0.0.1" if platform.system() == "Windows" else "localhost"
+ 
+ 
+ def to_unix_path(path: Path) -> str:
+@@ -49,7 +50,7 @@ class ServiceInstance:
+     
+     @property
+     def base_url(self) -> str:
+-        return f"http://localhost:{self.port}"
++        return f"http://{LOOPBACK_HOST}:{self.port}"
+     
+     def is_healthy(self, timeout: float = 2.0) -> bool:
+         """Check if service is responding."""
+@@ -263,7 +264,7 @@ class ServiceManager:
+     def _is_port_in_use(self, port: int) -> bool:
+         """Check if a port is in use."""
+         with socket.socket(socket.AF_INET, socket.SOCK_STREAM) as s:
+-            return s.connect_ex(('localhost', port)) == 0
++            return s.connect_ex((LOOPBACK_HOST, port)) == 0
+     
+     def is_service_healthy(self, port: int, health_endpoint: str = "/docs", timeout: float = 5.0) -> bool:
+         """
+@@ -278,7 +279,7 @@ class ServiceManager:
+             True if service responds with 200 OK
+         """
+         try:
+-            resp = requests.get(f"http://localhost:{port}{health_endpoint}", timeout=timeout)
++            resp = requests.get(f"http://{LOOPBACK_HOST}:{port}{health_endpoint}", timeout=timeout)
+             return resp.status_code == 200
+         except:
+             return False
+@@ -422,7 +423,7 @@ class ServiceManager:
+             max_wait: Maximum time to wait in seconds
+         """
+         config = get_service_config(service_name)
+-        health_url = f"http://localhost:{port}{config.health_endpoint}"
++        health_url = f"http://{LOOPBACK_HOST}:{port}{config.health_endpoint}"
+         start_time = time.time()
+         
+         while time.time() - start_time < max_wait:
+@@ -434,4 +435,4 @@ class ServiceManager:
+                 pass
+             time.sleep(0.5)
+         
+-        print(f"      Warning: Service did not become healthy within {max_wait}s")
+\ No newline at end of file
++        print(f"      Warning: Service did not become healthy within {max_wait}s")
+diff --git a/tools/golden_tests.py b/tools/golden_tests.py
+index b73b771c..e54f165f 100644
+--- a/tools/golden_tests.py
++++ b/tools/golden_tests.py
+@@ -7,6 +7,7 @@ Copies pre-existing golden tests from data/tests/{service_name}/ to the output d
+ import re
+ import shutil
+ import sys
++import platform
+ from typing import Optional
+ from pathlib import Path
+ 
+@@ -75,8 +76,14 @@ class GoldenTests:
+         # Ensure output directory exists
+         test_path.parent.mkdir(parents=True, exist_ok=True)
+         
+-        # Copy the golden test
+-        shutil.copy2(golden_test_file, test_path)
++        # Copy the golden test. On Windows, use IPv4 loopback to avoid Python's
++        # localhost IPv6 resolution stalling against Docker-published ports.
++        if platform.system() == "Windows":
++            source = golden_test_file.read_text(encoding="utf-8")
++            source = source.replace("http://localhost", "http://127.0.0.1")
++            test_path.write_text(source, encoding="utf-8")
++        else:
++            shutil.copy2(golden_test_file, test_path)
+         
+         return None  # No cost for copying
+     

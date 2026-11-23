@@ -1,0 +1,703 @@
+{
+  "strategy": "contract",
+  "static_linter": "reqtest.api_contract.lint_generated_test",
+  "spec_sha256": "60f289dd20f6906193d52033ae9fda880d0c6664586338fae07c39dd5bacab89",
+  "retrieval": {
+    "servers": [
+      "http://127.0.0.1:3000/api"
+    ],
+    "securitySchemes": {
+      "Token": {
+        "type": "apiKey",
+        "in": "header",
+        "name": "Authorization"
+      }
+    },
+    "operations": [
+      {
+        "method": "GET",
+        "path": "/profiles/{username}",
+        "operationId": "GetProfileByUsername",
+        "summary": "Get a profile",
+        "description": "Get a profile of a user of the system. Auth is optional",
+        "tags": [
+          "Profile"
+        ],
+        "parameters": [
+          {
+            "name": "username",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "successResponses": {
+          "200": {
+            "description": "Profile",
+            "content": {
+              "application/json": {
+                "type": "object",
+                "required": [
+                  "profile"
+                ],
+                "properties": {
+                  "profile": {
+                    "type": "object",
+                    "properties": {
+                      "username": {
+                        "type": "string"
+                      },
+                      "bio": {
+                        "type": "string"
+                      },
+                      "image": {
+                        "type": "string"
+                      },
+                      "following": {
+                        "type": "boolean"
+                      }
+                    },
+                    "required": [
+                      "bio",
+                      "following",
+                      "image",
+                      "username"
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "method": "POST",
+        "path": "/profiles/{username}/follow",
+        "operationId": "FollowUserByUsername",
+        "summary": "Follow a user",
+        "description": "Follow a user by username",
+        "tags": [
+          "Profile"
+        ],
+        "parameters": [
+          {
+            "name": "username",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "successResponses": {
+          "201": {
+            "description": "Profile",
+            "content": {
+              "application/json": {
+                "type": "object",
+                "required": [
+                  "profile"
+                ],
+                "properties": {
+                  "profile": {
+                    "type": "object",
+                    "properties": {
+                      "username": {
+                        "type": "string"
+                      },
+                      "bio": {
+                        "type": "string"
+                      },
+                      "image": {
+                        "type": "string"
+                      },
+                      "following": {
+                        "type": "boolean"
+                      }
+                    },
+                    "required": [
+                      "bio",
+                      "following",
+                      "image",
+                      "username"
+                    ]
+                  }
+                }
+              }
+            }
+          },
+          "200": {
+            "description": "Profile",
+            "content": {
+              "application/json": {
+                "type": "object",
+                "required": [
+                  "profile"
+                ],
+                "properties": {
+                  "profile": {
+                    "type": "object",
+                    "properties": {
+                      "username": {
+                        "type": "string"
+                      },
+                      "bio": {
+                        "type": "string"
+                      },
+                      "image": {
+                        "type": "string"
+                      },
+                      "following": {
+                        "type": "boolean"
+                      }
+                    },
+                    "required": [
+                      "bio",
+                      "following",
+                      "image",
+                      "username"
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        },
+        "authenticationRequired": true,
+        "security": [
+          {
+            "Token": []
+          }
+        ]
+      },
+      {
+        "method": "DELETE",
+        "path": "/profiles/{username}/follow",
+        "operationId": "UnfollowUserByUsername",
+        "summary": "Unfollow a user",
+        "description": "Unfollow a user by username",
+        "tags": [
+          "Profile"
+        ],
+        "parameters": [
+          {
+            "name": "username",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "successResponses": {
+          "200": {
+            "description": "Profile",
+            "content": {
+              "application/json": {
+                "type": "object",
+                "required": [
+                  "profile"
+                ],
+                "properties": {
+                  "profile": {
+                    "type": "object",
+                    "properties": {
+                      "username": {
+                        "type": "string"
+                      },
+                      "bio": {
+                        "type": "string"
+                      },
+                      "image": {
+                        "type": "string"
+                      },
+                      "following": {
+                        "type": "boolean"
+                      }
+                    },
+                    "required": [
+                      "bio",
+                      "following",
+                      "image",
+                      "username"
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        },
+        "authenticationRequired": true,
+        "security": [
+          {
+            "Token": []
+          }
+        ]
+      },
+      {
+        "method": "PUT",
+        "path": "/user",
+        "operationId": "UpdateCurrentUser",
+        "summary": "Update current user",
+        "description": "Updated user information for current user",
+        "tags": [
+          "User and Authentication"
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "type": "object",
+              "required": [
+                "user"
+              ],
+              "properties": {
+                "user": {
+                  "type": "object",
+                  "properties": {
+                    "email": {
+                      "type": "string"
+                    },
+                    "password": {
+                      "type": "string"
+                    },
+                    "username": {
+                      "type": "string"
+                    },
+                    "bio": {
+                      "type": "string"
+                    },
+                    "image": {
+                      "type": "string"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "successResponses": {
+          "200": {
+            "description": "User object returned directly without wrapper (used by PUT /user)",
+            "content": {
+              "application/json": {
+                "type": "object",
+                "properties": {
+                  "id": {
+                    "type": "integer"
+                  },
+                  "username": {
+                    "type": "string"
+                  },
+                  "email": {
+                    "type": "string"
+                  },
+                  "bio": {
+                    "type": "string"
+                  },
+                  "image": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "authenticationRequired": true,
+        "security": [
+          {
+            "Token": []
+          }
+        ]
+      },
+      {
+        "method": "GET",
+        "path": "/user",
+        "operationId": "GetCurrentUser",
+        "summary": "Get current user",
+        "description": "Gets the currently logged-in user",
+        "tags": [
+          "User and Authentication"
+        ],
+        "successResponses": {
+          "200": {
+            "description": "User wrapped in user property",
+            "content": {
+              "application/json": {
+                "type": "object",
+                "required": [
+                  "user"
+                ],
+                "properties": {
+                  "user": {
+                    "type": "object",
+                    "properties": {
+                      "email": {
+                        "type": "string"
+                      },
+                      "token": {
+                        "type": "string"
+                      },
+                      "username": {
+                        "type": "string"
+                      },
+                      "bio": {
+                        "type": "string"
+                      },
+                      "image": {
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "bio",
+                      "email",
+                      "image",
+                      "token",
+                      "username"
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        },
+        "authenticationRequired": true,
+        "security": [
+          {
+            "Token": []
+          }
+        ]
+      },
+      {
+        "method": "POST",
+        "path": "/users/login",
+        "operationId": "Login",
+        "summary": "Existing user login",
+        "description": "Login for existing user",
+        "tags": [
+          "User and Authentication"
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "type": "object",
+              "required": [
+                "user"
+              ],
+              "properties": {
+                "user": {
+                  "type": "object",
+                  "properties": {
+                    "email": {
+                      "type": "string"
+                    },
+                    "password": {
+                      "type": "string",
+                      "format": "password"
+                    }
+                  },
+                  "required": [
+                    "email",
+                    "password"
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "successResponses": {
+          "201": {
+            "description": "User wrapped in user property",
+            "content": {
+              "application/json": {
+                "type": "object",
+                "required": [
+                  "user"
+                ],
+                "properties": {
+                  "user": {
+                    "type": "object",
+                    "properties": {
+                      "email": {
+                        "type": "string"
+                      },
+                      "token": {
+                        "type": "string"
+                      },
+                      "username": {
+                        "type": "string"
+                      },
+                      "bio": {
+                        "type": "string"
+                      },
+                      "image": {
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "bio",
+                      "email",
+                      "image",
+                      "token",
+                      "username"
+                    ]
+                  }
+                }
+              }
+            }
+          },
+          "200": {
+            "description": "User wrapped in user property",
+            "content": {
+              "application/json": {
+                "type": "object",
+                "required": [
+                  "user"
+                ],
+                "properties": {
+                  "user": {
+                    "type": "object",
+                    "properties": {
+                      "email": {
+                        "type": "string"
+                      },
+                      "token": {
+                        "type": "string"
+                      },
+                      "username": {
+                        "type": "string"
+                      },
+                      "bio": {
+                        "type": "string"
+                      },
+                      "image": {
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "bio",
+                      "email",
+                      "image",
+                      "token",
+                      "username"
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "method": "POST",
+        "path": "/users",
+        "operationId": "CreateUser",
+        "description": "Register a new user",
+        "tags": [
+          "User and Authentication"
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "type": "object",
+              "required": [
+                "user"
+              ],
+              "properties": {
+                "user": {
+                  "type": "object",
+                  "properties": {
+                    "username": {
+                      "type": "string"
+                    },
+                    "email": {
+                      "type": "string"
+                    },
+                    "password": {
+                      "type": "string",
+                      "format": "password"
+                    }
+                  },
+                  "required": [
+                    "email",
+                    "password",
+                    "username"
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "successResponses": {
+          "201": {
+            "description": "User wrapped in user property",
+            "content": {
+              "application/json": {
+                "type": "object",
+                "required": [
+                  "user"
+                ],
+                "properties": {
+                  "user": {
+                    "type": "object",
+                    "properties": {
+                      "email": {
+                        "type": "string"
+                      },
+                      "token": {
+                        "type": "string"
+                      },
+                      "username": {
+                        "type": "string"
+                      },
+                      "bio": {
+                        "type": "string"
+                      },
+                      "image": {
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "bio",
+                      "email",
+                      "image",
+                      "token",
+                      "username"
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "method": "PUT",
+        "path": "/articles/{slug}",
+        "operationId": "UpdateArticle",
+        "summary": "Update an article",
+        "description": "Update an article. Auth is required",
+        "tags": [
+          "Articles"
+        ],
+        "parameters": [
+          {
+            "name": "slug",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "type": "object",
+              "required": [
+                "article"
+              ],
+              "properties": {
+                "article": {
+                  "type": "object",
+                  "properties": {
+                    "title": {
+                      "type": "string"
+                    },
+                    "description": {
+                      "type": "string"
+                    },
+                    "body": {
+                      "type": "string"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "successResponses": {
+          "200": {
+            "description": "Single article wrapped in article property (used by GET, PUT)",
+            "content": {
+              "application/json": {
+                "type": "object",
+                "required": [
+                  "article"
+                ],
+                "properties": {
+                  "article": {
+                    "type": "object",
+                    "properties": {
+                      "slug": {
+                        "type": "string"
+                      },
+                      "title": {
+                        "type": "string"
+                      },
+                      "description": {
+                        "type": "string"
+                      },
+                      "body": {
+                        "type": "string"
+                      },
+                      "tagList": {
+                        "type": "array"
+                      },
+                      "created": {
+                        "type": "string",
+                        "format": "date-time"
+                      },
+                      "updated": {
+                        "type": "string",
+                        "format": "date-time"
+                      },
+                      "favorited": {
+                        "type": "boolean"
+                      },
+                      "favoriteCount": {
+                        "type": "integer"
+                      },
+                      "author": {
+                        "type": "object"
+                      }
+                    },
+                    "required": [
+                      "author",
+                      "body",
+                      "created",
+                      "description",
+                      "favoriteCount",
+                      "slug",
+                      "tagList",
+                      "title",
+                      "updated"
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        },
+        "authenticationRequired": true,
+        "security": [
+          {
+            "Token": []
+          }
+        ]
+      }
+    ],
+    "spec_source": "cached specification",
+    "cached_spec_sha256": "88c9bafb08f07eb859c41280a01525e3e0a4ba8a302a6e7c9923126bdfc171be"
+  },
+  "prompt_context_sha256": "c3150f81c9ff9f3c7ffdc212b2f08fd46219ba8a713ac696593ff028f5a55754",
+  "initial_findings": [],
+  "repair_attempts": 0,
+  "remaining_findings": [],
+  "interpretation": "Static triage only; not a semantic correctness or execution guarantee."
+}

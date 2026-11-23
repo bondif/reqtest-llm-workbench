@@ -1,0 +1,26 @@
+# Q-REST-at operational source audit
+
+Audit date: 2026-10-12. Repository revision: [`44bfd2526c1d2affac0afb9fe41b52ebcf94583d`](https://github.com/Q-REST-at/Q-REST-at/tree/44bfd2526c1d2affac0afb9fe41b52ebcf94583d). This is a focused audit of the trace-link tool artifact, not a census of all software in the research area.
+
+## Inspected execution path
+
+- [`src/core/rest.py`](https://github.com/Q-REST-at/Q-REST-at/blob/44bfd2526c1d2affac0afb9fe41b52ebcf94583d/src/core/rest.py#L232-L315): `RESTSpecification.to_gpt` loops over requirements, performs one chat-completion call per requirement, accumulates links, histories, and token counts in in-memory dictionaries, and returns a `GPTResponse` only after the entire loop finishes. No checkpoint or recovery branch is present in this method; an exception from the request call propagates.
+- [`src/core/model.py`](https://github.com/Q-REST-at/Q-REST-at/blob/44bfd2526c1d2affac0afb9fe41b52ebcf94583d/src/core/model.py#L12-L25) eagerly imports Torch and Transformers. `rest.py` imports the `Session` class from this module, so the cloud API source path imports those local-model packages too. The repository's pinned requirements also list a CUDA-enabled stack; this is an environment/package-breadth observation, not a measured clean install or proof every dependency is essential.
+- [`src/send_data_gpt.py`](https://github.com/Q-REST-at/Q-REST-at/blob/44bfd2526c1d2affac0afb9fe41b52ebcf94583d/src/send_data_gpt.py#L155-L205): the caller invokes `to_gpt` before writing the combined `res.json` and aggregate `stats.log`. Therefore a raised request error prevents this output block from running for that attempt.
+- [`requirements.txt`](https://github.com/Q-REST-at/Q-REST-at/blob/44bfd2526c1d2affac0afb9fe41b52ebcf94583d/requirements.txt): 107 nonblank requirement entries, including OpenAI, Transformers, PyArrow, Streamlit, Torch, and pinned NVIDIA CUDA packages. This is an upstream environment declaration; it is not a clean-install measurement, nor proof those are all needed for every tool path.
+
+The reviewed path records aggregate prompt/completion token counts but does not price them, reserve a monetary budget before each request, or expose a compatible per-case resume manifest in the inspected files. This is a bounded negative finding for this pinned path only; another branch, external orchestrator, or later revision may add such controls.
+
+## Core package comparison
+
+ReqTest's `pyproject.toml` declares no mandatory runtime dependencies. The 53,856-byte pure-Python wheel built from the current source installed into an isolated target with `pip install --no-deps` and imported `reqtest.trace_evidence`. This is a verified core-package property. Q-REST-at's current repository pins 107 environment requirements, and its source import path eagerly loads Torch and Transformers. The comparison is limited to core packaging; the applications have different functions, Q-REST-at's requirements support local GPU/quantization research, and no head-to-head clean-environment reproduction-time or disk-use study was run. It is not by itself evidence of higher utility or originality.
+
+## Reproduction artifacts
+
+`data/cache/qrest-recovery-fault/` is ignored and holds source files fetched from the pinned commit. The hash/size manifest is embedded in [`../results/recovery-fault-benchmark/analysis.json`](../results/recovery-fault-benchmark/analysis.json) and [`../results/recovery-fault-benchmark/sensitivity-analysis.json`](../results/recovery-fault-benchmark/sensitivity-analysis.json). Hashes: `rest.py` `b7e6fa102a1f50d12a1e9ba6cce91e29b9356ee3c8ce3800b0c45f4777c166ef`; `prompt.py` `9da555c29771466e199c31d4d4272729877c90822e23bf1356ad83dda330bb19`; `model.py` `31c3e7b73141638924765ad4d9d582315f29be0d13a45acc127448d6fced8dbc`; `send_data_gpt.py` `0b12c6ca1e1f3831de1860b29406768be53ecec2395681fbf84488e4ede37538`; `requirements.txt` `d91549feb33a7a7a25d8fab1fa6ff02ae8895da240d5b044f6f870f3940b6e85`.
+
+## Empirical implication
+
+The mock-transport experiment confirms the control-flow implication: in an equal-sized four-request batch interrupted on request 3, the Q-REST-at method loses the two completed in-memory responses from the failed call and its caller has nothing to write; a full retry generates those two cases again. ReqTest's actual CLI flushes each successful JSONL output and resumes the two missing cases. In the post-hoc failure-position sweep, Q-REST-at replayed 0/1/2/3 successful responses at interruption positions 1/2/3/4, while ReqTest replayed none. Both recovered all four outputs. The case inputs and schema-conforming response bodies were not matched; these are counts of preserved/replayed work, not generation-quality comparisons. See the protocol deviation record along with [`QREST_REQTEST_RECOVERY_PROTOCOL.md`](QREST_REQTEST_RECOVERY_PROTOCOL.md), [`QREST_REQTEST_RECOVERY_SENSITIVITY_PROTOCOL.md`](QREST_REQTEST_RECOVERY_SENSITIVITY_PROTOCOL.md), and [`../results/recovery-fault-benchmark/REPORT.md`](../results/recovery-fault-benchmark/REPORT.md).
+
+This supports a bounded operational reliability advantage over this inspected tool path. It does not prove broad software originality, establish prevalence of such failures in production, compare generated link quality, or show superiority over other traceability and test-generation tools.

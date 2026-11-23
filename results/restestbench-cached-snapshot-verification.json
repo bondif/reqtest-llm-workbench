@@ -1,0 +1,28 @@
+{
+  "expected_commit": "4decc1e36ea3dd41b64ce3e3ac6a85bc72df36ae",
+  "cache_commit": "4decc1e36ea3dd41b64ce3e3ac6a85bc72df36ae",
+  "requirements": 40,
+  "mutants": 91,
+  "checks": 95,
+  "matched": 92,
+  "failed": [
+    {
+      "label": "reqtest/restestbench.py",
+      "expected": "d4964f871c86e511ff3f977e9de7fc8479b5609858469e3c1b4820f471662827",
+      "actual": "7d21b3cbd6c960b6afedad0052bfe1219793826090d1c7e52e650d9a39795ccf",
+      "match": false
+    },
+    {
+      "label": "data/cache/RESTestBench/scripts/run_mutation_benchmark.py",
+      "expected": "19ab314c86c76e15f6c5f4630d38606c108b2482abbb87dcd59df82b58d149ff",
+      "actual": "0af6439c7f5509e7a2420c75f3eafaff9d24adb3d2ef19cd604b4dc80f005eaa",
+      "match": false
+    },
+    {
+      "label": "data/cache/RESTestBench/src/executor.py",
+      "expected": "063385f1ceeb56ec3519ed185973e86315e029a4be52fa59512c4d8402b1a959",
+      "actual": "c1130d796e4d7ddc6334df02f3eac372fcdc4475da41faf50df6f66c94878118",
+      "match": false
+    }
+  ]
+}

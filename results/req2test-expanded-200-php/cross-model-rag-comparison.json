@@ -1,0 +1,94 @@
+{
+  "paired_n": 200,
+  "report_a": "results/req2test-expanded-200-php/rag.evaluation.json",
+  "report_b": "results/req2test-expanded-200-php-20b/rag.evaluation.json",
+  "bootstrap_replicates": 10000,
+  "bootstrap_seed": 73,
+  "interpretation": "descriptive paired percentile-bootstrap intervals; not a substitute for preregistration or multiplicity control",
+  "metrics": {
+    "assertion_rate": {
+      "mean_difference_b_minus_a": -0.026000000000000002,
+      "bootstrap_95_ci": [
+        -0.052000000000000005,
+        -0.002999999999999999
+      ]
+    },
+    "completion_tokens": {
+      "mean_difference_b_minus_a": 1549.86,
+      "bootstrap_95_ci": [
+        1288.325,
+        1829.525
+      ]
+    },
+    "evidence_support": {
+      "mean_difference_b_minus_a": -0.013393098355886687,
+      "bootstrap_95_ci": [
+        -0.027887661135138776,
+        0.0018990720334022648
+      ]
+    },
+    "latency_seconds": {
+      "mean_difference_b_minus_a": -1.2026506430032895,
+      "bootstrap_95_ci": [
+        -1.5555409100046382,
+        -0.8407093270024052
+      ]
+    },
+    "nonempty": {
+      "mean_difference_b_minus_a": -0.02,
+      "bootstrap_95_ci": [
+        -0.04,
+        -0.005
+      ]
+    },
+    "prompt_tokens": {
+      "mean_difference_b_minus_a": -19.4,
+      "bootstrap_95_ci": [
+        -30.44,
+        -9.08
+      ]
+    },
+    "reference_token_f1": {
+      "mean_difference_b_minus_a": -0.039505534672589986,
+      "bootstrap_95_ci": [
+        -0.049886563184304594,
+        -0.029733092668125863
+      ]
+    },
+    "schema_valid_rate": {
+      "mean_difference_b_minus_a": -0.026000000000000002,
+      "bootstrap_95_ci": [
+        -0.052000000000000005,
+        -0.002999999999999999
+      ]
+    },
+    "test_case_count": {
+      "mean_difference_b_minus_a": 0.015,
+      "bootstrap_95_ci": [
+        -0.34,
+        0.35
+      ]
+    },
+    "traceability": {
+      "mean_difference_b_minus_a": -0.03,
+      "bootstrap_95_ci": [
+        -0.055,
+        -0.01
+      ]
+    },
+    "valid_json": {
+      "mean_difference_b_minus_a": -0.03,
+      "bootstrap_95_ci": [
+        -0.055,
+        -0.01
+      ]
+    },
+    "valid_output_schema": {
+      "mean_difference_b_minus_a": -0.03,
+      "bootstrap_95_ci": [
+        -0.055,
+        -0.01
+      ]
+    }
+  }
+}

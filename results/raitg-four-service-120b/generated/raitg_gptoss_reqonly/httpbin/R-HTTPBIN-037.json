@@ -1,0 +1,36 @@
+{
+  "arm": "raitg_gptoss_reqonly",
+  "app": "httpbin",
+  "requirement_id": "R-HTTPBIN-037",
+  "provider": "Groq",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0,
+  "max_completion_tokens": 8000,
+  "status": "complete",
+  "test_count": 3,
+  "verification_initial_ok": false,
+  "verification_initial_violations": [
+    "[coverage] test[0] missing trace to R-HTTPBIN-037",
+    "[coverage] test[1] missing trace to R-HTTPBIN-037",
+    "[coverage] test[2] missing trace to R-HTTPBIN-037"
+  ],
+  "repair_attempted": true,
+  "repair_accepted": true,
+  "raw_response_sha256": "92b1c757ea6177c5bd0642e9180e1a8b7d8b8437bc4cb34407de0ccfa4ccd9ac",
+  "generated_sha256": "12e56507c03273b4cc440b706e14cba557b248a8284e545245a1ef0b995ba1b7",
+  "inference_calls": [
+    {
+      "prompt_tokens": 2185,
+      "completion_tokens": 2827,
+      "estimated_cost_usd": 0.00202395,
+      "latency_seconds": 6.504592799930833
+    },
+    {
+      "prompt_tokens": 1561,
+      "completion_tokens": 786,
+      "estimated_cost_usd": 0.00070575,
+      "latency_seconds": 2.119615799980238
+    }
+  ],
+  "elapsed_seconds": 8.735136799979955
+}

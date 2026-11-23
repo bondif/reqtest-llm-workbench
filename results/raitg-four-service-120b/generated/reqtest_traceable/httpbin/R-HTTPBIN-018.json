@@ -1,0 +1,15 @@
+{
+  "arm": "reqtest_traceable",
+  "app": "httpbin",
+  "requirement_id": "R-HTTPBIN-018",
+  "strategy": "traceable",
+  "provider": "Groq",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0,
+  "max_completion_tokens": 8000,
+  "status": "complete",
+  "reported_cost_delta": 0.00040815,
+  "ledger_cost_delta": 0.0004081499999999405,
+  "source_sha256": "7388971b833bd0163b265fff7f03ade6fc984d01166ec65c86ca6728aca68172",
+  "elapsed_seconds": 2.0567992000142112
+}

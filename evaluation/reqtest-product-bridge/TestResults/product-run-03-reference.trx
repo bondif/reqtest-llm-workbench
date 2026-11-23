@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TestRun id="a49ed80b-c376-471c-9687-a156b1870cc4" name="Mohamed@UNNAMED 2026-10-12 11:57:24" runUser="UNNAMED\Mohamed" xmlns="http://microsoft.com/schemas/VisualStudio/TeamTest/2010">
+  <Times creation="2026-10-12T11:57:24.7349265+00:00" queuing="2026-10-12T11:57:24.7349267+00:00" start="2026-10-12T11:57:21.6263082+00:00" finish="2026-10-12T11:57:24.7383010+00:00" />
+  <TestSettings name="default" id="ad02f0db-56a5-4eb1-bc5f-0a1ac5bee063">
+    <Deployment runDeploymentRoot="Mohamed_UNNAMED_2026-10-12_11_57_24" />
+  </TestSettings>
+  <Results>
+    <UnitTestResult executionId="c53f2536-0275-4059-b217-18f18e4e4a82" testId="2ee8e5e6-65ed-d4e6-eae9-2e55359b96ae" testName="ReqTestProductBridge.GeneratedPytestBridge.GeneratedPythonTestRunsAgainstApi" computerName="UNNAMED" duration="00:00:02.5540360" startTime="2026-10-12T11:57:22.1044479+00:00" endTime="2026-10-12T11:57:24.6643225+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="c53f2536-0275-4059-b217-18f18e4e4a82" />
+  </Results>
+  <TestDefinitions>
+    <UnitTest name="ReqTestProductBridge.GeneratedPytestBridge.GeneratedPythonTestRunsAgainstApi" storage="c:\users\mohamed\desktop\softwarex_st_llm_paper\evaluation\reqtest-product-bridge\bin\debug\net8.0\productbridge.dll" id="2ee8e5e6-65ed-d4e6-eae9-2e55359b96ae">
+      <Execution id="c53f2536-0275-4059-b217-18f18e4e4a82" />
+      <TestMethod codeBase="C:\Users\Mohamed\Desktop\softwarex_st_llm_paper\evaluation\reqtest-product-bridge\bin\Debug\net8.0\ProductBridge.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="ReqTestProductBridge.GeneratedPytestBridge" name="GeneratedPythonTestRunsAgainstApi" />
+    </UnitTest>
+  </TestDefinitions>
+  <TestEntries>
+    <TestEntry testId="2ee8e5e6-65ed-d4e6-eae9-2e55359b96ae" executionId="c53f2536-0275-4059-b217-18f18e4e4a82" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+  </TestEntries>
+  <TestLists>
+    <TestList name="Results Not in a List" id="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestList name="All Loaded Results" id="19431567-8539-422a-85d7-44ee4e166bda" />
+  </TestLists>
+  <ResultSummary outcome="Completed">
+    <Counters total="1" executed="1" passed="1" failed="0" error="0" timeout="0" aborted="0" inconclusive="0" passedButRunAborted="0" notRunnable="0" notExecuted="0" disconnected="0" warning="0" completed="0" inProgress="0" pending="0" />
+    <Output>
+      <StdOut>[xUnit.net 00:00:00.00] xUnit.net VSTest Adapter v3.0.1+f8675c32e5 (64-bit .NET 8.0.31)&#xD;
+[xUnit.net 00:00:00.05]   Discovering: ProductBridge&#xD;
+[xUnit.net 00:00:00.07]   Discovered:  ProductBridge&#xD;
+[xUnit.net 00:00:00.09]   Starting:    ProductBridge&#xD;
+[xUnit.net 00:00:02.67]   Finished:    ProductBridge&#xD;
+</StdOut>
+    </Output>
+  </ResultSummary>
+</TestRun>

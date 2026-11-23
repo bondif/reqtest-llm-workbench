@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "reqtest"
+version = "0.1.0"
+description = "Inference-only, traceable requirement-to-test generation and evaluation"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [
+  {name = "Mohamed Boukhlif"},
+  {name = "Nassim Kharmoum"},
+  {name = "Mohamed Hanine"},
+]
+dependencies = []
+
+[project.optional-dependencies]
+data = ["pyarrow>=15"]
+dev = ["pytest>=8"]
+alloy = ["JPype1>=1.5"]
+
+[project.scripts]
+reqtest = "reqtest.cli:main"
+reqtest-ui = "reqtest.ui:main"
+
+[tool.setuptools.package-data]
+reqtest = ["web/*"]
+
+[tool.setuptools.packages.find]
+include = ["reqtest*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

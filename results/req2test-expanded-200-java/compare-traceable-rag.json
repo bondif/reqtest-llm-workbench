@@ -1,0 +1,111 @@
+{
+  "paired_n": 200,
+  "report_a": "results/req2test-expanded-200-java/traceable.evaluation.json",
+  "report_b": "results/req2test-expanded-200-java/rag.evaluation.json",
+  "bootstrap_replicates": 10000,
+  "bootstrap_seed": 73,
+  "interpretation": "descriptive paired percentile-bootstrap intervals; not a substitute for preregistration or multiplicity control",
+  "metrics": {
+    "assertion_rate": {
+      "mean_difference_b_minus_a": 0.0,
+      "bootstrap_95_ci": [
+        0.0,
+        0.0
+      ]
+    },
+    "assumptions_count": {
+      "mean_difference_b_minus_a": 1.01,
+      "bootstrap_95_ci": [
+        0.71,
+        1.305
+      ]
+    },
+    "completion_tokens": {
+      "mean_difference_b_minus_a": 537.88,
+      "bootstrap_95_ci": [
+        421.965,
+        651.875
+      ]
+    },
+    "evidence_support": {
+      "mean_difference_b_minus_a": -0.02702775344895623,
+      "bootstrap_95_ci": [
+        -0.03894900431432828,
+        -0.015508453590570672
+      ]
+    },
+    "latency_seconds": {
+      "mean_difference_b_minus_a": 1.5227733495057327,
+      "bootstrap_95_ci": [
+        1.2506830720108701,
+        1.8038604725053302
+      ]
+    },
+    "nonempty": {
+      "mean_difference_b_minus_a": 0.0,
+      "bootstrap_95_ci": [
+        0.0,
+        0.0
+      ]
+    },
+    "prompt_tokens": {
+      "mean_difference_b_minus_a": 2385.805,
+      "bootstrap_95_ci": [
+        2337.475,
+        2434.215
+      ]
+    },
+    "reference_token_f1": {
+      "mean_difference_b_minus_a": 0.048833740610209994,
+      "bootstrap_95_ci": [
+        0.03939207813427816,
+        0.05857740826140236
+      ]
+    },
+    "schema_valid_rate": {
+      "mean_difference_b_minus_a": 0.0,
+      "bootstrap_95_ci": [
+        0.0,
+        0.0
+      ]
+    },
+    "test_case_count": {
+      "mean_difference_b_minus_a": 2.07,
+      "bootstrap_95_ci": [
+        1.865,
+        2.28
+      ]
+    },
+    "traceability": {
+      "mean_difference_b_minus_a": 0.0,
+      "bootstrap_95_ci": [
+        0.0,
+        0.0
+      ]
+    },
+    "valid_json": {
+      "mean_difference_b_minus_a": 0.0,
+      "bootstrap_95_ci": [
+        0.0,
+        0.0
+      ]
+    },
+    "valid_output_schema": {
+      "mean_difference_b_minus_a": 0.0,
+      "bootstrap_95_ci": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "protocol": {
+    "language": "java",
+    "model": "openai/gpt-oss-120b via Groq",
+    "temperature": 0,
+    "seed": 29,
+    "paired_n": 200,
+    "bootstrap_replicates": 10000,
+    "bootstrap_seed": 73,
+    "interpretation": "paired percentile bootstrap; exploratory; no multiplicity adjustment; outcomes are lexical/reference proxies, not semantic correctness"
+  }
+}

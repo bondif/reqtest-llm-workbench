@@ -1,0 +1,26 @@
+{
+  "status": "validated",
+  "packet_rows": 160,
+  "unique_anonymous_ids": 160,
+  "requirement_clusters": 80,
+  "paired_artifacts_per_requirement": 2,
+  "number_of_method_conditions": 2,
+  "artifacts_per_condition": [
+    80,
+    80
+  ],
+  "rating_fields_blank": true,
+  "reviewer_fields_blank": true,
+  "reference_test_column_empty": true,
+  "unblinding_key_is_separate": true,
+  "reviewer_guide_blinding_and_no_execution_policy": true,
+  "protocol_requires_two_independent_reviewers": true,
+  "packet_sha256": "e03dae5318917f45b617978cc05e3de7378c35c1c70296f347633c3ce2cd0aa8",
+  "reviewer_guide_sha256": "c6276c0326351830d517c745d77e1667e42b346356bf51881086d545a0ec9b8a",
+  "private_key_sha256": "76d6267ce36d4b5e2328867d8dc06680ab1dcbd80e04101aacc1c8b622f02a0b",
+  "limitations": [
+    "Code style may partly reveal method despite randomized anonymous IDs.",
+    "Artifacts and execution/mutation outcomes are known before rating; this review is exploratory.",
+    "Validation confirms packet integrity, not that any human reviews have occurred."
+  ]
+}

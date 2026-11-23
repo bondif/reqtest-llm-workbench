@@ -1,0 +1,607 @@
+{
+  "dataset": "Req2Test (public Parquet)",
+  "model": "openai/gpt-oss-120b via Groq",
+  "temperature": 0,
+  "limit_per_language": 200,
+  "seed": 29,
+  "split": "80/20 split grouping normalized exact duplicate requirements",
+  "retrieval_corpus_size_per_language": 2000,
+  "bootstrap_replicates": 10000,
+  "bootstrap_seed": 73,
+  "primary_comparison": "traceable vs BM25 RAG; same 200-item holdout within language",
+  "older_40_item_overlap": {
+    "java": 2,
+    "php": 2
+  },
+  "total_groq_spend_usd": 3.04458555,
+  "budget_usd": 20,
+  "languages": {
+    "java": {
+      "methods": {
+        "traceable": {
+          "summary": {
+            "valid_json": 1.0,
+            "valid_output_schema": 1.0,
+            "schema_valid_rate": 1.0,
+            "traceability": 1.0,
+            "evidence_support": 0.19503005133844717,
+            "nonempty": 1.0,
+            "test_case_count": 1.285,
+            "assertion_rate": 1.0,
+            "reference_token_f1": 0.20386447047779943,
+            "assumptions_count": 4.71,
+            "latency_seconds": 4.312966306996532,
+            "prompt_tokens": 755.02,
+            "completion_tokens": 1717.305,
+            "n": 200
+          },
+          "reported_generation_cost_usd": 0.2287272,
+          "schema_retry_mode_counts": {
+            "strict_or_not_needed": 200
+          },
+          "retrieval_ids_outside_training": 0
+        },
+        "rag": {
+          "summary": {
+            "valid_json": 1.0,
+            "valid_output_schema": 1.0,
+            "schema_valid_rate": 1.0,
+            "traceability": 1.0,
+            "evidence_support": 0.16800229788949095,
+            "nonempty": 1.0,
+            "test_case_count": 3.355,
+            "assertion_rate": 1.0,
+            "reference_token_f1": 0.2526982110880094,
+            "assumptions_count": 5.72,
+            "latency_seconds": 5.835739656502264,
+            "prompt_tokens": 3140.825,
+            "completion_tokens": 2255.185,
+            "n": 200
+          },
+          "reported_generation_cost_usd": 0.36484695,
+          "schema_retry_mode_counts": {
+            "strict_or_not_needed": 197,
+            "json_object": 3
+          },
+          "retrieval_ids_outside_training": 0
+        }
+      },
+      "paired_differences": {
+        "assertion_rate": {
+          "mean_difference_b_minus_a": 0.0,
+          "bootstrap_95_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "assumptions_count": {
+          "mean_difference_b_minus_a": 1.01,
+          "bootstrap_95_ci": [
+            0.71,
+            1.305
+          ]
+        },
+        "completion_tokens": {
+          "mean_difference_b_minus_a": 537.88,
+          "bootstrap_95_ci": [
+            421.965,
+            651.875
+          ]
+        },
+        "evidence_support": {
+          "mean_difference_b_minus_a": -0.02702775344895623,
+          "bootstrap_95_ci": [
+            -0.03894900431432828,
+            -0.015508453590570672
+          ]
+        },
+        "latency_seconds": {
+          "mean_difference_b_minus_a": 1.5227733495057327,
+          "bootstrap_95_ci": [
+            1.2506830720108701,
+            1.8038604725053302
+          ]
+        },
+        "nonempty": {
+          "mean_difference_b_minus_a": 0.0,
+          "bootstrap_95_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "prompt_tokens": {
+          "mean_difference_b_minus_a": 2385.805,
+          "bootstrap_95_ci": [
+            2337.475,
+            2434.215
+          ]
+        },
+        "reference_token_f1": {
+          "mean_difference_b_minus_a": 0.048833740610209994,
+          "bootstrap_95_ci": [
+            0.03939207813427816,
+            0.05857740826140236
+          ]
+        },
+        "schema_valid_rate": {
+          "mean_difference_b_minus_a": 0.0,
+          "bootstrap_95_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "test_case_count": {
+          "mean_difference_b_minus_a": 2.07,
+          "bootstrap_95_ci": [
+            1.865,
+            2.28
+          ]
+        },
+        "traceability": {
+          "mean_difference_b_minus_a": 0.0,
+          "bootstrap_95_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "valid_json": {
+          "mean_difference_b_minus_a": 0.0,
+          "bootstrap_95_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "valid_output_schema": {
+          "mean_difference_b_minus_a": 0.0,
+          "bootstrap_95_ci": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "prior_40_item_overlap": 2
+    },
+    "php": {
+      "methods": {
+        "traceable": {
+          "summary": {
+            "valid_json": 1.0,
+            "valid_output_schema": 1.0,
+            "schema_valid_rate": 1.0,
+            "traceability": 1.0,
+            "evidence_support": 0.18829605291766427,
+            "nonempty": 1.0,
+            "test_case_count": 1.77,
+            "assertion_rate": 1.0,
+            "reference_token_f1": 0.20782453780790466,
+            "assumptions_count": 4.9,
+            "latency_seconds": 5.837095842001145,
+            "prompt_tokens": 751.7,
+            "completion_tokens": 2241.775,
+            "n": 200
+          },
+          "reported_generation_cost_usd": 0.291564,
+          "schema_retry_mode_counts": {
+            "strict_or_not_needed": 198,
+            "json_object": 2
+          },
+          "retrieval_ids_outside_training": 0
+        },
+        "rag": {
+          "summary": {
+            "valid_json": 1.0,
+            "valid_output_schema": 1.0,
+            "schema_valid_rate": 0.996,
+            "traceability": 1.0,
+            "evidence_support": 0.17272948505027894,
+            "nonempty": 1.0,
+            "test_case_count": 3.58,
+            "assertion_rate": 0.996,
+            "reference_token_f1": 0.30006062013737883,
+            "assumptions_count": 5.87,
+            "latency_seconds": 6.223670453501399,
+            "prompt_tokens": 3663.56,
+            "completion_tokens": 2357.45,
+            "n": 200
+          },
+          "reported_generation_cost_usd": 0.3928008,
+          "schema_retry_mode_counts": {
+            "strict_or_not_needed": 196,
+            "json_object": 4
+          },
+          "retrieval_ids_outside_training": 0
+        }
+      },
+      "paired_differences": {
+        "assertion_rate": {
+          "mean_difference_b_minus_a": -0.004,
+          "bootstrap_95_ci": [
+            -0.012000000000000002,
+            0.0
+          ]
+        },
+        "assumptions_count": {
+          "mean_difference_b_minus_a": 0.97,
+          "bootstrap_95_ci": [
+            0.65,
+            1.295
+          ]
+        },
+        "completion_tokens": {
+          "mean_difference_b_minus_a": 115.675,
+          "bootstrap_95_ci": [
+            -41.685,
+            267.725
+          ]
+        },
+        "evidence_support": {
+          "mean_difference_b_minus_a": -0.015566567867385339,
+          "bootstrap_95_ci": [
+            -0.03268157459655852,
+            0.00017943832920699478
+          ]
+        },
+        "latency_seconds": {
+          "mean_difference_b_minus_a": 0.38657461150025485,
+          "bootstrap_95_ci": [
+            -0.011867711996310391,
+            0.7716534839966335
+          ]
+        },
+        "nonempty": {
+          "mean_difference_b_minus_a": 0.0,
+          "bootstrap_95_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "prompt_tokens": {
+          "mean_difference_b_minus_a": 2911.86,
+          "bootstrap_95_ci": [
+            2869.065,
+            2955.12
+          ]
+        },
+        "reference_token_f1": {
+          "mean_difference_b_minus_a": 0.09223608232947422,
+          "bootstrap_95_ci": [
+            0.08253466928903791,
+            0.10198628247716765
+          ]
+        },
+        "schema_valid_rate": {
+          "mean_difference_b_minus_a": -0.004,
+          "bootstrap_95_ci": [
+            -0.012000000000000002,
+            0.0
+          ]
+        },
+        "test_case_count": {
+          "mean_difference_b_minus_a": 1.81,
+          "bootstrap_95_ci": [
+            1.555,
+            2.065
+          ]
+        },
+        "traceability": {
+          "mean_difference_b_minus_a": 0.0,
+          "bootstrap_95_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "valid_json": {
+          "mean_difference_b_minus_a": 0.0,
+          "bootstrap_95_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "valid_output_schema": {
+          "mean_difference_b_minus_a": 0.0,
+          "bootstrap_95_ci": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "prior_40_item_overlap": 2
+    }
+  },
+  "accounting_note": "One PHP traceable provider response was billed but lost before its JSONL checkpoint because Windows denied an atomic ledger replacement; its usage is retained in the shared ledger and the missing requirement was regenerated. Per-row generation-cost sums exclude that unassigned response cost; the cumulative ledger includes it.",
+  "additional_model_replication": {
+    "model": "openai/gpt-oss-20b via Groq",
+    "temperature": 0,
+    "limit_per_language": 200,
+    "seed": 29,
+    "retrieval_corpus_size_per_language": 2000,
+    "bootstrap_replicates": 10000,
+    "bootstrap_seed": 73,
+    "same_heldout_ids_as_120b": true,
+    "languages": {
+      "java": {
+        "methods": {
+          "traceable": {
+            "summary": {
+              "valid_json": 1.0,
+              "valid_output_schema": 1.0,
+              "schema_valid_rate": 1.0,
+              "traceability": 1.0,
+              "evidence_support": 0.16856945561145267,
+              "nonempty": 1.0,
+              "test_case_count": 2.395,
+              "assertion_rate": 1.0,
+              "reference_token_f1": 0.21543137756792305,
+              "assumptions_count": 3.15,
+              "latency_seconds": 4.139308180002845,
+              "prompt_tokens": 731.22,
+              "completion_tokens": 3212.35,
+              "n": 200
+            },
+            "evaluation_report": "results\\req2test-expanded-200-java-20b\\traceable.evaluation.json",
+            "outputs": "results\\req2test-expanded-200-java-20b\\traceable.jsonl"
+          },
+          "rag": {
+            "summary": {
+              "valid_json": 0.995,
+              "valid_output_schema": 0.995,
+              "schema_valid_rate": 0.995,
+              "traceability": 0.995,
+              "evidence_support": 0.16688387747450378,
+              "nonempty": 0.995,
+              "test_case_count": 4.08,
+              "assertion_rate": 0.995,
+              "reference_token_f1": 0.2359100946188791,
+              "assumptions_count": 3.925,
+              "latency_seconds": 5.143127511498751,
+              "prompt_tokens": 3112.025,
+              "completion_tokens": 3945.33,
+              "n": 200
+            },
+            "evaluation_report": "results\\req2test-expanded-200-java-20b\\rag.evaluation.json",
+            "outputs": "results\\req2test-expanded-200-java-20b\\rag.jsonl"
+          }
+        },
+        "paired_differences": {
+          "assertion_rate": {
+            "mean_difference_b_minus_a": -0.005,
+            "bootstrap_95_ci": [
+              -0.015,
+              0.0
+            ]
+          },
+          "completion_tokens": {
+            "mean_difference_b_minus_a": 732.98,
+            "bootstrap_95_ci": [
+              410.015,
+              1056.5
+            ]
+          },
+          "evidence_support": {
+            "mean_difference_b_minus_a": -0.0016855781369489124,
+            "bootstrap_95_ci": [
+              -0.016699636553110922,
+              0.013883295733122736
+            ]
+          },
+          "latency_seconds": {
+            "mean_difference_b_minus_a": 1.0038193314959063,
+            "bootstrap_95_ci": [
+              0.6548444300022674,
+              1.3481762704916764
+            ]
+          },
+          "nonempty": {
+            "mean_difference_b_minus_a": -0.005,
+            "bootstrap_95_ci": [
+              -0.015,
+              0.0
+            ]
+          },
+          "prompt_tokens": {
+            "mean_difference_b_minus_a": 2380.805,
+            "bootstrap_95_ci": [
+              2328.905,
+              2433.32
+            ]
+          },
+          "reference_token_f1": {
+            "mean_difference_b_minus_a": 0.020478717050956052,
+            "bootstrap_95_ci": [
+              0.010250782253984807,
+              0.030383058557262595
+            ]
+          },
+          "schema_valid_rate": {
+            "mean_difference_b_minus_a": -0.005,
+            "bootstrap_95_ci": [
+              -0.015,
+              0.0
+            ]
+          },
+          "test_case_count": {
+            "mean_difference_b_minus_a": 1.685,
+            "bootstrap_95_ci": [
+              1.38,
+              1.995
+            ]
+          },
+          "traceability": {
+            "mean_difference_b_minus_a": -0.005,
+            "bootstrap_95_ci": [
+              -0.015,
+              0.0
+            ]
+          },
+          "valid_json": {
+            "mean_difference_b_minus_a": -0.005,
+            "bootstrap_95_ci": [
+              -0.015,
+              0.0
+            ]
+          },
+          "valid_output_schema": {
+            "mean_difference_b_minus_a": -0.005,
+            "bootstrap_95_ci": [
+              -0.015,
+              0.0
+            ]
+          }
+        },
+        "paired_comparison": "results\\req2test-expanded-200-java-20b\\paired-comparison.json"
+      },
+      "php": {
+        "methods": {
+          "traceable": {
+            "summary": {
+              "valid_json": 0.955,
+              "valid_output_schema": 0.955,
+              "schema_valid_rate": 0.955,
+              "traceability": 0.955,
+              "evidence_support": 0.1563281995447513,
+              "nonempty": 0.97,
+              "test_case_count": 2.55,
+              "assertion_rate": 0.955,
+              "reference_token_f1": 0.2152569935677452,
+              "assumptions_count": 2.68,
+              "latency_seconds": 5.045187023000908,
+              "prompt_tokens": 712.78,
+              "completion_tokens": 4021.09,
+              "n": 200
+            },
+            "evaluation_report": "results\\req2test-expanded-200-php-20b\\traceable.evaluation.json",
+            "outputs": "results\\req2test-expanded-200-php-20b\\traceable.jsonl"
+          },
+          "rag": {
+            "summary": {
+              "valid_json": 0.97,
+              "valid_output_schema": 0.97,
+              "schema_valid_rate": 0.97,
+              "traceability": 0.97,
+              "evidence_support": 0.15933638669439223,
+              "nonempty": 0.98,
+              "test_case_count": 3.595,
+              "assertion_rate": 0.97,
+              "reference_token_f1": 0.2605550854647889,
+              "assumptions_count": 3.195,
+              "latency_seconds": 5.02101981049811,
+              "prompt_tokens": 3644.16,
+              "completion_tokens": 3907.31,
+              "n": 200
+            },
+            "evaluation_report": "results\\req2test-expanded-200-php-20b\\rag.evaluation.json",
+            "outputs": "results\\req2test-expanded-200-php-20b\\rag.jsonl"
+          }
+        },
+        "paired_differences": {
+          "assertion_rate": {
+            "mean_difference_b_minus_a": 0.015,
+            "bootstrap_95_ci": [
+              -0.02,
+              0.055
+            ]
+          },
+          "completion_tokens": {
+            "mean_difference_b_minus_a": -113.78,
+            "bootstrap_95_ci": [
+              -487.225,
+              270.305
+            ]
+          },
+          "evidence_support": {
+            "mean_difference_b_minus_a": 0.00300818714964093,
+            "bootstrap_95_ci": [
+              -0.013310933245684395,
+              0.019384883380669862
+            ]
+          },
+          "latency_seconds": {
+            "mean_difference_b_minus_a": -0.024167212502798064,
+            "bootstrap_95_ci": [
+              -0.4208613580011297,
+              0.3751863579964265
+            ]
+          },
+          "nonempty": {
+            "mean_difference_b_minus_a": 0.01,
+            "bootstrap_95_ci": [
+              -0.02,
+              0.04
+            ]
+          },
+          "prompt_tokens": {
+            "mean_difference_b_minus_a": 2931.38,
+            "bootstrap_95_ci": [
+              2886.47,
+              2975.945
+            ]
+          },
+          "reference_token_f1": {
+            "mean_difference_b_minus_a": 0.04529809189704366,
+            "bootstrap_95_ci": [
+              0.0326854268367217,
+              0.057868989912707065
+            ]
+          },
+          "schema_valid_rate": {
+            "mean_difference_b_minus_a": 0.015,
+            "bootstrap_95_ci": [
+              -0.025,
+              0.055
+            ]
+          },
+          "test_case_count": {
+            "mean_difference_b_minus_a": 1.045,
+            "bootstrap_95_ci": [
+              0.69,
+              1.4
+            ]
+          },
+          "traceability": {
+            "mean_difference_b_minus_a": 0.015,
+            "bootstrap_95_ci": [
+              -0.02,
+              0.055
+            ]
+          },
+          "valid_json": {
+            "mean_difference_b_minus_a": 0.015,
+            "bootstrap_95_ci": [
+              -0.02,
+              0.05
+            ]
+          },
+          "valid_output_schema": {
+            "mean_difference_b_minus_a": 0.015,
+            "bootstrap_95_ci": [
+              -0.02,
+              0.055
+            ]
+          }
+        },
+        "paired_comparison": "results\\req2test-expanded-200-php-20b\\paired-comparison.json"
+      }
+    },
+    "cross_model_comparisons": {
+      "java": {
+        "traceable": "results\\req2test-expanded-200-java\\cross-model-traceable-comparison.json",
+        "rag": "results\\req2test-expanded-200-java\\cross-model-rag-comparison.json"
+      },
+      "php": {
+        "traceable": "results\\req2test-expanded-200-php\\cross-model-traceable-comparison.json",
+        "rag": "results\\req2test-expanded-200-php\\cross-model-rag-comparison.json"
+      }
+    },
+    "budget_ledger": "results/groq-budget-ledger-20b.json",
+    "max_cost_usd": 18,
+    "max_completion_tokens": 8192
+  },
+  "cost_accounting": {
+    "gpt_oss_120b_ledger": 1.9686081,
+    "gpt_oss_20b_ledger": 1.07593965,
+    "combined_total_usd": 3.04458555,
+    "user_limit_usd": 20,
+    "project_total_ledger": "results/groq-budget-total.json",
+    "notes": "Project ledger is the conservative shared ceiling; per-model ledgers preserve model-specific accounting, and the 120B ledger includes RESTestBench comparator use."
+  }
+}

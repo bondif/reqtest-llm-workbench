@@ -1,0 +1,290 @@
+{
+  "benchmark": "RESTestBench FastAPI requirements 1-5",
+  "dataset": "Public RESTestBench; cached spec and running FastAPI service",
+  "model": "openai/gpt-oss-20b via Groq",
+  "temperature": 0,
+  "timeout_seconds": 180,
+  "arms": {
+    "historical_cached_contract": {
+      "run_id": "reqtest_adapter_20261010_100407",
+      "requirements": 5,
+      "valid_service_passes": 5,
+      "mutants_killed": 13,
+      "mutants_total": 14,
+      "mutants_attempted": 14,
+      "mutants_skipped": 0,
+      "generation_cost_usd": 0.00736755,
+      "per_requirement": [
+        {
+          "requirement_id": 1,
+          "valid_service_pass": true,
+          "mutants_killed": 3,
+          "mutants_total": 3,
+          "mutant_ids_killed": [
+            0,
+            1,
+            2
+          ],
+          "source_sha256": "00c8959e42d920982ccb0531ae4b78822e3c0778960f97512ec1b66f8c152b79",
+          "audit_sha256": "656947e8e2ca054d3a59de6c485f408901220c41557bff70a79d441cd95e98bd",
+          "spec_source": null,
+          "cached_spec_sha256": null,
+          "runtime_spec_sha256": null
+        },
+        {
+          "requirement_id": 2,
+          "valid_service_pass": true,
+          "mutants_killed": 3,
+          "mutants_total": 3,
+          "mutant_ids_killed": [
+            0,
+            1,
+            2
+          ],
+          "source_sha256": "022e51754920a02e6c369e79ac6300e3221dd75b796befa4c9dbafc9047e3761",
+          "audit_sha256": "26a40dd87ca615612d029d6543e2d0f3548ede493a9bcfa6628e81b30cd640e0",
+          "spec_source": null,
+          "cached_spec_sha256": null,
+          "runtime_spec_sha256": null
+        },
+        {
+          "requirement_id": 3,
+          "valid_service_pass": true,
+          "mutants_killed": 2,
+          "mutants_total": 2,
+          "mutant_ids_killed": [
+            0,
+            1
+          ],
+          "source_sha256": "90e58b441d6c9cdccb36da89dc6cd2ea55cca3a36059c9e822abf7956698df00",
+          "audit_sha256": "26a40dd87ca615612d029d6543e2d0f3548ede493a9bcfa6628e81b30cd640e0",
+          "spec_source": null,
+          "cached_spec_sha256": null,
+          "runtime_spec_sha256": null
+        },
+        {
+          "requirement_id": 4,
+          "valid_service_pass": true,
+          "mutants_killed": 3,
+          "mutants_total": 3,
+          "mutant_ids_killed": [
+            0,
+            1,
+            2
+          ],
+          "source_sha256": "f8bd61e6bf2740dbf713b50fd182f023d687e746cc629a5d0c5ae4987285f71a",
+          "audit_sha256": "26a40dd87ca615612d029d6543e2d0f3548ede493a9bcfa6628e81b30cd640e0",
+          "spec_source": null,
+          "cached_spec_sha256": null,
+          "runtime_spec_sha256": null
+        },
+        {
+          "requirement_id": 5,
+          "valid_service_pass": true,
+          "mutants_killed": 2,
+          "mutants_total": 3,
+          "mutant_ids_killed": [
+            0,
+            1
+          ],
+          "source_sha256": "e571e3e22e4057115ffd9f0c32e48444105a520bd5f3e94db1251472dda38fa0",
+          "audit_sha256": "26a40dd87ca615612d029d6543e2d0f3548ede493a9bcfa6628e81b30cd640e0",
+          "spec_source": null,
+          "cached_spec_sha256": null,
+          "runtime_spec_sha256": null
+        }
+      ]
+    },
+    "current_cached_contract": {
+      "run_id": "reqtest_adapter_20261010_140136",
+      "requirements": 5,
+      "valid_service_passes": 5,
+      "mutants_killed": 12,
+      "mutants_total": 14,
+      "mutants_attempted": 14,
+      "mutants_skipped": 0,
+      "generation_cost_usd": 0.004082775,
+      "per_requirement": [
+        {
+          "requirement_id": 1,
+          "valid_service_pass": true,
+          "mutants_killed": 3,
+          "mutants_total": 3,
+          "mutant_ids_killed": [
+            0,
+            1,
+            2
+          ],
+          "source_sha256": "bf994fe0d244cfc242864e03ca76e046ac456b96f4fc1d2f97d888bdc4893d92",
+          "audit_sha256": "70078a7a793ab8c14ca8384d18750de09de10dc9af1d8e17e185bb0f50003aca",
+          "spec_source": "cached specification",
+          "cached_spec_sha256": "cda6bfd5a9bb6b6b94432a8c4d70f0337d811825227076b94235dc1c32a66bc9",
+          "runtime_spec_sha256": null
+        },
+        {
+          "requirement_id": 2,
+          "valid_service_pass": true,
+          "mutants_killed": 3,
+          "mutants_total": 3,
+          "mutant_ids_killed": [
+            0,
+            1,
+            2
+          ],
+          "source_sha256": "5f2254aef457b43ae0b8358c4992741e684515c3040d6173a6048c25906c46ce",
+          "audit_sha256": "75f13c2e76780ff6e2dec49af8d2964f393ef0c6c6f263b74ada9416d5e05f98",
+          "spec_source": "cached specification",
+          "cached_spec_sha256": "cda6bfd5a9bb6b6b94432a8c4d70f0337d811825227076b94235dc1c32a66bc9",
+          "runtime_spec_sha256": null
+        },
+        {
+          "requirement_id": 3,
+          "valid_service_pass": true,
+          "mutants_killed": 2,
+          "mutants_total": 2,
+          "mutant_ids_killed": [
+            0,
+            1
+          ],
+          "source_sha256": "005626e9ead242cfaba4ac97d3960085a17137778a6c7d0b4514f34337d0dc65",
+          "audit_sha256": "78fa0273fe660bb8496f5d46797756c03ba5cd44c08538b4fe72ea4743cc2218",
+          "spec_source": "cached specification",
+          "cached_spec_sha256": "cda6bfd5a9bb6b6b94432a8c4d70f0337d811825227076b94235dc1c32a66bc9",
+          "runtime_spec_sha256": null
+        },
+        {
+          "requirement_id": 4,
+          "valid_service_pass": true,
+          "mutants_killed": 3,
+          "mutants_total": 3,
+          "mutant_ids_killed": [
+            0,
+            1,
+            2
+          ],
+          "source_sha256": "b6fb6f4dd21c0a9da9fb0dcb9b2bac76db7dd505cb7c5eaca3730eeac18fa0ec",
+          "audit_sha256": "9f41e25be555c31ca9db3cc838fea2896bdc7e31ca44787e1eeab64c1ee6c54d",
+          "spec_source": "cached specification",
+          "cached_spec_sha256": "cda6bfd5a9bb6b6b94432a8c4d70f0337d811825227076b94235dc1c32a66bc9",
+          "runtime_spec_sha256": null
+        },
+        {
+          "requirement_id": 5,
+          "valid_service_pass": true,
+          "mutants_killed": 1,
+          "mutants_total": 3,
+          "mutant_ids_killed": [
+            0
+          ],
+          "source_sha256": "31eada822f6a7f29767e40ed3c499f51cac8309eb95a8c14c91fdc2827728901",
+          "audit_sha256": "5e406b95f97e24902a1e9e3b14f7a501ffa45e9b919cdfb9e89999900e9d2a8e",
+          "spec_source": "cached specification",
+          "cached_spec_sha256": "cda6bfd5a9bb6b6b94432a8c4d70f0337d811825227076b94235dc1c32a66bc9",
+          "runtime_spec_sha256": null
+        }
+      ]
+    },
+    "current_live_contract": {
+      "run_id": "reqtest_adapter_20261010_143107",
+      "requirements": 5,
+      "valid_service_passes": 5,
+      "mutants_killed": 12,
+      "mutants_total": 14,
+      "mutants_attempted": 14,
+      "mutants_skipped": 0,
+      "generation_cost_usd": 0.004313175,
+      "per_requirement": [
+        {
+          "requirement_id": 1,
+          "valid_service_pass": true,
+          "mutants_killed": 3,
+          "mutants_total": 3,
+          "mutant_ids_killed": [
+            0,
+            1,
+            2
+          ],
+          "source_sha256": "221840e5642aa7cb70fa37a8dfc5daa0a5137859070d2857146bb39da78c2834",
+          "audit_sha256": "d554cd8d9459783527c4eedbea6cb445ffa619179390ef9fd1fdb938c8101d75",
+          "spec_source": "live service OpenAPI",
+          "cached_spec_sha256": "cda6bfd5a9bb6b6b94432a8c4d70f0337d811825227076b94235dc1c32a66bc9",
+          "runtime_spec_sha256": "525f5b95081a683a8982a255bc39b12f4fa1e00e009c55b00ddfa4b042c0840c"
+        },
+        {
+          "requirement_id": 2,
+          "valid_service_pass": true,
+          "mutants_killed": 3,
+          "mutants_total": 3,
+          "mutant_ids_killed": [
+            0,
+            1,
+            2
+          ],
+          "source_sha256": "7995f61dce8e793a6e98ef8ea8df17a9468f48659444052615d0ee61f117f02a",
+          "audit_sha256": "e21f645fc72ea6c3b6d1b1b2be627c1c1216f18b7e998effec39bd44d5a92d59",
+          "spec_source": "live service OpenAPI",
+          "cached_spec_sha256": "cda6bfd5a9bb6b6b94432a8c4d70f0337d811825227076b94235dc1c32a66bc9",
+          "runtime_spec_sha256": "525f5b95081a683a8982a255bc39b12f4fa1e00e009c55b00ddfa4b042c0840c"
+        },
+        {
+          "requirement_id": 3,
+          "valid_service_pass": true,
+          "mutants_killed": 2,
+          "mutants_total": 2,
+          "mutant_ids_killed": [
+            0,
+            1
+          ],
+          "source_sha256": "a05d3ea5d4ba8fd2b8396ecc03dcfae578778efc5d7c4a54e9b3d2b8d5c342dc",
+          "audit_sha256": "eb1e8ae34ce047aebe83c1114668da59455b3c4f85290d77b4578a813fd010b0",
+          "spec_source": "live service OpenAPI",
+          "cached_spec_sha256": "cda6bfd5a9bb6b6b94432a8c4d70f0337d811825227076b94235dc1c32a66bc9",
+          "runtime_spec_sha256": "525f5b95081a683a8982a255bc39b12f4fa1e00e009c55b00ddfa4b042c0840c"
+        },
+        {
+          "requirement_id": 4,
+          "valid_service_pass": true,
+          "mutants_killed": 3,
+          "mutants_total": 3,
+          "mutant_ids_killed": [
+            0,
+            1,
+            2
+          ],
+          "source_sha256": "3a48b5d1344b8000054031b4579e8aa82416a0f2a277accef3ffd12d47e51966",
+          "audit_sha256": "10e2137ee0bc420e05f8a9163ea2630c625f167bf88b659b6bdbe5a82df8b783",
+          "spec_source": "live service OpenAPI",
+          "cached_spec_sha256": "cda6bfd5a9bb6b6b94432a8c4d70f0337d811825227076b94235dc1c32a66bc9",
+          "runtime_spec_sha256": "525f5b95081a683a8982a255bc39b12f4fa1e00e009c55b00ddfa4b042c0840c"
+        },
+        {
+          "requirement_id": 5,
+          "valid_service_pass": true,
+          "mutants_killed": 1,
+          "mutants_total": 3,
+          "mutant_ids_killed": [
+            0
+          ],
+          "source_sha256": "a202318b65ac778f1c7c2aa8b8710b5991e80bdf803d0dbe47bf2da8f99115cf",
+          "audit_sha256": "f334dae39024aff93a128073c1305bfad57d9cd52678df56acd3930537d356ab",
+          "spec_source": "live service OpenAPI",
+          "cached_spec_sha256": "cda6bfd5a9bb6b6b94432a8c4d70f0337d811825227076b94235dc1c32a66bc9",
+          "runtime_spec_sha256": "525f5b95081a683a8982a255bc39b12f4fa1e00e009c55b00ddfa4b042c0840c"
+        }
+      ]
+    }
+  },
+  "matched_current_cached_vs_live": {
+    "same_model_prompt_and_linter": true,
+    "only_configured_difference": "REQTEST_USE_RUNTIME_OPENAPI=0 vs 1",
+    "valid_service_pass_difference": 0,
+    "mutant_kill_difference": 0,
+    "interpretation": "No observed score advantage for live OpenAPI on this five-requirement sample; live context provides runtime contract provenance and reflects schema differences."
+  },
+  "limitations": [
+    "Five requirements from one service; exploratory, not a powered general comparison.",
+    "One inference generation per requirement per arm; temperature zero does not remove provider nondeterminism.",
+    "RESTestBench's listed mutant set is finite and incomplete as a correctness oracle.",
+    "An earlier cached-contract run scored higher; results do not establish superiority over prior work."
+  ]
+}

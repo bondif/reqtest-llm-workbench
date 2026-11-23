@@ -1,0 +1,75 @@
+{
+  "interpretation": "Cross-model automated judge agreement only; not human inter-rater reliability.",
+  "gpt_oss_20b_ratings": "results\\raitg-four-service-120b\\human-review\\auto-judge\\ratings.csv",
+  "qwen_38_27b_ratings": "results\\raitg-four-service-120b\\human-review\\auto-judge-qwen38\\ratings.csv",
+  "common_artifacts": 160,
+  "rubric_agreement": {
+    "requirement_coverage_1_5": {
+      "linear_weighted_cohen_kappa": 0.6108327887896609,
+      "exact_agreement": 0.65,
+      "within_one_point_agreement": 0.95,
+      "mean_gpt_oss_20b": 4.30625,
+      "mean_qwen_38_27b": 4.175,
+      "spearman_item_score_correlation": 0.7437470918316352,
+      "overlapping_artifacts": 160
+    },
+    "test_correctness_1_5": {
+      "linear_weighted_cohen_kappa": 0.37003323219187995,
+      "exact_agreement": 0.48125,
+      "within_one_point_agreement": 0.875,
+      "mean_gpt_oss_20b": 4.5625,
+      "mean_qwen_38_27b": 4.00625,
+      "spearman_item_score_correlation": 0.5393201039329547,
+      "overlapping_artifacts": 160
+    },
+    "unsupported_claims_1_5": {
+      "linear_weighted_cohen_kappa": 0.17891299276883604,
+      "exact_agreement": 0.31875,
+      "within_one_point_agreement": 0.73125,
+      "mean_gpt_oss_20b": 2.2625,
+      "mean_qwen_38_27b": 2.1,
+      "spearman_item_score_correlation": 0.23467069168970484,
+      "overlapping_artifacts": 160
+    },
+    "actionability_1_5": {
+      "linear_weighted_cohen_kappa": 0.41160446744756213,
+      "exact_agreement": 0.6625,
+      "within_one_point_agreement": 0.8875,
+      "mean_gpt_oss_20b": 4.73125,
+      "mean_qwen_38_27b": 4.25,
+      "spearman_item_score_correlation": 0.5823498629706555,
+      "overlapping_artifacts": 160
+    }
+  },
+  "paired_primary_comparison": {
+    "gpt_oss_20b": {
+      "difference": -0.45,
+      "ci": [
+        -0.7250000000000001,
+        -0.1875
+      ],
+      "win_tie_loss": [
+        8,
+        45,
+        27
+      ]
+    },
+    "qwen_38_27b": {
+      "difference": -0.6875,
+      "ci": [
+        -0.9625,
+        -0.41250000000000003
+      ],
+      "win_tie_loss": [
+        12,
+        29,
+        39
+      ]
+    }
+  },
+  "limitations": [
+    "Both assessors are LLMs; agreement does not substitute for human reviewers.",
+    "Potential shared rubric and training-data biases remain.",
+    "A post-hoc sample from four services in one benchmark release; no project or seed replication."
+  ]
+}

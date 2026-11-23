@@ -1,0 +1,2 @@
+# Preserve published artifacts byte for byte, including JSONL and test source.
+* -text

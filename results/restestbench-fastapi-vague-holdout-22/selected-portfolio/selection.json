@@ -1,0 +1,307 @@
+{
+  "tool_name": "ReqTestReferenceGatedPortfolio",
+  "service": "fastapi",
+  "rule": "for each requirement select the earliest candidate that passes the unmutated reference; otherwise score zero",
+  "candidate_priority_order": [
+    "candidate_1",
+    "candidate_2",
+    "candidate_3"
+  ],
+  "selection_uses_mutant_results": false,
+  "selection_counts": {
+    "candidate_1": 15,
+    "candidate_2": 2,
+    "candidate_3": 0,
+    "neither_valid": 5
+  },
+  "requirement_count": 22,
+  "candidate_runs": [
+    {
+      "label": "candidate_1",
+      "run_dir": "C:\\Users\\Mohamed\\Desktop\\softwarex_st_llm_paper\\results\\restestbench-fastapi-vague-holdout-22\\traceable",
+      "config_sha256": "b659c052a07207130ec01435681e54e3cfaf33949ccd498ff6deabbcfccbdba9",
+      "generation_manifest_sha256": "2d1629ca2dcaa24adca6df82d4ac16dd441ee022bf671e205481db9d161b9496",
+      "execution_results_sha256": "2795bd50edb26a60532ebeed14489c1de2ded29bf43ec41014321768a1da0ac1"
+    },
+    {
+      "label": "candidate_2",
+      "run_dir": "C:\\Users\\Mohamed\\Desktop\\softwarex_st_llm_paper\\results\\restestbench-fastapi-vague-holdout-22\\contract",
+      "config_sha256": "05137a3491dcecfb3564e755bef2eb877d14c462d645fcd3ad01c987b3109ff7",
+      "generation_manifest_sha256": "86ace133e29e755fe05f4373757144bffce4bdf872d26bd37a4f9a826c85f448",
+      "execution_results_sha256": "c44c5722821ac7fd95cf3a56f47d6aae2e1ba9ff294cb2d014d2602414c8200b"
+    },
+    {
+      "label": "candidate_3",
+      "run_dir": "C:\\Users\\Mohamed\\Desktop\\softwarex_st_llm_paper\\results\\restestbench-fastapi-vague-holdout-22\\apitestgenie-prompt",
+      "config_sha256": "f014d8a0de039dc182a24ded1838821131c38c3ff94cdbc08973ee9ae637f2fd",
+      "generation_manifest_sha256": "834d4d92141d9654a70d42de8cd37df40cd8f50ea1a9741586f75d2be5430bec",
+      "execution_results_sha256": "47812dc374d9ec40c70c0821cfa4ea10c62a7ecaf514e3fdfd1ed3bbec130fda"
+    }
+  ],
+  "tests": [
+    {
+      "requirement_id": 2,
+      "selection": "candidate_1",
+      "test_file": "generated_tests/req_2/test_api.py",
+      "source_sha256": "3507dbe6dd88767981b6557499c19b01b4f4ddb4e67cea8c3d4c3903711c39e3",
+      "selected_valid_pass": true,
+      "candidate_valid_passes": {
+        "candidate_1": true,
+        "candidate_2": true,
+        "candidate_3": true
+      }
+    },
+    {
+      "requirement_id": 3,
+      "selection": "candidate_1",
+      "test_file": "generated_tests/req_3/test_api.py",
+      "source_sha256": "fb274ddafc7ebab64c4fc8f594e9e629065b1ce536df97a1637b7b994b6bca58",
+      "selected_valid_pass": true,
+      "candidate_valid_passes": {
+        "candidate_1": true,
+        "candidate_2": true,
+        "candidate_3": true
+      }
+    },
+    {
+      "requirement_id": 4,
+      "selection": "neither_valid",
+      "test_file": "generated_tests/req_4/test_api.py",
+      "source_sha256": null,
+      "selected_valid_pass": false,
+      "candidate_valid_passes": {
+        "candidate_1": false,
+        "candidate_2": false,
+        "candidate_3": false
+      }
+    },
+    {
+      "requirement_id": 5,
+      "selection": "candidate_2",
+      "test_file": "generated_tests/req_5/test_api.py",
+      "source_sha256": "600c6fa48a8d114b924da4ee09df02e30438ed82384be8220ad49991449ad51e",
+      "selected_valid_pass": true,
+      "candidate_valid_passes": {
+        "candidate_1": false,
+        "candidate_2": true,
+        "candidate_3": true
+      }
+    },
+    {
+      "requirement_id": 12,
+      "selection": "candidate_1",
+      "test_file": "generated_tests/req_12/test_api.py",
+      "source_sha256": "d2fc12bd7e39c0b61c41bb567027f53f2897ad48f33d58b6309975119788738b",
+      "selected_valid_pass": true,
+      "candidate_valid_passes": {
+        "candidate_1": true,
+        "candidate_2": true,
+        "candidate_3": true
+      }
+    },
+    {
+      "requirement_id": 18,
+      "selection": "neither_valid",
+      "test_file": "generated_tests/req_18/test_api.py",
+      "source_sha256": null,
+      "selected_valid_pass": false,
+      "candidate_valid_passes": {
+        "candidate_1": false,
+        "candidate_2": false,
+        "candidate_3": false
+      }
+    },
+    {
+      "requirement_id": 19,
+      "selection": "candidate_1",
+      "test_file": "generated_tests/req_19/test_api.py",
+      "source_sha256": "d005c282cac8a24e03f6d7ed9b446144c878cc572bfd4b8c0092bb8e557e2aca",
+      "selected_valid_pass": true,
+      "candidate_valid_passes": {
+        "candidate_1": true,
+        "candidate_2": true,
+        "candidate_3": true
+      }
+    },
+    {
+      "requirement_id": 23,
+      "selection": "candidate_1",
+      "test_file": "generated_tests/req_23/test_api.py",
+      "source_sha256": "217c5d8d39efc69166849cc04605e46a60de8b77ee511a8523314eca215c257d",
+      "selected_valid_pass": true,
+      "candidate_valid_passes": {
+        "candidate_1": true,
+        "candidate_2": true,
+        "candidate_3": true
+      }
+    },
+    {
+      "requirement_id": 25,
+      "selection": "candidate_1",
+      "test_file": "generated_tests/req_25/test_api.py",
+      "source_sha256": "1b8f04a7d39b67b53f3f3acc67e3006771b776bf24a09f013f7be3cddef3ea15",
+      "selected_valid_pass": true,
+      "candidate_valid_passes": {
+        "candidate_1": true,
+        "candidate_2": true,
+        "candidate_3": true
+      }
+    },
+    {
+      "requirement_id": 26,
+      "selection": "neither_valid",
+      "test_file": "generated_tests/req_26/test_api.py",
+      "source_sha256": null,
+      "selected_valid_pass": false,
+      "candidate_valid_passes": {
+        "candidate_1": false,
+        "candidate_2": false,
+        "candidate_3": false
+      }
+    },
+    {
+      "requirement_id": 28,
+      "selection": "candidate_1",
+      "test_file": "generated_tests/req_28/test_api.py",
+      "source_sha256": "9618db671080e8867687d741673ff62b355338e63952f5f44e5772f3ad0da045",
+      "selected_valid_pass": true,
+      "candidate_valid_passes": {
+        "candidate_1": true,
+        "candidate_2": true,
+        "candidate_3": true
+      }
+    },
+    {
+      "requirement_id": 35,
+      "selection": "neither_valid",
+      "test_file": "generated_tests/req_35/test_api.py",
+      "source_sha256": null,
+      "selected_valid_pass": false,
+      "candidate_valid_passes": {
+        "candidate_1": false,
+        "candidate_2": false,
+        "candidate_3": false
+      }
+    },
+    {
+      "requirement_id": 37,
+      "selection": "candidate_1",
+      "test_file": "generated_tests/req_37/test_api.py",
+      "source_sha256": "c3349899b3e78bdc3e852f8a94c6cb9b50b811bb5524e75d6411a64cdb1a31b1",
+      "selected_valid_pass": true,
+      "candidate_valid_passes": {
+        "candidate_1": true,
+        "candidate_2": false,
+        "candidate_3": true
+      }
+    },
+    {
+      "requirement_id": 40,
+      "selection": "neither_valid",
+      "test_file": "generated_tests/req_40/test_api.py",
+      "source_sha256": null,
+      "selected_valid_pass": false,
+      "candidate_valid_passes": {
+        "candidate_1": false,
+        "candidate_2": false,
+        "candidate_3": false
+      }
+    },
+    {
+      "requirement_id": 44,
+      "selection": "candidate_1",
+      "test_file": "generated_tests/req_44/test_api.py",
+      "source_sha256": "c47740fb76176d0a12d680609699ef2074838f8cd47d5bf36a6917bead7a2e91",
+      "selected_valid_pass": true,
+      "candidate_valid_passes": {
+        "candidate_1": true,
+        "candidate_2": true,
+        "candidate_3": false
+      }
+    },
+    {
+      "requirement_id": 45,
+      "selection": "candidate_2",
+      "test_file": "generated_tests/req_45/test_api.py",
+      "source_sha256": "357940736cb18ddd77360701b94e81a6a3ecc7bfcad0b03a6a69e1605f505232",
+      "selected_valid_pass": true,
+      "candidate_valid_passes": {
+        "candidate_1": false,
+        "candidate_2": true,
+        "candidate_3": false
+      }
+    },
+    {
+      "requirement_id": 47,
+      "selection": "candidate_1",
+      "test_file": "generated_tests/req_47/test_api.py",
+      "source_sha256": "7a20eb5b14e11974ad2087f8f7a555050c850a9d982c580ad4e23efe5057b51f",
+      "selected_valid_pass": true,
+      "candidate_valid_passes": {
+        "candidate_1": true,
+        "candidate_2": true,
+        "candidate_3": true
+      }
+    },
+    {
+      "requirement_id": 54,
+      "selection": "candidate_1",
+      "test_file": "generated_tests/req_54/test_api.py",
+      "source_sha256": "1a8659325abd44006f3dea80c5e66acd89da40b2c8656bbe16f9c79b72bd14bf",
+      "selected_valid_pass": true,
+      "candidate_valid_passes": {
+        "candidate_1": true,
+        "candidate_2": false,
+        "candidate_3": true
+      }
+    },
+    {
+      "requirement_id": 57,
+      "selection": "candidate_1",
+      "test_file": "generated_tests/req_57/test_api.py",
+      "source_sha256": "2ac341dd789a0b1b9788a8d4842440993b7bf52319131cc0942712f58714d8a8",
+      "selected_valid_pass": true,
+      "candidate_valid_passes": {
+        "candidate_1": true,
+        "candidate_2": true,
+        "candidate_3": true
+      }
+    },
+    {
+      "requirement_id": 58,
+      "selection": "candidate_1",
+      "test_file": "generated_tests/req_58/test_api.py",
+      "source_sha256": "5b07a93922c9da708f51b5f6da03f08b372fed40f5fb41abcdc94a2950f97f24",
+      "selected_valid_pass": true,
+      "candidate_valid_passes": {
+        "candidate_1": true,
+        "candidate_2": true,
+        "candidate_3": true
+      }
+    },
+    {
+      "requirement_id": 59,
+      "selection": "candidate_1",
+      "test_file": "generated_tests/req_59/test_api.py",
+      "source_sha256": "c3af37155ad80d55a7445aa2e379a909c3d67ecc18c104652fd1cbb91d63ac0a",
+      "selected_valid_pass": true,
+      "candidate_valid_passes": {
+        "candidate_1": true,
+        "candidate_2": true,
+        "candidate_3": true
+      }
+    },
+    {
+      "requirement_id": 63,
+      "selection": "candidate_1",
+      "test_file": "generated_tests/req_63/test_api.py",
+      "source_sha256": "639591226982508a061c280da1ea0042d1d69a4f1ca5a1e2daa10d4a610c2829",
+      "selected_valid_pass": true,
+      "candidate_valid_passes": {
+        "candidate_1": true,
+        "candidate_2": true,
+        "candidate_3": true
+      }
+    }
+  ]
+}

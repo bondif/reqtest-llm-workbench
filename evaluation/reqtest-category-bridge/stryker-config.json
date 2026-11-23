@@ -1,0 +1,9 @@
+{
+  "stryker-config": {
+    "disable-mix-mutants": true,
+    "mutation-level": "Advanced",
+    "additional-timeout": 5000,
+    "reporters": ["progress", "html", "json"],
+    "mutate": ["**/Services/CategoryService.cs"]
+  }
+}

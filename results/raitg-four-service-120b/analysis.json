@@ -1,0 +1,370 @@
+{
+  "design": "Post-hoc four-service matched GPT-OSS 120B comparison; equal weight per service; requirements resampled within service.",
+  "protocol": "evaluation/RAITG_120B_FOUR_SERVICE_PROTOCOL.md",
+  "model": "openai/gpt-oss-120b",
+  "provider": "Groq",
+  "temperature": 0,
+  "bootstrap": {
+    "replicates": 10000,
+    "seed": 20261011,
+    "unit": "requirement within service",
+    "ci": "percentile 95%"
+  },
+  "service_sample_sizes": {
+    "fastapi-task-manager": 40,
+    "fastapi-restful": 40,
+    "httpbin": 49,
+    "flaskr": 43
+  },
+  "arm_summaries": {
+    "reqtest_traceable": {
+      "fastapi-task-manager": {
+        "requirements": 40,
+        "valid": 21,
+        "valid_rate": 0.525,
+        "mean_requirement_mutant_score": 0.033796296296296297,
+        "named_mutants_killed": 21,
+        "all_mutants": 54
+      },
+      "fastapi-restful": {
+        "requirements": 40,
+        "valid": 15,
+        "valid_rate": 0.375,
+        "mean_requirement_mutant_score": 0.010326086956521738,
+        "named_mutants_killed": 8,
+        "all_mutants": 46
+      },
+      "httpbin": {
+        "requirements": 49,
+        "valid": 15,
+        "valid_rate": 0.30612244897959184,
+        "mean_requirement_mutant_score": 0.006464697680314361,
+        "named_mutants_killed": 37,
+        "all_mutants": 161
+      },
+      "flaskr": {
+        "requirements": 43,
+        "valid": 13,
+        "valid_rate": 0.3023255813953488,
+        "mean_requirement_mutant_score": 0.00872093023255814,
+        "named_mutants_killed": 10,
+        "all_mutants": 32
+      },
+      "equal_service_valid_rate": 0.3771120075937352,
+      "equal_service_requirement_mutant_score": 0.014827002791422635
+    },
+    "raitg_gptoss_reqonly": {
+      "fastapi-task-manager": {
+        "requirements": 40,
+        "valid": 0,
+        "valid_rate": 0.0,
+        "mean_requirement_mutant_score": 0.0,
+        "named_mutants_killed": 1,
+        "all_mutants": 54
+      },
+      "fastapi-restful": {
+        "requirements": 40,
+        "valid": 0,
+        "valid_rate": 0.0,
+        "mean_requirement_mutant_score": 0.0,
+        "named_mutants_killed": 1,
+        "all_mutants": 46
+      },
+      "httpbin": {
+        "requirements": 49,
+        "valid": 0,
+        "valid_rate": 0.0,
+        "mean_requirement_mutant_score": 0.0,
+        "named_mutants_killed": 0,
+        "all_mutants": 161
+      },
+      "flaskr": {
+        "requirements": 43,
+        "valid": 0,
+        "valid_rate": 0.0,
+        "mean_requirement_mutant_score": 0.0,
+        "named_mutants_killed": 3,
+        "all_mutants": 32
+      },
+      "equal_service_valid_rate": 0.0,
+      "equal_service_requirement_mutant_score": 0.0
+    },
+    "raitg_gptoss_full": {
+      "fastapi-task-manager": {
+        "requirements": 40,
+        "valid": 0,
+        "valid_rate": 0.0,
+        "mean_requirement_mutant_score": 0.0,
+        "named_mutants_killed": 1,
+        "all_mutants": 54
+      },
+      "fastapi-restful": {
+        "requirements": 40,
+        "valid": 0,
+        "valid_rate": 0.0,
+        "mean_requirement_mutant_score": 0.0,
+        "named_mutants_killed": 1,
+        "all_mutants": 46
+      },
+      "httpbin": {
+        "requirements": 49,
+        "valid": 1,
+        "valid_rate": 0.02040816326530612,
+        "mean_requirement_mutant_score": 0.0006337938902268982,
+        "named_mutants_killed": 5,
+        "all_mutants": 161
+      },
+      "flaskr": {
+        "requirements": 43,
+        "valid": 0,
+        "valid_rate": 0.0,
+        "mean_requirement_mutant_score": 0.0,
+        "named_mutants_killed": 4,
+        "all_mutants": 32
+      },
+      "equal_service_valid_rate": 0.00510204081632653,
+      "equal_service_requirement_mutant_score": 0.00015844847255672454
+    },
+    "raitg_published_reqonly": {
+      "fastapi-task-manager": {
+        "requirements": 40,
+        "valid": 23,
+        "valid_rate": 0.575,
+        "mean_requirement_mutant_score": 0.05185185185185185,
+        "named_mutants_killed": 24,
+        "all_mutants": 54
+      },
+      "fastapi-restful": {
+        "requirements": 40,
+        "valid": 5,
+        "valid_rate": 0.125,
+        "mean_requirement_mutant_score": 0.0,
+        "named_mutants_killed": 1,
+        "all_mutants": 46
+      },
+      "httpbin": {
+        "requirements": 49,
+        "valid": 18,
+        "valid_rate": 0.3673469387755102,
+        "mean_requirement_mutant_score": 0.013689948028901002,
+        "named_mutants_killed": 26,
+        "all_mutants": 161
+      },
+      "flaskr": {
+        "requirements": 43,
+        "valid": 6,
+        "valid_rate": 0.13953488372093023,
+        "mean_requirement_mutant_score": 0.0188953488372093,
+        "named_mutants_killed": 19,
+        "all_mutants": 32
+      },
+      "equal_service_valid_rate": 0.3017204556241101,
+      "equal_service_requirement_mutant_score": 0.021109287179490538
+    },
+    "raitg_published_full": {
+      "fastapi-task-manager": {
+        "requirements": 40,
+        "valid": 30,
+        "valid_rate": 0.75,
+        "mean_requirement_mutant_score": 0.11111111111111112,
+        "named_mutants_killed": 38,
+        "all_mutants": 54
+      },
+      "fastapi-restful": {
+        "requirements": 40,
+        "valid": 9,
+        "valid_rate": 0.225,
+        "mean_requirement_mutant_score": 0.005978260869565218,
+        "named_mutants_killed": 11,
+        "all_mutants": 46
+      },
+      "httpbin": {
+        "requirements": 49,
+        "valid": 26,
+        "valid_rate": 0.5306122448979592,
+        "mean_requirement_mutant_score": 0.0205349220433515,
+        "named_mutants_killed": 52,
+        "all_mutants": 161
+      },
+      "flaskr": {
+        "requirements": 43,
+        "valid": 8,
+        "valid_rate": 0.18604651162790697,
+        "mean_requirement_mutant_score": 0.0188953488372093,
+        "named_mutants_killed": 19,
+        "all_mutants": 32
+      },
+      "equal_service_valid_rate": 0.42291468913146657,
+      "equal_service_requirement_mutant_score": 0.03912991071530929
+    }
+  },
+  "comparisons": {
+    "traceable_minus_same_model_reqonly": {
+      "candidate": "reqtest_traceable",
+      "baseline": "raitg_gptoss_reqonly",
+      "equal_service_mean_requirement_mutant_score_difference": 0.014827002791422635,
+      "score_95_percentile_ci": [
+        0.009934991157456129,
+        0.01993499088450441
+      ],
+      "equal_service_validity_rate_difference": 0.3771120075937352,
+      "validity_95_percentile_ci": [
+        0.30555588514475557,
+        0.44921986236355005
+      ],
+      "requirement_win_tie_loss": [
+        41,
+        131,
+        0
+      ],
+      "per_service": {
+        "fastapi-task-manager": {
+          "score_difference": 0.033796296296296297,
+          "validity_difference": 0.525
+        },
+        "fastapi-restful": {
+          "score_difference": 0.010326086956521738,
+          "validity_difference": 0.375
+        },
+        "httpbin": {
+          "score_difference": 0.006464697680314361,
+          "validity_difference": 0.30612244897959184
+        },
+        "flaskr": {
+          "score_difference": 0.00872093023255814,
+          "validity_difference": 0.3023255813953488
+        }
+      }
+    },
+    "traceable_minus_same_model_full": {
+      "candidate": "reqtest_traceable",
+      "baseline": "raitg_gptoss_full",
+      "equal_service_mean_requirement_mutant_score_difference": 0.01466855431886591,
+      "score_95_percentile_ci": [
+        0.009775985181014484,
+        0.01979285912448662
+      ],
+      "equal_service_validity_rate_difference": 0.3720099667774086,
+      "validity_95_percentile_ci": [
+        0.3013259373516849,
+        0.4438419553868059
+      ],
+      "requirement_win_tie_loss": [
+        40,
+        131,
+        1
+      ],
+      "per_service": {
+        "fastapi-task-manager": {
+          "score_difference": 0.033796296296296297,
+          "validity_difference": 0.525
+        },
+        "fastapi-restful": {
+          "score_difference": 0.010326086956521738,
+          "validity_difference": 0.375
+        },
+        "httpbin": {
+          "score_difference": 0.0058309037900874635,
+          "validity_difference": 0.2857142857142857
+        },
+        "flaskr": {
+          "score_difference": 0.00872093023255814,
+          "validity_difference": 0.3023255813953488
+        }
+      }
+    },
+    "traceable_minus_published_full": {
+      "candidate": "reqtest_traceable",
+      "baseline": "raitg_published_full",
+      "equal_service_mean_requirement_mutant_score_difference": -0.024302907923886646,
+      "score_95_percentile_ci": [
+        -0.03377747269281828,
+        -0.015214281872490278
+      ],
+      "equal_service_validity_rate_difference": -0.04580268153773137,
+      "validity_95_percentile_ci": [
+        -0.13337683910773612,
+        0.04204734219269103
+      ],
+      "requirement_win_tie_loss": [
+        21,
+        96,
+        55
+      ],
+      "per_service": {
+        "fastapi-task-manager": {
+          "score_difference": -0.07731481481481481,
+          "validity_difference": -0.225
+        },
+        "fastapi-restful": {
+          "score_difference": 0.004347826086956522,
+          "validity_difference": 0.15
+        },
+        "httpbin": {
+          "score_difference": -0.01407022436303714,
+          "validity_difference": -0.22448979591836735
+        },
+        "flaskr": {
+          "score_difference": -0.010174418604651164,
+          "validity_difference": 0.11627906976744186
+        }
+      }
+    },
+    "traceable_minus_published_reqonly": {
+      "candidate": "reqtest_traceable",
+      "baseline": "raitg_published_reqonly",
+      "equal_service_mean_requirement_mutant_score_difference": -0.006282284388067905,
+      "score_95_percentile_ci": [
+        -0.014503913254196987,
+        0.0014569113572371348
+      ],
+      "equal_service_validity_rate_difference": 0.07539155196962506,
+      "validity_95_percentile_ci": [
+        -0.011906739439962039,
+        0.16312588989084004
+      ],
+      "requirement_win_tie_loss": [
+        26,
+        115,
+        31
+      ],
+      "per_service": {
+        "fastapi-task-manager": {
+          "score_difference": -0.018055555555555554,
+          "validity_difference": -0.05
+        },
+        "fastapi-restful": {
+          "score_difference": 0.010326086956521738,
+          "validity_difference": 0.25
+        },
+        "httpbin": {
+          "score_difference": -0.0072252503485866395,
+          "validity_difference": -0.061224489795918366
+        },
+        "flaskr": {
+          "score_difference": -0.010174418604651164,
+          "validity_difference": 0.16279069767441862
+        }
+      }
+    }
+  },
+  "inference_cost": {
+    "provider": "Groq",
+    "model": "openai/gpt-oss-120b",
+    "extension_start_model_usd": 1.9686081,
+    "extension_end_model_usd": 3.10179345,
+    "extension_model_cost_usd": 1.1331853500000002,
+    "model_extension_cap_usd": 5.0,
+    "extension_start_project_usd": 4.439866575,
+    "extension_end_project_usd": 5.573051925,
+    "project_hard_cap_usd": 20.0,
+    "max_completion_tokens": 8000
+  },
+  "limits": [
+    "All requirements and apps come from the public RAITG v5 corpus; this is not an external holdout.",
+    "The study is post hoc and uses one generation per requirement; no between-seed variability is estimated.",
+    "Four apps from one benchmark do not establish between-project generalization.",
+    "Published Claude artifacts are cross-model context; the matched comparisons are 120B vs 120B.",
+    "The result cannot prove global originality or superiority over every prior method."
+  ]
+}

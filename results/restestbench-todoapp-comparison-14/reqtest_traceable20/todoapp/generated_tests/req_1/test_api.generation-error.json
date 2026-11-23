@@ -1,0 +1,8 @@
+{
+  "strategy": "traceable",
+  "error_type": "InvalidGeneratedTest",
+  "error": [
+    "Generated Python has a syntax error at line 102: unterminated string literal (detected at line 102)."
+  ],
+  "spec_path": "C:\\Users\\Mohamed\\Desktop\\softwarex_st_llm_paper\\data\\cache\\RESTestBench\\services\\todoapp\\spec.json"
+}

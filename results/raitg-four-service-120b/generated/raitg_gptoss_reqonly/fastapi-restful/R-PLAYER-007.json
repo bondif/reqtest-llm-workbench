@@ -1,0 +1,36 @@
+{
+  "arm": "raitg_gptoss_reqonly",
+  "app": "fastapi-restful",
+  "requirement_id": "R-PLAYER-007",
+  "provider": "Groq",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0,
+  "max_completion_tokens": 8000,
+  "status": "complete",
+  "test_count": 3,
+  "verification_initial_ok": false,
+  "verification_initial_violations": [
+    "[coverage] test[0] missing trace to R-PLAYER-007",
+    "[coverage] test[1] missing trace to R-PLAYER-007",
+    "[coverage] test[2] missing trace to R-PLAYER-007"
+  ],
+  "repair_attempted": true,
+  "repair_accepted": true,
+  "raw_response_sha256": "2a4fd39b1792001f5e351696fa1af4cbb2d634300453511fb9e38d333a39f1d9",
+  "generated_sha256": "ac70b7c040a59413d0a4dad9415a347c9afe6eaca5d8020def81ae303f7982bf",
+  "inference_calls": [
+    {
+      "prompt_tokens": 2184,
+      "completion_tokens": 2363,
+      "estimated_cost_usd": 0.0017453999999999998,
+      "latency_seconds": 5.87162079999689
+    },
+    {
+      "prompt_tokens": 1773,
+      "completion_tokens": 1216,
+      "estimated_cost_usd": 0.00099555,
+      "latency_seconds": 3.1250416000839323
+    }
+  ],
+  "elapsed_seconds": 9.09295399999246
+}

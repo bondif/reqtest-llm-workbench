@@ -1,0 +1,106 @@
+{
+  "dataset": "RESTestBench FastAPI service",
+  "requirement_precision": "precise",
+  "model": "openai/gpt-oss-120b",
+  "provider": "Groq",
+  "temperature": 0.0,
+  "requirements": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "unit_of_analysis": "requirement-specific test; all tests were run on the valid service and the benchmark-provided mutants",
+  "results": [
+    {
+      "method": "ReqTest traceable",
+      "valid_implementation_passes": 5,
+      "valid_implementation_total": 5,
+      "mutants_killed": 14,
+      "mutants_total": 14,
+      "artifacts": [
+        "restestbench-reqtest-precise",
+        "restestbench-reqtest-fastapi-precise-2-5"
+      ]
+    },
+    {
+      "method": "RESTestBench golden tests",
+      "valid_implementation_passes": 5,
+      "valid_implementation_total": 5,
+      "mutants_killed": 14,
+      "mutants_total": 14,
+      "artifacts": [
+        "restestbench-golden-fastapi-1.evaluation.json",
+        "restestbench-golden-fastapi-2-5"
+      ]
+    },
+    {
+      "method": "RESTestBench single-step prompt, same Groq model",
+      "valid_implementation_passes": 5,
+      "valid_implementation_total": 5,
+      "mutants_killed": 14,
+      "mutants_total": 14,
+      "reported_generation_cost_usd": 0.00950625,
+      "artifacts": [
+        "restestbench-single-step-groq-fastapi-1",
+        "restestbench-single-step-groq-fastapi-2-5"
+      ]
+    },
+    {
+      "method": "ReqTest traceable with vague requirement",
+      "valid_implementation_passes": 1,
+      "valid_implementation_total": 1,
+      "mutants_killed": 2,
+      "mutants_total": 3,
+      "artifacts": [
+        "restestbench-reqtest-vague"
+      ]
+    }
+  ],
+  "interpretation": "On this small sample, ReqTest matched both the benchmark's golden tests and a same-model re-run of its single-step prompt. These results establish interoperability and feasibility, not superiority. Precise and vague versions of requirement 1 differed by one killed mutant, but n=1 is descriptive only.",
+  "limitations": [
+    "Only one REST API service and five precise requirements were included.",
+    "The single-step approach was re-run with Groq and GPT-OSS 120B; this is not the provider/model configuration used for the published paper results.",
+    "Mutants are manually specified for these requirements and may not represent all requirement faults.",
+    "The benchmark output labels valid_score as the number of mutants killed, not the valid-implementation pass rate; those counts are recorded separately here."
+  ],
+  "related_work": {
+    "RESTestBench": "https://arxiv.org/abs/2604.25862",
+    "RESTestBench_repository": "https://github.com/casablancahotelsoftware/RESTestBench",
+    "industry_requirement_test_generation": "https://arxiv.org/abs/2510.03641"
+  },
+  "cross_service_pilot": {
+    "service": "nestjs-realworld",
+    "requirement_ids": [
+      1
+    ],
+    "provider": "Groq",
+    "model": "openai/gpt-oss-120b",
+    "temperature": 0.0,
+    "results": [
+      {
+        "method": "ReqTest traceable",
+        "valid_implementation_passes": 1,
+        "valid_implementation_total": 1,
+        "mutants_killed": 2,
+        "mutants_total": 2,
+        "inference_cost_usd": 0.00168735,
+        "artifacts": [
+          "restestbench-nestjs-req1/reqtest"
+        ]
+      },
+      {
+        "method": "RESTestBench golden tests",
+        "valid_implementation_passes": 1,
+        "valid_implementation_total": 1,
+        "mutants_killed": 2,
+        "mutants_total": 2,
+        "artifacts": [
+          "restestbench-nestjs-req1/golden"
+        ]
+      }
+    ],
+    "interpretation": "Single requirement; ReqTest matches golden tests. Descriptive only."
+  }
+}

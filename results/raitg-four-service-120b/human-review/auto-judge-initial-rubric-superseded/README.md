@@ -1,0 +1,7 @@
+# Auxiliary automated judge
+
+This folder contains one blinded, exploratory Groq GPT-OSS 20B assessment of the same 160 anonymous artifacts in the human-review packet. The judge saw each requirement and artifact, but no condition labels. Ratings are one pass per artifact on the packet's four 1–5 rubric dimensions. `responses.jsonl` is an append-only audit log and can include failed attempts before the final successful response for an item; `ratings.csv` contains the final successful rating for each item. The private key remains in the sibling `private/` directory and must not be distributed with a blinded packet.
+
+The paired analysis favors published RAITG on perceived correctness: ReqTest minus RAITG −0.45 points (service-stratified percentile bootstrap 95% CI −0.70 to −0.2125; 8/44/28 wins/ties/losses). This is a single automated evaluator, not human evidence or an independent replication, and it does not replace executable mutation scoring.
+
+To reproduce ratings, set `GROQ_API_KEY`, configure `REQTEST_BASE_URL=https://api.groq.com/openai/v1`, and run `python evaluation/run_raitg_groq_judge.py` from the project root. The runner resumes successful item IDs and enforces both a $1 incremental 20B-model limit and the shared $20 project limit using `results/groq-budget-ledger-20b.json` and `results/groq-budget-total.json`. To reproduce the score summary without inference, run `python evaluation/analyze_raitg_auto_judge.py`.

@@ -1,0 +1,17 @@
+# Acceptance-test generation prior-art audit
+
+Checked 2026-10-12 against the primary paper records. This is a focused source audit, not a systematic review.
+
+## Ferreira et al., AST 2025
+
+*Acceptance Test Generation with Large Language Models: An Industrial Case Study* presents two tools: AutoUAT generates Gherkin scenarios from user stories, and Test Flow converts those scenarios, with the story and page HTML, into executable Cypress/TypeScript scripts. The study reports use at an automotive software company. For its 13-story/50-scenario Test Flow experiment, generated scripts had 100% syntactic correctness and 60% semantic relevance before context/correction; the paper reports 92% after adding context or minor fixes. AutoUAT scenarios were judged helpful in 62/65 feedback responses. The public paper says the underlying industrial datasets are confidential/not disclosed. The paper names the tools but the cited version does not supply the data required for a like-for-like reproduction here.
+
+This is direct prior art for LLM-supported natural-language requirement/story → executable acceptance-test software and industrial workflow integration. Its target is browser/UI acceptance testing with available page HTML and Gherkin intermediates; it does not appear to evaluate RESTestBench requirement-specific REST mutants. Consequently, it defeats a broad claim that an integrated software tool for translating requirements into executable tests is itself original, while leaving a target/evaluation distinction to be assessed. Sources: [AST 2025 proceedings record](https://doi.org/10.1109/ast66626.2025.00007), [author public paper](https://arxiv.org/abs/2504.07244).
+
+## Korraprolu et al., ISEC 2025
+
+*Test Case Generation for Requirements in Natural Language—An LLM Comparison Study* compares six public LLMs generating test cases from English technical requirements. The ISEC program abstract says generated cases are validated against a corresponding Simulink model and compared with quantitative coverage metrics. This is direct prior art for inference-based test generation from natural-language requirements with execution/model-based coverage evaluation, though the target is requirements for Simulink models rather than REST services, and the abstract does not establish that its data, prompts, or execution harness are publicly available. The linked author PDF endpoint returned 404 during this audit, so the conference abstract—not an inaccessible full paper—is the verified evidence. Source: [ISEC 2025 program record](https://conf.researchr.org/details/isec-2025/isec-2025-papers/7/Test-Case-Generation-for-Requirements-in-Natural-Language-An-LLM-Comparison-Study).
+
+## Claim consequence
+
+These works strengthen the case against broad methodological or software-bundle originality. ReqTest's verified differentiators remain its particular REST/API task, the public RESTestBench execution-plus-requirement-specific-mutation workflow, its broad set of inference/retrieval/prompt arms, and operational controls measured against pinned tools. The task, mutation benchmark, RAG, execution, and requirement traceability each have direct prior art; these differentiators are integration/scope properties until a broader source-level comparison and independent user evaluation demonstrate otherwise. Existing results still do not show test-quality superiority over the strongest published artifact or RESTestBench golden tests. No substitute for the unavailable confidential datasets was introduced, and no LLM inference was used.

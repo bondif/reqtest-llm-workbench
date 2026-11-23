@@ -1,0 +1,140 @@
+{
+  "design": "Exploratory two-level bootstrap: resample generation runs and requirements separately.",
+  "run_directories": [
+    "C:\\Users\\Mohamed\\Desktop\\softwarex_st_llm_paper\\results\\raitg-task-manager-120b",
+    "C:\\Users\\Mohamed\\Desktop\\softwarex_st_llm_paper\\results\\raitg-task-manager-120b-repeat2"
+  ],
+  "model": "openai/gpt-oss-120b",
+  "n_runs": 2,
+  "n_requirements_per_run": 40,
+  "n_mutants": 54,
+  "bootstrap_replicates": 10000,
+  "bootstrap_seed": 20261013,
+  "comparisons": {
+    "reqtest_traceable_minus_raitg_full": {
+      "mutant_score_difference": 0.017824074074074072,
+      "validity_difference": 0.3375,
+      "hierarchical_bootstrap_95pct_CI": {
+        "mutant_score_difference": [
+          -0.005555555555555555,
+          0.043287037037037034
+        ],
+        "validity_difference": [
+          0.15,
+          0.5125
+        ]
+      },
+      "per_run_effects": [
+        {
+          "mutant_score_difference": 0.018518518518518517,
+          "validity_difference": 0.375
+        },
+        {
+          "mutant_score_difference": 0.017129629629629627,
+          "validity_difference": 0.3
+        }
+      ]
+    },
+    "reqtest_contract_minus_raitg_full": {
+      "mutant_score_difference": 0.02384259259259259,
+      "validity_difference": 0.375,
+      "hierarchical_bootstrap_95pct_CI": {
+        "mutant_score_difference": [
+          -0.0023148148148148147,
+          0.050462962962962966
+        ],
+        "validity_difference": [
+          0.2,
+          0.55
+        ]
+      },
+      "per_run_effects": [
+        {
+          "mutant_score_difference": 0.024537037037037034,
+          "validity_difference": 0.4
+        },
+        {
+          "mutant_score_difference": 0.023148148148148147,
+          "validity_difference": 0.35
+        }
+      ]
+    },
+    "reqtest_traceable_minus_raitg_published_full": {
+      "mutant_score_difference": -0.012037037037037044,
+      "validity_difference": 0.0875,
+      "hierarchical_bootstrap_95pct_CI": {
+        "mutant_score_difference": [
+          -0.10162037037037037,
+          0.061342592592592594
+        ],
+        "validity_difference": [
+          -0.0875,
+          0.2625
+        ]
+      },
+      "per_run_effects": [
+        {
+          "mutant_score_difference": -0.012037037037037044,
+          "validity_difference": 0.1
+        },
+        {
+          "mutant_score_difference": -0.012037037037037044,
+          "validity_difference": 0.075
+        }
+      ]
+    },
+    "reqtest_contract_minus_raitg_published_full": {
+      "mutant_score_difference": -0.0060185185185185255,
+      "validity_difference": 0.125,
+      "hierarchical_bootstrap_95pct_CI": {
+        "mutant_score_difference": [
+          -0.08958333333333335,
+          0.06157407407407407
+        ],
+        "validity_difference": [
+          -0.05,
+          0.3
+        ]
+      },
+      "per_run_effects": [
+        {
+          "mutant_score_difference": -0.006018518518518525,
+          "validity_difference": 0.125
+        },
+        {
+          "mutant_score_difference": -0.0060185185185185255,
+          "validity_difference": 0.125
+        }
+      ]
+    },
+    "reqtest_contract_minus_reqtest_traceable": {
+      "mutant_score_difference": 0.0060185185185185185,
+      "validity_difference": 0.037500000000000006,
+      "hierarchical_bootstrap_95pct_CI": {
+        "mutant_score_difference": [
+          -0.016203703703703703,
+          0.030092592592592594
+        ],
+        "validity_difference": [
+          -0.075,
+          0.15
+        ]
+      },
+      "per_run_effects": [
+        {
+          "mutant_score_difference": 0.0060185185185185185,
+          "validity_difference": 0.025
+        },
+        {
+          "mutant_score_difference": 0.0060185185185185185,
+          "validity_difference": 0.05
+        }
+      ]
+    }
+  },
+  "limitations": [
+    "Only two generated runs on one previously used service and requirement set.",
+    "The fixed published comparator is rescored in each run environment and is not a new independent generation.",
+    "Intervals describe run and requirement resampling for this task set; they do not establish cross-service generalization or global originality."
+  ]
+}

@@ -1,0 +1,460 @@
+{
+  "strategy": "contract",
+  "static_linter": "reqtest.api_contract.lint_generated_test",
+  "spec_sha256": "cafe9170ca572488911d801cbf47ea8d3924bc838f17a8082ed59c8fc5bfc3e9",
+  "retrieval": {
+    "servers": [],
+    "securitySchemes": {
+      "OAuth2PasswordBearer": {
+        "type": "oauth2",
+        "flows": {
+          "password": {
+            "tokenUrl": "/api/v1/login/access-token",
+            "scopes": {}
+          }
+        }
+      }
+    },
+    "operations": [
+      {
+        "method": "POST",
+        "path": "/api/v1/items/",
+        "operationId": "items-create_item",
+        "summary": "Create Item",
+        "description": "Create new item.",
+        "tags": [
+          "items"
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "type": "object",
+              "required": [
+                "title"
+              ],
+              "properties": {
+                "title": {
+                  "type": "string"
+                },
+                "description": {
+                  "type": "string",
+                  "nullable": true,
+                  "alternatives": [
+                    {
+                      "type": "string"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "successResponses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "type": "object",
+                "required": [
+                  "title",
+                  "id",
+                  "owner_id"
+                ],
+                "properties": {
+                  "title": {
+                    "type": "string"
+                  },
+                  "description": {
+                    "type": "string",
+                    "nullable": true,
+                    "alternatives": [
+                      {
+                        "type": "string"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "id": {
+                    "type": "string",
+                    "format": "uuid"
+                  },
+                  "owner_id": {
+                    "type": "string",
+                    "format": "uuid"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "errorResponses": {
+          "422": {
+            "description": "Validation Error"
+          }
+        },
+        "authenticationRequired": true,
+        "security": [
+          {
+            "OAuth2PasswordBearer": []
+          }
+        ]
+      },
+      {
+        "method": "GET",
+        "path": "/api/v1/items/{id}",
+        "operationId": "items-read_item",
+        "summary": "Read Item",
+        "description": "Get item by ID.",
+        "tags": [
+          "items"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          }
+        ],
+        "successResponses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "type": "object",
+                "required": [
+                  "title",
+                  "id",
+                  "owner_id"
+                ],
+                "properties": {
+                  "title": {
+                    "type": "string"
+                  },
+                  "description": {
+                    "type": "string",
+                    "nullable": true,
+                    "alternatives": [
+                      {
+                        "type": "string"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "id": {
+                    "type": "string",
+                    "format": "uuid"
+                  },
+                  "owner_id": {
+                    "type": "string",
+                    "format": "uuid"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "errorResponses": {
+          "422": {
+            "description": "Validation Error"
+          }
+        },
+        "authenticationRequired": true,
+        "security": [
+          {
+            "OAuth2PasswordBearer": []
+          }
+        ]
+      },
+      {
+        "method": "PUT",
+        "path": "/api/v1/items/{id}",
+        "operationId": "items-update_item",
+        "summary": "Update Item",
+        "description": "Update an item.",
+        "tags": [
+          "items"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "type": "object",
+              "properties": {
+                "title": {
+                  "type": "string",
+                  "nullable": true,
+                  "alternatives": [
+                    {
+                      "type": "string"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "description": {
+                  "type": "string",
+                  "nullable": true,
+                  "alternatives": [
+                    {
+                      "type": "string"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "successResponses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "type": "object",
+                "required": [
+                  "title",
+                  "id",
+                  "owner_id"
+                ],
+                "properties": {
+                  "title": {
+                    "type": "string"
+                  },
+                  "description": {
+                    "type": "string",
+                    "nullable": true,
+                    "alternatives": [
+                      {
+                        "type": "string"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "id": {
+                    "type": "string",
+                    "format": "uuid"
+                  },
+                  "owner_id": {
+                    "type": "string",
+                    "format": "uuid"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "errorResponses": {
+          "422": {
+            "description": "Validation Error"
+          }
+        },
+        "authenticationRequired": true,
+        "security": [
+          {
+            "OAuth2PasswordBearer": []
+          }
+        ]
+      },
+      {
+        "method": "POST",
+        "path": "/api/v1/utils/test-email/",
+        "operationId": "utils-test_email",
+        "summary": "Test Email",
+        "description": "Test emails.",
+        "tags": [
+          "utils"
+        ],
+        "parameters": [
+          {
+            "name": "email_to",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "email"
+            }
+          }
+        ],
+        "successResponses": {
+          "201": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "type": "object",
+                "required": [
+                  "message"
+                ],
+                "properties": {
+                  "message": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "errorResponses": {
+          "422": {
+            "description": "Validation Error"
+          }
+        },
+        "authenticationRequired": true,
+        "security": [
+          {
+            "OAuth2PasswordBearer": []
+          }
+        ]
+      },
+      {
+        "method": "POST",
+        "path": "/api/v1/login/test-token",
+        "operationId": "login-test_token",
+        "summary": "Test Token",
+        "description": "Test access token",
+        "tags": [
+          "login"
+        ],
+        "successResponses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "type": "object",
+                "required": [
+                  "email",
+                  "id"
+                ],
+                "properties": {
+                  "email": {
+                    "type": "string",
+                    "format": "email"
+                  },
+                  "is_active": {
+                    "type": "boolean"
+                  },
+                  "is_superuser": {
+                    "type": "boolean"
+                  },
+                  "full_name": {
+                    "type": "string",
+                    "nullable": true,
+                    "alternatives": [
+                      {
+                        "type": "string"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "id": {
+                    "type": "string",
+                    "format": "uuid"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "authenticationRequired": true,
+        "security": [
+          {
+            "OAuth2PasswordBearer": []
+          }
+        ]
+      },
+      {
+        "method": "DELETE",
+        "path": "/api/v1/items/{id}",
+        "operationId": "items-delete_item",
+        "summary": "Delete Item",
+        "description": "Delete an item.",
+        "tags": [
+          "items"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          }
+        ],
+        "successResponses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "type": "object",
+                "required": [
+                  "message"
+                ],
+                "properties": {
+                  "message": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "errorResponses": {
+          "422": {
+            "description": "Validation Error"
+          }
+        },
+        "authenticationRequired": true,
+        "security": [
+          {
+            "OAuth2PasswordBearer": []
+          }
+        ]
+      }
+    ],
+    "spec_source": "live service OpenAPI",
+    "cached_spec_sha256": "cda6bfd5a9bb6b6b94432a8c4d70f0337d811825227076b94235dc1c32a66bc9",
+    "runtime_spec_url": "http://127.0.0.1:8000/api/v1/openapi.json",
+    "runtime_spec_sha256": "525f5b95081a683a8982a255bc39b12f4fa1e00e009c55b00ddfa4b042c0840c"
+  },
+  "effective_service_base_url": "http://127.0.0.1:8000",
+  "prompt_context_sha256": "37edf7b89d9dae50d69fafbbe699dfdbd8b4a31e2179d09bd68a6136037f91c5",
+  "initial_findings": [
+    "Generated request path '/api/v1/login/access-token' is not listed in the OpenAPI paths."
+  ],
+  "repair_attempts": 1,
+  "remaining_findings": [
+    "Generated request path '/api/v1/login/access-token' is not listed in the OpenAPI paths."
+  ],
+  "interpretation": "Static triage only; not a semantic correctness or execution guarantee."
+}

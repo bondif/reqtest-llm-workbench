@@ -1,0 +1,253 @@
+{
+  "benchmark": "RESTestBench nestjs-realworld precise",
+  "seed": 20261010,
+  "requirement_ids": [
+    3,
+    9,
+    10,
+    13,
+    23,
+    25
+  ],
+  "same_model_provider": "Groq openai/gpt-oss-20b",
+  "temperature": 0,
+  "timeout_seconds": 180,
+  "arms": {
+    "contract_20b": {
+      "model": "openai/gpt-oss-20b via Groq",
+      "temperature": 0,
+      "valid_passes": 2,
+      "requirements": 6,
+      "mutants_killed": 6,
+      "mutants_total": 16,
+      "mutants_skipped": 10,
+      "generation_cost_usd": 0.01153005,
+      "runner_output_dir": "data/cache/RESTestBench/results/reqtest_adapter_20261010_084737/nestjs-realworld",
+      "per_requirement": [
+        {
+          "requirement_id": 3,
+          "valid_pass": true,
+          "mutants_killed": 3,
+          "mutants_total": 3,
+          "mutants_skipped": 0,
+          "test_source": "data/cache/RESTestBench/results/reqtest_adapter_20261010_084737/nestjs-realworld/generated_tests/req_3/test_api.py",
+          "test_sha256": "5ce55817eec480b5f6f01085ea301c91881b74f1a067eae1a440bae762c9bfd8",
+          "posthoc_lint_findings": []
+        },
+        {
+          "requirement_id": 9,
+          "valid_pass": false,
+          "mutants_killed": 0,
+          "mutants_total": 2,
+          "mutants_skipped": 2,
+          "test_source": "data/cache/RESTestBench/results/reqtest_adapter_20261010_084737/nestjs-realworld/generated_tests/req_9/test_api.py",
+          "test_sha256": "e7d3cf0b8d305c32ce3781279bb84ef541d5310db2c9ec48eba700f69737b5fd",
+          "posthoc_lint_findings": []
+        },
+        {
+          "requirement_id": 10,
+          "valid_pass": false,
+          "mutants_killed": 0,
+          "mutants_total": 3,
+          "mutants_skipped": 3,
+          "test_source": "data/cache/RESTestBench/results/reqtest_adapter_20261010_084737/nestjs-realworld/generated_tests/req_10/test_api.py",
+          "test_sha256": "aeafe3d42deb852626ec0efe1b07b64bb2093440868ceeee59136a0d0f67939b",
+          "posthoc_lint_findings": []
+        },
+        {
+          "requirement_id": 13,
+          "valid_pass": false,
+          "mutants_killed": 0,
+          "mutants_total": 3,
+          "mutants_skipped": 3,
+          "test_source": "data/cache/RESTestBench/results/reqtest_adapter_20261010_084737/nestjs-realworld/generated_tests/req_13/test_api.py",
+          "test_sha256": "74ed15f40b1779a51f47d125ec0a776c67d08efb512e2d86f5011f84e995d355",
+          "posthoc_lint_findings": []
+        },
+        {
+          "requirement_id": 23,
+          "valid_pass": false,
+          "mutants_killed": 0,
+          "mutants_total": 2,
+          "mutants_skipped": 2,
+          "test_source": "data/cache/RESTestBench/results/reqtest_adapter_20261010_084737/nestjs-realworld/generated_tests/req_23/test_api.py",
+          "test_sha256": "bc3850d5aab2f9941b9af9a92604d94d8bbda8cf8f0b14c6b87661cea8535c74",
+          "posthoc_lint_findings": []
+        },
+        {
+          "requirement_id": 25,
+          "valid_pass": true,
+          "mutants_killed": 3,
+          "mutants_total": 3,
+          "mutants_skipped": 0,
+          "test_source": "data/cache/RESTestBench/results/reqtest_adapter_20261010_084737/nestjs-realworld/generated_tests/req_25/test_api.py",
+          "test_sha256": "59a59bfdb079eb6435234c01371e3a25ed5b581d89291e3afeef55bdfe492beb",
+          "posthoc_lint_findings": []
+        }
+      ],
+      "posthoc_static_lint": [
+        {
+          "requirement_id": 3,
+          "finding_count": 0,
+          "findings": []
+        },
+        {
+          "requirement_id": 9,
+          "finding_count": 0,
+          "findings": []
+        },
+        {
+          "requirement_id": 10,
+          "finding_count": 0,
+          "findings": []
+        },
+        {
+          "requirement_id": 13,
+          "finding_count": 0,
+          "findings": []
+        },
+        {
+          "requirement_id": 23,
+          "finding_count": 0,
+          "findings": []
+        },
+        {
+          "requirement_id": 25,
+          "finding_count": 0,
+          "findings": []
+        }
+      ]
+    },
+    "traceable_20b": {
+      "model": "openai/gpt-oss-20b via Groq",
+      "temperature": 0,
+      "valid_passes": 2,
+      "requirements": 6,
+      "mutants_killed": 6,
+      "mutants_total": 16,
+      "mutants_skipped": 10,
+      "generation_cost_usd": 0.0076329,
+      "runner_output_dir": "data/cache/RESTestBench/results/reqtest_adapter_20261010_090509/nestjs-realworld",
+      "per_requirement": [
+        {
+          "requirement_id": 3,
+          "valid_pass": true,
+          "mutants_killed": 3,
+          "mutants_total": 3,
+          "mutants_skipped": 0,
+          "test_source": "data/cache/RESTestBench/results/reqtest_adapter_20261010_090509/nestjs-realworld/generated_tests/req_3/test_api.py",
+          "test_sha256": "1d126efc2017f12a429977b0eee02570d0e9a48accd4e5927c106de9bc64f94c"
+        },
+        {
+          "requirement_id": 9,
+          "valid_pass": false,
+          "mutants_killed": 0,
+          "mutants_total": 2,
+          "mutants_skipped": 2,
+          "test_source": "data/cache/RESTestBench/results/reqtest_adapter_20261010_090509/nestjs-realworld/generated_tests/req_9/test_api.py",
+          "test_sha256": "e318a89d54c450e31debeb12c7689c4a2f10a74ac5465dfd020ef0d48d299091"
+        },
+        {
+          "requirement_id": 10,
+          "valid_pass": true,
+          "mutants_killed": 3,
+          "mutants_total": 3,
+          "mutants_skipped": 0,
+          "test_source": "data/cache/RESTestBench/results/reqtest_adapter_20261010_090509/nestjs-realworld/generated_tests/req_10/test_api.py",
+          "test_sha256": "ed9053e83340bf4414cec985d6fd2156b9ecb9a2ed066f88c1276b5c1ae61b4b"
+        },
+        {
+          "requirement_id": 13,
+          "valid_pass": false,
+          "mutants_killed": 0,
+          "mutants_total": 3,
+          "mutants_skipped": 3,
+          "test_source": "data/cache/RESTestBench/results/reqtest_adapter_20261010_090509/nestjs-realworld/generated_tests/req_13/test_api.py",
+          "test_sha256": "80876cdc3a191d7b481bc6b46a21590f62fc947a30e6afcba6100b899b293136"
+        },
+        {
+          "requirement_id": 23,
+          "valid_pass": false,
+          "mutants_killed": 0,
+          "mutants_total": 2,
+          "mutants_skipped": 2,
+          "test_source": "data/cache/RESTestBench/results/reqtest_adapter_20261010_090509/nestjs-realworld/generated_tests/req_23/test_api.py",
+          "test_sha256": "5b881247cec08ea70a6cea16acf3b0b7c4672763821626cb6f2f9214f3c432e6"
+        },
+        {
+          "requirement_id": 25,
+          "valid_pass": false,
+          "mutants_killed": 0,
+          "mutants_total": 3,
+          "mutants_skipped": 3,
+          "test_source": "data/cache/RESTestBench/results/reqtest_adapter_20261010_090509/nestjs-realworld/generated_tests/req_25/test_api.py",
+          "test_sha256": "6752b358aa66516d870143980d499c8b071e6414c8d68c72d431f5af4a411b31"
+        }
+      ]
+    }
+  },
+  "paired_results": [
+    {
+      "requirement_id": 3,
+      "contract_valid_pass": true,
+      "traceable_valid_pass": true,
+      "contract_mutants_killed": 3,
+      "traceable_mutants_killed": 3,
+      "contract_mutants_total": 3,
+      "traceable_mutants_total": 3
+    },
+    {
+      "requirement_id": 9,
+      "contract_valid_pass": false,
+      "traceable_valid_pass": false,
+      "contract_mutants_killed": 0,
+      "traceable_mutants_killed": 0,
+      "contract_mutants_total": 2,
+      "traceable_mutants_total": 2
+    },
+    {
+      "requirement_id": 10,
+      "contract_valid_pass": false,
+      "traceable_valid_pass": true,
+      "contract_mutants_killed": 0,
+      "traceable_mutants_killed": 3,
+      "contract_mutants_total": 3,
+      "traceable_mutants_total": 3
+    },
+    {
+      "requirement_id": 13,
+      "contract_valid_pass": false,
+      "traceable_valid_pass": false,
+      "contract_mutants_killed": 0,
+      "traceable_mutants_killed": 0,
+      "contract_mutants_total": 3,
+      "traceable_mutants_total": 3
+    },
+    {
+      "requirement_id": 23,
+      "contract_valid_pass": false,
+      "traceable_valid_pass": false,
+      "contract_mutants_killed": 0,
+      "traceable_mutants_killed": 0,
+      "contract_mutants_total": 2,
+      "traceable_mutants_total": 2
+    },
+    {
+      "requirement_id": 25,
+      "contract_valid_pass": true,
+      "traceable_valid_pass": false,
+      "contract_mutants_killed": 3,
+      "traceable_mutants_killed": 0,
+      "contract_mutants_total": 3,
+      "traceable_mutants_total": 3
+    }
+  ],
+  "finding": "Contract and traceable tie on aggregate runtime outcome (2/6 valid passes; 6/16 mutants killed; 10 mutations skipped), with different per-requirement wins. This does not show quality superiority. The contract run cost more, partly due a linter false positive fixed after the run.",
+  "caveats": [
+    "One seed and one service; descriptive paired outcome only.",
+    "Mutations are evaluated only when the test passes on the valid implementation.",
+    "Posthoc lint checks the final generated code; original pre-repair findings were not retained by the earlier adapter version.",
+    "RESTestBench runtime methods and model outputs may be nondeterministic.",
+    "A previous linter version did not recognize Python requests timeout= syntax and triggered unnecessary feedback calls; the linter was corrected after this run, and the saved final sources pass the corrected static timeout check. Runtime outcomes and actual spend are unchanged."
+  ]
+}

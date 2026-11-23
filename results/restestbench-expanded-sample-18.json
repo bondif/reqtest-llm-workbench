@@ -1,0 +1,135 @@
+{
+  "study": "restestbench-fastapi-contract-vs-traceable-expanded",
+  "protocol": "evaluation/RESTESTBENCH_EXPANDED_PROTOCOL.md",
+  "protocol_sha256": "e6d1e9db2b07a866f0fa64afa648c9eb6bdf28b5dba53cfcf1777a10974c2253",
+  "dataset_requirements_dir": "data/cache/RESTestBench/data/requirements/fastapi",
+  "sampling": {
+    "seed": 20261010,
+    "frame": "precise requirement IDs > 5",
+    "strata": {
+      "exactly_1_mutant": 6,
+      "exactly_2_mutants": 6,
+      "3_or_more_mutants": 6
+    }
+  },
+  "benchmark_commit": "4decc1e36ea3dd41b64ce3e3ac6a85bc72df36ae",
+  "arms": [
+    "reqtest_contract20",
+    "reqtest_traceable20"
+  ],
+  "model": "openai/gpt-oss-20b",
+  "provider": "Groq",
+  "temperature": 0,
+  "test_timeout_seconds": 60,
+  "requirements": [
+    {
+      "id": 12,
+      "mutant_count": 3,
+      "stratum": "3+",
+      "source_sha256": "4576355d2a6a515ac3d6368d4993403b2ecb77ab3be2fe62d1e7159be70e34ea"
+    },
+    {
+      "id": 18,
+      "mutant_count": 2,
+      "stratum": "2",
+      "source_sha256": "9369d7a802827a8ccdcec0fef83e962c1540d79d20cec865a8eb6a4991335488"
+    },
+    {
+      "id": 19,
+      "mutant_count": 3,
+      "stratum": "3+",
+      "source_sha256": "e872a8b6cf4abdcfd6a6924509961d41e2782af9b64c142a703fa41486d94993"
+    },
+    {
+      "id": 23,
+      "mutant_count": 3,
+      "stratum": "3+",
+      "source_sha256": "050ea653cd220327991e6f3aa7229adb1880063523bff8aaab0cd69657fa3fab"
+    },
+    {
+      "id": 25,
+      "mutant_count": 2,
+      "stratum": "2",
+      "source_sha256": "2ed4a15972ab90597888fc67d8597f5d527b478e83665d25648971dce762bb0a"
+    },
+    {
+      "id": 26,
+      "mutant_count": 2,
+      "stratum": "2",
+      "source_sha256": "d00b2f9e6d32b0fe926aa368fb37bb51bfa77344704b9aa12affb11602320ffe"
+    },
+    {
+      "id": 28,
+      "mutant_count": 3,
+      "stratum": "3+",
+      "source_sha256": "f3e2f6710168acfe1dd544c0b7f28e2e11e90058acb7fdbd9619f4545e3d78ec"
+    },
+    {
+      "id": 35,
+      "mutant_count": 3,
+      "stratum": "3+",
+      "source_sha256": "40387a2299a4a8ed22d6183c26946d80e431674d71ad1d6be8f4d5b1839db61e"
+    },
+    {
+      "id": 37,
+      "mutant_count": 2,
+      "stratum": "2",
+      "source_sha256": "36df0e05b21128f33c5a2b6b305af1bcde90831f16d2c2893c550e396997dae5"
+    },
+    {
+      "id": 40,
+      "mutant_count": 3,
+      "stratum": "3+",
+      "source_sha256": "1e506c8aee3a6a4c72458c23b673ca00befeadfa6446363a3fb0c9959b437439"
+    },
+    {
+      "id": 44,
+      "mutant_count": 2,
+      "stratum": "2",
+      "source_sha256": "e805172a4280e4c35005b6b63b105f39bed55381d4acaf875299b0db164e0f1a"
+    },
+    {
+      "id": 45,
+      "mutant_count": 2,
+      "stratum": "2",
+      "source_sha256": "7677dbff27b2e921ce83f3d20ca16f5f6fb5a27dd38018a51fcce4c1e77053d2"
+    },
+    {
+      "id": 47,
+      "mutant_count": 1,
+      "stratum": "1",
+      "source_sha256": "c911994f6c54fff00b73b275687e6038e06bcda3a328a83e3c3ab9956bc14dc1"
+    },
+    {
+      "id": 54,
+      "mutant_count": 1,
+      "stratum": "1",
+      "source_sha256": "77e6c84a7e82b0ce2451a0c721e32c2a6a688eb5cc2dd763504d0187ec17e3c8"
+    },
+    {
+      "id": 57,
+      "mutant_count": 1,
+      "stratum": "1",
+      "source_sha256": "b117549538a02afa3526d3b8dc5e5900915ca5b7d1061f8aedbee078fe17b101"
+    },
+    {
+      "id": 58,
+      "mutant_count": 1,
+      "stratum": "1",
+      "source_sha256": "8810c934caea024c9ca78bd726c8f46ea8006f7d9e1373c32e6618d6b0a4de27"
+    },
+    {
+      "id": 59,
+      "mutant_count": 1,
+      "stratum": "1",
+      "source_sha256": "12bf8525cedc99f90928e632111d855f93f7e4f3debdf3faebc5e6004e5b9f3a"
+    },
+    {
+      "id": 63,
+      "mutant_count": 1,
+      "stratum": "1",
+      "source_sha256": "61fcc64c86751945a424c594c2a8e6b58b7f2e7cbcc45992a1bcd288cee47f22"
+    }
+  ],
+  "status": "protocol and sample fixed before generation; execution pending"
+}

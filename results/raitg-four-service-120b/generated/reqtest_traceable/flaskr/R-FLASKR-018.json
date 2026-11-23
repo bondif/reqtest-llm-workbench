@@ -1,0 +1,15 @@
+{
+  "arm": "reqtest_traceable",
+  "app": "flaskr",
+  "requirement_id": "R-FLASKR-018",
+  "strategy": "traceable",
+  "provider": "Groq",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0,
+  "max_completion_tokens": 8000,
+  "status": "complete",
+  "reported_cost_delta": 0.00037365,
+  "ledger_cost_delta": 0.0003736499999997811,
+  "source_sha256": "bd479b83e0839b9e4f984ff889da5196abc2b632530e0698b607737b5a13fbf3",
+  "elapsed_seconds": 2.2930292000528425
+}

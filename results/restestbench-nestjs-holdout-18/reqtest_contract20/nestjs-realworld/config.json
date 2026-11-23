@@ -1,0 +1,33 @@
+{
+  "tool_name": "reqtest_contract20",
+  "interactive": false,
+  "service": "nestjs-realworld",
+  "requirements": [
+    2,
+    4,
+    5,
+    6,
+    7,
+    8,
+    11,
+    14,
+    15,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    26,
+    28,
+    29
+  ],
+  "phases": [
+    "generate",
+    "execute",
+    "evaluate"
+  ],
+  "use_precise": true,
+  "port": 3000,
+  "timestamp": "2026-10-10T16:22:41.632249"
+}

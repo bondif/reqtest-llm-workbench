@@ -1,0 +1,11 @@
+diff --git a/tools/single_step_tool/single_step_tool.py b/tools/single_step_tool/single_step_tool.py
+--- a/tools/single_step_tool/single_step_tool.py
++++ b/tools/single_step_tool/single_step_tool.py
+@@ -279,6 +279,7 @@ class ModelConfig(BaseModel):
+                     base_url=base_url,
+                     model=self.model_name,
+                     temperature=self.temperature,
++                    max_tokens=self.max_tokens or 8192,
+                     max_retries=3,
+                     timeout=360.0,
+                 )

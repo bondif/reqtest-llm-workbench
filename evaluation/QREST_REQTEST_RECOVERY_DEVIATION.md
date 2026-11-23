@@ -1,0 +1,7 @@
+# Recovery experiment deviation record
+
+Recorded 2026-10-12. Frozen protocol: [`QREST_REQTEST_RECOVERY_PROTOCOL.md`](QREST_REQTEST_RECOVERY_PROTOCOL.md).
+
+The first harness version used a custom exception for the Q-REST-at request failure and a 50-row/seed-42 ReqTest fixture (four sampled holdout rows). That was not exactly the frozen local HTTP-503/20-row fixture design. The harness was corrected before the results below were finalized: Q-REST-at now runs through the actual OpenAI SDK backed by `httpx.MockTransport`, which returns one HTTP 503 and has SDK retries disabled; ReqTest receives an HTTP 503 from its local OpenAI-compatible server. The ReqTest input fixture now has exactly 20 rows and seed 4, which yields four holdout cases under the software's deterministic SHA-256 split. Seed 4 was selected by checking only the partition count, not inference outputs or scores.
+
+The two tools necessarily receive different schema-valid success payloads (`[]` for Q-REST-at link output and a structured test-case object for ReqTest), and their four case texts/IDs are not matched. Therefore the metric is count of successful request/completion work preserved or replayed, not identical generated content, test accuracy, or task performance. The two endpoints are separate local mock transports with the same injected status/body behavior. Sensitivity tests were rerun with the corrected harness and are post-hoc. Report these limitations with all conclusions.

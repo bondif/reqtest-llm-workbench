@@ -1,0 +1,19 @@
+{
+  "groq-gpt-oss-120b": {
+    "alias": "groqoss120b",
+    "provider": "azure_openai_compatible",
+    "model_name": "openai/gpt-oss-120b",
+    "api_version": null,
+    "temperature": 0.0,
+    "max_tokens": 8192,
+    "costs": {
+      "input_per_1m": 0.15,
+      "output_per_1m": 0.60
+    },
+    "env_keys": {
+      "api_key": "GROQ_API_KEY",
+      "endpoint": "GROQ_BASE_URL"
+    },
+    "prompt_template": "zero_shot_default"
+  }
+}

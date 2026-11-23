@@ -1,0 +1,100 @@
+{
+  "status": "complete only for Java traceable arm; other repeat conditions incomplete after provider spend alert",
+  "n": 200,
+  "same_model": "openai/gpt-oss-120b via Groq",
+  "per_run": {
+    "run1": {
+      "valid_json": 1.0,
+      "valid_output_schema": 1.0,
+      "schema_valid_rate": 1.0,
+      "traceability": 1.0,
+      "evidence_support": 0.19503005133844717,
+      "nonempty": 1.0,
+      "test_case_count": 1.285,
+      "assertion_rate": 1.0,
+      "reference_token_f1": 0.20386447047779943,
+      "assumptions_count": 4.71,
+      "latency_seconds": 4.312966306996532,
+      "prompt_tokens": 755.02,
+      "completion_tokens": 1717.305,
+      "n": 200
+    },
+    "run2": {
+      "valid_json": 1.0,
+      "valid_output_schema": 1.0,
+      "schema_valid_rate": 1.0,
+      "traceability": 1.0,
+      "evidence_support": 0.20540515403562742,
+      "nonempty": 1.0,
+      "test_case_count": 1.26,
+      "assertion_rate": 1.0,
+      "reference_token_f1": 0.211804642769624,
+      "assumptions_count": 4.6,
+      "latency_seconds": 4.541783353997162,
+      "prompt_tokens": 750.38,
+      "completion_tokens": 1624.365,
+      "n": 200
+    }
+  },
+  "paired_differences_run2_minus_run1": {
+    "reference_token_f1": {
+      "mean": 0.007940172291824572,
+      "ci_95_case_bootstrap": [
+        0.0008531427598886523,
+        0.015094420593209463
+      ],
+      "fraction_case_run2_higher": 0.53,
+      "ties": 1
+    },
+    "evidence_support": {
+      "mean": 0.010375102697180267,
+      "ci_95_case_bootstrap": [
+        -0.001357940092930453,
+        0.022211267737659166
+      ],
+      "fraction_case_run2_higher": 0.385,
+      "ties": 53
+    },
+    "schema_valid_rate": {
+      "mean": 0.0,
+      "ci_95_case_bootstrap": [
+        0.0,
+        0.0
+      ],
+      "fraction_case_run2_higher": 0.0,
+      "ties": 200
+    },
+    "traceability": {
+      "mean": 0.0,
+      "ci_95_case_bootstrap": [
+        0.0,
+        0.0
+      ],
+      "fraction_case_run2_higher": 0.0,
+      "ties": 200
+    },
+    "assertion_rate": {
+      "mean": 0.0,
+      "ci_95_case_bootstrap": [
+        0.0,
+        0.0
+      ],
+      "fraction_case_run2_higher": 0.0,
+      "ties": 200
+    }
+  },
+  "paired_difference_bootstrap_replicates": 10000,
+  "paired_difference_bootstrap_seed": 20261011,
+  "repeat_output_stability": {
+    "raw_response_exact_matches": 0,
+    "code_exact_matches": 0,
+    "structured_case_list_exact_matches": 0,
+    "n": 200,
+    "raw_exact_agreement": 0.0,
+    "code_exact_agreement": 0.0,
+    "case_list_exact_agreement": 0.0,
+    "mean_code_character_similarity": 0.3249951813810861,
+    "mean_case_list_character_similarity": 0.35706245961788324,
+    "interpretation": "No outputs were text-identical across the two temperature-0 requests; automatic exact reproducibility is absent for this endpoint/run pair."
+  }
+}

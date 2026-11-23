@@ -1,0 +1,340 @@
+{
+  "strategy": "contract",
+  "static_linter": "reqtest.api_contract.lint_generated_test",
+  "spec_sha256": "5d509f1a17eb8935d4335a8310c0bc5e459e3b2147aa9ff37a1134963dfaa2a1",
+  "retrieval": {
+    "servers": [
+      "http://127.0.0.1:5000"
+    ],
+    "securitySchemes": {
+      "BearerAuth": {
+        "type": "http",
+        "scheme": "bearer",
+        "bearerFormat": "JWT"
+      }
+    },
+    "operations": [
+      {
+        "method": "GET",
+        "path": "/todos/{id}",
+        "operationId": "todos-get_by_id",
+        "summary": "Get a specific todo by ID",
+        "tags": [
+          "Todos"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer"
+            }
+          }
+        ],
+        "successResponses": {
+          "200": {
+            "description": "Todo found",
+            "content": {
+              "application/json": {
+                "type": "object",
+                "required": [
+                  "title"
+                ],
+                "properties": {
+                  "id": {
+                    "type": "integer"
+                  },
+                  "title": {
+                    "type": "string"
+                  },
+                  "isComplete": {
+                    "type": "boolean"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "authenticationRequired": true,
+        "security": [
+          {
+            "BearerAuth": []
+          }
+        ]
+      },
+      {
+        "method": "PUT",
+        "path": "/todos/{id}",
+        "operationId": "todos-update",
+        "summary": "Update a todo",
+        "tags": [
+          "Todos"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "type": "object",
+              "required": [
+                "title"
+              ],
+              "properties": {
+                "id": {
+                  "type": "integer"
+                },
+                "title": {
+                  "type": "string"
+                },
+                "isComplete": {
+                  "type": "boolean"
+                }
+              }
+            }
+          }
+        },
+        "successResponses": {
+          "200": {
+            "description": "Todo updated successfully"
+          }
+        },
+        "authenticationRequired": true,
+        "security": [
+          {
+            "BearerAuth": []
+          }
+        ]
+      },
+      {
+        "method": "DELETE",
+        "path": "/todos/{id}",
+        "operationId": "todos-delete",
+        "summary": "Delete a todo",
+        "tags": [
+          "Todos"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer"
+            }
+          }
+        ],
+        "successResponses": {
+          "200": {
+            "description": "Todo deleted successfully"
+          }
+        },
+        "authenticationRequired": true,
+        "security": [
+          {
+            "BearerAuth": []
+          }
+        ]
+      },
+      {
+        "method": "POST",
+        "path": "/todos",
+        "operationId": "todos-create",
+        "summary": "Create a new todo",
+        "tags": [
+          "Todos"
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "type": "object",
+              "required": [
+                "title"
+              ],
+              "properties": {
+                "id": {
+                  "type": "integer"
+                },
+                "title": {
+                  "type": "string"
+                },
+                "isComplete": {
+                  "type": "boolean"
+                }
+              }
+            }
+          }
+        },
+        "successResponses": {
+          "201": {
+            "description": "Todo created successfully",
+            "content": {
+              "application/json": {
+                "type": "object",
+                "required": [
+                  "title"
+                ],
+                "properties": {
+                  "id": {
+                    "type": "integer"
+                  },
+                  "title": {
+                    "type": "string"
+                  },
+                  "isComplete": {
+                    "type": "boolean"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "authenticationRequired": true,
+        "security": [
+          {
+            "BearerAuth": []
+          }
+        ]
+      },
+      {
+        "method": "GET",
+        "path": "/todos",
+        "operationId": "todos-get_all",
+        "summary": "Get all todos for the current user",
+        "tags": [
+          "Todos"
+        ],
+        "successResponses": {
+          "200": {
+            "description": "List of todos",
+            "content": {
+              "application/json": {
+                "type": "array",
+                "items": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "authenticationRequired": true,
+        "security": [
+          {
+            "BearerAuth": []
+          }
+        ]
+      },
+      {
+        "method": "POST",
+        "path": "/users/login",
+        "operationId": "users-login",
+        "summary": "Login and get access token",
+        "tags": [
+          "Users"
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "type": "object",
+              "required": [
+                "email",
+                "password"
+              ],
+              "properties": {
+                "email": {
+                  "type": "string",
+                  "format": "email"
+                },
+                "password": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        },
+        "successResponses": {
+          "200": {
+            "description": "Login successful",
+            "content": {
+              "application/json": {
+                "type": "object",
+                "properties": {
+                  "tokenType": {
+                    "type": "string"
+                  },
+                  "accessToken": {
+                    "type": "string"
+                  },
+                  "expiresIn": {
+                    "type": "integer"
+                  },
+                  "refreshToken": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "method": "POST",
+        "path": "/users/register",
+        "operationId": "users-register",
+        "summary": "Register a new user",
+        "tags": [
+          "Users"
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "type": "object",
+              "required": [
+                "email",
+                "password"
+              ],
+              "properties": {
+                "email": {
+                  "type": "string",
+                  "format": "email"
+                },
+                "password": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        },
+        "successResponses": {
+          "200": {
+            "description": "User registered successfully"
+          }
+        }
+      }
+    ],
+    "spec_source": "cached specification",
+    "cached_spec_sha256": "03fa066a5a53146e080866ee8e4cef15db04e4f67b02c8ffa01eee677d5d4058"
+  },
+  "effective_service_base_url": "http://127.0.0.1:5000",
+  "prompt_context_sha256": "edeeebbf9d956375a2b20ce57e0ad55145dd3a4425264b35fecd2109337335b7",
+  "initial_findings": [
+    "Generated POST request for '/todos/{parameter}' is not documented; available methods: GET, PUT, DELETE."
+  ],
+  "repair_attempts": 1,
+  "remaining_findings": [
+    "Generated POST request for '/todos/{parameter}' is not documented; available methods: GET, PUT, DELETE."
+  ],
+  "interpretation": "Static triage only; not a semantic correctness or execution guarantee."
+}

@@ -1,0 +1,109 @@
+diff --git a/scripts/run_mutation_benchmark.py b/scripts/run_mutation_benchmark.py
+index 84553f01..1a75bb12 100644
+--- a/scripts/run_mutation_benchmark.py
++++ b/scripts/run_mutation_benchmark.py
+@@ -101,7 +101,7 @@ class MutationBenchmark:
+         # Use provided tool instance or load from tool name
+         self.tool = tool_instance if tool_instance is not None else load_tool(config.tool_name)
+         self.service_manager = ServiceManager(config.services_root)
+-        self.executor = TestExecutor(self.tool, self.service_manager)
++        self.executor = TestExecutor(self.tool, self.service_manager, timeout=config.timeout)
+         self.evaluator = Evaluator()
+         
+         # Generate unique run ID for this benchmark run
+diff --git a/src/executor.py b/src/executor.py
+index edacb4fc..776c82a4 100644
+--- a/src/executor.py
++++ b/src/executor.py
+@@ -3,6 +3,8 @@ Test Executor module for running tests against service instances.
+ """
+ 
+ import json
++import os
++import signal
+ import subprocess
+ import time
+ from dataclasses import dataclass
+@@ -67,15 +69,17 @@ class TestExecutor:
+     def __init__(
+         self,
+         tool,  # TestGeneratorTool
+-        service_manager: ServiceManager
++        service_manager: ServiceManager,
++        timeout: int = 60
+     ):
+         self.tool = tool
+         self.service_manager = service_manager
++        self.timeout = timeout
+     
+     def execute_test(
+         self,
+         test_file: Path,
+-        timeout: int = 60
++        timeout: int | None = None
+     ) -> tuple[bool, str, int, float]:
+         """
+         Execute a single test file.
+@@ -87,29 +91,49 @@ class TestExecutor:
+         Returns:
+             Tuple of (passed, output, return_code, duration_ms)
+         """
++        timeout = self.timeout if timeout is None else timeout
+         # Get the test command from the tool
+         test_command = self.tool.get_test_command(str(test_file))
+         
+         start_time = time.time()
+         try:
+-            result = subprocess.run(
++            process = subprocess.Popen(
+                 test_command,
+                 shell=True,
+-                capture_output=True,
++                stdout=subprocess.PIPE,
++                stderr=subprocess.PIPE,
+                 text=True,
+-                timeout=timeout,
+-                cwd=str(test_file.parent)
++                cwd=str(test_file.parent),
++                start_new_session=(os.name != "nt"),
+             )
++            try:
++                stdout, stderr = process.communicate(timeout=timeout)
++            except subprocess.TimeoutExpired:
++                if os.name == "nt":
++                    # subprocess.run(shell=True, timeout=...) kills cmd.exe but can
++                    # orphan pytest. Kill the complete process tree before the
++                    # benchmark mutates the service for the next test.
++                    subprocess.run(
++                        ["taskkill", "/F", "/T", "/PID", str(process.pid)],
++                        stdout=subprocess.DEVNULL,
++                        stderr=subprocess.DEVNULL,
++                        timeout=10,
++                        check=False,
++                    )
++                else:
++                    os.killpg(process.pid, signal.SIGKILL)
++                try:
++                    stdout, stderr = process.communicate(timeout=10)
++                except subprocess.TimeoutExpired:
++                    process.kill()
++                    stdout, stderr = process.communicate()
++                duration_ms = (time.time() - start_time) * 1000
++                return False, f"Test timed out after {timeout}s\n{stdout}{stderr}", -1, duration_ms
++
+             duration_ms = (time.time() - start_time) * 1000
+-            
+-            passed = result.returncode == 0
+-            output = result.stdout + result.stderr
+-            
+-            return passed, output, result.returncode, duration_ms
+-            
+-        except subprocess.TimeoutExpired:
+-            duration_ms = timeout * 1000
+-            return False, f"Test timed out after {timeout}s", -1, duration_ms
++            output = stdout + stderr
++            return process.returncode == 0, output, process.returncode, duration_ms
++
+         except Exception as e:
+             duration_ms = (time.time() - start_time) * 1000
+             return False, f"Execution error: {str(e)}", -1, duration_ms

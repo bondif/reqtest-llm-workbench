@@ -1,0 +1,87 @@
+{
+  "benchmark": "APITestGenie public replication-package examples",
+  "arms": [
+    "APITestGenie published prompt reconstructed from public source",
+    "ReqTest traceable",
+    "ReqTest contract",
+    "ReqTest contract with one static-lint feedback repair"
+  ],
+  "model": "openai/gpt-oss-20b via Groq",
+  "temperature": 0,
+  "cases": [
+    {
+      "case": "petstore",
+      "model": "openai/gpt-oss-20b",
+      "provider": "Groq",
+      "temperature": 0,
+      "n_per_arm": 1,
+      "execution": {
+        "baseline": {
+          "exit_code": 1,
+          "passed": 3,
+          "failed": 0,
+          "skipped": 0,
+          "meaning": "APITestGenie suite: 3/3 passed; combined runner exit 1 because the traceable ReqTest dependent GET failed."
+        },
+        "reqtest_traceable": {
+          "passed": 1,
+          "failed": 1,
+          "skipped": 0,
+          "failure": "dependent GET for created pet returned HTTP 404"
+        },
+        "reqtest_contract_one_shot": {
+          "passed": 0,
+          "failed": 1,
+          "skipped": 0,
+          "failure": "test required unsupplied PETSTORE_TOKEN"
+        },
+        "reqtest_contract_repaired": {
+          "passed": 1,
+          "failed": 0,
+          "skipped": 0
+        }
+      },
+      "interpretation": "Descriptive single-run case study; not a statistically powered comparison and does not establish overall superiority."
+    },
+    {
+      "case": "catfact",
+      "model": "openai/gpt-oss-20b",
+      "provider": "Groq",
+      "temperature": 0,
+      "n_per_arm": 1,
+      "execution": {
+        "baseline": {
+          "exit_code": 1,
+          "passed": 3,
+          "failed": 2,
+          "skipped": 2,
+          "meaning": "Five selected GET tests: 3 pass, 2 fail; two POST /mcp tests excluded/skipped."
+        },
+        "reqtest_traceable": {
+          "passed": 2,
+          "failed": 0,
+          "skipped": 0
+        },
+        "reqtest_contract_one_shot": {
+          "passed": 0,
+          "failed": 1,
+          "skipped": 0,
+          "failure": "wrong host api.catfact.ninja failed DNS resolution"
+        },
+        "reqtest_contract_repaired": {
+          "passed": 1,
+          "failed": 0,
+          "skipped": 0
+        }
+      },
+      "interpretation": "Descriptive single-run case study; not a statistically powered comparison and does not establish overall superiority."
+    }
+  ],
+  "limits": [
+    "Only PetStore and CatFact examples available in replication package",
+    "One inference run per method/case",
+    "APITestGenie code and ReqTest output have unequal test counts",
+    "CatFact POST /mcp tests skipped",
+    "No general superiority or originality claim follows"
+  ]
+}

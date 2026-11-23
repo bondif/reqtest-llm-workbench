@@ -1,0 +1,11 @@
+{
+  "model": "openai/gpt-oss-120b",
+  "provider": "Groq",
+  "total_cost_usd": 6.8470212,
+  "input_cost_per_million_usd": 0.15,
+  "output_cost_per_million_usd": 0.6,
+  "input_tokens": 8472243,
+  "completion_tokens": 9256652,
+  "external_groq_cost_usd": 0.02219355,
+  "external_cost_source": "RESTestBench single-step comparator manifests: FastAPI requirements 1-5 and NestJS requirements 3, 9, 10, 13, 23, 25"
+}

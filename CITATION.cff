@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use ReqTest, please cite this software and the associated SoftwareX article when available."
+title: "ReqTest: A reproducible workbench for requirement guided test generation and evaluation"
+type: software
+version: 0.1.0
+license: MIT
+authors:
+  - family-names: Boukhlif
+    given-names: Mohamed
+    orcid: https://orcid.org/0000-0001-9053-4345
+  - family-names: Kharmoum
+    given-names: Nassim
+    orcid: https://orcid.org/0000-0001-9105-1062
+  - family-names: Hanine
+    given-names: Mohamed
+    orcid: https://orcid.org/0000-0001-5981-2511

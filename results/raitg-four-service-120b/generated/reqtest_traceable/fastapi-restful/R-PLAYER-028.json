@@ -1,0 +1,15 @@
+{
+  "arm": "reqtest_traceable",
+  "app": "fastapi-restful",
+  "requirement_id": "R-PLAYER-028",
+  "strategy": "traceable",
+  "provider": "Groq",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0,
+  "max_completion_tokens": 8000,
+  "status": "complete",
+  "reported_cost_delta": 0.0005865,
+  "ledger_cost_delta": 0.0005864999999998233,
+  "source_sha256": "136df793624ee6439bd85b4196e217a86cf5506a2387ff2de0214777307f0e5a",
+  "elapsed_seconds": 2.554244800005108
+}

@@ -1,0 +1,9 @@
+{
+  "model": "qwen/qwen3.8-27b",
+  "provider": "Groq",
+  "total_cost_usd": 3.0616064,
+  "input_cost_per_million_usd": 0.8,
+  "output_cost_per_million_usd": 4.0,
+  "input_tokens": 1306358,
+  "completion_tokens": 504130
+}

@@ -1,0 +1,312 @@
+{
+  "protocol": "evaluation/GHL_MATCHED_REQ2TEST_PROTOCOL.md",
+  "dataset_sha256": "62fc92bbb1bdefd23eccfd39df4c001879a846f94f72fbfed099611492c5ec81",
+  "model": "openai/gpt-oss-120b via Groq",
+  "seed": 29,
+  "n_per_language": 200,
+  "bootstrap_replicates": 10000,
+  "bootstrap_seed": 73,
+  "interpretation": "Exploratory paired reference-alignment and structural proxies; not semantic correctness or a confirmatory superiority test.",
+  "by_language": {
+    "java": {
+      "traceable": {
+        "summary": {
+          "valid_json": 1.0,
+          "valid_output_schema": 1.0,
+          "schema_valid_rate": 1.0,
+          "traceability": 1.0,
+          "evidence_support": 0.19503005133844717,
+          "nonempty": 1.0,
+          "test_case_count": 1.285,
+          "assertion_rate": 1.0,
+          "reference_token_f1": 0.20386447047779943,
+          "assumptions_count": 4.71,
+          "latency_seconds": 4.312966306996532,
+          "prompt_tokens": 755.02,
+          "completion_tokens": 1717.305,
+          "n": 200
+        },
+        "inference_cost_usd": 0.2287272
+      },
+      "rag": {
+        "summary": {
+          "valid_json": 1.0,
+          "valid_output_schema": 1.0,
+          "schema_valid_rate": 1.0,
+          "traceability": 1.0,
+          "evidence_support": 0.16800229788949095,
+          "nonempty": 1.0,
+          "test_case_count": 3.355,
+          "assertion_rate": 1.0,
+          "reference_token_f1": 0.2526982110880094,
+          "assumptions_count": 5.72,
+          "latency_seconds": 5.835739656502264,
+          "prompt_tokens": 3140.825,
+          "completion_tokens": 2255.185,
+          "n": 200
+        },
+        "inference_cost_usd": 0.36484695
+      },
+      "ghl": {
+        "summary": {
+          "valid_json": 1.0,
+          "valid_output_schema": 1.0,
+          "schema_valid_rate": 1.0,
+          "traceability": 1.0,
+          "evidence_support": 0.17451951325343967,
+          "nonempty": 1.0,
+          "test_case_count": 3.675,
+          "assertion_rate": 1.0,
+          "reference_token_f1": 0.2102398581301206,
+          "assumptions_count": 3.795,
+          "latency_seconds": 8.150513272499083,
+          "prompt_tokens": 1422.02,
+          "completion_tokens": 3050.325,
+          "n": 200
+        },
+        "inference_cost_usd": 0.4086996
+      }
+    },
+    "php": {
+      "traceable": {
+        "summary": {
+          "valid_json": 1.0,
+          "valid_output_schema": 1.0,
+          "schema_valid_rate": 1.0,
+          "traceability": 1.0,
+          "evidence_support": 0.18829605291766427,
+          "nonempty": 1.0,
+          "test_case_count": 1.77,
+          "assertion_rate": 1.0,
+          "reference_token_f1": 0.20782453780790466,
+          "assumptions_count": 4.9,
+          "latency_seconds": 5.837095842001145,
+          "prompt_tokens": 751.7,
+          "completion_tokens": 2241.775,
+          "n": 200
+        },
+        "inference_cost_usd": 0.291564
+      },
+      "rag": {
+        "summary": {
+          "valid_json": 1.0,
+          "valid_output_schema": 1.0,
+          "schema_valid_rate": 0.996,
+          "traceability": 1.0,
+          "evidence_support": 0.17272948505027894,
+          "nonempty": 1.0,
+          "test_case_count": 3.58,
+          "assertion_rate": 0.996,
+          "reference_token_f1": 0.30006062013737883,
+          "assumptions_count": 5.87,
+          "latency_seconds": 6.223670453501399,
+          "prompt_tokens": 3663.56,
+          "completion_tokens": 2357.45,
+          "n": 200
+        },
+        "inference_cost_usd": 0.3928008
+      },
+      "ghl": {
+        "summary": {
+          "valid_json": 1.0,
+          "valid_output_schema": 1.0,
+          "schema_valid_rate": 1.0,
+          "traceability": 1.0,
+          "evidence_support": 0.170776278440124,
+          "nonempty": 1.0,
+          "test_case_count": 3.985,
+          "assertion_rate": 1.0,
+          "reference_token_f1": 0.238650773468955,
+          "assumptions_count": 4.455,
+          "latency_seconds": 8.939006617997656,
+          "prompt_tokens": 1415.08,
+          "completion_tokens": 3323.655,
+          "n": 200
+        },
+        "inference_cost_usd": 0.441291
+      }
+    }
+  },
+  "equal_language_pooled": {
+    "ghl_minus_traceable": {
+      "reference_token_f1": {
+        "mean_difference": 0.018600811656685777,
+        "ci_95": [
+          0.013062697975410804,
+          0.02435164189216601
+        ],
+        "language_means": {
+          "java": 0.00637538765232118,
+          "php": 0.030826235661050375
+        }
+      },
+      "evidence_support": {
+        "mean_difference": -0.019015156281273884,
+        "ci_95": [
+          -0.02982781061583828,
+          -0.008889450258391095
+        ],
+        "language_means": {
+          "java": -0.020510538085007513,
+          "php": -0.017519774477540252
+        }
+      },
+      "schema_valid_rate": {
+        "mean_difference": 0.0,
+        "ci_95": [
+          0.0,
+          0.0
+        ],
+        "language_means": {
+          "java": 0.0,
+          "php": 0.0
+        }
+      },
+      "traceability": {
+        "mean_difference": 0.0,
+        "ci_95": [
+          0.0,
+          0.0
+        ],
+        "language_means": {
+          "java": 0.0,
+          "php": 0.0
+        }
+      },
+      "assertion_rate": {
+        "mean_difference": 0.0,
+        "ci_95": [
+          0.0,
+          0.0
+        ],
+        "language_means": {
+          "java": 0.0,
+          "php": 0.0
+        }
+      },
+      "latency_seconds": {
+        "mean_difference": 3.469728870749532,
+        "ci_95": [
+          3.2100900645027286,
+          3.720696108001284
+        ],
+        "language_means": {
+          "java": 3.837546965502552,
+          "php": 3.1019107759965117
+        }
+      },
+      "prompt_tokens": {
+        "mean_difference": 665.19,
+        "ci_95": [
+          654.9849999999999,
+          675.3525
+        ],
+        "language_means": {
+          "java": 667.0,
+          "php": 663.38
+        }
+      },
+      "completion_tokens": {
+        "mean_difference": 1207.45,
+        "ci_95": [
+          1097.625,
+          1315.5
+        ],
+        "language_means": {
+          "java": 1333.02,
+          "php": 1081.88
+        }
+      }
+    },
+    "ghl_minus_rag": {
+      "reference_token_f1": {
+        "mean_difference": -0.05193409981315633,
+        "ci_95": [
+          -0.058159017045341585,
+          -0.045812547832554604
+        ],
+        "language_means": {
+          "java": -0.04245835295788882,
+          "php": -0.061409846668423834
+        }
+      },
+      "evidence_support": {
+        "mean_difference": 0.0022820043768969015,
+        "ci_95": [
+          -0.005791544429203664,
+          0.010352126184989558
+        ],
+        "language_means": {
+          "java": 0.006517215363948718,
+          "php": -0.001953206610154915
+        }
+      },
+      "schema_valid_rate": {
+        "mean_difference": 0.002,
+        "ci_95": [
+          0.0,
+          0.006000000000000001
+        ],
+        "language_means": {
+          "java": 0.0,
+          "php": 0.004
+        }
+      },
+      "traceability": {
+        "mean_difference": 0.0,
+        "ci_95": [
+          0.0,
+          0.0
+        ],
+        "language_means": {
+          "java": 0.0,
+          "php": 0.0
+        }
+      },
+      "assertion_rate": {
+        "mean_difference": 0.002,
+        "ci_95": [
+          0.0,
+          0.006000000000000001
+        ],
+        "language_means": {
+          "java": 0.0,
+          "php": 0.004
+        }
+      },
+      "latency_seconds": {
+        "mean_difference": 2.515054890246538,
+        "ci_95": [
+          2.2778751122567336,
+          2.7575606282442457
+        ],
+        "language_means": {
+          "java": 2.314773615996819,
+          "php": 2.715336164496257
+        }
+      },
+      "prompt_tokens": {
+        "mean_difference": -1983.6425,
+        "ci_95": [
+          -2015.77,
+          -1951.7024999999999
+        ],
+        "language_means": {
+          "java": -1718.805,
+          "php": -2248.48
+        }
+      },
+      "completion_tokens": {
+        "mean_difference": 880.6725,
+        "ci_95": [
+          778.0075,
+          981.9749999999999
+        ],
+        "language_means": {
+          "java": 795.14,
+          "php": 966.205
+        }
+      }
+    }
+  }
+}

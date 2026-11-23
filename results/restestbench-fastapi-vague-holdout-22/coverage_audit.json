@@ -1,0 +1,1654 @@
+{
+  "cutoff_before_first_generation": "2026-10-12 06:56:50 local time",
+  "dataset": "RESTestBench FastAPI requirement IDs 1-63",
+  "prior_vague_config_count": 7,
+  "prior_vague_ids": [
+    1,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    13,
+    14,
+    15,
+    16,
+    17,
+    20,
+    21,
+    22,
+    24,
+    27,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    36,
+    38,
+    39,
+    41,
+    42,
+    43,
+    46,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    55,
+    56,
+    60,
+    61,
+    62
+  ],
+  "prior_precise_config_count": 24,
+  "prior_precise_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63
+  ],
+  "unseen_vague_ids_by_complement": [
+    2,
+    3,
+    4,
+    5,
+    12,
+    18,
+    19,
+    23,
+    25,
+    26,
+    28,
+    35,
+    37,
+    40,
+    44,
+    45,
+    47,
+    54,
+    57,
+    58,
+    59,
+    63
+  ],
+  "all_holdout_intents_previously_seen_precise": true,
+  "prior_vague_config_hashes": [
+    {
+      "path": "results/restestbench-fastapi-precision-moderation-40/vague/reqtest_contract20/fastapi/config.json",
+      "timestamp": "2026-10-11T04:33:42.804830",
+      "config_sha256": "620832de5b886c15e6fd08c265ccc871483e798181a61b416b24250068d776fb",
+      "requirement_ids": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        13,
+        14,
+        15,
+        16,
+        17,
+        20,
+        21,
+        22,
+        24,
+        27,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        36,
+        38,
+        39,
+        41,
+        42,
+        43,
+        46,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        55,
+        56,
+        60,
+        61,
+        62
+      ]
+    },
+    {
+      "path": "results/restestbench-fastapi-precision-moderation-40/vague/reqtest_traceable20/fastapi/config.json",
+      "timestamp": "2026-10-11T04:56:05.780727",
+      "config_sha256": "9b5ce7196da35fc370abb844232625d2eac50cad9ecbbbcdd0e2f0e407642544",
+      "requirement_ids": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        13,
+        14,
+        15,
+        16,
+        17,
+        20,
+        21,
+        22,
+        24,
+        27,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        36,
+        38,
+        39,
+        41,
+        42,
+        43,
+        46,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        55,
+        56,
+        60,
+        61,
+        62
+      ]
+    },
+    {
+      "path": "results/restestbench-fastapi-runtime-repair-40/context-ablation/reqtest_contract20/fastapi/config.json",
+      "timestamp": "2026-10-11T04:33:42.804830",
+      "config_sha256": "f6e62efcf5b2da9c6639d406e36cf242de5551c2187d9e8609d85431641035ed",
+      "requirement_ids": [
+        13,
+        16,
+        31,
+        32,
+        33,
+        38,
+        48,
+        60
+      ]
+    },
+    {
+      "path": "results/restestbench-fastapi-runtime-repair-40/no_repair_proxy_fixed/reqtest_contract20/fastapi/config.json",
+      "timestamp": "2026-10-11T04:33:42.804830",
+      "config_sha256": "620832de5b886c15e6fd08c265ccc871483e798181a61b416b24250068d776fb",
+      "requirement_ids": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        13,
+        14,
+        15,
+        16,
+        17,
+        20,
+        21,
+        22,
+        24,
+        27,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        36,
+        38,
+        39,
+        41,
+        42,
+        43,
+        46,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        55,
+        56,
+        60,
+        61,
+        62
+      ]
+    },
+    {
+      "path": "results/restestbench-fastapi-runtime-repair-40/reqtest_contract20/fastapi/config.json",
+      "timestamp": "2026-10-11T04:33:42.804830",
+      "config_sha256": "620832de5b886c15e6fd08c265ccc871483e798181a61b416b24250068d776fb",
+      "requirement_ids": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        13,
+        14,
+        15,
+        16,
+        17,
+        20,
+        21,
+        22,
+        24,
+        27,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        36,
+        38,
+        39,
+        41,
+        42,
+        43,
+        46,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        55,
+        56,
+        60,
+        61,
+        62
+      ]
+    },
+    {
+      "path": "results/restestbench-fastapi-runtime-repair-40/treatment/reqtest_contract20/fastapi/config.json",
+      "timestamp": "2026-10-11T04:33:42.804830",
+      "config_sha256": "620832de5b886c15e6fd08c265ccc871483e798181a61b416b24250068d776fb",
+      "requirement_ids": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        13,
+        14,
+        15,
+        16,
+        17,
+        20,
+        21,
+        22,
+        24,
+        27,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        36,
+        38,
+        39,
+        41,
+        42,
+        43,
+        46,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        55,
+        56,
+        60,
+        61,
+        62
+      ]
+    },
+    {
+      "path": "results/restestbench-reqtest-vague/fastapi/config.json",
+      "timestamp": "2026-10-09T23:52:54.315383",
+      "config_sha256": "401dbdafa270331e9025d1419e8b375efac51a950d667e22e8766e9c67872a38",
+      "requirement_ids": [
+        1
+      ]
+    }
+  ],
+  "prior_precise_config_hashes": [
+    {
+      "path": "results/apitestgenie-prompt-fastapi-40-host/fastapi/config.json",
+      "timestamp": "2026-10-12T03:02:47.191273",
+      "config_sha256": "d60f47b57289db2f776d1b71f4b832ddf81839ca3ef99f084bdeb5f21a09c831",
+      "requirement_ids": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        13,
+        14,
+        15,
+        16,
+        17,
+        20,
+        21,
+        22,
+        24,
+        27,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        36,
+        38,
+        39,
+        41,
+        42,
+        43,
+        46,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        55,
+        56,
+        60,
+        61,
+        62
+      ]
+    },
+    {
+      "path": "results/apitestgenie-prompt-fastapi-40-host-v2/fastapi/config.json",
+      "timestamp": "2026-10-12T03:04:24.127265",
+      "config_sha256": "f613777adcb6cc0c7e6d5cd054b7373b553861d5cbe38101f99453f52982b2d5",
+      "requirement_ids": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        13,
+        14,
+        15,
+        16,
+        17,
+        20,
+        21,
+        22,
+        24,
+        27,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        36,
+        38,
+        39,
+        41,
+        42,
+        43,
+        46,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        55,
+        56,
+        60,
+        61,
+        62
+      ]
+    },
+    {
+      "path": "results/apitestgenie-prompt-fastapi-40-host-v3/fastapi/config.json",
+      "timestamp": "2026-10-12T02:38:43.215368",
+      "config_sha256": "dddee3139ddb66e8b64550b6f24a8ccc9a9d60485f2b8ce39259439047e3f379",
+      "requirement_ids": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        13,
+        14,
+        15,
+        16,
+        17,
+        20,
+        21,
+        22,
+        24,
+        27,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        36,
+        38,
+        39,
+        41,
+        42,
+        43,
+        46,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        55,
+        56,
+        60,
+        61,
+        62
+      ]
+    },
+    {
+      "path": "results/apitestgenie-prompt-fastapi-40-host-v4/fastapi/config.json",
+      "timestamp": "2026-10-12T03:57:37.074521",
+      "config_sha256": "dae1e225dfe7657af5a72b11540b64451882a8d9927ba99a250690e08221ecd7",
+      "requirement_ids": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        13,
+        14,
+        15,
+        16,
+        17,
+        20,
+        21,
+        22,
+        24,
+        27,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        36,
+        38,
+        39,
+        41,
+        42,
+        43,
+        46,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        55,
+        56,
+        60,
+        61,
+        62
+      ]
+    },
+    {
+      "path": "results/apitestgenie-prompt-fastapi-40-host-v5/fastapi/config.json",
+      "timestamp": "2026-10-12T04:20:51.410806",
+      "config_sha256": "5faf991930bc214111d6f6224ea6788b90e458f4712e95c2a4bc35efccef34c3",
+      "requirement_ids": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        13,
+        14,
+        15,
+        16,
+        17,
+        20,
+        21,
+        22,
+        24,
+        27,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        36,
+        38,
+        39,
+        41,
+        42,
+        43,
+        46,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        55,
+        56,
+        60,
+        61,
+        62
+      ]
+    },
+    {
+      "path": "results/apitestgenie-prompt-fastapi-40-host-v6/fastapi/config.json",
+      "timestamp": "2026-10-12T04:42:43.198985",
+      "config_sha256": "317c3741cd3d3471bb7006320d24aa1121ae63945cd6fdee08c46df5aa7d38b9",
+      "requirement_ids": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        13,
+        14,
+        15,
+        16,
+        17,
+        20,
+        21,
+        22,
+        24,
+        27,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        36,
+        38,
+        39,
+        41,
+        42,
+        43,
+        46,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        55,
+        56,
+        60,
+        61,
+        62
+      ]
+    },
+    {
+      "path": "results/restestbench-expanded-18-hostfix/reqtest_contract20/fastapi/config.json",
+      "timestamp": "2026-10-10T15:33:44.814862",
+      "config_sha256": "0fb6619d23e2d30a8cb70db8989ee34349a26571966f6dbfb42d5b015ab5c8e0",
+      "requirement_ids": [
+        12,
+        18,
+        19,
+        23,
+        25,
+        26,
+        28,
+        35,
+        37,
+        40,
+        44,
+        45,
+        47,
+        54,
+        57,
+        58,
+        59,
+        63
+      ]
+    },
+    {
+      "path": "results/restestbench-expanded-18-hostfix/reqtest_traceable20/fastapi/config.json",
+      "timestamp": "2026-10-10T15:49:11.877814",
+      "config_sha256": "71bda39a8f86ae0758826bfac721f21ea98a164d2d3c9fe3e5ee2c8243dfc53b",
+      "requirement_ids": [
+        12,
+        18,
+        19,
+        23,
+        25,
+        26,
+        28,
+        35,
+        37,
+        40,
+        44,
+        45,
+        47,
+        54,
+        57,
+        58,
+        59,
+        63
+      ]
+    },
+    {
+      "path": "results/restestbench-expanded-18-interrupted-contract-only/reqtest_contract20/fastapi/config.json",
+      "timestamp": "2026-10-10T15:13:15.731907",
+      "config_sha256": "c689c5117e5b664f7b777c1543ce60a21112f8875f35790483aa5f0b573a334a",
+      "requirement_ids": [
+        12,
+        18,
+        19,
+        23,
+        25,
+        26,
+        28,
+        35,
+        37,
+        40,
+        44,
+        45,
+        47,
+        54,
+        57,
+        58,
+        59,
+        63
+      ]
+    },
+    {
+      "path": "results/restestbench-expanded-18-invalid-localhost-resolution/reqtest_contract20/fastapi/config.json",
+      "timestamp": "2026-10-10T15:17:45.863957",
+      "config_sha256": "eab1865f4097142b9eeffac68bb10c0c5d825c2d9884ab4becb742f121ba1382",
+      "requirement_ids": [
+        12,
+        18,
+        19,
+        23,
+        25,
+        26,
+        28,
+        35,
+        37,
+        40,
+        44,
+        45,
+        47,
+        54,
+        57,
+        58,
+        59,
+        63
+      ]
+    },
+    {
+      "path": "results/restestbench-expanded-18-invalid-localhost-resolution/reqtest_traceable20/fastapi/config.json",
+      "timestamp": "2026-10-10T15:18:42.466082",
+      "config_sha256": "4873cbc88f6165bd536f683ed4055eb8c2ac4101aae046fb828aad310e13aae1",
+      "requirement_ids": [
+        12,
+        18,
+        19,
+        23,
+        25,
+        26,
+        28,
+        35,
+        37,
+        40,
+        44,
+        45,
+        47,
+        54,
+        57,
+        58,
+        59,
+        63
+      ]
+    },
+    {
+      "path": "results/restestbench-fastapi-precision-moderation-40/precise/reqtest_contract20/fastapi/config.json",
+      "timestamp": "2026-10-11T03:41:32.001076",
+      "config_sha256": "9df5eb1614ace44cd0b7803eef012be71572952f41410c427ea3b88fd918d89f",
+      "requirement_ids": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        13,
+        14,
+        15,
+        16,
+        17,
+        20,
+        21,
+        22,
+        24,
+        27,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        36,
+        38,
+        39,
+        41,
+        42,
+        43,
+        46,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        55,
+        56,
+        60,
+        61,
+        62
+      ]
+    },
+    {
+      "path": "results/restestbench-fastapi-precision-moderation-40/precise/reqtest_traceable20/fastapi/config.json",
+      "timestamp": "2026-10-11T04:06:57.366376",
+      "config_sha256": "681e79627249b3f9e6ee582f864112bc8052b19fb7487000a4d92db8f8b4239f",
+      "requirement_ids": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        13,
+        14,
+        15,
+        16,
+        17,
+        20,
+        21,
+        22,
+        24,
+        27,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        36,
+        38,
+        39,
+        41,
+        42,
+        43,
+        46,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        55,
+        56,
+        60,
+        61,
+        62
+      ]
+    },
+    {
+      "path": "results/restestbench-fastapi-unscored-40/golden-host-validation/fastapi/config.json",
+      "timestamp": "2026-10-12T03:10:12.402995",
+      "config_sha256": "5f0313944f0136cc359da7366824e8aaea8fcfc34fdf952236e8a8c12bdecaea",
+      "requirement_ids": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        13,
+        14,
+        15,
+        16,
+        17,
+        20,
+        21,
+        22,
+        24,
+        27,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        36,
+        38,
+        39,
+        41,
+        42,
+        43,
+        46,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        55,
+        56,
+        60,
+        61,
+        62
+      ]
+    },
+    {
+      "path": "results/restestbench-fastapi-unscored-40/golden_tests/fastapi/config.json",
+      "timestamp": "2026-10-10T19:33:06.681231",
+      "config_sha256": "6ac1c2804969113b8526838a6ba197f3f1c83a171bc7b35164b47b98452b001c",
+      "requirement_ids": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        13,
+        14,
+        15,
+        16,
+        17,
+        20,
+        21,
+        22,
+        24,
+        27,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        36,
+        38,
+        39,
+        41,
+        42,
+        43,
+        46,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        55,
+        56,
+        60,
+        61,
+        62
+      ]
+    },
+    {
+      "path": "results/restestbench-fastapi-unscored-40/reqtest_contract20/fastapi/config.json",
+      "timestamp": "2026-10-10T18:44:58.180074",
+      "config_sha256": "d2b4c7798ea7b9d8e99224d2308de5cbeca66a70e56cf68ab1bc5c995bd91cad",
+      "requirement_ids": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        13,
+        14,
+        15,
+        16,
+        17,
+        20,
+        21,
+        22,
+        24,
+        27,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        36,
+        38,
+        39,
+        41,
+        42,
+        43,
+        46,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        55,
+        56,
+        60,
+        61,
+        62
+      ]
+    },
+    {
+      "path": "results/restestbench-fastapi-unscored-40/reqtest_traceable20/fastapi/config.json",
+      "timestamp": "2026-10-10T19:08:41.818554",
+      "config_sha256": "9af1dedadc9406a9d5d422f3fe5ece910070a6454fe0758caa149d5aba1ad19f",
+      "requirement_ids": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        13,
+        14,
+        15,
+        16,
+        17,
+        20,
+        21,
+        22,
+        24,
+        27,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        36,
+        38,
+        39,
+        41,
+        42,
+        43,
+        46,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        55,
+        56,
+        60,
+        61,
+        62
+      ]
+    },
+    {
+      "path": "results/restestbench-golden-fastapi-2-5/fastapi/config.json",
+      "timestamp": "2026-10-10T00:18:41.018463",
+      "config_sha256": "b33fbb7b63f145af93d6c0379d9c2709440284b0e78b6d97579705237181004f",
+      "requirement_ids": [
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "path": "results/restestbench-reqtest-fastapi-precise-2-5/fastapi/config.json",
+      "timestamp": "2026-10-09T23:56:18.632984",
+      "config_sha256": "85fc66c334a66e216cf10df974e3ff29ed3d46bf44faf3a3a5adf7d3d7be2b97",
+      "requirement_ids": [
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "path": "results/restestbench-reqtest-precise/fastapi/config.json",
+      "timestamp": "2026-10-09T23:46:39.405768",
+      "config_sha256": "4011519d9f72d721527b0f1c76e4fd076b765d5a23478615779173f5c728829a",
+      "requirement_ids": [
+        1
+      ]
+    },
+    {
+      "path": "results/restestbench-security-repair-req26/fastapi/config.json",
+      "timestamp": "2026-10-10T16:18:27.364251",
+      "config_sha256": "93eecb826efce8e9778b0b242afec86103cd117afa8c3c1f813a06a28f545afc",
+      "requirement_ids": [
+        26
+      ]
+    },
+    {
+      "path": "results/restestbench-single-step-groq-fastapi-1/fastapi/config.json",
+      "timestamp": "2026-10-10T01:11:37.793323",
+      "config_sha256": "c8cb48c9230d92d8ae90412bdc0e427d9762490b29dd3aa4c2d1b59d66d76a58",
+      "requirement_ids": [
+        1
+      ]
+    },
+    {
+      "path": "results/restestbench-single-step-groq-fastapi-2-5/fastapi/config.json",
+      "timestamp": "2026-10-10T00:46:10.143207",
+      "config_sha256": "c92c73207181994088a761a7c72b9d38dfb281bf33ac0f27e436b2d1ecd3065b",
+      "requirement_ids": [
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "path": "results/validation-gated-fallback-fastapi-40-official-replay/fastapi/config.json",
+      "timestamp": "2026-10-12T06:30:47.319531",
+      "config_sha256": "b5bf16d06eb75afeec48ef851bc07f445711fd87dbbe2c9c9214a241be5cfdde",
+      "requirement_ids": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        13,
+        14,
+        15,
+        16,
+        17,
+        20,
+        21,
+        22,
+        24,
+        27,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        36,
+        38,
+        39,
+        41,
+        42,
+        43,
+        46,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        55,
+        56,
+        60,
+        61,
+        62
+      ]
+    }
+  ],
+  "result": "Holdout IDs exactly equal complement of prior vague-use IDs; every ID had prior precise-form exposure.",
+  "prior_precise_generation_evidence_for_holdout_ids": {
+    "2": [
+      {
+        "manifest": "results/restestbench-golden-fastapi-2-5/fastapi/generation_manifest.json",
+        "sha256": "8043e08d165c0a186ba1f422bca801ace3a98531eee38ae716d32aae03c100fa"
+      },
+      {
+        "manifest": "results/restestbench-reqtest-fastapi-precise-2-5/fastapi/generation_manifest.json",
+        "sha256": "1ad155f864b756c6cb88f2b7aa29f382b6668efbefc20798ed5bffd3e231e1d6"
+      },
+      {
+        "manifest": "results/restestbench-single-step-groq-fastapi-2-5/fastapi/generation_manifest.json",
+        "sha256": "64ade74801b570168903cabef55f43d967c50b1a26baf94cf637514163713b39"
+      }
+    ],
+    "3": [
+      {
+        "manifest": "results/restestbench-golden-fastapi-2-5/fastapi/generation_manifest.json",
+        "sha256": "8043e08d165c0a186ba1f422bca801ace3a98531eee38ae716d32aae03c100fa"
+      },
+      {
+        "manifest": "results/restestbench-reqtest-fastapi-precise-2-5/fastapi/generation_manifest.json",
+        "sha256": "1ad155f864b756c6cb88f2b7aa29f382b6668efbefc20798ed5bffd3e231e1d6"
+      },
+      {
+        "manifest": "results/restestbench-single-step-groq-fastapi-2-5/fastapi/generation_manifest.json",
+        "sha256": "64ade74801b570168903cabef55f43d967c50b1a26baf94cf637514163713b39"
+      }
+    ],
+    "4": [
+      {
+        "manifest": "results/restestbench-golden-fastapi-2-5/fastapi/generation_manifest.json",
+        "sha256": "8043e08d165c0a186ba1f422bca801ace3a98531eee38ae716d32aae03c100fa"
+      },
+      {
+        "manifest": "results/restestbench-reqtest-fastapi-precise-2-5/fastapi/generation_manifest.json",
+        "sha256": "1ad155f864b756c6cb88f2b7aa29f382b6668efbefc20798ed5bffd3e231e1d6"
+      },
+      {
+        "manifest": "results/restestbench-single-step-groq-fastapi-2-5/fastapi/generation_manifest.json",
+        "sha256": "64ade74801b570168903cabef55f43d967c50b1a26baf94cf637514163713b39"
+      }
+    ],
+    "5": [
+      {
+        "manifest": "results/restestbench-golden-fastapi-2-5/fastapi/generation_manifest.json",
+        "sha256": "8043e08d165c0a186ba1f422bca801ace3a98531eee38ae716d32aae03c100fa"
+      },
+      {
+        "manifest": "results/restestbench-reqtest-fastapi-precise-2-5/fastapi/generation_manifest.json",
+        "sha256": "1ad155f864b756c6cb88f2b7aa29f382b6668efbefc20798ed5bffd3e231e1d6"
+      },
+      {
+        "manifest": "results/restestbench-single-step-groq-fastapi-2-5/fastapi/generation_manifest.json",
+        "sha256": "64ade74801b570168903cabef55f43d967c50b1a26baf94cf637514163713b39"
+      }
+    ],
+    "12": [
+      {
+        "manifest": "results/restestbench-expanded-18-hostfix/reqtest_contract20/fastapi/generation_manifest.json",
+        "sha256": "705bd89a3ce09884511f3561297d9ab364fc7f1e4f3083b128ecfdeac6885e0e"
+      },
+      {
+        "manifest": "results/restestbench-expanded-18-hostfix/reqtest_traceable20/fastapi/generation_manifest.json",
+        "sha256": "120adb4b139fdd9fbb4fb722bd3ab1be52076667c282610f95c9f07fbfd9e65e"
+      },
+      {
+        "manifest": "results/restestbench-expanded-18-interrupted-contract-only/reqtest_contract20/fastapi/generation_manifest.json",
+        "sha256": "421570cbe3ccad70f56acece9a5f896f73f52d34b6e09bb076fbd016607508d7"
+      },
+      {
+        "manifest": "results/restestbench-expanded-18-invalid-localhost-resolution/reqtest_contract20/fastapi/generation_manifest.json",
+        "sha256": "ea39e622846eab54f41ff49f69edbb5c83cde009dfdce65f83cc835cf0b112ce"
+      },
+      {
+        "manifest": "results/restestbench-expanded-18-invalid-localhost-resolution/reqtest_traceable20/fastapi/generation_manifest.json",
+        "sha256": "856161ce5cb887c1ab6fe644457ff71f7b8e9bdb950232231d6c319a2a7b2f9a"
+      }
+    ],
+    "18": [
+      {
+        "manifest": "results/restestbench-expanded-18-hostfix/reqtest_contract20/fastapi/generation_manifest.json",
+        "sha256": "705bd89a3ce09884511f3561297d9ab364fc7f1e4f3083b128ecfdeac6885e0e"
+      },
+      {
+        "manifest": "results/restestbench-expanded-18-hostfix/reqtest_traceable20/fastapi/generation_manifest.json",
+        "sha256": "120adb4b139fdd9fbb4fb722bd3ab1be52076667c282610f95c9f07fbfd9e65e"
+      },
+      {
+        "manifest": "results/restestbench-expanded-18-interrupted-contract-only/reqtest_contract20/fastapi/generation_manifest.json",
+        "sha256": "421570cbe3ccad70f56acece9a5f896f73f52d34b6e09bb076fbd016607508d7"
+      },
+      {
+        "manifest": "results/restestbench-expanded-18-invalid-localhost-resolution/reqtest_contract20/fastapi/generation_manifest.json",
+        "sha256": "ea39e622846eab54f41ff49f69edbb5c83cde009dfdce65f83cc835cf0b112ce"
+      },
+      {
+        "manifest": "results/restestbench-expanded-18-invalid-localhost-resolution/reqtest_traceable20/fastapi/generation_manifest.json",
+        "sha256": "856161ce5cb887c1ab6fe644457ff71f7b8e9bdb950232231d6c319a2a7b2f9a"
+      }
+    ],
+    "19": [
+      {
+        "manifest": "results/restestbench-expanded-18-hostfix/reqtest_contract20/fastapi/generation_manifest.json",
+        "sha256": "705bd89a3ce09884511f3561297d9ab364fc7f1e4f3083b128ecfdeac6885e0e"
+      },
+      {
+        "manifest": "results/restestbench-expanded-18-hostfix/reqtest_traceable20/fastapi/generation_manifest.json",
+        "sha256": "120adb4b139fdd9fbb4fb722bd3ab1be52076667c282610f95c9f07fbfd9e65e"
+      },
+      {
+        "manifest": "results/restestbench-expanded-18-interrupted-contract-only/reqtest_contract20/fastapi/generation_manifest.json",
+        "sha256": "421570cbe3ccad70f56acece9a5f896f73f52d34b6e09bb076fbd016607508d7"
+      },
+      {
+        "manifest": "results/restestbench-expanded-18-invalid-localhost-resolution/reqtest_contract20/fastapi/generation_manifest.json",
+        "sha256": "ea39e622846eab54f41ff49f69edbb5c83cde009dfdce65f83cc835cf0b112ce"
+      },
+      {
+        "manifest": "results/restestbench-expanded-18-invalid-localhost-resolution/reqtest_traceable20/fastapi/generation_manifest.json",
+        "sha256": "856161ce5cb887c1ab6fe644457ff71f7b8e9bdb950232231d6c319a2a7b2f9a"
+      }
+    ],
+    "23": [
+      {
+        "manifest": "results/restestbench-expanded-18-hostfix/reqtest_contract20/fastapi/generation_manifest.json",
+        "sha256": "705bd89a3ce09884511f3561297d9ab364fc7f1e4f3083b128ecfdeac6885e0e"
+      },
+      {
+        "manifest": "results/restestbench-expanded-18-hostfix/reqtest_traceable20/fastapi/generation_manifest.json",
+        "sha256": "120adb4b139fdd9fbb4fb722bd3ab1be52076667c282610f95c9f07fbfd9e65e"
+      },
+      {
+        "manifest": "results/restestbench-expanded-18-interrupted-contract-only/reqtest_contract20/fastapi/generation_manifest.json",
+        "sha256": "421570cbe3ccad70f56acece9a5f896f73f52d34b6e09bb076fbd016607508d7"
+      },
+      {
+        "manifest": "results/restestbench-expanded-18-invalid-localhost-resolution/reqtest_contract20/fastapi/generation_manifest.json",
+        "sha256": "ea39e622846eab54f41ff49f69edbb5c83cde009dfdce65f83cc835cf0b112ce"
+      },
+      {
+        "manifest": "results/restestbench-expanded-18-invalid-localhost-resolution/reqtest_traceable20/fastapi/generation_manifest.json",
+        "sha256": "856161ce5cb887c1ab6fe644457ff71f7b8e9bdb950232231d6c319a2a7b2f9a"
+      }
+    ],
+    "25": [
+      {
+        "manifest": "results/restestbench-expanded-18-hostfix/reqtest_contract20/fastapi/generation_manifest.json",
+        "sha256": "705bd89a3ce09884511f3561297d9ab364fc7f1e4f3083b128ecfdeac6885e0e"
+      },
+      {
+        "manifest": "results/restestbench-expanded-18-hostfix/reqtest_traceable20/fastapi/generation_manifest.json",
+        "sha256": "120adb4b139fdd9fbb4fb722bd3ab1be52076667c282610f95c9f07fbfd9e65e"
+      },
+      {
+        "manifest": "results/restestbench-expanded-18-interrupted-contract-only/reqtest_contract20/fastapi/generation_manifest.json",
+        "sha256": "421570cbe3ccad70f56acece9a5f896f73f52d34b6e09bb076fbd016607508d7"
+      },
+      {
+        "manifest": "results/restestbench-expanded-18-invalid-localhost-resolution/reqtest_contract20/fastapi/generation_manifest.json",
+        "sha256": "ea39e622846eab54f41ff49f69edbb5c83cde009dfdce65f83cc835cf0b112ce"
+      },
+      {
+        "manifest": "results/restestbench-expanded-18-invalid-localhost-resolution/reqtest_traceable20/fastapi/generation_manifest.json",
+        "sha256": "856161ce5cb887c1ab6fe644457ff71f7b8e9bdb950232231d6c319a2a7b2f9a"
+      }
+    ],
+    "26": [
+      {
+        "manifest": "results/restestbench-expanded-18-hostfix/reqtest_contract20/fastapi/generation_manifest.json",
+        "sha256": "705bd89a3ce09884511f3561297d9ab364fc7f1e4f3083b128ecfdeac6885e0e"
+      },
+      {
+        "manifest": "results/restestbench-expanded-18-hostfix/reqtest_traceable20/fastapi/generation_manifest.json",
+        "sha256": "120adb4b139fdd9fbb4fb722bd3ab1be52076667c282610f95c9f07fbfd9e65e"
+      },
+      {
+        "manifest": "results/restestbench-expanded-18-interrupted-contract-only/reqtest_contract20/fastapi/generation_manifest.json",
+        "sha256": "421570cbe3ccad70f56acece9a5f896f73f52d34b6e09bb076fbd016607508d7"
+      },
+      {
+        "manifest": "results/restestbench-expanded-18-invalid-localhost-resolution/reqtest_contract20/fastapi/generation_manifest.json",
+        "sha256": "ea39e622846eab54f41ff49f69edbb5c83cde009dfdce65f83cc835cf0b112ce"
+      },
+      {
+        "manifest": "results/restestbench-expanded-18-invalid-localhost-resolution/reqtest_traceable20/fastapi/generation_manifest.json",
+        "sha256": "856161ce5cb887c1ab6fe644457ff71f7b8e9bdb950232231d6c319a2a7b2f9a"
+      },
+      {
+        "manifest": "results/restestbench-security-repair-req26/fastapi/generation_manifest.json",
+        "sha256": "3ec48eb340d2132f5325e93f09603b736b2cb0a529d98067e20d80d65024b355"
+      }
+    ],
+    "28": [
+      {
+        "manifest": "results/restestbench-expanded-18-hostfix/reqtest_contract20/fastapi/generation_manifest.json",
+        "sha256": "705bd89a3ce09884511f3561297d9ab364fc7f1e4f3083b128ecfdeac6885e0e"
+      },
+      {
+        "manifest": "results/restestbench-expanded-18-hostfix/reqtest_traceable20/fastapi/generation_manifest.json",
+        "sha256": "120adb4b139fdd9fbb4fb722bd3ab1be52076667c282610f95c9f07fbfd9e65e"
+      },
+      {
+        "manifest": "results/restestbench-expanded-18-interrupted-contract-only/reqtest_contract20/fastapi/generation_manifest.json",
+        "sha256": "421570cbe3ccad70f56acece9a5f896f73f52d34b6e09bb076fbd016607508d7"
+      },
+      {
+        "manifest": "results/restestbench-expanded-18-invalid-localhost-resolution/reqtest_contract20/fastapi/generation_manifest.json",
+        "sha256": "ea39e622846eab54f41ff49f69edbb5c83cde009dfdce65f83cc835cf0b112ce"
+      },
+      {
+        "manifest": "results/restestbench-expanded-18-invalid-localhost-resolution/reqtest_traceable20/fastapi/generation_manifest.json",
+        "sha256": "856161ce5cb887c1ab6fe644457ff71f7b8e9bdb950232231d6c319a2a7b2f9a"
+      }
+    ],
+    "35": [
+      {
+        "manifest": "results/restestbench-expanded-18-hostfix/reqtest_contract20/fastapi/generation_manifest.json",
+        "sha256": "705bd89a3ce09884511f3561297d9ab364fc7f1e4f3083b128ecfdeac6885e0e"
+      },
+      {
+        "manifest": "results/restestbench-expanded-18-hostfix/reqtest_traceable20/fastapi/generation_manifest.json",
+        "sha256": "120adb4b139fdd9fbb4fb722bd3ab1be52076667c282610f95c9f07fbfd9e65e"
+      },
+      {
+        "manifest": "results/restestbench-expanded-18-interrupted-contract-only/reqtest_contract20/fastapi/generation_manifest.json",
+        "sha256": "421570cbe3ccad70f56acece9a5f896f73f52d34b6e09bb076fbd016607508d7"
+      },
+      {
+        "manifest": "results/restestbench-expanded-18-invalid-localhost-resolution/reqtest_contract20/fastapi/generation_manifest.json",
+        "sha256": "ea39e622846eab54f41ff49f69edbb5c83cde009dfdce65f83cc835cf0b112ce"
+      },
+      {
+        "manifest": "results/restestbench-expanded-18-invalid-localhost-resolution/reqtest_traceable20/fastapi/generation_manifest.json",
+        "sha256": "856161ce5cb887c1ab6fe644457ff71f7b8e9bdb950232231d6c319a2a7b2f9a"
+      }
+    ],
+    "37": [
+      {
+        "manifest": "results/restestbench-expanded-18-hostfix/reqtest_contract20/fastapi/generation_manifest.json",
+        "sha256": "705bd89a3ce09884511f3561297d9ab364fc7f1e4f3083b128ecfdeac6885e0e"
+      },
+      {
+        "manifest": "results/restestbench-expanded-18-hostfix/reqtest_traceable20/fastapi/generation_manifest.json",
+        "sha256": "120adb4b139fdd9fbb4fb722bd3ab1be52076667c282610f95c9f07fbfd9e65e"
+      },
+      {
+        "manifest": "results/restestbench-expanded-18-interrupted-contract-only/reqtest_contract20/fastapi/generation_manifest.json",
+        "sha256": "421570cbe3ccad70f56acece9a5f896f73f52d34b6e09bb076fbd016607508d7"
+      },
+      {
+        "manifest": "results/restestbench-expanded-18-invalid-localhost-resolution/reqtest_contract20/fastapi/generation_manifest.json",
+        "sha256": "ea39e622846eab54f41ff49f69edbb5c83cde009dfdce65f83cc835cf0b112ce"
+      },
+      {
+        "manifest": "results/restestbench-expanded-18-invalid-localhost-resolution/reqtest_traceable20/fastapi/generation_manifest.json",
+        "sha256": "856161ce5cb887c1ab6fe644457ff71f7b8e9bdb950232231d6c319a2a7b2f9a"
+      }
+    ],
+    "40": [
+      {
+        "manifest": "results/restestbench-expanded-18-hostfix/reqtest_contract20/fastapi/generation_manifest.json",
+        "sha256": "705bd89a3ce09884511f3561297d9ab364fc7f1e4f3083b128ecfdeac6885e0e"
+      },
+      {
+        "manifest": "results/restestbench-expanded-18-hostfix/reqtest_traceable20/fastapi/generation_manifest.json",
+        "sha256": "120adb4b139fdd9fbb4fb722bd3ab1be52076667c282610f95c9f07fbfd9e65e"
+      },
+      {
+        "manifest": "results/restestbench-expanded-18-interrupted-contract-only/reqtest_contract20/fastapi/generation_manifest.json",
+        "sha256": "421570cbe3ccad70f56acece9a5f896f73f52d34b6e09bb076fbd016607508d7"
+      },
+      {
+        "manifest": "results/restestbench-expanded-18-invalid-localhost-resolution/reqtest_contract20/fastapi/generation_manifest.json",
+        "sha256": "ea39e622846eab54f41ff49f69edbb5c83cde009dfdce65f83cc835cf0b112ce"
+      },
+      {
+        "manifest": "results/restestbench-expanded-18-invalid-localhost-resolution/reqtest_traceable20/fastapi/generation_manifest.json",
+        "sha256": "856161ce5cb887c1ab6fe644457ff71f7b8e9bdb950232231d6c319a2a7b2f9a"
+      }
+    ],
+    "44": [
+      {
+        "manifest": "results/restestbench-expanded-18-hostfix/reqtest_contract20/fastapi/generation_manifest.json",
+        "sha256": "705bd89a3ce09884511f3561297d9ab364fc7f1e4f3083b128ecfdeac6885e0e"
+      },
+      {
+        "manifest": "results/restestbench-expanded-18-hostfix/reqtest_traceable20/fastapi/generation_manifest.json",
+        "sha256": "120adb4b139fdd9fbb4fb722bd3ab1be52076667c282610f95c9f07fbfd9e65e"
+      },
+      {
+        "manifest": "results/restestbench-expanded-18-interrupted-contract-only/reqtest_contract20/fastapi/generation_manifest.json",
+        "sha256": "421570cbe3ccad70f56acece9a5f896f73f52d34b6e09bb076fbd016607508d7"
+      },
+      {
+        "manifest": "results/restestbench-expanded-18-invalid-localhost-resolution/reqtest_contract20/fastapi/generation_manifest.json",
+        "sha256": "ea39e622846eab54f41ff49f69edbb5c83cde009dfdce65f83cc835cf0b112ce"
+      },
+      {
+        "manifest": "results/restestbench-expanded-18-invalid-localhost-resolution/reqtest_traceable20/fastapi/generation_manifest.json",
+        "sha256": "856161ce5cb887c1ab6fe644457ff71f7b8e9bdb950232231d6c319a2a7b2f9a"
+      }
+    ],
+    "45": [
+      {
+        "manifest": "results/restestbench-expanded-18-hostfix/reqtest_contract20/fastapi/generation_manifest.json",
+        "sha256": "705bd89a3ce09884511f3561297d9ab364fc7f1e4f3083b128ecfdeac6885e0e"
+      },
+      {
+        "manifest": "results/restestbench-expanded-18-hostfix/reqtest_traceable20/fastapi/generation_manifest.json",
+        "sha256": "120adb4b139fdd9fbb4fb722bd3ab1be52076667c282610f95c9f07fbfd9e65e"
+      },
+      {
+        "manifest": "results/restestbench-expanded-18-interrupted-contract-only/reqtest_contract20/fastapi/generation_manifest.json",
+        "sha256": "421570cbe3ccad70f56acece9a5f896f73f52d34b6e09bb076fbd016607508d7"
+      },
+      {
+        "manifest": "results/restestbench-expanded-18-invalid-localhost-resolution/reqtest_contract20/fastapi/generation_manifest.json",
+        "sha256": "ea39e622846eab54f41ff49f69edbb5c83cde009dfdce65f83cc835cf0b112ce"
+      },
+      {
+        "manifest": "results/restestbench-expanded-18-invalid-localhost-resolution/reqtest_traceable20/fastapi/generation_manifest.json",
+        "sha256": "856161ce5cb887c1ab6fe644457ff71f7b8e9bdb950232231d6c319a2a7b2f9a"
+      }
+    ],
+    "47": [
+      {
+        "manifest": "results/restestbench-expanded-18-hostfix/reqtest_contract20/fastapi/generation_manifest.json",
+        "sha256": "705bd89a3ce09884511f3561297d9ab364fc7f1e4f3083b128ecfdeac6885e0e"
+      },
+      {
+        "manifest": "results/restestbench-expanded-18-hostfix/reqtest_traceable20/fastapi/generation_manifest.json",
+        "sha256": "120adb4b139fdd9fbb4fb722bd3ab1be52076667c282610f95c9f07fbfd9e65e"
+      },
+      {
+        "manifest": "results/restestbench-expanded-18-interrupted-contract-only/reqtest_contract20/fastapi/generation_manifest.json",
+        "sha256": "421570cbe3ccad70f56acece9a5f896f73f52d34b6e09bb076fbd016607508d7"
+      },
+      {
+        "manifest": "results/restestbench-expanded-18-invalid-localhost-resolution/reqtest_contract20/fastapi/generation_manifest.json",
+        "sha256": "ea39e622846eab54f41ff49f69edbb5c83cde009dfdce65f83cc835cf0b112ce"
+      },
+      {
+        "manifest": "results/restestbench-expanded-18-invalid-localhost-resolution/reqtest_traceable20/fastapi/generation_manifest.json",
+        "sha256": "856161ce5cb887c1ab6fe644457ff71f7b8e9bdb950232231d6c319a2a7b2f9a"
+      }
+    ],
+    "54": [
+      {
+        "manifest": "results/restestbench-expanded-18-hostfix/reqtest_contract20/fastapi/generation_manifest.json",
+        "sha256": "705bd89a3ce09884511f3561297d9ab364fc7f1e4f3083b128ecfdeac6885e0e"
+      },
+      {
+        "manifest": "results/restestbench-expanded-18-hostfix/reqtest_traceable20/fastapi/generation_manifest.json",
+        "sha256": "120adb4b139fdd9fbb4fb722bd3ab1be52076667c282610f95c9f07fbfd9e65e"
+      },
+      {
+        "manifest": "results/restestbench-expanded-18-interrupted-contract-only/reqtest_contract20/fastapi/generation_manifest.json",
+        "sha256": "421570cbe3ccad70f56acece9a5f896f73f52d34b6e09bb076fbd016607508d7"
+      },
+      {
+        "manifest": "results/restestbench-expanded-18-invalid-localhost-resolution/reqtest_contract20/fastapi/generation_manifest.json",
+        "sha256": "ea39e622846eab54f41ff49f69edbb5c83cde009dfdce65f83cc835cf0b112ce"
+      },
+      {
+        "manifest": "results/restestbench-expanded-18-invalid-localhost-resolution/reqtest_traceable20/fastapi/generation_manifest.json",
+        "sha256": "856161ce5cb887c1ab6fe644457ff71f7b8e9bdb950232231d6c319a2a7b2f9a"
+      }
+    ],
+    "57": [
+      {
+        "manifest": "results/restestbench-expanded-18-hostfix/reqtest_contract20/fastapi/generation_manifest.json",
+        "sha256": "705bd89a3ce09884511f3561297d9ab364fc7f1e4f3083b128ecfdeac6885e0e"
+      },
+      {
+        "manifest": "results/restestbench-expanded-18-hostfix/reqtest_traceable20/fastapi/generation_manifest.json",
+        "sha256": "120adb4b139fdd9fbb4fb722bd3ab1be52076667c282610f95c9f07fbfd9e65e"
+      },
+      {
+        "manifest": "results/restestbench-expanded-18-interrupted-contract-only/reqtest_contract20/fastapi/generation_manifest.json",
+        "sha256": "421570cbe3ccad70f56acece9a5f896f73f52d34b6e09bb076fbd016607508d7"
+      },
+      {
+        "manifest": "results/restestbench-expanded-18-invalid-localhost-resolution/reqtest_contract20/fastapi/generation_manifest.json",
+        "sha256": "ea39e622846eab54f41ff49f69edbb5c83cde009dfdce65f83cc835cf0b112ce"
+      },
+      {
+        "manifest": "results/restestbench-expanded-18-invalid-localhost-resolution/reqtest_traceable20/fastapi/generation_manifest.json",
+        "sha256": "856161ce5cb887c1ab6fe644457ff71f7b8e9bdb950232231d6c319a2a7b2f9a"
+      }
+    ],
+    "58": [
+      {
+        "manifest": "results/restestbench-expanded-18-hostfix/reqtest_contract20/fastapi/generation_manifest.json",
+        "sha256": "705bd89a3ce09884511f3561297d9ab364fc7f1e4f3083b128ecfdeac6885e0e"
+      },
+      {
+        "manifest": "results/restestbench-expanded-18-hostfix/reqtest_traceable20/fastapi/generation_manifest.json",
+        "sha256": "120adb4b139fdd9fbb4fb722bd3ab1be52076667c282610f95c9f07fbfd9e65e"
+      },
+      {
+        "manifest": "results/restestbench-expanded-18-interrupted-contract-only/reqtest_contract20/fastapi/generation_manifest.json",
+        "sha256": "421570cbe3ccad70f56acece9a5f896f73f52d34b6e09bb076fbd016607508d7"
+      },
+      {
+        "manifest": "results/restestbench-expanded-18-invalid-localhost-resolution/reqtest_contract20/fastapi/generation_manifest.json",
+        "sha256": "ea39e622846eab54f41ff49f69edbb5c83cde009dfdce65f83cc835cf0b112ce"
+      },
+      {
+        "manifest": "results/restestbench-expanded-18-invalid-localhost-resolution/reqtest_traceable20/fastapi/generation_manifest.json",
+        "sha256": "856161ce5cb887c1ab6fe644457ff71f7b8e9bdb950232231d6c319a2a7b2f9a"
+      }
+    ],
+    "59": [
+      {
+        "manifest": "results/restestbench-expanded-18-hostfix/reqtest_contract20/fastapi/generation_manifest.json",
+        "sha256": "705bd89a3ce09884511f3561297d9ab364fc7f1e4f3083b128ecfdeac6885e0e"
+      },
+      {
+        "manifest": "results/restestbench-expanded-18-hostfix/reqtest_traceable20/fastapi/generation_manifest.json",
+        "sha256": "120adb4b139fdd9fbb4fb722bd3ab1be52076667c282610f95c9f07fbfd9e65e"
+      },
+      {
+        "manifest": "results/restestbench-expanded-18-interrupted-contract-only/reqtest_contract20/fastapi/generation_manifest.json",
+        "sha256": "421570cbe3ccad70f56acece9a5f896f73f52d34b6e09bb076fbd016607508d7"
+      },
+      {
+        "manifest": "results/restestbench-expanded-18-invalid-localhost-resolution/reqtest_contract20/fastapi/generation_manifest.json",
+        "sha256": "ea39e622846eab54f41ff49f69edbb5c83cde009dfdce65f83cc835cf0b112ce"
+      },
+      {
+        "manifest": "results/restestbench-expanded-18-invalid-localhost-resolution/reqtest_traceable20/fastapi/generation_manifest.json",
+        "sha256": "856161ce5cb887c1ab6fe644457ff71f7b8e9bdb950232231d6c319a2a7b2f9a"
+      }
+    ],
+    "63": [
+      {
+        "manifest": "results/restestbench-expanded-18-hostfix/reqtest_contract20/fastapi/generation_manifest.json",
+        "sha256": "705bd89a3ce09884511f3561297d9ab364fc7f1e4f3083b128ecfdeac6885e0e"
+      },
+      {
+        "manifest": "results/restestbench-expanded-18-hostfix/reqtest_traceable20/fastapi/generation_manifest.json",
+        "sha256": "120adb4b139fdd9fbb4fb722bd3ab1be52076667c282610f95c9f07fbfd9e65e"
+      },
+      {
+        "manifest": "results/restestbench-expanded-18-interrupted-contract-only/reqtest_contract20/fastapi/generation_manifest.json",
+        "sha256": "421570cbe3ccad70f56acece9a5f896f73f52d34b6e09bb076fbd016607508d7"
+      },
+      {
+        "manifest": "results/restestbench-expanded-18-invalid-localhost-resolution/reqtest_contract20/fastapi/generation_manifest.json",
+        "sha256": "ea39e622846eab54f41ff49f69edbb5c83cde009dfdce65f83cc835cf0b112ce"
+      },
+      {
+        "manifest": "results/restestbench-expanded-18-invalid-localhost-resolution/reqtest_traceable20/fastapi/generation_manifest.json",
+        "sha256": "856161ce5cb887c1ab6fe644457ff71f7b8e9bdb950232231d6c319a2a7b2f9a"
+      }
+    ]
+  },
+  "all_holdout_ids_have_prior_precise_generation_artifacts": true
+}

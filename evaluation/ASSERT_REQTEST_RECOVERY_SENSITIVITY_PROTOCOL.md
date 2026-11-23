@@ -1,0 +1,5 @@
+# Matched ASSERT–ReqTest recovery-position sensitivity
+
+Status: post-hoc exploratory extension frozen 2026-10-12. The matched third-request comparison is already observed; this sweep cannot be confirmatory.
+
+Repeat the actual pinned ASSERT inference-stage and ReqTest benchmark/resume CLI experiment in `ASSERT_REQTEST_RECOVERY_FAULT_PROTOCOL.md`, holding fixed the four shared requirement texts, order, split, serial work, synthetic responses, and ASSERT error threshold. Change only the one-time synthetic failure position across independent clean runs at calls 1, 2, 3, and 4. Each tool's run must complete all four unique outputs. Record successful rows before resume, resumed work, repeated successful completions, first-stage status, and final outputs. Use a local ReqTest stub and an in-process ASSERT generation stub; no real model or provider API calls. This small control-flow sensitivity study cannot establish performance under real outages, test quality, overall software superiority, or field-wide originality.

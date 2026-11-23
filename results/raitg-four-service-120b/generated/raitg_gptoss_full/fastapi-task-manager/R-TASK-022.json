@@ -1,0 +1,36 @@
+{
+  "arm": "raitg_gptoss_full",
+  "app": "fastapi-task-manager",
+  "requirement_id": "R-TASK-022",
+  "provider": "Groq",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0,
+  "max_completion_tokens": 8000,
+  "status": "complete",
+  "test_count": 3,
+  "verification_initial_ok": false,
+  "verification_initial_violations": [
+    "[coverage] test[0] missing trace to R-TASK-022",
+    "[coverage] test[1] missing trace to R-TASK-022",
+    "[coverage] test[2] missing trace to R-TASK-022"
+  ],
+  "repair_attempted": true,
+  "repair_accepted": true,
+  "raw_response_sha256": "88537d6e9978f0c42464434ab653a6e7752c942c80f442800b501aa7541f723c",
+  "generated_sha256": "869e2164c0bc809c2a4816fe9382cf6eaa8b7f2db8cd24a25b86e91ba332a270",
+  "inference_calls": [
+    {
+      "prompt_tokens": 3939,
+      "completion_tokens": 1898,
+      "estimated_cost_usd": 0.0017296500000000001,
+      "latency_seconds": 4.641526099992916
+    },
+    {
+      "prompt_tokens": 1929,
+      "completion_tokens": 1350,
+      "estimated_cost_usd": 0.0010993499999999998,
+      "latency_seconds": 3.3838916000677273
+    }
+  ],
+  "elapsed_seconds": 8.112304399954155
+}

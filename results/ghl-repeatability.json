@@ -1,0 +1,541 @@
+{
+  "status": "exploratory run-sensitivity analysis; two generation runs on the same 400 requirements do not provide an untouched replication",
+  "dataset_sha256": "62fc92bbb1bdefd23eccfd39df4c001879a846f94f72fbfed099611492c5ec81",
+  "model": "openai/gpt-oss-120b via Groq",
+  "seed": 29,
+  "n_per_language_per_run": 200,
+  "bootstrap_replicates": 3000,
+  "bootstrap_seed": 20261011,
+  "per_run_summary": {
+    "run1": {
+      "java": {
+        "traceable": {
+          "metrics": {
+            "valid_json": 1.0,
+            "valid_output_schema": 1.0,
+            "schema_valid_rate": 1.0,
+            "traceability": 1.0,
+            "evidence_support": 0.19503005133844717,
+            "nonempty": 1.0,
+            "test_case_count": 1.285,
+            "assertion_rate": 1.0,
+            "reference_token_f1": 0.20386447047779943,
+            "assumptions_count": 4.71,
+            "latency_seconds": 4.312966306996532,
+            "prompt_tokens": 755.02,
+            "completion_tokens": 1717.305,
+            "n": 200
+          },
+          "inference_cost_usd": 0.2287272
+        },
+        "rag": {
+          "metrics": {
+            "valid_json": 1.0,
+            "valid_output_schema": 1.0,
+            "schema_valid_rate": 1.0,
+            "traceability": 1.0,
+            "evidence_support": 0.16800229788949095,
+            "nonempty": 1.0,
+            "test_case_count": 3.355,
+            "assertion_rate": 1.0,
+            "reference_token_f1": 0.2526982110880094,
+            "assumptions_count": 5.72,
+            "latency_seconds": 5.835739656502264,
+            "prompt_tokens": 3140.825,
+            "completion_tokens": 2255.185,
+            "n": 200
+          },
+          "inference_cost_usd": 0.36484695
+        },
+        "ghl": {
+          "metrics": {
+            "valid_json": 1.0,
+            "valid_output_schema": 1.0,
+            "schema_valid_rate": 1.0,
+            "traceability": 1.0,
+            "evidence_support": 0.17451951325343967,
+            "nonempty": 1.0,
+            "test_case_count": 3.675,
+            "assertion_rate": 1.0,
+            "reference_token_f1": 0.2102398581301206,
+            "assumptions_count": 3.795,
+            "latency_seconds": 8.150513272499083,
+            "prompt_tokens": 1422.02,
+            "completion_tokens": 3050.325,
+            "n": 200
+          },
+          "inference_cost_usd": 0.4086996
+        }
+      },
+      "php": {
+        "traceable": {
+          "metrics": {
+            "valid_json": 1.0,
+            "valid_output_schema": 1.0,
+            "schema_valid_rate": 1.0,
+            "traceability": 1.0,
+            "evidence_support": 0.18829605291766427,
+            "nonempty": 1.0,
+            "test_case_count": 1.77,
+            "assertion_rate": 1.0,
+            "reference_token_f1": 0.20782453780790466,
+            "assumptions_count": 4.9,
+            "latency_seconds": 5.837095842001145,
+            "prompt_tokens": 751.7,
+            "completion_tokens": 2241.775,
+            "n": 200
+          },
+          "inference_cost_usd": 0.291564
+        },
+        "rag": {
+          "metrics": {
+            "valid_json": 1.0,
+            "valid_output_schema": 1.0,
+            "schema_valid_rate": 0.996,
+            "traceability": 1.0,
+            "evidence_support": 0.17272948505027894,
+            "nonempty": 1.0,
+            "test_case_count": 3.58,
+            "assertion_rate": 0.996,
+            "reference_token_f1": 0.30006062013737883,
+            "assumptions_count": 5.87,
+            "latency_seconds": 6.223670453501399,
+            "prompt_tokens": 3663.56,
+            "completion_tokens": 2357.45,
+            "n": 200
+          },
+          "inference_cost_usd": 0.3928008
+        },
+        "ghl": {
+          "metrics": {
+            "valid_json": 1.0,
+            "valid_output_schema": 1.0,
+            "schema_valid_rate": 1.0,
+            "traceability": 1.0,
+            "evidence_support": 0.170776278440124,
+            "nonempty": 1.0,
+            "test_case_count": 3.985,
+            "assertion_rate": 1.0,
+            "reference_token_f1": 0.238650773468955,
+            "assumptions_count": 4.455,
+            "latency_seconds": 8.939006617997656,
+            "prompt_tokens": 1415.08,
+            "completion_tokens": 3323.655,
+            "n": 200
+          },
+          "inference_cost_usd": 0.441291
+        }
+      }
+    },
+    "run2": {
+      "java": {
+        "traceable": {
+          "metrics": {
+            "valid_json": 1.0,
+            "valid_output_schema": 1.0,
+            "schema_valid_rate": 1.0,
+            "traceability": 1.0,
+            "evidence_support": 0.20540515403562742,
+            "nonempty": 1.0,
+            "test_case_count": 1.26,
+            "assertion_rate": 1.0,
+            "reference_token_f1": 0.211804642769624,
+            "assumptions_count": 4.6,
+            "latency_seconds": 4.541783353997162,
+            "prompt_tokens": 750.38,
+            "completion_tokens": 1624.365,
+            "n": 200
+          },
+          "inference_cost_usd": 0.2174352
+        },
+        "rag": {
+          "metrics": {
+            "valid_json": 1.0,
+            "valid_output_schema": 1.0,
+            "schema_valid_rate": 1.0,
+            "traceability": 1.0,
+            "evidence_support": 0.1716364912437691,
+            "nonempty": 1.0,
+            "test_case_count": 3.24,
+            "assertion_rate": 1.0,
+            "reference_token_f1": 0.25891216085161867,
+            "assumptions_count": 5.495,
+            "latency_seconds": 5.936474720002152,
+            "prompt_tokens": 3141.985,
+            "completion_tokens": 2165.28,
+            "n": 200
+          },
+          "inference_cost_usd": 0.35409314999999997
+        },
+        "ghl": {
+          "metrics": {
+            "valid_json": 1.0,
+            "valid_output_schema": 1.0,
+            "schema_valid_rate": 1.0,
+            "traceability": 1.0,
+            "evidence_support": 0.16687298566994535,
+            "nonempty": 1.0,
+            "test_case_count": 3.7,
+            "assertion_rate": 1.0,
+            "reference_token_f1": 0.21018673353085945,
+            "assumptions_count": 3.67,
+            "latency_seconds": 8.548276560996891,
+            "prompt_tokens": 1413.125,
+            "completion_tokens": 3143.24,
+            "n": 200
+          },
+          "inference_cost_usd": 0.41958255
+        }
+      },
+      "php": {
+        "traceable": {
+          "metrics": {
+            "valid_json": 1.0,
+            "valid_output_schema": 1.0,
+            "schema_valid_rate": 1.0,
+            "traceability": 1.0,
+            "evidence_support": 0.19550288931848936,
+            "nonempty": 1.0,
+            "test_case_count": 1.875,
+            "assertion_rate": 1.0,
+            "reference_token_f1": 0.21203889404432372,
+            "assumptions_count": 4.895,
+            "latency_seconds": 5.560824329006136,
+            "prompt_tokens": 749.38,
+            "completion_tokens": 2064.1,
+            "n": 200
+          },
+          "inference_cost_usd": 0.2701734
+        },
+        "rag": {
+          "metrics": {
+            "valid_json": 1.0,
+            "valid_output_schema": 1.0,
+            "schema_valid_rate": 1.0,
+            "traceability": 1.0,
+            "evidence_support": 0.17308695455467007,
+            "nonempty": 1.0,
+            "test_case_count": 3.38,
+            "assertion_rate": 1.0,
+            "reference_token_f1": 0.2931323890768443,
+            "assumptions_count": 5.64,
+            "latency_seconds": 6.204252264503157,
+            "prompt_tokens": 3661.24,
+            "completion_tokens": 2294.12,
+            "n": 200
+          },
+          "inference_cost_usd": 0.38513159999999996
+        },
+        "ghl": {
+          "metrics": {
+            "valid_json": 1.0,
+            "valid_output_schema": 1.0,
+            "schema_valid_rate": 0.9983333333333333,
+            "traceability": 0.995,
+            "evidence_support": 0.16978973599064814,
+            "nonempty": 1.0,
+            "test_case_count": 4.055,
+            "assertion_rate": 0.9983333333333333,
+            "reference_token_f1": 0.2394952565388253,
+            "assumptions_count": 4.76,
+            "latency_seconds": 9.138082937498693,
+            "prompt_tokens": 1402.715,
+            "completion_tokens": 3409.225,
+            "n": 200
+          },
+          "inference_cost_usd": 0.45118844999999996
+        }
+      }
+    }
+  },
+  "condition_comparisons": {
+    "ghl_minus_traceable": {
+      "per_run": [
+        {
+          "run": "run1",
+          "metrics": {
+            "reference_token_f1": {
+              "equal_language_mean": 0.018600811656685777,
+              "language_means": {
+                "java": 0.00637538765232118,
+                "php": 0.030826235661050375
+              }
+            },
+            "evidence_support": {
+              "equal_language_mean": -0.019015156281273884,
+              "language_means": {
+                "java": -0.020510538085007513,
+                "php": -0.017519774477540252
+              }
+            },
+            "schema_valid_rate": {
+              "equal_language_mean": 0.0,
+              "language_means": {
+                "java": 0.0,
+                "php": 0.0
+              }
+            },
+            "latency_seconds": {
+              "equal_language_mean": 3.469728870749532,
+              "language_means": {
+                "java": 3.837546965502552,
+                "php": 3.1019107759965117
+              }
+            }
+          }
+        },
+        {
+          "run": "run2",
+          "metrics": {
+            "reference_token_f1": {
+              "equal_language_mean": 0.012919226627868546,
+              "language_means": {
+                "java": -0.0016179092387645368,
+                "php": 0.02745636249450163
+              }
+            },
+            "evidence_support": {
+              "equal_language_mean": -0.03212266084676165,
+              "language_means": {
+                "java": -0.03853216836568208,
+                "php": -0.02571315332784122
+              }
+            },
+            "schema_valid_rate": {
+              "equal_language_mean": -0.0008333333333333334,
+              "language_means": {
+                "java": 0.0,
+                "php": -0.0016666666666666668
+              }
+            },
+            "latency_seconds": {
+              "equal_language_mean": 3.7918759077461432,
+              "language_means": {
+                "java": 4.00649320699973,
+                "php": 3.577258608492557
+              }
+            }
+          }
+        }
+      ],
+      "two_run_hierarchical": {
+        "reference_token_f1": {
+          "two_run_mean": 0.015760019142277162,
+          "hierarchical_bootstrap_95_ci": [
+            0.009756465466062151,
+            0.02132581566218614
+          ],
+          "per_run_equal_language_means": [
+            0.018600811656685777,
+            0.012919226627868546
+          ],
+          "direction_consistent": true
+        },
+        "evidence_support": {
+          "two_run_mean": -0.025568908564017768,
+          "hierarchical_bootstrap_95_ci": [
+            -0.0379825250861093,
+            -0.014217328150400162
+          ],
+          "per_run_equal_language_means": [
+            -0.019015156281273884,
+            -0.03212266084676165
+          ],
+          "direction_consistent": true
+        },
+        "schema_valid_rate": {
+          "two_run_mean": -0.0004166666666666667,
+          "hierarchical_bootstrap_95_ci": [
+            -0.0016666666666666668,
+            0.0
+          ],
+          "per_run_equal_language_means": [
+            0.0,
+            -0.0008333333333333334
+          ],
+          "direction_consistent": false
+        },
+        "latency_seconds": {
+          "two_run_mean": 3.6308023892478376,
+          "hierarchical_bootstrap_95_ci": [
+            3.3557702566219083,
+            3.9150383546209193
+          ],
+          "per_run_equal_language_means": [
+            3.469728870749532,
+            3.7918759077461432
+          ],
+          "direction_consistent": true
+        }
+      }
+    },
+    "ghl_minus_rag": {
+      "per_run": [
+        {
+          "run": "run1",
+          "metrics": {
+            "reference_token_f1": {
+              "equal_language_mean": -0.05193409981315633,
+              "language_means": {
+                "java": -0.04245835295788882,
+                "php": -0.061409846668423834
+              }
+            },
+            "evidence_support": {
+              "equal_language_mean": 0.0022820043768969015,
+              "language_means": {
+                "java": 0.006517215363948718,
+                "php": -0.001953206610154915
+              }
+            },
+            "schema_valid_rate": {
+              "equal_language_mean": 0.002,
+              "language_means": {
+                "java": 0.0,
+                "php": 0.004
+              }
+            },
+            "latency_seconds": {
+              "equal_language_mean": 2.515054890246538,
+              "language_means": {
+                "java": 2.314773615996819,
+                "php": 2.715336164496257
+              }
+            }
+          }
+        },
+        {
+          "run": "run2",
+          "metrics": {
+            "reference_token_f1": {
+              "equal_language_mean": -0.051181279929389104,
+              "language_means": {
+                "java": -0.04872542732075919,
+                "php": -0.05363713253801902
+              }
+            },
+            "evidence_support": {
+              "equal_language_mean": -0.004030362068922835,
+              "language_means": {
+                "java": -0.004763505573823748,
+                "php": -0.0032972185640219214
+              }
+            },
+            "schema_valid_rate": {
+              "equal_language_mean": -0.0008333333333333334,
+              "language_means": {
+                "java": 0.0,
+                "php": -0.0016666666666666668
+              }
+            },
+            "latency_seconds": {
+              "equal_language_mean": 2.7728162569951382,
+              "language_means": {
+                "java": 2.61180184099474,
+                "php": 2.9338306729955366
+              }
+            }
+          }
+        }
+      ],
+      "two_run_hierarchical": {
+        "reference_token_f1": {
+          "two_run_mean": -0.05155768987127272,
+          "hierarchical_bootstrap_95_ci": [
+            -0.05608175336133023,
+            -0.04705623628034818
+          ],
+          "per_run_equal_language_means": [
+            -0.05193409981315633,
+            -0.051181279929389104
+          ],
+          "direction_consistent": true
+        },
+        "evidence_support": {
+          "two_run_mean": -0.0008741788460129669,
+          "hierarchical_bootstrap_95_ci": [
+            -0.008722451516756689,
+            0.006379077138054523
+          ],
+          "per_run_equal_language_means": [
+            0.0022820043768969015,
+            -0.004030362068922835
+          ],
+          "direction_consistent": false
+        },
+        "schema_valid_rate": {
+          "two_run_mean": 0.0005833333333333333,
+          "hierarchical_bootstrap_95_ci": [
+            -0.0016666666666666668,
+            0.004
+          ],
+          "per_run_equal_language_means": [
+            0.002,
+            -0.0008333333333333334
+          ],
+          "direction_consistent": false
+        },
+        "latency_seconds": {
+          "two_run_mean": 2.643935573620838,
+          "hierarchical_bootstrap_95_ci": [
+            2.400630592248781,
+            2.8942351348715603
+          ],
+          "per_run_equal_language_means": [
+            2.515054890246538,
+            2.7728162569951382
+          ],
+          "direction_consistent": true
+        }
+      }
+    }
+  },
+  "within_condition_repeatability_reference_f1": {
+    "java": {
+      "traceable": {
+        "mean_run2_minus_run1_reference_f1": 0.007940172291824572,
+        "fraction_cases_run2_higher": 0.53,
+        "exact_ties": 1,
+        "n": 200
+      },
+      "rag": {
+        "mean_run2_minus_run1_reference_f1": 0.00621394976360923,
+        "fraction_cases_run2_higher": 0.53,
+        "exact_ties": 0,
+        "n": 200
+      },
+      "ghl": {
+        "mean_run2_minus_run1_reference_f1": -5.3124599261145306e-05,
+        "fraction_cases_run2_higher": 0.475,
+        "exact_ties": 2,
+        "n": 200
+      }
+    },
+    "php": {
+      "traceable": {
+        "mean_run2_minus_run1_reference_f1": 0.004214356236419042,
+        "fraction_cases_run2_higher": 0.515,
+        "exact_ties": 1,
+        "n": 200
+      },
+      "rag": {
+        "mean_run2_minus_run1_reference_f1": -0.006928231060534518,
+        "fraction_cases_run2_higher": 0.48,
+        "exact_ties": 0,
+        "n": 200
+      },
+      "ghl": {
+        "mean_run2_minus_run1_reference_f1": 0.000844483069870296,
+        "fraction_cases_run2_higher": 0.515,
+        "exact_ties": 0,
+        "n": 200
+      }
+    }
+  },
+  "limits": [
+    "Only two generations per condition; run-level uncertainty is poorly estimated.",
+    "Same requirement set and one public synthetic dataset; not an independent benchmark replication.",
+    "Reference-token F1 and other Req2Test outcomes are structural/lexical proxies, not semantic correctness.",
+    "No conclusion from this analysis establishes superiority or originality."
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "dataset_path": "data/cache/req2test.parquet",
+  "dataset_sha256": "62fc92bbb1bdefd23eccfd39df4c001879a846f94f72fbfed099611492c5ec81",
+  "language": "java",
+  "seed": 29,
+  "holdout_items": 200,
+  "retrieval_training_examples": 2000,
+  "partition": {
+    "train_records": 68640,
+    "holdout_records_total": 16920,
+    "train_unique_requirements": 68640,
+    "holdout_unique_requirements": 16920
+  },
+  "temperature": 0,
+  "model": "openai/gpt-oss-120b via Groq",
+  "strategies": [
+    "traceable",
+    "rag"
+  ],
+  "retrieval": "BM25 top-3; examples from training-only reservoir",
+  "bootstrap_replicates": 10000,
+  "bootstrap_seed": 73,
+  "prior_40_item_overlap": 2,
+  "artifacts": {
+    "traceable.jsonl": "5a8d1044848080b285c6497ac8e8d920ea5c17bad9443099fb6872b2099e0bac",
+    "rag.jsonl": "bb4f28c31b9c1e0b6900cf10f94ff613ec887d2a4fef5476c3f85d8540a40595",
+    "traceable.evaluation.json": "1f73d299868c41edaaaf67e0ad07787d5305edfcb604e9abd04a2e5d96f19aaf",
+    "rag.evaluation.json": "6166021c12df907e88b553c03f0db3a4b35b5ae30e8102dfdbbebae81130ec5b",
+    "compare-traceable-rag.json": "4dda894c69ffe6e68265e94bbff41531e8e621242388f4ed9094814cdcaf9d11"
+  }
+}

@@ -1,0 +1,741 @@
+{
+  "strategy": "contract",
+  "static_linter": "reqtest.api_contract.lint_generated_test",
+  "spec_sha256": "cafe9170ca572488911d801cbf47ea8d3924bc838f17a8082ed59c8fc5bfc3e9",
+  "retrieval": {
+    "servers": [],
+    "securitySchemes": {
+      "OAuth2PasswordBearer": {
+        "type": "oauth2",
+        "flows": {
+          "password": {
+            "tokenUrl": "/api/v1/login/access-token",
+            "scopes": {}
+          }
+        }
+      }
+    },
+    "operations": [
+      {
+        "method": "POST",
+        "path": "/api/v1/users/signup",
+        "operationId": "users-register_user",
+        "summary": "Register User",
+        "description": "Create new user without the need to be logged in.",
+        "tags": [
+          "users"
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "type": "object",
+              "required": [
+                "email",
+                "password"
+              ],
+              "properties": {
+                "email": {
+                  "type": "string",
+                  "format": "email"
+                },
+                "password": {
+                  "type": "string"
+                },
+                "full_name": {
+                  "type": "string",
+                  "nullable": true,
+                  "alternatives": [
+                    {
+                      "type": "string"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "successResponses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "type": "object",
+                "required": [
+                  "email",
+                  "id"
+                ],
+                "properties": {
+                  "email": {
+                    "type": "string",
+                    "format": "email"
+                  },
+                  "is_active": {
+                    "type": "boolean"
+                  },
+                  "is_superuser": {
+                    "type": "boolean"
+                  },
+                  "full_name": {
+                    "type": "string",
+                    "nullable": true,
+                    "alternatives": [
+                      {
+                        "type": "string"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "id": {
+                    "type": "string",
+                    "format": "uuid"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "errorResponses": {
+          "422": {
+            "description": "Validation Error"
+          }
+        }
+      },
+      {
+        "method": "POST",
+        "path": "/api/v1/login/access-token",
+        "operationId": "login-login_access_token",
+        "summary": "Login Access Token",
+        "description": "OAuth2 compatible token login, get an access token for future requests",
+        "tags": [
+          "login"
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/x-www-form-urlencoded": {
+              "type": "object",
+              "required": [
+                "username",
+                "password"
+              ],
+              "properties": {
+                "grant_type": {
+                  "type": "string",
+                  "nullable": true,
+                  "alternatives": [
+                    {
+                      "type": "string"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "username": {
+                  "type": "string"
+                },
+                "password": {
+                  "type": "string"
+                },
+                "scope": {
+                  "type": "string"
+                },
+                "client_id": {
+                  "type": "string",
+                  "nullable": true,
+                  "alternatives": [
+                    {
+                      "type": "string"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "client_secret": {
+                  "type": "string",
+                  "nullable": true,
+                  "alternatives": [
+                    {
+                      "type": "string"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "successResponses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "type": "object",
+                "required": [
+                  "access_token"
+                ],
+                "properties": {
+                  "access_token": {
+                    "type": "string"
+                  },
+                  "token_type": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "errorResponses": {
+          "422": {
+            "description": "Validation Error"
+          }
+        }
+      },
+      {
+        "method": "DELETE",
+        "path": "/api/v1/users/{user_id}",
+        "operationId": "users-delete_user",
+        "summary": "Delete User",
+        "description": "Delete a user.",
+        "tags": [
+          "users"
+        ],
+        "parameters": [
+          {
+            "name": "user_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          }
+        ],
+        "successResponses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "type": "object",
+                "required": [
+                  "message"
+                ],
+                "properties": {
+                  "message": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "errorResponses": {
+          "422": {
+            "description": "Validation Error"
+          }
+        },
+        "authenticationRequired": true,
+        "security": [
+          {
+            "OAuth2PasswordBearer": []
+          }
+        ]
+      },
+      {
+        "method": "GET",
+        "path": "/api/v1/users/{user_id}",
+        "operationId": "users-read_user_by_id",
+        "summary": "Read User By Id",
+        "description": "Get a specific user by id.",
+        "tags": [
+          "users"
+        ],
+        "parameters": [
+          {
+            "name": "user_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          }
+        ],
+        "successResponses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "type": "object",
+                "required": [
+                  "email",
+                  "id"
+                ],
+                "properties": {
+                  "email": {
+                    "type": "string",
+                    "format": "email"
+                  },
+                  "is_active": {
+                    "type": "boolean"
+                  },
+                  "is_superuser": {
+                    "type": "boolean"
+                  },
+                  "full_name": {
+                    "type": "string",
+                    "nullable": true,
+                    "alternatives": [
+                      {
+                        "type": "string"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "id": {
+                    "type": "string",
+                    "format": "uuid"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "errorResponses": {
+          "422": {
+            "description": "Validation Error"
+          }
+        },
+        "authenticationRequired": true,
+        "security": [
+          {
+            "OAuth2PasswordBearer": []
+          }
+        ]
+      },
+      {
+        "method": "POST",
+        "path": "/api/v1/login/test-token",
+        "operationId": "login-test_token",
+        "summary": "Test Token",
+        "description": "Test access token",
+        "tags": [
+          "login"
+        ],
+        "successResponses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "type": "object",
+                "required": [
+                  "email",
+                  "id"
+                ],
+                "properties": {
+                  "email": {
+                    "type": "string",
+                    "format": "email"
+                  },
+                  "is_active": {
+                    "type": "boolean"
+                  },
+                  "is_superuser": {
+                    "type": "boolean"
+                  },
+                  "full_name": {
+                    "type": "string",
+                    "nullable": true,
+                    "alternatives": [
+                      {
+                        "type": "string"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "id": {
+                    "type": "string",
+                    "format": "uuid"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "authenticationRequired": true,
+        "security": [
+          {
+            "OAuth2PasswordBearer": []
+          }
+        ]
+      },
+      {
+        "method": "POST",
+        "path": "/api/v1/private/users/",
+        "operationId": "private-create_user",
+        "summary": "Create User",
+        "description": "Create a new user.",
+        "tags": [
+          "private"
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "type": "object",
+              "required": [
+                "email",
+                "password",
+                "full_name"
+              ],
+              "properties": {
+                "email": {
+                  "type": "string"
+                },
+                "password": {
+                  "type": "string"
+                },
+                "full_name": {
+                  "type": "string"
+                },
+                "is_verified": {
+                  "type": "boolean"
+                }
+              }
+            }
+          }
+        },
+        "successResponses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "type": "object",
+                "required": [
+                  "email",
+                  "id"
+                ],
+                "properties": {
+                  "email": {
+                    "type": "string",
+                    "format": "email"
+                  },
+                  "is_active": {
+                    "type": "boolean"
+                  },
+                  "is_superuser": {
+                    "type": "boolean"
+                  },
+                  "full_name": {
+                    "type": "string",
+                    "nullable": true,
+                    "alternatives": [
+                      {
+                        "type": "string"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "id": {
+                    "type": "string",
+                    "format": "uuid"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "errorResponses": {
+          "422": {
+            "description": "Validation Error"
+          }
+        }
+      },
+      {
+        "method": "PATCH",
+        "path": "/api/v1/users/{user_id}",
+        "operationId": "users-update_user",
+        "summary": "Update User",
+        "description": "Update a user.",
+        "tags": [
+          "users"
+        ],
+        "parameters": [
+          {
+            "name": "user_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "type": "object",
+              "properties": {
+                "email": {
+                  "type": "string",
+                  "nullable": true,
+                  "alternatives": [
+                    {
+                      "type": "string",
+                      "format": "email"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "is_active": {
+                  "type": "boolean"
+                },
+                "is_superuser": {
+                  "type": "boolean"
+                },
+                "full_name": {
+                  "type": "string",
+                  "nullable": true,
+                  "alternatives": [
+                    {
+                      "type": "string"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "password": {
+                  "type": "string",
+                  "nullable": true,
+                  "alternatives": [
+                    {
+                      "type": "string"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "successResponses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "type": "object",
+                "required": [
+                  "email",
+                  "id"
+                ],
+                "properties": {
+                  "email": {
+                    "type": "string",
+                    "format": "email"
+                  },
+                  "is_active": {
+                    "type": "boolean"
+                  },
+                  "is_superuser": {
+                    "type": "boolean"
+                  },
+                  "full_name": {
+                    "type": "string",
+                    "nullable": true,
+                    "alternatives": [
+                      {
+                        "type": "string"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "id": {
+                    "type": "string",
+                    "format": "uuid"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "errorResponses": {
+          "422": {
+            "description": "Validation Error"
+          }
+        },
+        "authenticationRequired": true,
+        "security": [
+          {
+            "OAuth2PasswordBearer": []
+          }
+        ]
+      },
+      {
+        "method": "DELETE",
+        "path": "/api/v1/users/me",
+        "operationId": "users-delete_user_me",
+        "summary": "Delete User Me",
+        "description": "Delete own user.",
+        "tags": [
+          "users"
+        ],
+        "successResponses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "type": "object",
+                "required": [
+                  "message"
+                ],
+                "properties": {
+                  "message": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "authenticationRequired": true,
+        "security": [
+          {
+            "OAuth2PasswordBearer": []
+          }
+        ]
+      },
+      {
+        "method": "POST",
+        "path": "/api/v1/password-recovery/{email}",
+        "operationId": "login-recover_password",
+        "summary": "Recover Password",
+        "description": "Password Recovery",
+        "tags": [
+          "login"
+        ],
+        "parameters": [
+          {
+            "name": "email",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "successResponses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "type": "object",
+                "required": [
+                  "message"
+                ],
+                "properties": {
+                  "message": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "errorResponses": {
+          "422": {
+            "description": "Validation Error"
+          }
+        }
+      },
+      {
+        "method": "POST",
+        "path": "/api/v1/reset-password/",
+        "operationId": "login-reset_password",
+        "summary": "Reset Password",
+        "description": "Reset password",
+        "tags": [
+          "login"
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "type": "object",
+              "required": [
+                "token",
+                "new_password"
+              ],
+              "properties": {
+                "token": {
+                  "type": "string"
+                },
+                "new_password": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        },
+        "successResponses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "type": "object",
+                "required": [
+                  "message"
+                ],
+                "properties": {
+                  "message": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "errorResponses": {
+          "422": {
+            "description": "Validation Error"
+          }
+        }
+      }
+    ],
+    "spec_source": "live service OpenAPI",
+    "cached_spec_sha256": "cda6bfd5a9bb6b6b94432a8c4d70f0337d811825227076b94235dc1c32a66bc9",
+    "runtime_spec_url": "http://127.0.0.1:8000/api/v1/openapi.json",
+    "runtime_spec_sha256": "525f5b95081a683a8982a255bc39b12f4fa1e00e009c55b00ddfa4b042c0840c"
+  },
+  "effective_service_base_url": "http://127.0.0.1:8000",
+  "prompt_context_sha256": "9c6695f14628b0d11db50ac01de0364306e0da161bd991e89208376a0f9eee9c",
+  "initial_findings": [
+    "The requirement does not specify repeated scenarios; remove unnecessary pytest parametrization."
+  ],
+  "repair_attempts": 1,
+  "remaining_findings": [],
+  "interpretation": "Static triage only; not a semantic correctness or execution guarantee."
+}

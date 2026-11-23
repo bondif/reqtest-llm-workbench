@@ -1,0 +1,366 @@
+{
+  "tool_name": "ReqTestTool",
+  "interactive": false,
+  "tests": [
+    {
+      "requirement_id": 6,
+      "service_name": "fastapi",
+      "mode": "valid",
+      "mutant_index": null,
+      "test_file": "generated_tests/req_6/test_api.py",
+      "generation_cost": 0.00145155,
+      "generation_time_seconds": 5.324470520019531
+    },
+    {
+      "requirement_id": 7,
+      "service_name": "fastapi",
+      "mode": "valid",
+      "mutant_index": null,
+      "test_file": "generated_tests/req_7/test_api.py",
+      "generation_cost": 0.00072495,
+      "generation_time_seconds": 2.1195340156555176
+    },
+    {
+      "requirement_id": 8,
+      "service_name": "fastapi",
+      "mode": "valid",
+      "mutant_index": null,
+      "test_file": "generated_tests/req_8/test_api.py",
+      "generation_cost": 0.001176825,
+      "generation_time_seconds": 3.655677318572998
+    },
+    {
+      "requirement_id": 9,
+      "service_name": "fastapi",
+      "mode": "valid",
+      "mutant_index": null,
+      "test_file": "generated_tests/req_9/test_api.py",
+      "generation_cost": 0.00139245,
+      "generation_time_seconds": 4.433266878128052
+    },
+    {
+      "requirement_id": 10,
+      "service_name": "fastapi",
+      "mode": "valid",
+      "mutant_index": null,
+      "test_file": "generated_tests/req_10/test_api.py",
+      "generation_cost": 0.001037625,
+      "generation_time_seconds": 3.0366311073303223
+    },
+    {
+      "requirement_id": 11,
+      "service_name": "fastapi",
+      "mode": "valid",
+      "mutant_index": null,
+      "test_file": "generated_tests/req_11/test_api.py",
+      "generation_cost": 0.0009927,
+      "generation_time_seconds": 3.421415328979492
+    },
+    {
+      "requirement_id": 13,
+      "service_name": "fastapi",
+      "mode": "valid",
+      "mutant_index": null,
+      "test_file": "generated_tests/req_13/test_api.py",
+      "generation_cost": 0.000857175,
+      "generation_time_seconds": 2.522714376449585
+    },
+    {
+      "requirement_id": 14,
+      "service_name": "fastapi",
+      "mode": "valid",
+      "mutant_index": null,
+      "test_file": "generated_tests/req_14/test_api.py",
+      "generation_cost": 0.0011295,
+      "generation_time_seconds": 3.462512731552124
+    },
+    {
+      "requirement_id": 15,
+      "service_name": "fastapi",
+      "mode": "valid",
+      "mutant_index": null,
+      "test_file": "generated_tests/req_15/test_api.py",
+      "generation_cost": 0.001483125,
+      "generation_time_seconds": 4.897464036941528
+    },
+    {
+      "requirement_id": 16,
+      "service_name": "fastapi",
+      "mode": "valid",
+      "mutant_index": null,
+      "test_file": "generated_tests/req_16/test_api.py",
+      "generation_cost": 0.000836775,
+      "generation_time_seconds": 2.275315761566162
+    },
+    {
+      "requirement_id": 17,
+      "service_name": "fastapi",
+      "mode": "valid",
+      "mutant_index": null,
+      "test_file": "generated_tests/req_17/test_api.py",
+      "generation_cost": 0.000906,
+      "generation_time_seconds": 3.0474228858947754
+    },
+    {
+      "requirement_id": 20,
+      "service_name": "fastapi",
+      "mode": "valid",
+      "mutant_index": null,
+      "test_file": "generated_tests/req_20/test_api.py",
+      "generation_cost": 0.000838275,
+      "generation_time_seconds": 2.7943456172943115
+    },
+    {
+      "requirement_id": 21,
+      "service_name": "fastapi",
+      "mode": "valid",
+      "mutant_index": null,
+      "test_file": "generated_tests/req_21/test_api.py",
+      "generation_cost": 0.002744325,
+      "generation_time_seconds": 9.102515459060669
+    },
+    {
+      "requirement_id": 22,
+      "service_name": "fastapi",
+      "mode": "valid",
+      "mutant_index": null,
+      "test_file": "generated_tests/req_22/test_api.py",
+      "generation_cost": 0.001199475,
+      "generation_time_seconds": 4.225384473800659
+    },
+    {
+      "requirement_id": 24,
+      "service_name": "fastapi",
+      "mode": "valid",
+      "mutant_index": null,
+      "test_file": "generated_tests/req_24/test_api.py",
+      "generation_cost": 0.00088035,
+      "generation_time_seconds": 2.7617549896240234
+    },
+    {
+      "requirement_id": 27,
+      "service_name": "fastapi",
+      "mode": "valid",
+      "mutant_index": null,
+      "test_file": "generated_tests/req_27/test_api.py",
+      "generation_cost": 0.001178175,
+      "generation_time_seconds": 3.7456893920898438
+    },
+    {
+      "requirement_id": 29,
+      "service_name": "fastapi",
+      "mode": "valid",
+      "mutant_index": null,
+      "test_file": "generated_tests/req_29/test_api.py",
+      "generation_cost": 0.0011517,
+      "generation_time_seconds": 3.699307918548584
+    },
+    {
+      "requirement_id": 30,
+      "service_name": "fastapi",
+      "mode": "valid",
+      "mutant_index": null,
+      "test_file": "generated_tests/req_30/test_api.py",
+      "generation_cost": 0.001535775,
+      "generation_time_seconds": 5.442521333694458
+    },
+    {
+      "requirement_id": 31,
+      "service_name": "fastapi",
+      "mode": "valid",
+      "mutant_index": null,
+      "test_file": "generated_tests/req_31/test_api.py",
+      "generation_cost": 0.00105945,
+      "generation_time_seconds": 3.361344814300537
+    },
+    {
+      "requirement_id": 32,
+      "service_name": "fastapi",
+      "mode": "valid",
+      "mutant_index": null,
+      "test_file": "generated_tests/req_32/test_api.py",
+      "generation_cost": 0.001244175,
+      "generation_time_seconds": 4.109109878540039
+    },
+    {
+      "requirement_id": 33,
+      "service_name": "fastapi",
+      "mode": "valid",
+      "mutant_index": null,
+      "test_file": "generated_tests/req_33/test_api.py",
+      "generation_cost": 0.000839025,
+      "generation_time_seconds": 2.401078939437866
+    },
+    {
+      "requirement_id": 34,
+      "service_name": "fastapi",
+      "mode": "valid",
+      "mutant_index": null,
+      "test_file": "generated_tests/req_34/test_api.py",
+      "generation_cost": 0.0009312,
+      "generation_time_seconds": 3.414071798324585
+    },
+    {
+      "requirement_id": 36,
+      "service_name": "fastapi",
+      "mode": "valid",
+      "mutant_index": null,
+      "test_file": "generated_tests/req_36/test_api.py",
+      "generation_cost": 0.002780925,
+      "generation_time_seconds": 8.9661283493042
+    },
+    {
+      "requirement_id": 38,
+      "service_name": "fastapi",
+      "mode": "valid",
+      "mutant_index": null,
+      "test_file": "generated_tests/req_38/test_api.py",
+      "generation_cost": 0.00146535,
+      "generation_time_seconds": 4.5141377449035645
+    },
+    {
+      "requirement_id": 39,
+      "service_name": "fastapi",
+      "mode": "valid",
+      "mutant_index": null,
+      "test_file": "generated_tests/req_39/test_api.py",
+      "generation_cost": 0.00080115,
+      "generation_time_seconds": 2.4521148204803467
+    },
+    {
+      "requirement_id": 41,
+      "service_name": "fastapi",
+      "mode": "valid",
+      "mutant_index": null,
+      "test_file": "generated_tests/req_41/test_api.py",
+      "generation_cost": 0.00091005,
+      "generation_time_seconds": 3.0870234966278076
+    },
+    {
+      "requirement_id": 42,
+      "service_name": "fastapi",
+      "mode": "valid",
+      "mutant_index": null,
+      "test_file": "generated_tests/req_42/test_api.py",
+      "generation_cost": 0.0010677,
+      "generation_time_seconds": 3.3520162105560303
+    },
+    {
+      "requirement_id": 43,
+      "service_name": "fastapi",
+      "mode": "valid",
+      "mutant_index": null,
+      "test_file": "generated_tests/req_43/test_api.py",
+      "generation_cost": 0.000917475,
+      "generation_time_seconds": 2.824523448944092
+    },
+    {
+      "requirement_id": 46,
+      "service_name": "fastapi",
+      "mode": "valid",
+      "mutant_index": null,
+      "test_file": "generated_tests/req_46/test_api.py",
+      "generation_cost": 0.00088125,
+      "generation_time_seconds": 2.870224952697754
+    },
+    {
+      "requirement_id": 48,
+      "service_name": "fastapi",
+      "mode": "valid",
+      "mutant_index": null,
+      "test_file": "generated_tests/req_48/test_api.py",
+      "generation_cost": 0.000775275,
+      "generation_time_seconds": 2.5343234539031982
+    },
+    {
+      "requirement_id": 49,
+      "service_name": "fastapi",
+      "mode": "valid",
+      "mutant_index": null,
+      "test_file": "generated_tests/req_49/test_api.py",
+      "generation_cost": 0.00082305,
+      "generation_time_seconds": 2.427494764328003
+    },
+    {
+      "requirement_id": 50,
+      "service_name": "fastapi",
+      "mode": "valid",
+      "mutant_index": null,
+      "test_file": "generated_tests/req_50/test_api.py",
+      "generation_cost": 0.001017075,
+      "generation_time_seconds": 3.8319952487945557
+    },
+    {
+      "requirement_id": 51,
+      "service_name": "fastapi",
+      "mode": "valid",
+      "mutant_index": null,
+      "test_file": "generated_tests/req_51/test_api.py",
+      "generation_cost": 0.001003125,
+      "generation_time_seconds": 4.6872053146362305
+    },
+    {
+      "requirement_id": 52,
+      "service_name": "fastapi",
+      "mode": "valid",
+      "mutant_index": null,
+      "test_file": "generated_tests/req_52/test_api.py",
+      "generation_cost": 0.000880575,
+      "generation_time_seconds": 3.0112364292144775
+    },
+    {
+      "requirement_id": 53,
+      "service_name": "fastapi",
+      "mode": "valid",
+      "mutant_index": null,
+      "test_file": "generated_tests/req_53/test_api.py",
+      "generation_cost": 0.0009354,
+      "generation_time_seconds": 3.287379503250122
+    },
+    {
+      "requirement_id": 55,
+      "service_name": "fastapi",
+      "mode": "valid",
+      "mutant_index": null,
+      "test_file": "generated_tests/req_55/test_api.py",
+      "generation_cost": 0.001159125,
+      "generation_time_seconds": 3.7869815826416016
+    },
+    {
+      "requirement_id": 56,
+      "service_name": "fastapi",
+      "mode": "valid",
+      "mutant_index": null,
+      "test_file": "generated_tests/req_56/test_api.py",
+      "generation_cost": 0.0009105,
+      "generation_time_seconds": 3.3039493560791016
+    },
+    {
+      "requirement_id": 60,
+      "service_name": "fastapi",
+      "mode": "valid",
+      "mutant_index": null,
+      "test_file": "generated_tests/req_60/test_api.py",
+      "generation_cost": 0.0009213,
+      "generation_time_seconds": 2.7912614345550537
+    },
+    {
+      "requirement_id": 61,
+      "service_name": "fastapi",
+      "mode": "valid",
+      "mutant_index": null,
+      "test_file": "generated_tests/req_61/test_api.py",
+      "generation_cost": 0.000819,
+      "generation_time_seconds": 2.5680201053619385
+    },
+    {
+      "requirement_id": 62,
+      "service_name": "fastapi",
+      "mode": "valid",
+      "mutant_index": null,
+      "test_file": "generated_tests/req_62/test_api.py",
+      "generation_cost": 0.000690075,
+      "generation_time_seconds": 2.0887019634246826
+    }
+  ]
+}

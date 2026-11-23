@@ -1,0 +1,30 @@
+{
+  "baseline": "APITestGenie public prompt adapted to Python/pytest; not the complete APITestGenie system",
+  "prompt_source": "C:\\Users\\Mohamed\\Desktop\\softwarex_st_llm_paper\\integrations\\apitestgenie\\src\\generate.py",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "prompt_sha256": "c206a8da7f6334f59ab56587bd817c88921ece306f0543e08bfaafce28844586",
+  "requirement_sha256": "973bf011255d628054ef3f6448e6650ccbfe7871be5dc8a5aadf2846d3b11f09",
+  "spec_sha256": "4435210e4e4239d89ef472ec079a50ee8049d4391143c93718ef0ffa06d685cd",
+  "system_spec_sha256": "7e98a65e55ffffacfe16984ccde6e33b864d32f70a9dc5b62b3e21c745278aa6",
+  "service_base_url": "http://127.0.0.1:8000",
+  "attempts": 1,
+  "code_extracted": true,
+  "code_sha256": "f2fa994515edb37da00a728be118d7098f06fa143ce88fa62eb99916564563db",
+  "usage": {
+    "queue_time": 0.046382341,
+    "prompt_tokens": 5164,
+    "prompt_time": 0.338440437,
+    "completion_tokens": 3053,
+    "completion_time": 3.146011408,
+    "total_tokens": 8217,
+    "total_time": 3.484451845,
+    "prompt_tokens_details": {
+      "cached_tokens": 512
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 2211
+    }
+  },
+  "latency_seconds": 4.342450500000268
+}

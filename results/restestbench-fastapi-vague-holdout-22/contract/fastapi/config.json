@@ -1,0 +1,37 @@
+{
+  "tool_name": "reqtest_contract20",
+  "interactive": false,
+  "service": "fastapi",
+  "requirements": [
+    2,
+    3,
+    4,
+    5,
+    12,
+    18,
+    19,
+    23,
+    25,
+    26,
+    28,
+    35,
+    37,
+    40,
+    44,
+    45,
+    47,
+    54,
+    57,
+    58,
+    59,
+    63
+  ],
+  "phases": [
+    "generate",
+    "execute",
+    "evaluate"
+  ],
+  "use_precise": false,
+  "port": 8000,
+  "timestamp": "2026-10-12T07:08:48.967143"
+}
