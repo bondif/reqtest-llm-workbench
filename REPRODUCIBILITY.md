@@ -2,6 +2,8 @@
 
 The saved reports below can be inspected without an API key. Repeating model generation requires the original public dataset or benchmark, the recorded software revision and prompt, and an inference endpoint. Model outputs can vary even when temperature is zero. The protocols distinguish frozen designs, corrections, and post hoc analyses.
 
+The cross study synthesis is in [`results/evidence-analysis.md`](results/evidence-analysis.md), with [machine readable values](results/evidence-matrix.json) and a [rebuild script](evaluation/build_evidence_matrix.py). Run `python evaluation/build_evidence_matrix.py --check` to verify the matrix against saved input hashes without model inference.
+
 | Study | Protocol and analysis | Saved outcomes |
 | --- | --- | --- |
 | RESTestBench FastAPI, 40 requirements | [`evaluation/RESTESTBENCH_FASTAPI_UNSCORED_CENSUS_PROTOCOL.md`](evaluation/RESTESTBENCH_FASTAPI_UNSCORED_CENSUS_PROTOCOL.md) | [`results/restestbench-fastapi-unscored-40-summary.json`](results/restestbench-fastapi-unscored-40-summary.json) and [`results/restestbench-fastapi-unscored-40/`](results/restestbench-fastapi-unscored-40/) |

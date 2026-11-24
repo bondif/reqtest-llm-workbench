@@ -1,0 +1,254 @@
+{
+  "schema_version": 1,
+  "scope": "Descriptive synthesis of distinct saved studies; no cross-study pooled effect",
+  "fastapi_repeated_prompt": {
+    "v4": {
+      "reqtest_traceable": {
+        "reference_gate_passes": 37,
+        "requirements": 40,
+        "reference_gate_rate": 0.925,
+        "effective_requirement_score": 0.9,
+        "mean_kill_fraction_among_reference_gate_passes": 0.9729729729729729,
+        "mutants_killed": 83,
+        "mutants_listed": 91
+      },
+      "adapted_prompt": {
+        "reference_gate_passes": 33,
+        "requirements": 40,
+        "reference_gate_rate": 0.825,
+        "effective_requirement_score": 0.8,
+        "mean_kill_fraction_among_reference_gate_passes": 0.9696969696969698,
+        "mutants_killed": 73,
+        "mutants_listed": 91
+      }
+    },
+    "golden_tests": {
+      "reference_gate_passes": 39,
+      "requirements": 40,
+      "reference_gate_rate": 0.975,
+      "effective_requirement_score": 0.975,
+      "mean_kill_fraction_among_reference_gate_passes": 1.0,
+      "mutants_killed": 88,
+      "mutants_listed": 91
+    },
+    "v5": {
+      "reqtest_traceable": {
+        "reference_gate_passes": 37,
+        "requirements": 40,
+        "reference_gate_rate": 0.925,
+        "effective_requirement_score": 0.9,
+        "mean_kill_fraction_among_reference_gate_passes": 0.9729729729729729,
+        "mutants_killed": 83,
+        "mutants_listed": 91
+      },
+      "adapted_prompt": {
+        "reference_gate_passes": 37,
+        "requirements": 40,
+        "reference_gate_rate": 0.925,
+        "effective_requirement_score": 0.9,
+        "mean_kill_fraction_among_reference_gate_passes": 0.9729729729729729,
+        "mutants_killed": 81,
+        "mutants_listed": 91
+      }
+    },
+    "v6": {
+      "reqtest_traceable": {
+        "reference_gate_passes": 37,
+        "requirements": 40,
+        "reference_gate_rate": 0.925,
+        "effective_requirement_score": 0.9,
+        "mean_kill_fraction_among_reference_gate_passes": 0.9729729729729729,
+        "mutants_killed": 83,
+        "mutants_listed": 91
+      },
+      "adapted_prompt": {
+        "reference_gate_passes": 35,
+        "requirements": 40,
+        "reference_gate_rate": 0.875,
+        "effective_requirement_score": 0.85,
+        "mean_kill_fraction_among_reference_gate_passes": 0.9714285714285714,
+        "mutants_killed": 77,
+        "mutants_listed": 91
+      }
+    },
+    "exploratory_repeat_bootstrap": {
+      "replicates": 10000,
+      "seed": 20261012,
+      "resampling": "three generation runs with replacement, then 40 paired requirement IDs with replacement",
+      "reqtest_minus_prompt_ci_95": [
+        -0.04166666666666663,
+        0.15000000000000002
+      ],
+      "interpretation": "Exploratory only: three generations on a single service do not provide a stable estimate of generation variability or generalization."
+    }
+  },
+  "restestbench_service_studies": {
+    "fastapi": {
+      "sample_design": "RESTestBench fastapi contract-vs-traceable paired extension",
+      "arms": {
+        "reqtest_contract20": {
+          "reference_gate_passes": 34,
+          "requirements": 40,
+          "mutants_killed": 70,
+          "mutants_listed": 91
+        },
+        "reqtest_traceable20": {
+          "reference_gate_passes": 37,
+          "requirements": 40,
+          "mutants_killed": 83,
+          "mutants_listed": 91
+        },
+        "golden_tests": {
+          "reference_gate_passes": 39,
+          "requirements": 40,
+          "mutants_killed": 88,
+          "mutants_listed": 91
+        }
+      },
+      "contract_minus_traceable_ci": [
+        -0.2,
+        0.0125
+      ],
+      "contract_skip_adjusted_reference_passes": 33
+    },
+    "nestjs": {
+      "sample_design": "RESTestBench nestjs-realworld contract-vs-traceable paired extension",
+      "arms": {
+        "reqtest_contract20": {
+          "reference_gate_passes": 5,
+          "requirements": 18,
+          "mutants_killed": 12,
+          "mutants_listed": 39
+        },
+        "reqtest_traceable20": {
+          "reference_gate_passes": 9,
+          "requirements": 18,
+          "mutants_killed": 16,
+          "mutants_listed": 39
+        }
+      },
+      "contract_minus_traceable_ci": [
+        -0.5,
+        0.05555555555555555
+      ]
+    },
+    "todoapp": {
+      "sample_design": "RESTestBench todoapp contract-vs-traceable paired extension",
+      "arms": {
+        "reqtest_contract20": {
+          "reference_gate_passes": 12,
+          "requirements": 14,
+          "mutants_killed": 17,
+          "mutants_listed": 22
+        },
+        "reqtest_traceable20": {
+          "reference_gate_passes": 11,
+          "requirements": 14,
+          "mutants_killed": 16,
+          "mutants_listed": 22
+        },
+        "golden_tests": {
+          "reference_gate_passes": 14,
+          "requirements": 14,
+          "mutants_killed": 22,
+          "mutants_listed": 22
+        }
+      },
+      "contract_minus_traceable_ci": [
+        -0.14285714285714285,
+        0.2857142857142857
+      ]
+    }
+  },
+  "raitg_four_service": {
+    "reqtest_traceable": {
+      "requirements": 172,
+      "equal_service_reference_gate_rate": 0.3771120075937352,
+      "equal_service_requirement_mutant_score": 0.014827002791422635
+    },
+    "raitg_gptoss_reqonly": {
+      "requirements": 172,
+      "equal_service_reference_gate_rate": 0.0,
+      "equal_service_requirement_mutant_score": 0.0
+    },
+    "raitg_gptoss_full": {
+      "requirements": 172,
+      "equal_service_reference_gate_rate": 0.00510204081632653,
+      "equal_service_requirement_mutant_score": 0.00015844847255672454
+    },
+    "raitg_published_reqonly": {
+      "requirements": 172,
+      "equal_service_reference_gate_rate": 0.3017204556241101,
+      "equal_service_requirement_mutant_score": 0.021109287179490538
+    },
+    "raitg_published_full": {
+      "requirements": 172,
+      "equal_service_reference_gate_rate": 0.42291468913146657,
+      "equal_service_requirement_mutant_score": 0.03912991071530929
+    }
+  },
+  "failure_examples": {
+    "fastapi_requirement_11": {
+      "finding": "The contract suite is skipped by pytest, yet the benchmark reference gate records pass; it kills zero of two mutants.",
+      "source": "results/restestbench-fastapi-unscored-40/reqtest_contract20/fastapi/generated_tests/req_11/test_api.py"
+    },
+    "adapted_prompt_requirement_8": {
+      "finding": "Runs v4 and v6 yielded no extracted test code; v5 passed the reference gate.",
+      "source": "results/apitestgenie-prompt-fastapi-40-host-v4/fastapi/generated_tests/req_8/test.prompt-audit.json"
+    },
+    "fastapi_requirement_16": {
+      "finding": "The traceable test passes the reference service and kills one of two listed mutants; the golden test kills both. The second mutant changes error detail while retaining status 404.",
+      "source": "results/restestbench-fastapi-unscored-40/reqtest_traceable20/fastapi/generated_tests/req_16/test_api.py"
+    }
+  },
+  "input_files": [
+    {
+      "path": "results/apitestgenie-prompt-fastapi-40-three-run-summary.json",
+      "sha256": "d8e1897fe9cd084be5e02c38569ed8d909c572ec0aec1d6070adce03596e92e4"
+    },
+    {
+      "path": "results/apitestgenie-prompt-fastapi-40-host-v4/COMPARISON_REPORT.json",
+      "sha256": "5f53c8450c12ccd45d4acd7ba9b72ed61091bc72b438308cb9ff848b42f077e6"
+    },
+    {
+      "path": "results/apitestgenie-prompt-fastapi-40-host-v5/COMPARISON_REPORT.json",
+      "sha256": "fb5622ca4b63db29ff82402610528de372b7c25bef0a875b97c2cd8e564df060"
+    },
+    {
+      "path": "results/apitestgenie-prompt-fastapi-40-host-v6/COMPARISON_REPORT.json",
+      "sha256": "915ce947e0dc93a4a09873049196777c0fa18c285193afa6505dc79576169eca"
+    },
+    {
+      "path": "results/restestbench-fastapi-unscored-40-summary.json",
+      "sha256": "0ef1a6bb42f84b44b7e6285a80a13646f8e5115eb40f9e78b9dfd30dcd05605a"
+    },
+    {
+      "path": "results/restestbench-nestjs-holdout-18-summary.json",
+      "sha256": "6ac24dbb6ea4644d1a66cd0955b147d048e4544327bd4199ccdf5534e141f300"
+    },
+    {
+      "path": "results/restestbench-todoapp-comparison-14-summary.json",
+      "sha256": "59bcaef24c64585b610f995d9a0d55214ffd3340f2f3af76428277907033faf1"
+    },
+    {
+      "path": "results/raitg-four-service-120b/analysis.json",
+      "sha256": "1d1ae419ca7ba21608146720ddda650578ac15001d908e7c021bab0c799bf565"
+    },
+    {
+      "path": "results/raitg-four-service-120b/per-requirement-metrics.csv",
+      "sha256": "f4bddec05a5596ea29d074c32d55532e2f2d7514afb061397fa45278dc51886a"
+    },
+    {
+      "path": "results/restestbench-fastapi-unscored-40/reqtest_contract20/fastapi/generated_tests/req_11/test_api.py",
+      "sha256": "1771a10705acda9b01ec71167b8857c7936af2a8ab7cac665f0cbfdcba6d46ed"
+    },
+    {
+      "path": "results/restestbench-fastapi-unscored-40/reqtest_traceable20/fastapi/generated_tests/req_16/test_api.py",
+      "sha256": "3720d3e4930e1de90d58de45df616f05f8b24f17c925c9ed587e6a5a0b16ae13"
+    },
+    {
+      "path": "results/apitestgenie-prompt-fastapi-40-host-v4/fastapi/generated_tests/req_8/test.prompt-audit.json",
+      "sha256": "daeb79260deb72eb7ff00c2884b9a34991b615b891efc6e5284f2d5fd348346f"
+    }
+  ]
+}
