@@ -1,0 +1,76 @@
+{
+  "study": "business",
+  "suite": "L12-precise-1-basic-27b-1",
+  "case_id": "L12",
+  "node": "test_generated.py::test_renew_overdue_returns_409",
+  "source_sha256": "060cc586a18942ea81265f5dd5395c6733b017213a05bb3dc43388f3df7d3846",
+  "mutants": [
+    "L12-fault"
+  ],
+  "reference": {
+    "exit": 0,
+    "phases": {
+      "setup": {
+        "nodeid": "test_generated.py::test_renew_overdue_returns_409",
+        "when": "setup",
+        "outcome": "passed",
+        "wasxfail": false,
+        "assertion_exception": false
+      },
+      "call": {
+        "nodeid": "test_generated.py::test_renew_overdue_returns_409",
+        "when": "call",
+        "outcome": "passed",
+        "wasxfail": false,
+        "assertion_exception": false
+      },
+      "teardown": {
+        "nodeid": "test_generated.py::test_renew_overdue_returns_409",
+        "when": "teardown",
+        "outcome": "passed",
+        "wasxfail": false,
+        "assertion_exception": false
+      }
+    },
+    "lines": [
+      85,
+      89,
+      93
+    ],
+    "output": ".                                                                        [100%]\n1 passed in 0.08s\n"
+  },
+  "variants": {
+    "L12-fault": {
+      "exit": 1,
+      "phases": {
+        "setup": {
+          "nodeid": "test_generated.py::test_renew_overdue_returns_409",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_renew_overdue_returns_409",
+          "when": "call",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": true
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_renew_overdue_returns_409",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        }
+      },
+      "lines": [
+        85,
+        89,
+        93
+      ],
+      "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n________________________ test_renew_overdue_returns_409 ________________________\ntest_generated.py:93: in test_renew_overdue_returns_409\n    assert resp.status_code == 409\nE   assert 200 == 409\nE    +  where 200 = <Response [200]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_renew_overdue_returns_409 - assert 200 == 409\n1 failed in 0.09s\n"
+    }
+  }
+}

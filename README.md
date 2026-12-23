@@ -6,7 +6,7 @@ The software supports research on diagnostic evaluation of generated requirement
 
 ## Comparison by scoring rule
 
-The [extended evidence](results/extensions/README.md) shows how accepting a complete suite or crediting passing tests within it changes prompt comparisons. It includes a controlled fixture experiment, 32 additional requirements on two stateful services with Qwen, an extra message field fault and a file level RAITG audit. Use the [reproduction map](REPRODUCIBILITY.md) for offline analysis.
+The [service comparisons and isolated replay](results/scoring-sensitivity/README.md) show how prompt ordering varies by service and which additional detections survive a fresh start. The [extended evidence](results/extensions/README.md) shows how accepting a complete suite or crediting passing tests within it changes prompt comparisons. It includes a controlled fixture experiment, 32 additional requirements on two stateful services with Qwen, an extra message field fault and a file level RAITG audit. Use the [reproduction map](REPRODUCIBILITY.md) for offline analysis.
 
 ## Diagnostic evaluation
 

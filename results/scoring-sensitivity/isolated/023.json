@@ -1,0 +1,74 @@
+{
+  "study": "original",
+  "suite": "T3-precise-basic-20b-3",
+  "case_id": "T3",
+  "node": "test_generated.py::test_todo_no_longer_in_list",
+  "source_sha256": "d4fd0903d33757ce49f263baa6fdeda493638ef28fd59e9b83a0115bf17c53ec",
+  "mutants": [
+    "T3-no-delete"
+  ],
+  "reference": {
+    "exit": 0,
+    "phases": {
+      "setup": {
+        "nodeid": "test_generated.py::test_todo_no_longer_in_list",
+        "when": "setup",
+        "outcome": "passed",
+        "wasxfail": false,
+        "assertion_exception": false
+      },
+      "call": {
+        "nodeid": "test_generated.py::test_todo_no_longer_in_list",
+        "when": "call",
+        "outcome": "passed",
+        "wasxfail": false,
+        "assertion_exception": false
+      },
+      "teardown": {
+        "nodeid": "test_generated.py::test_todo_no_longer_in_list",
+        "when": "teardown",
+        "outcome": "passed",
+        "wasxfail": false,
+        "assertion_exception": false
+      }
+    },
+    "lines": [
+      41,
+      45
+    ],
+    "output": ".                                                                        [100%]\n1 passed in 0.05s\n"
+  },
+  "variants": {
+    "T3-no-delete": {
+      "exit": 1,
+      "phases": {
+        "setup": {
+          "nodeid": "test_generated.py::test_todo_no_longer_in_list",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_todo_no_longer_in_list",
+          "when": "call",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": true
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_todo_no_longer_in_list",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        }
+      },
+      "lines": [
+        41,
+        45
+      ],
+      "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_________________________ test_todo_no_longer_in_list __________________________\ntest_generated.py:45: in test_todo_no_longer_in_list\n    assert create_todo not in ids, f\"{create_todo} still present in list: {ids}\"\nE   AssertionError: todo1 still present in list: ['todo1', 'todo2', 'todo3', 'todo4']\nE   assert 'todo1' not in ['todo1', 'todo2', 'todo3', 'todo4']\n=========================== short test summary info ============================\nFAILED test_generated.py::test_todo_no_longer_in_list - AssertionError: todo1...\n1 failed in 0.07s\n"
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "study": "original",
+  "suite": "T2-precise-traceable-20b-2",
+  "case_id": "T2",
+  "node": "test_generated.py::test_get_todo1_after_update",
+  "source_sha256": "00a0fc90ff936827d296279785e2556ba87c8185f50fb593c1e29b83e6853fbc",
+  "mutants": [
+    "T2-no-store"
+  ],
+  "reference": {
+    "exit": 1,
+    "phases": {
+      "setup": {
+        "nodeid": "test_generated.py::test_get_todo1_after_update",
+        "when": "setup",
+        "outcome": "passed",
+        "wasxfail": false,
+        "assertion_exception": false
+      },
+      "call": {
+        "nodeid": "test_generated.py::test_get_todo1_after_update",
+        "when": "call",
+        "outcome": "failed",
+        "wasxfail": false,
+        "assertion_exception": true
+      },
+      "teardown": {
+        "nodeid": "test_generated.py::test_get_todo1_after_update",
+        "when": "teardown",
+        "outcome": "passed",
+        "wasxfail": false,
+        "assertion_exception": false
+      }
+    },
+    "lines": [
+      35,
+      37,
+      38
+    ],
+    "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_________________________ test_get_todo1_after_update __________________________\ntest_generated.py:38: in test_get_todo1_after_update\n    assert json_resp[\"task\"] == \"Review budget\", (\nE   AssertionError: Expected task to be 'Review budget', got build an API\nE   assert 'build an API' == 'Review budget'\nE     \nE     - Review budget\nE     + build an API\n=========================== short test summary info ============================\nFAILED test_generated.py::test_get_todo1_after_update - AssertionError: Expec...\n1 failed in 0.07s\n"
+  },
+  "variants": {}
+}

@@ -1,14 +1,14 @@
 flowchart LR
-    A["Prompt and<br/>generated suite"] --> B["Static inspection<br/>Assertion sites"]
-    B --> C{"Reference<br/>suite passes?"}
-    C -->|Yes| D["Runtime trace<br/>Sites reached"]
-    C -->|No| E["Failure category<br/>Zero strict score"]
-    D --> F["Mutant runs<br/>Attribute failures"]
-    E --> G["Compare both<br/>scoring rules"]
-    F --> G
+    A["Static inspection<br/>Assertion sites"] --> B["Reference run<br/>Trace sites reached"]
+    B --> C{"Suite<br/>passes?"}
+    C -->|Yes| D["Strict score<br/>Suite evidence"]
+    C -->|No| E["Zero strict score"]
+    D --> F["Replay in order<br/>Match eligible tests"]
+    E --> F
+    F --> G["Matched score<br/>Mutant failures"]
     classDef input fill:#E8EEF6,stroke:#52677E,color:#1B3248;
-    classDef check fill:#EEF4F0,stroke:#59806A,color:#173D28;
+    classDef check fill:#E4F0E8,stroke:#588265,color:#173D28;
     classDef fail fill:#FAECE8,stroke:#A85B49,color:#722F1F;
-    class A,G input;
-    class B,C,D,F check;
+    class A,B,C input;
+    class D,F,G check;
     class E fail;

@@ -1,0 +1,74 @@
+{
+  "study": "business",
+  "suite": "L11-precise-1-basic-27b-1",
+  "case_id": "L11",
+  "node": "test_generated.py::test_second_renewal_returns_409",
+  "source_sha256": "4d21ed758b8213ecd69114565630d126dcacbc9a2725251b279346c92fa73c28",
+  "mutants": [
+    "L11-fault"
+  ],
+  "reference": {
+    "exit": 0,
+    "phases": {
+      "setup": {
+        "nodeid": "test_generated.py::test_second_renewal_returns_409",
+        "when": "setup",
+        "outcome": "passed",
+        "wasxfail": false,
+        "assertion_exception": false
+      },
+      "call": {
+        "nodeid": "test_generated.py::test_second_renewal_returns_409",
+        "when": "call",
+        "outcome": "passed",
+        "wasxfail": false,
+        "assertion_exception": false
+      },
+      "teardown": {
+        "nodeid": "test_generated.py::test_second_renewal_returns_409",
+        "when": "teardown",
+        "outcome": "passed",
+        "wasxfail": false,
+        "assertion_exception": false
+      }
+    },
+    "lines": [
+      54,
+      57
+    ],
+    "output": ".                                                                        [100%]\n1 passed in 0.14s\n"
+  },
+  "variants": {
+    "L11-fault": {
+      "exit": 1,
+      "phases": {
+        "setup": {
+          "nodeid": "test_generated.py::test_second_renewal_returns_409",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_second_renewal_returns_409",
+          "when": "call",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": true
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_second_renewal_returns_409",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        }
+      },
+      "lines": [
+        54,
+        57
+      ],
+      "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_______________________ test_second_renewal_returns_409 ________________________\ntest_generated.py:57: in test_second_renewal_returns_409\n    assert resp2.status_code == 409\nE   assert 200 == 409\nE    +  where 200 = <Response [200]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_second_renewal_returns_409 - assert 200 == 409\n1 failed in 0.08s\n"
+    }
+  }
+}

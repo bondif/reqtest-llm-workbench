@@ -1,0 +1,74 @@
+{
+  "study": "business",
+  "suite": "W05-precise-1-basic-27b-1",
+  "case_id": "W05",
+  "node": "test_generated.py::test_different_users_can_create_orders",
+  "source_sha256": "d0a1c8bec892b27138284c889546dcc0735b8b051fd2cc04297ef6d19ea14054",
+  "mutants": [
+    "W05-fault"
+  ],
+  "reference": {
+    "exit": 0,
+    "phases": {
+      "setup": {
+        "nodeid": "test_generated.py::test_different_users_can_create_orders",
+        "when": "setup",
+        "outcome": "passed",
+        "wasxfail": false,
+        "assertion_exception": false
+      },
+      "call": {
+        "nodeid": "test_generated.py::test_different_users_can_create_orders",
+        "when": "call",
+        "outcome": "passed",
+        "wasxfail": false,
+        "assertion_exception": false
+      },
+      "teardown": {
+        "nodeid": "test_generated.py::test_different_users_can_create_orders",
+        "when": "teardown",
+        "outcome": "passed",
+        "wasxfail": false,
+        "assertion_exception": false
+      }
+    },
+    "lines": [
+      186,
+      189
+    ],
+    "output": ".                                                                        [100%]\n1 passed in 0.07s\n"
+  },
+  "variants": {
+    "W05-fault": {
+      "exit": 0,
+      "phases": {
+        "setup": {
+          "nodeid": "test_generated.py::test_different_users_can_create_orders",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_different_users_can_create_orders",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_different_users_can_create_orders",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        }
+      },
+      "lines": [
+        186,
+        189
+      ],
+      "output": ".                                                                        [100%]\n1 passed in 0.08s\n"
+    }
+  }
+}

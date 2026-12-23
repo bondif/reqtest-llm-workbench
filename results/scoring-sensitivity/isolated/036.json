@@ -1,0 +1,72 @@
+{
+  "study": "business",
+  "suite": "L07-precise-1-basic-27b-1",
+  "case_id": "L07",
+  "node": "test_generated.py::TestCirculation::test_checkout_outside_catalog_returns_404",
+  "source_sha256": "ef09592e8d38dd84719cf18e473a6adff73eee27c7c0479be496e39ee9206604",
+  "mutants": [
+    "L07-fault"
+  ],
+  "reference": {
+    "exit": 0,
+    "phases": {
+      "setup": {
+        "nodeid": "test_generated.py::TestCirculation::test_checkout_outside_catalog_returns_404",
+        "when": "setup",
+        "outcome": "passed",
+        "wasxfail": false,
+        "assertion_exception": false
+      },
+      "call": {
+        "nodeid": "test_generated.py::TestCirculation::test_checkout_outside_catalog_returns_404",
+        "when": "call",
+        "outcome": "passed",
+        "wasxfail": false,
+        "assertion_exception": false
+      },
+      "teardown": {
+        "nodeid": "test_generated.py::TestCirculation::test_checkout_outside_catalog_returns_404",
+        "when": "teardown",
+        "outcome": "passed",
+        "wasxfail": false,
+        "assertion_exception": false
+      }
+    },
+    "lines": [
+      51
+    ],
+    "output": ".                                                                        [100%]\n1 passed in 0.08s\n"
+  },
+  "variants": {
+    "L07-fault": {
+      "exit": 1,
+      "phases": {
+        "setup": {
+          "nodeid": "test_generated.py::TestCirculation::test_checkout_outside_catalog_returns_404",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::TestCirculation::test_checkout_outside_catalog_returns_404",
+          "when": "call",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": true
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::TestCirculation::test_checkout_outside_catalog_returns_404",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        }
+      },
+      "lines": [
+        51
+      ],
+      "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n__________ TestCirculation.test_checkout_outside_catalog_returns_404 ___________\ntest_generated.py:51: in test_checkout_outside_catalog_returns_404\n    assert resp.status_code == 404\nE   assert 422 == 404\nE    +  where 422 = <Response [422]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::TestCirculation::test_checkout_outside_catalog_returns_404\n1 failed in 0.07s\n"
+    }
+  }
+}

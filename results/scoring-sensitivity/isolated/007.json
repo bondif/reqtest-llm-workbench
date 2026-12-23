@@ -1,0 +1,76 @@
+{
+  "study": "original",
+  "suite": "T2-precise-basic-120b-1",
+  "case_id": "T2",
+  "node": "test_generated.py::test_put_updates_task_of_todo1",
+  "source_sha256": "4077a3eb509c7486a4ff1c7e1f2ce0c804333b78a67b888ef3ead21a0ec93029",
+  "mutants": [
+    "T2-no-store"
+  ],
+  "reference": {
+    "exit": 0,
+    "phases": {
+      "setup": {
+        "nodeid": "test_generated.py::test_put_updates_task_of_todo1",
+        "when": "setup",
+        "outcome": "passed",
+        "wasxfail": false,
+        "assertion_exception": false
+      },
+      "call": {
+        "nodeid": "test_generated.py::test_put_updates_task_of_todo1",
+        "when": "call",
+        "outcome": "passed",
+        "wasxfail": false,
+        "assertion_exception": false
+      },
+      "teardown": {
+        "nodeid": "test_generated.py::test_put_updates_task_of_todo1",
+        "when": "teardown",
+        "outcome": "passed",
+        "wasxfail": false,
+        "assertion_exception": false
+      }
+    },
+    "lines": [
+      87,
+      88,
+      92
+    ],
+    "output": ".                                                                        [100%]\n1 passed in 0.06s\n"
+  },
+  "variants": {
+    "T2-no-store": {
+      "exit": 1,
+      "phases": {
+        "setup": {
+          "nodeid": "test_generated.py::test_put_updates_task_of_todo1",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_put_updates_task_of_todo1",
+          "when": "call",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": true
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_put_updates_task_of_todo1",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        }
+      },
+      "lines": [
+        87,
+        88,
+        92
+      ],
+      "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n________________________ test_put_updates_task_of_todo1 ________________________\ntest_generated.py:92: in test_put_updates_task_of_todo1\n    assert fetched.get(\"task\") == new_task\nE   AssertionError: assert 'build an API' == 'Review budget'\nE     \nE     - Review budget\nE     + build an API\n=========================== short test summary info ============================\nFAILED test_generated.py::test_put_updates_task_of_todo1 - AssertionError: as...\n1 failed in 0.07s\n"
+    }
+  }
+}

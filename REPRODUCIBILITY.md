@@ -4,6 +4,15 @@ The saved reports below can be inspected without an API key. Repeating model gen
 
 The cross study synthesis is in [`results/evidence-analysis.md`](results/evidence-analysis.md), with [machine readable values](results/evidence-matrix.json) and a [rebuild script](evaluation/build_evidence_matrix.py). Run `python evaluation/build_evidence_matrix.py --check` to verify the matrix against saved input hashes without model inference.
 
+## Scoring by service and isolated replay
+
+The [scoring sensitivity archive](results/scoring-sensitivity/README.md) covers the second panel of Table 6, the joint bootstrap, intent omission, the T4 wording breakdown and fresh service checks of additional detections. Run the following without inference.
+
+~~~bash
+python evaluation/prospective/scoring_sensitivity.py --out results/scoring-sensitivity/summary.json
+python evaluation/prospective/verify_artifacts.py --out results/scoring-sensitivity --check
+~~~
+
 ## Supplementary evidence verification
 
 The original evidence releases e7a060b and 2b45e24 were checked from a fresh public HTTPS clone on 2026-12-23 under Python 3.13.14. The prospective manifest verified 879 files, the legacy audit and cross-study matrix rebuilt, and 114 tests passed with 6 upstream-dependent skips.

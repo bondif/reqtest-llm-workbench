@@ -1,0 +1,74 @@
+{
+  "study": "business",
+  "suite": "L08-precise-1-basic-27b-1",
+  "case_id": "L08",
+  "node": "test_generated.py::test_conflict_when_book_already_borrowed",
+  "source_sha256": "18936ad2be4acc4298b53bd7b5f62a9a65ce0bf8d29184e4e61beda6dad07444",
+  "mutants": [
+    "L08-fault"
+  ],
+  "reference": {
+    "exit": 0,
+    "phases": {
+      "setup": {
+        "nodeid": "test_generated.py::test_conflict_when_book_already_borrowed",
+        "when": "setup",
+        "outcome": "passed",
+        "wasxfail": false,
+        "assertion_exception": false
+      },
+      "call": {
+        "nodeid": "test_generated.py::test_conflict_when_book_already_borrowed",
+        "when": "call",
+        "outcome": "passed",
+        "wasxfail": false,
+        "assertion_exception": false
+      },
+      "teardown": {
+        "nodeid": "test_generated.py::test_conflict_when_book_already_borrowed",
+        "when": "teardown",
+        "outcome": "passed",
+        "wasxfail": false,
+        "assertion_exception": false
+      }
+    },
+    "lines": [
+      55,
+      59
+    ],
+    "output": ".                                                                        [100%]\n1 passed in 0.08s\n"
+  },
+  "variants": {
+    "L08-fault": {
+      "exit": 1,
+      "phases": {
+        "setup": {
+          "nodeid": "test_generated.py::test_conflict_when_book_already_borrowed",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_conflict_when_book_already_borrowed",
+          "when": "call",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": true
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_conflict_when_book_already_borrowed",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        }
+      },
+      "lines": [
+        55,
+        59
+      ],
+      "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n___________________ test_conflict_when_book_already_borrowed ___________________\ntest_generated.py:59: in test_conflict_when_book_already_borrowed\n    assert resp_sam.status_code == 409\nE   assert 201 == 409\nE    +  where 201 = <Response [201]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_conflict_when_book_already_borrowed - assert 2...\n1 failed in 0.09s\n"
+    }
+  }
+}

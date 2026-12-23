@@ -1,0 +1,105 @@
+{
+  "study": "original",
+  "suite": "T4-vague-contract-120b-2",
+  "case_id": "T4",
+  "node": "test_generated.py::test_missing_todo_returns_not_found_error",
+  "source_sha256": "6fc1a6abf0f591aaa0c214b12bb928876aa6a1f2002b49c37a9aa8495986fbf7",
+  "mutants": [
+    "T4-wrong-status",
+    "T4-no-id"
+  ],
+  "reference": {
+    "exit": 0,
+    "phases": {
+      "setup": {
+        "nodeid": "test_generated.py::test_missing_todo_returns_not_found_error",
+        "when": "setup",
+        "outcome": "passed",
+        "wasxfail": false,
+        "assertion_exception": false
+      },
+      "call": {
+        "nodeid": "test_generated.py::test_missing_todo_returns_not_found_error",
+        "when": "call",
+        "outcome": "passed",
+        "wasxfail": false,
+        "assertion_exception": false
+      },
+      "teardown": {
+        "nodeid": "test_generated.py::test_missing_todo_returns_not_found_error",
+        "when": "teardown",
+        "outcome": "passed",
+        "wasxfail": false,
+        "assertion_exception": false
+      }
+    },
+    "lines": [
+      95,
+      97
+    ],
+    "output": ".                                                                        [100%]\n1 passed in 0.07s\n"
+  },
+  "variants": {
+    "T4-wrong-status": {
+      "exit": 1,
+      "phases": {
+        "setup": {
+          "nodeid": "test_generated.py::test_missing_todo_returns_not_found_error",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_missing_todo_returns_not_found_error",
+          "when": "call",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": true
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_missing_todo_returns_not_found_error",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        }
+      },
+      "lines": [
+        95
+      ],
+      "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n__________________ test_missing_todo_returns_not_found_error ___________________\ntest_generated.py:95: in test_missing_todo_returns_not_found_error\n    assert resp.status_code == 404, f\"Expected 404 for missing todo, got {resp.status_code}\"\nE   AssertionError: Expected 404 for missing todo, got 400\nE   assert 400 == 404\nE    +  where 400 = <Response [400]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_missing_todo_returns_not_found_error - Asserti...\n1 failed in 0.06s\n"
+    },
+    "T4-no-id": {
+      "exit": 1,
+      "phases": {
+        "setup": {
+          "nodeid": "test_generated.py::test_missing_todo_returns_not_found_error",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_missing_todo_returns_not_found_error",
+          "when": "call",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": true
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_missing_todo_returns_not_found_error",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        }
+      },
+      "lines": [
+        95,
+        97
+      ],
+      "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n__________________ test_missing_todo_returns_not_found_error ___________________\ntest_generated.py:97: in test_missing_todo_returns_not_found_error\n    assert non_existent_id in resp.text, (\nE   AssertionError: Response for missing todo does not identify the requested ID. Body: {\"message\": \"Missing item\"}\nE     \nE   assert 'todo-does-not-exist-12345' in '{\"message\": \"Missing item\"}\\n'\nE    +  where '{\"message\": \"Missing item\"}\\n' = <Response [404]>.text\n=========================== short test summary info ============================\nFAILED test_generated.py::test_missing_todo_returns_not_found_error - Asserti...\n1 failed in 0.06s\n"
+    }
+  }
+}

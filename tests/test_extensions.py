@@ -51,3 +51,20 @@ def test_calibrated_stateful_and_raitg_inputs():
     assert len(audit["fresh"]) == 688 and all(r["hash_matches_log"] for r in audit["fresh"])
     assert len(audit["published"]["pairs"]) == 80
     assert audit["summary"]["full"]["changed_attribution"] == 26
+
+def test_joint_reversal_frequencies_and_isolated_replay(tmp_path):
+    target = tmp_path/"summary.json"
+    subprocess.run([sys.executable, str(ROOT/"evaluation/prospective/scoring_sensitivity.py"),
+                    "--out", str(target)], check=True, cwd=ROOT)
+    data = json.loads(target.read_text())
+    assert data == json.loads((ROOT/"results/scoring-sensitivity/summary.json").read_text())
+    for study, reversals, retained, extra, isolated in (
+            ("original", 5254, 473, 31, 28), ("business", 9571, 25, 16, 15)):
+        result = data[study]
+        assert sum(result["signs"].values()) == result["draws"] == 10000
+        assert result["signs"]["1,-1"] == result["reversals"] == reversals
+        assert (result["retained"], result["extra"], result["isolated_detections"]) == (retained, extra, isolated)
+        assert all(c["gap_counts"][1] < c["gap_counts"][0] for c in result["services"].values())
+    assert data["original"]["services"]["flaskrestx_todos"]["gap_counts"][1] == 0
+    assert {i for i, (x, y) in data["original"]["omitted_gap_points"].items() if x < 0 and y < 0} == {"F4", "T2"}
+    assert data["message_probe"] == {"precise": {"total":22, "detected":5}, "vague": {"total":17, "detected":6}}

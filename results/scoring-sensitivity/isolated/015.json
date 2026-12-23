@@ -1,0 +1,42 @@
+{
+  "study": "original",
+  "suite": "T2-precise-traceable-120b-1",
+  "case_id": "T2",
+  "node": "test_generated.py::test_get_reflects_updated_task",
+  "source_sha256": "3400399435e31386950964c88b9849547e215d802c94da5024e0ed45291d65b0",
+  "mutants": [
+    "T2-no-store"
+  ],
+  "reference": {
+    "exit": 1,
+    "phases": {
+      "setup": {
+        "nodeid": "test_generated.py::test_get_reflects_updated_task",
+        "when": "setup",
+        "outcome": "passed",
+        "wasxfail": false,
+        "assertion_exception": false
+      },
+      "call": {
+        "nodeid": "test_generated.py::test_get_reflects_updated_task",
+        "when": "call",
+        "outcome": "failed",
+        "wasxfail": false,
+        "assertion_exception": true
+      },
+      "teardown": {
+        "nodeid": "test_generated.py::test_get_reflects_updated_task",
+        "when": "teardown",
+        "outcome": "passed",
+        "wasxfail": false,
+        "assertion_exception": false
+      }
+    },
+    "lines": [
+      22,
+      86
+    ],
+    "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n________________________ test_get_reflects_updated_task ________________________\ntest_generated.py:86: in test_get_reflects_updated_task\n    assert resp[\"task\"] == \"Review budget\", \"GET after PUT did not show updated task\"\nE   AssertionError: GET after PUT did not show updated task\nE   assert 'build an API' == 'Review budget'\nE     \nE     - Review budget\nE     + build an API\n=========================== short test summary info ============================\nFAILED test_generated.py::test_get_reflects_updated_task - AssertionError: GE...\n1 failed in 0.06s\n"
+  },
+  "variants": {}
+}

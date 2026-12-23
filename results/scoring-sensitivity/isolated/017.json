@@ -1,0 +1,125 @@
+{
+  "study": "original",
+  "suite": "F1-precise-basic-120b-2",
+  "case_id": "F1",
+  "node": "test_generated.py::test_patch_item_updates_price_without_altering_other_fields",
+  "source_sha256": "b105b6124e73df81f29a3fe847f319ffa15999efa24925b9f2107e194dfd46b9",
+  "mutants": [
+    "F1-ignore-price",
+    "F1-reset-omitted"
+  ],
+  "reference": {
+    "exit": 0,
+    "phases": {
+      "setup": {
+        "nodeid": "test_generated.py::test_patch_item_updates_price_without_altering_other_fields",
+        "when": "setup",
+        "outcome": "passed",
+        "wasxfail": false,
+        "assertion_exception": false
+      },
+      "call": {
+        "nodeid": "test_generated.py::test_patch_item_updates_price_without_altering_other_fields",
+        "when": "call",
+        "outcome": "passed",
+        "wasxfail": false,
+        "assertion_exception": false
+      },
+      "teardown": {
+        "nodeid": "test_generated.py::test_patch_item_updates_price_without_altering_other_fields",
+        "when": "teardown",
+        "outcome": "passed",
+        "wasxfail": false,
+        "assertion_exception": false
+      }
+    },
+    "lines": [
+      38,
+      42,
+      43,
+      44,
+      56,
+      60,
+      61,
+      62,
+      66,
+      69,
+      70,
+      71
+    ],
+    "output": ".                                                                        [100%]\n1 passed in 0.06s\n"
+  },
+  "variants": {
+    "F1-ignore-price": {
+      "exit": 1,
+      "phases": {
+        "setup": {
+          "nodeid": "test_generated.py::test_patch_item_updates_price_without_altering_other_fields",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_patch_item_updates_price_without_altering_other_fields",
+          "when": "call",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": true
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_patch_item_updates_price_without_altering_other_fields",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        }
+      },
+      "lines": [
+        38,
+        42,
+        43,
+        44,
+        56,
+        60
+      ],
+      "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_________ test_patch_item_updates_price_without_altering_other_fields __________\ntest_generated.py:60: in test_patch_item_updates_price_without_altering_other_fields\n    assert patched_item[\"price\"] == pytest.approx(new_price)\nE   assert 62.0 == 12.75 ± 1.3e-05\nE     \nE     comparison failed\nE     Obtained: 62.0\nE     Expected: 12.75 ± 1.3e-05\n=========================== short test summary info ============================\nFAILED test_generated.py::test_patch_item_updates_price_without_altering_other_fields\n1 failed in 0.07s\n"
+    },
+    "F1-reset-omitted": {
+      "exit": 1,
+      "phases": {
+        "setup": {
+          "nodeid": "test_generated.py::test_patch_item_updates_price_without_altering_other_fields",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_patch_item_updates_price_without_altering_other_fields",
+          "when": "call",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": true
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_patch_item_updates_price_without_altering_other_fields",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        }
+      },
+      "lines": [
+        38,
+        42,
+        43,
+        44,
+        56,
+        60,
+        61
+      ],
+      "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_________ test_patch_item_updates_price_without_altering_other_fields __________\ntest_generated.py:61: in test_patch_item_updates_price_without_altering_other_fields\n    assert patched_item[\"name\"] == original_item[\"name\"]\nE   AssertionError: assert None == 'Bar'\n=========================== short test summary info ============================\nFAILED test_generated.py::test_patch_item_updates_price_without_altering_other_fields\n1 failed in 0.07s\n"
+    }
+  }
+}

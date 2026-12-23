@@ -1,0 +1,75 @@
+{
+  "study": "original",
+  "suite": "T2-vague-basic-20b-3",
+  "case_id": "T2",
+  "node": "test_generated.py::test_update_todo_persistence",
+  "source_sha256": "2d77dfd9fbf99753763fdb952e42568c3742d2b866f50595efa881c14fda5044",
+  "mutants": [
+    "T2-no-store"
+  ],
+  "reference": {
+    "exit": 0,
+    "phases": {
+      "setup": {
+        "nodeid": "test_generated.py::test_update_todo_persistence",
+        "when": "setup",
+        "outcome": "passed",
+        "wasxfail": false,
+        "assertion_exception": false
+      },
+      "call": {
+        "nodeid": "test_generated.py::test_update_todo_persistence",
+        "when": "call",
+        "outcome": "passed",
+        "wasxfail": false,
+        "assertion_exception": false
+      },
+      "teardown": {
+        "nodeid": "test_generated.py::test_update_todo_persistence",
+        "when": "teardown",
+        "outcome": "passed",
+        "wasxfail": false,
+        "assertion_exception": false
+      }
+    },
+    "lines": [
+      76,
+      81,
+      82
+    ],
+    "output": ".                                                                        [100%]\n1 passed in 0.06s\n"
+  },
+  "variants": {
+    "T2-no-store": {
+      "exit": 1,
+      "phases": {
+        "setup": {
+          "nodeid": "test_generated.py::test_update_todo_persistence",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_update_todo_persistence",
+          "when": "call",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": true
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_update_todo_persistence",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        }
+      },
+      "lines": [
+        76,
+        81
+      ],
+      "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_________________________ test_update_todo_persistence _________________________\ntest_generated.py:81: in test_update_todo_persistence\n    assert todo1[\"task\"] == new_task1\nE   AssertionError: assert 'Original task 1' == 'Updated task 1'\nE     \nE     - Updated task 1\nE     + Original task 1\n=========================== short test summary info ============================\nFAILED test_generated.py::test_update_todo_persistence - AssertionError: asse...\n1 failed in 0.08s\n"
+    }
+  }
+}

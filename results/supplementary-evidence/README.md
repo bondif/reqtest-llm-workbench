@@ -17,7 +17,7 @@ python evaluation/analyze_legacy_audit_agreement.py --out results/supplementary-
 python evaluation/rebuild_paper_artifacts.py --out results/supplementary-evidence/paper-artifacts
 ~~~
 
-The [extension analysis](../extensions/README.md) supplies the paired and factorial data. Table I compares published protocols qualitatively. The regeneration command writes seven numerical table row files and two supporting RAITG row files.
+The [extension analysis](../extensions/README.md) supplies the paired and factorial data. Table I compares published protocols qualitatively. The regeneration command writes eight numerical row files for seven tables and two supporting RAITG row files.
 
 | Table | Input under results |
 | --- | --- |
@@ -25,9 +25,9 @@ The [extension analysis](../extensions/README.md) supplies the paired and factor
 | III | req2test-expanded-summary.json |
 | IV | extensions/analysis.json, ordered decisions on the original suites |
 | V | prospective-diagnostic/summary.json and extensions/analysis.json, original and matched cells |
-| VI | extensions/analysis.json, function counts and paired prompt contrasts |
+| VI | extensions/analysis.json for function counts and paired prompt contrasts, plus scoring-sensitivity/summary.json for service totals |
 | VII | extensions/analysis.json, controlled fixture experiment |
-| VIII | supplementary-evidence/cluster-sensitivity.json, original sign flips, Holm adjustment and omission analysis |
+| VIII | supplementary-evidence/cluster-sensitivity.json, eight original strict score sign flips, Holm adjustment and omission analysis |
 | S1 and S2 | raitg-four-service-comparison/analysis.json and raitg-four-service-120b/analysis.json |
 
 The cluster_sensitivity.py command above regenerates the Table VIII inputs. Figure 1 describes the protocol. Figure 2 uses the original transition counts with percentages conditional on each parent. To regenerate the figures, download the pinned Mermaid JS asset and use a local Chromium/Chrome executable:

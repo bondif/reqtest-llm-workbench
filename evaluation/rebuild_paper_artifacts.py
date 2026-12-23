@@ -1,6 +1,7 @@
 """Regenerate the paper's table rows and Mermaid diagram sources from archived data."""
 from __future__ import annotations
 import argparse
+from decimal import Decimal, ROUND_HALF_UP
 import hashlib
 import json
 from pathlib import Path
@@ -122,6 +123,20 @@ def main():
                                  f'{row["matched_score"]*100:.2f}',row["matched"]-row["kills"],
                                  interval("score"),interval("matched_score")]))
     save(out/"table6-rules-rows.tex",prompt_rows)
+    sensitivity=load(RESULTS/"scoring-sensitivity/summary.json")
+    service_rows=[]
+    for study,service,label in (("original","fastapi_items","FastAPI"),
+                                ("original","flaskrestx_todos","Flask-RESTX"),
+                                ("business","warehouse","Warehouse"),
+                                ("business","library","Library")):
+        cell=sensitivity[study]["services"][service]
+        counts=[" / ".join(map(str,cell[k])) for k in ("published_prompt","basic")]
+        gaps=[]
+        for delta in cell["gap_counts"]:
+            gap=(Decimal(100*delta)/cell["pairs_per_arm"]).quantize(Decimal("0.01"),rounding=ROUND_HALF_UP)
+            gaps.append(f"{gap:+.2f}" if gap else "0.00")
+        service_rows.append(line([label,cell["pairs_per_arm"],*counts,*gaps]))
+    save(out/"table6-services-rows.tex",service_rows)
     factorial=[]
     for key in ("low-0","low-1","high-0","high-1"):
         row=more["factorial"]["cells"][key]
@@ -161,8 +176,8 @@ def main():
     A --> X["{syntax} syntax error<br/>{100*syntax/n:.1f}%"]
     B --> C["{passed} pass · {100*passed/valid:.1f}%<br/>{s['observed']} traced · 100%"]
     B --> Y["{failed} fail · {100*failed/valid:.1f}%<br/>Reference check"]
-    C --> D["{both} suites · {100*both/passed:.1f}%<br/>Both detected"]
-    C --> E["{one} suites · {100*one/passed:.1f}%<br/>One detected"]
+    C --> D["{both} suites · {100*both/passed:.1f}%<br/>Detected both<br/>mutants"]
+    C --> E["{one} suites · {100*one/passed:.1f}%<br/>Detected one<br/>mutant"]
     classDef neutral fill:#E8EEF6,stroke:#52677E,color:#1B3248;
     classDef pass fill:#E4F0E8,stroke:#588265,color:#173D28;
     classDef fail fill:#FAECE8,stroke:#A85B49,color:#722F1F;

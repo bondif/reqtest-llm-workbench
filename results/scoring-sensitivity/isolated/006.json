@@ -1,0 +1,105 @@
+{
+  "study": "original",
+  "suite": "T4-precise-basic-20b-2",
+  "case_id": "T4",
+  "node": "test_generated.py::test_missing_todo_returns_404_with_detail",
+  "source_sha256": "ffe87c928b0646b39e7923a3414dc538a0779c3b8645f4c19bc3da755fa0718f",
+  "mutants": [
+    "T4-wrong-status",
+    "T4-no-id"
+  ],
+  "reference": {
+    "exit": 0,
+    "phases": {
+      "setup": {
+        "nodeid": "test_generated.py::test_missing_todo_returns_404_with_detail",
+        "when": "setup",
+        "outcome": "passed",
+        "wasxfail": false,
+        "assertion_exception": false
+      },
+      "call": {
+        "nodeid": "test_generated.py::test_missing_todo_returns_404_with_detail",
+        "when": "call",
+        "outcome": "passed",
+        "wasxfail": false,
+        "assertion_exception": false
+      },
+      "teardown": {
+        "nodeid": "test_generated.py::test_missing_todo_returns_404_with_detail",
+        "when": "teardown",
+        "outcome": "passed",
+        "wasxfail": false,
+        "assertion_exception": false
+      }
+    },
+    "lines": [
+      95,
+      105
+    ],
+    "output": ".                                                                        [100%]\n1 passed in 0.05s\n"
+  },
+  "variants": {
+    "T4-wrong-status": {
+      "exit": 1,
+      "phases": {
+        "setup": {
+          "nodeid": "test_generated.py::test_missing_todo_returns_404_with_detail",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_missing_todo_returns_404_with_detail",
+          "when": "call",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": true
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_missing_todo_returns_404_with_detail",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        }
+      },
+      "lines": [
+        95
+      ],
+      "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n__________________ test_missing_todo_returns_404_with_detail ___________________\ntest_generated.py:95: in test_missing_todo_returns_404_with_detail\n    assert resp.status_code == 404, f\"Expected 404, got {resp.status_code}\"\nE   AssertionError: Expected 404, got 400\nE   assert 400 == 404\nE    +  where 400 = <Response [400]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_missing_todo_returns_404_with_detail - Asserti...\n1 failed in 0.07s\n"
+    },
+    "T4-no-id": {
+      "exit": 1,
+      "phases": {
+        "setup": {
+          "nodeid": "test_generated.py::test_missing_todo_returns_404_with_detail",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_missing_todo_returns_404_with_detail",
+          "when": "call",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": true
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_missing_todo_returns_404_with_detail",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        }
+      },
+      "lines": [
+        95,
+        105
+      ],
+      "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n__________________ test_missing_todo_returns_404_with_detail ___________________\ntest_generated.py:105: in test_missing_todo_returns_404_with_detail\n    assert missing_id in message, f\"Error message does not contain '{missing_id}': {message}\"\nE   AssertionError: Error message does not contain 'does-not-exist': {'message': 'Missing item'}\nE   assert 'does-not-exist' in \"{'message': 'Missing item'}\"\n=========================== short test summary info ============================\nFAILED test_generated.py::test_missing_todo_returns_404_with_detail - Asserti...\n1 failed in 0.06s\n"
+    }
+  }
+}

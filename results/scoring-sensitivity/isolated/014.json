@@ -1,0 +1,82 @@
+{
+  "study": "original",
+  "suite": "T2-vague-traceable-120b-2",
+  "case_id": "T2",
+  "node": "test_generated.py::test_update_persists_without_affecting_others",
+  "source_sha256": "988bb28233296e78232e1db64764d58f6b44ad3c311f7772cf5883ce65aba09d",
+  "mutants": [
+    "T2-no-store"
+  ],
+  "reference": {
+    "exit": 0,
+    "phases": {
+      "setup": {
+        "nodeid": "test_generated.py::test_update_persists_without_affecting_others",
+        "when": "setup",
+        "outcome": "passed",
+        "wasxfail": false,
+        "assertion_exception": false
+      },
+      "call": {
+        "nodeid": "test_generated.py::test_update_persists_without_affecting_others",
+        "when": "call",
+        "outcome": "passed",
+        "wasxfail": false,
+        "assertion_exception": false
+      },
+      "teardown": {
+        "nodeid": "test_generated.py::test_update_persists_without_affecting_others",
+        "when": "teardown",
+        "outcome": "passed",
+        "wasxfail": false,
+        "assertion_exception": false
+      }
+    },
+    "lines": [
+      18,
+      32,
+      39,
+      62,
+      73,
+      77,
+      82
+    ],
+    "output": ".                                                                        [100%]\n1 passed in 0.08s\n"
+  },
+  "variants": {
+    "T2-no-store": {
+      "exit": 1,
+      "phases": {
+        "setup": {
+          "nodeid": "test_generated.py::test_update_persists_without_affecting_others",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_update_persists_without_affecting_others",
+          "when": "call",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": true
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_update_persists_without_affecting_others",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        }
+      },
+      "lines": [
+        18,
+        32,
+        62,
+        73,
+        77
+      ],
+      "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n________________ test_update_persists_without_affecting_others _________________\ntest_generated.py:77: in test_update_persists_without_affecting_others\n    assert fetched_updated[\"task\"] == new_task, \"Fetched todo does not reflect updated task\"\nE   AssertionError: Fetched todo does not reflect updated task\nE   assert 'initial task 2' == 'updated task for second todo'\nE     \nE     - updated task for second todo\nE     + initial task 2\n=========================== short test summary info ============================\nFAILED test_generated.py::test_update_persists_without_affecting_others - Ass...\n1 failed in 0.07s\n"
+    }
+  }
+}

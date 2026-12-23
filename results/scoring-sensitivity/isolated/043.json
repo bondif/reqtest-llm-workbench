@@ -1,0 +1,41 @@
+{
+  "study": "business",
+  "suite": "L06-precise-1-basic-27b-1",
+  "case_id": "L06",
+  "node": "test_generated.py::test_sam_cannot_return_amys_dune",
+  "source_sha256": "e4b02cd1e99164dce4c51fed45bb4953109d62f073b751a6470736530f41a122",
+  "mutants": [
+    "L06-fault"
+  ],
+  "reference": {
+    "exit": 1,
+    "phases": {
+      "setup": {
+        "nodeid": "test_generated.py::test_sam_cannot_return_amys_dune",
+        "when": "setup",
+        "outcome": "passed",
+        "wasxfail": false,
+        "assertion_exception": false
+      },
+      "call": {
+        "nodeid": "test_generated.py::test_sam_cannot_return_amys_dune",
+        "when": "call",
+        "outcome": "failed",
+        "wasxfail": false,
+        "assertion_exception": true
+      },
+      "teardown": {
+        "nodeid": "test_generated.py::test_sam_cannot_return_amys_dune",
+        "when": "teardown",
+        "outcome": "passed",
+        "wasxfail": false,
+        "assertion_exception": false
+      }
+    },
+    "lines": [
+      65
+    ],
+    "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_______________________ test_sam_cannot_return_amys_dune _______________________\ntest_generated.py:65: in test_sam_cannot_return_amys_dune\n    assert resp.status_code == 403\nE   assert 404 == 403\nE    +  where 404 = <Response [404]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_sam_cannot_return_amys_dune - assert 404 == 403\n1 failed in 0.06s\n"
+  },
+  "variants": {}
+}

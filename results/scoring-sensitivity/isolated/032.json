@@ -1,0 +1,72 @@
+{
+  "study": "business",
+  "suite": "W03-precise-1-basic-27b-1",
+  "case_id": "W03",
+  "node": "test_generated.py::test_read_unknown_order_returns_404",
+  "source_sha256": "8105c091703552886d8ee6257140bb81540aab43423976e4af835ce885af3406",
+  "mutants": [
+    "W03-fault"
+  ],
+  "reference": {
+    "exit": 0,
+    "phases": {
+      "setup": {
+        "nodeid": "test_generated.py::test_read_unknown_order_returns_404",
+        "when": "setup",
+        "outcome": "passed",
+        "wasxfail": false,
+        "assertion_exception": false
+      },
+      "call": {
+        "nodeid": "test_generated.py::test_read_unknown_order_returns_404",
+        "when": "call",
+        "outcome": "passed",
+        "wasxfail": false,
+        "assertion_exception": false
+      },
+      "teardown": {
+        "nodeid": "test_generated.py::test_read_unknown_order_returns_404",
+        "when": "teardown",
+        "outcome": "passed",
+        "wasxfail": false,
+        "assertion_exception": false
+      }
+    },
+    "lines": [
+      62
+    ],
+    "output": ".                                                                        [100%]\n1 passed in 0.07s\n"
+  },
+  "variants": {
+    "W03-fault": {
+      "exit": 1,
+      "phases": {
+        "setup": {
+          "nodeid": "test_generated.py::test_read_unknown_order_returns_404",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_read_unknown_order_returns_404",
+          "when": "call",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": true
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_read_unknown_order_returns_404",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        }
+      },
+      "lines": [
+        62
+      ],
+      "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_____________________ test_read_unknown_order_returns_404 ______________________\ntest_generated.py:62: in test_read_unknown_order_returns_404\n    assert resp.status_code == 404\nE   assert 500 == 404\nE    +  where 500 = <Response [500]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_read_unknown_order_returns_404 - assert 500 ==...\n1 failed in 0.09s\n"
+    }
+  }
+}

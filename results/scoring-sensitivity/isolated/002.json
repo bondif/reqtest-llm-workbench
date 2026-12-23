@@ -1,0 +1,74 @@
+{
+  "study": "original",
+  "suite": "F2-precise-contract-120b-2",
+  "case_id": "F2",
+  "node": "test_generated.py::test_patch_without_tags_keeps_existing_tags",
+  "source_sha256": "19fd1304e666d62bf0a4b487a3ff8c2a48b541a01d0063e6a4844c24db7dd91b",
+  "mutants": [
+    "F2-ignore-tags"
+  ],
+  "reference": {
+    "exit": 0,
+    "phases": {
+      "setup": {
+        "nodeid": "test_generated.py::test_patch_without_tags_keeps_existing_tags",
+        "when": "setup",
+        "outcome": "passed",
+        "wasxfail": false,
+        "assertion_exception": false
+      },
+      "call": {
+        "nodeid": "test_generated.py::test_patch_without_tags_keeps_existing_tags",
+        "when": "call",
+        "outcome": "passed",
+        "wasxfail": false,
+        "assertion_exception": false
+      },
+      "teardown": {
+        "nodeid": "test_generated.py::test_patch_without_tags_keeps_existing_tags",
+        "when": "teardown",
+        "outcome": "passed",
+        "wasxfail": false,
+        "assertion_exception": false
+      }
+    },
+    "lines": [
+      24,
+      94
+    ],
+    "output": ".                                                                        [100%]\n1 passed in 0.07s\n"
+  },
+  "variants": {
+    "F2-ignore-tags": {
+      "exit": 1,
+      "phases": {
+        "setup": {
+          "nodeid": "test_generated.py::test_patch_without_tags_keeps_existing_tags",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_patch_without_tags_keeps_existing_tags",
+          "when": "call",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": true
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_patch_without_tags_keeps_existing_tags",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        }
+      },
+      "lines": [
+        24,
+        94
+      ],
+      "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_________________ test_patch_without_tags_keeps_existing_tags __________________\ntest_generated.py:94: in test_patch_without_tags_keeps_existing_tags\n    assert patched.get(\"tags\") == [\"initial\"], \"Tags were unexpectedly cleared\"\nE   AssertionError: Tags were unexpectedly cleared\nE   assert [] == ['initial']\nE     \nE     Right contains one more item: 'initial'\nE     Use -v to get more diff\n=========================== short test summary info ============================\nFAILED test_generated.py::test_patch_without_tags_keeps_existing_tags - Asser...\n1 failed in 0.07s\n"
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "study": "original",
+  "suite": "T2-vague-traceable-120b-3",
+  "case_id": "T2",
+  "node": "test_generated.py::test_update_todo_persists",
+  "source_sha256": "5e0602563f91b0f0f35cc39264454750004e2b216f27c737653514e9348f37f4",
+  "mutants": [
+    "T2-no-store"
+  ],
+  "reference": {
+    "exit": 1,
+    "phases": {
+      "setup": {
+        "nodeid": "test_generated.py::test_update_todo_persists",
+        "when": "setup",
+        "outcome": "passed",
+        "wasxfail": false,
+        "assertion_exception": false
+      },
+      "call": {
+        "nodeid": "test_generated.py::test_update_todo_persists",
+        "when": "call",
+        "outcome": "failed",
+        "wasxfail": false,
+        "assertion_exception": true
+      },
+      "teardown": {
+        "nodeid": "test_generated.py::test_update_todo_persists",
+        "when": "teardown",
+        "outcome": "passed",
+        "wasxfail": false,
+        "assertion_exception": false
+      }
+    },
+    "lines": [
+      40,
+      45,
+      54
+    ],
+    "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n__________________________ test_update_todo_persists ___________________________\ntest_generated.py:54: in test_update_todo_persists\n    assert first_entry and second_entry, \"Could not locate created todos\"\nE   AssertionError: Could not locate created todos\nE   assert (None)\n=========================== short test summary info ============================\nFAILED test_generated.py::test_update_todo_persists - AssertionError: Could n...\n1 failed in 0.07s\n"
+  },
+  "variants": {}
+}

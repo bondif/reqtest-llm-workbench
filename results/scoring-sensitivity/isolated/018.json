@@ -1,0 +1,116 @@
+{
+  "study": "original",
+  "suite": "F4-vague-contract-20b-3",
+  "case_id": "F4",
+  "node": "test_generated.py::test_read_item_defaults",
+  "source_sha256": "e3390df70a6057891dc81be9e4d760a4accdf10a602cb4bfd60e903e5aadf443",
+  "mutants": [
+    "F4-tax",
+    "F4-tags"
+  ],
+  "reference": {
+    "exit": 0,
+    "phases": {
+      "setup": {
+        "nodeid": "test_generated.py::test_read_item_defaults",
+        "when": "setup",
+        "outcome": "passed",
+        "wasxfail": false,
+        "assertion_exception": false
+      },
+      "call": {
+        "nodeid": "test_generated.py::test_read_item_defaults",
+        "when": "call",
+        "outcome": "passed",
+        "wasxfail": false,
+        "assertion_exception": false
+      },
+      "teardown": {
+        "nodeid": "test_generated.py::test_read_item_defaults",
+        "when": "teardown",
+        "outcome": "passed",
+        "wasxfail": false,
+        "assertion_exception": false
+      }
+    },
+    "lines": [
+      54,
+      55,
+      56,
+      59,
+      60,
+      61
+    ],
+    "output": ".                                                                        [100%]\n1 passed in 0.07s\n"
+  },
+  "variants": {
+    "F4-tax": {
+      "exit": 1,
+      "phases": {
+        "setup": {
+          "nodeid": "test_generated.py::test_read_item_defaults",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_read_item_defaults",
+          "when": "call",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": true
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_read_item_defaults",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        }
+      },
+      "lines": [
+        54,
+        55,
+        56,
+        59
+      ],
+      "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n___________________________ test_read_item_defaults ____________________________\ntest_generated.py:59: in test_read_item_defaults\n    assert item[\"tax\"] == 10.5, \"Default tax should be 10.5\"\nE   AssertionError: Default tax should be 10.5\nE   assert 0.0 == 10.5\n=========================== short test summary info ============================\nFAILED test_generated.py::test_read_item_defaults - AssertionError: Default t...\n1 failed in 0.07s\n"
+    },
+    "F4-tags": {
+      "exit": 1,
+      "phases": {
+        "setup": {
+          "nodeid": "test_generated.py::test_read_item_defaults",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_read_item_defaults",
+          "when": "call",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": true
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_read_item_defaults",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        }
+      },
+      "lines": [
+        54,
+        55,
+        56,
+        59,
+        60,
+        61
+      ],
+      "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n___________________________ test_read_item_defaults ____________________________\ntest_generated.py:61: in test_read_item_defaults\n    assert item[\"tags\"] == [], \"Default tags should be an empty list\"\nE   AssertionError: Default tags should be an empty list\nE   assert ['default'] == []\nE     \nE     Left contains one more item: 'default'\nE     Use -v to get more diff\n=========================== short test summary info ============================\nFAILED test_generated.py::test_read_item_defaults - AssertionError: Default t...\n1 failed in 0.06s\n"
+    }
+  }
+}
