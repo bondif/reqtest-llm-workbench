@@ -1,0 +1,11 @@
+{
+  "arm": "reqtest_contract",
+  "requirement_id": "R-PLAYER-010",
+  "status": "error",
+  "strategy": "contract",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0,
+  "error_type": "ValueError",
+  "error": "Inference did not return a usable pytest file after one repair attempt",
+  "elapsed_seconds": 7.3276745999464765
+}

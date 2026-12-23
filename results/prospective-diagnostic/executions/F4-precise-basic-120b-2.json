@@ -1,0 +1,60 @@
+{
+  "case_id": "F4",
+  "service": "fastapi_items",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 1,
+    "assertion_sites": [
+      32,
+      33,
+      44,
+      48,
+      51,
+      52,
+      55,
+      56,
+      59,
+      60,
+      61
+    ],
+    "skip_sites": 0,
+    "trace_id_present": false
+  },
+  "reference": {
+    "status": "assertion_failure",
+    "counts": {
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "error": 0,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": false,
+    "assertion_sites_executed": [
+      32,
+      33,
+      44,
+      48,
+      51,
+      52
+    ],
+    "assertion_observed": true,
+    "assertion_failure": true,
+    "returncode": 1,
+    "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n__________________________ test_get_existing_item_foo __________________________\ntest_generated.py:52: in test_get_existing_item_foo\n    assert data.get(\"price\") is None, \"Price should be null by default\"\nE   AssertionError: Price should be null by default\nE   assert 50.2 is None\nE    +  where 50.2 = <built-in method get of dict object at 0x7579e3e572c0>('price')\nE    +    where <built-in method get of dict object at 0x7579e3e572c0> = {'description': None, 'name': 'Foo', 'price': 50.2, 'tags': [], ...}.get\n=========================== short test summary info ============================\nFAILED test_generated.py::test_get_existing_item_foo - AssertionError: Price ...\n1 failed in 0.14s\n",
+    "collected": 1
+  },
+  "mutants": [],
+  "listed_mutants": 2,
+  "id": "F4-precise-basic-120b-2",
+  "strategy": "basic",
+  "model": "openai/gpt-oss-120b",
+  "wording": "precise",
+  "repeat": 2,
+  "generation_status": "returned",
+  "prompt_sha256": "6ce3a570b3276ed2bca7dcaea986617d8d5d5e00234f096b5824d57fe1c70b24",
+  "source_sha256": "bd19b2e58aaa2f0b71b8ac1436041e8f7a5996dacb62c38ca63130017728e96c"
+}

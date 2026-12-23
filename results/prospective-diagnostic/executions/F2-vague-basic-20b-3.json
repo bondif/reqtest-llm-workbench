@@ -1,0 +1,51 @@
+{
+  "case_id": "F2",
+  "service": "fastapi_items",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 3,
+    "assertion_sites": [
+      44,
+      54,
+      57,
+      62,
+      81,
+      84,
+      88,
+      121,
+      124
+    ],
+    "skip_sites": 1,
+    "trace_id_present": false
+  },
+  "reference": {
+    "status": "test_failure_other",
+    "counts": {
+      "passed": 0,
+      "failed": 2,
+      "skipped": 1,
+      "error": 0,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": false,
+    "assertion_sites_executed": [],
+    "assertion_observed": false,
+    "assertion_failure": false,
+    "returncode": 1,
+    "output": "FFs                                                                      [100%]\n=================================== FAILURES ===================================\n________________ test_partial_update_tags_preserves_description ________________\ntest_generated.py:43: in test_partial_update_tags_preserves_description\n    original_item = get_item(EXISTING_ITEM_ID)\ntest_generated.py:12: in get_item\n    resp.raise_for_status()\n/usr/local/lib/python3.11/site-packages/requests/models.py:1024: in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nE   requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: http://127.0.0.1:8000/items/test-item\n___________________ test_partial_update_tags_with_empty_list ___________________\ntest_generated.py:71: in test_partial_update_tags_with_empty_list\n    original_item = get_item(EXISTING_ITEM_ID)\ntest_generated.py:12: in get_item\n    resp.raise_for_status()\n/usr/local/lib/python3.11/site-packages/requests/models.py:1024: in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nE   requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: http://127.0.0.1:8000/items/test-item\n=========================== short test summary info ============================\nFAILED test_generated.py::test_partial_update_tags_preserves_description - re...\nFAILED test_generated.py::test_partial_update_tags_with_empty_list - requests...\n2 failed, 1 skipped in 0.14s\n",
+    "collected": 3
+  },
+  "mutants": [],
+  "listed_mutants": 2,
+  "id": "F2-vague-basic-20b-3",
+  "strategy": "basic",
+  "model": "openai/gpt-oss-20b",
+  "wording": "vague",
+  "repeat": 3,
+  "generation_status": "returned",
+  "prompt_sha256": "0ea44928264079ccfe0f229b0ad50dd5166652f10e6bd704903b4472b1d2e80c",
+  "source_sha256": "04eb88669f9f6f9462ccc615d0f082fcda67e262c62a517e1ab4566d66d3b32c"
+}

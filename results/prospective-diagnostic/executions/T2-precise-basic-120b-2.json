@@ -1,0 +1,113 @@
+{
+  "case_id": "T2",
+  "service": "flaskrestx_todos",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 3,
+    "assertion_sites": [
+      29,
+      49,
+      51,
+      52,
+      58,
+      60,
+      66,
+      68
+    ],
+    "skip_sites": 0,
+    "trace_id_present": false
+  },
+  "reference": {
+    "status": "reference_pass",
+    "counts": {
+      "passed": 3,
+      "failed": 0,
+      "skipped": 0,
+      "error": 0,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": true,
+    "assertion_sites_executed": [
+      49,
+      51,
+      52,
+      58,
+      60,
+      66,
+      68
+    ],
+    "assertion_observed": true,
+    "assertion_failure": false,
+    "returncode": 0,
+    "output": "...                                                                      [100%]\n3 passed in 0.08s\n",
+    "collected": 3
+  },
+  "mutants": [
+    {
+      "mutant_id": "T2-no-store",
+      "status": "assertion_failure",
+      "counts": {
+        "passed": 1,
+        "failed": 2,
+        "skipped": 0,
+        "error": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "strict_pass": false,
+      "assertion_sites_executed": [
+        49,
+        51,
+        52,
+        58,
+        66
+      ],
+      "assertion_observed": true,
+      "assertion_failure": true,
+      "returncode": 1,
+      "output": ".FF                                                                      [100%]\n=================================== FAILURES ===================================\n_____________________ test_get_todo1_reflects_updated_task _____________________\ntest_generated.py:58: in test_get_todo1_reflects_updated_task\n    assert resp.status_code == 200, f\"Unexpected status {resp.status_code}: {resp.text}\"\nE   AssertionError: Unexpected status 404: {\"message\": \"Todo todo1 doesn't exist. You have requested this URI [/todos/todo1] but did you mean /todos/ ?\"}\nE     \nE   assert 404 == 200\nE    +  where 404 = <Response [404]>.status_code\n_________________________ test_get_todo2_is_unchanged __________________________\ntest_generated.py:66: in test_get_todo2_is_unchanged\n    assert resp.status_code == 200, f\"Unexpected status {resp.status_code}: {resp.text}\"\nE   AssertionError: Unexpected status 404: {\"message\": \"Todo todo2 doesn't exist. You have requested this URI [/todos/todo2] but did you mean /todos/ ?\"}\nE     \nE   assert 404 == 200\nE    +  where 404 = <Response [404]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_get_todo1_reflects_updated_task - AssertionErr...\nFAILED test_generated.py::test_get_todo2_is_unchanged - AssertionError: Unexp...\n2 failed, 1 passed in 0.09s\n",
+      "collected": 3
+    },
+    {
+      "mutant_id": "T2-overwrite-other",
+      "status": "assertion_failure",
+      "counts": {
+        "passed": 2,
+        "failed": 1,
+        "skipped": 0,
+        "error": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "strict_pass": false,
+      "assertion_sites_executed": [
+        49,
+        51,
+        52,
+        58,
+        60,
+        66,
+        68
+      ],
+      "assertion_observed": true,
+      "assertion_failure": true,
+      "returncode": 1,
+      "output": "..F                                                                      [100%]\n=================================== FAILURES ===================================\n_________________________ test_get_todo2_is_unchanged __________________________\ntest_generated.py:68: in test_get_todo2_is_unchanged\n    assert json_body.get(\"task\") == \"Initial task 2\", \"todo2's task was unexpectedly modified\"\nE   AssertionError: todo2's task was unexpectedly modified\nE   assert 'Review budget' == 'Initial task 2'\nE     \nE     - Initial task 2\nE     + Review budget\n=========================== short test summary info ============================\nFAILED test_generated.py::test_get_todo2_is_unchanged - AssertionError: todo2...\n1 failed, 2 passed in 0.08s\n",
+      "collected": 3
+    }
+  ],
+  "listed_mutants": 2,
+  "id": "T2-precise-basic-120b-2",
+  "strategy": "basic",
+  "model": "openai/gpt-oss-120b",
+  "wording": "precise",
+  "repeat": 2,
+  "generation_status": "returned",
+  "prompt_sha256": "f7bd77b53ef78d77111abb9398c6e4b4be89da51d297e792cb1aa59c39cbee37",
+  "source_sha256": "5e834a07493e1b87ac508447d52e457dd9fa0876192f215d455e2ad98ff352ca"
+}

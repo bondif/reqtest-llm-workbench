@@ -1,0 +1,38 @@
+{
+  "fastapi_items": {
+    "repository": "https://github.com/fastapi/fastapi",
+    "commit": "40e33e492dbf4af6172997f4e3238a32e56cbe26",
+    "source_path": "docs_src/body_updates/tutorial002_py310.py",
+    "files": {
+      "app.py": {
+        "url": "https://raw.githubusercontent.com/fastapi/fastapi/40e33e492dbf4af6172997f4e3238a32e56cbe26/docs_src/body_updates/tutorial002_py310.py",
+        "sha256": "07f80ded5f93cbeefe4b2fe7c5fbcdc2957b7dbbe0c13d0e7ca02cde237e954c"
+      },
+      "LICENSE": {
+        "url": "https://raw.githubusercontent.com/fastapi/fastapi/40e33e492dbf4af6172997f4e3238a32e56cbe26/LICENSE",
+        "sha256": "4ec89ffc81485b97fec584b2d4a961032eeffe834453894fd9c1274906cc744e"
+      }
+    }
+  },
+  "flaskrestx_todos": {
+    "repository": "https://github.com/python-restx/flask-restx",
+    "commit": "b0947be676f1027c7d50d2129a0d3048fca7621e",
+    "source_path": "examples/todo.py",
+    "files": {
+      "app.py": {
+        "url": "https://raw.githubusercontent.com/python-restx/flask-restx/b0947be676f1027c7d50d2129a0d3048fca7621e/examples/todo.py",
+        "sha256": "dbc128f4c6ad20e9588055bf6341b7427a286ea66950370611b2810797beae15"
+      },
+      "LICENSE": {
+        "url": "https://raw.githubusercontent.com/python-restx/flask-restx/b0947be676f1027c7d50d2129a0d3048fca7621e/LICENSE",
+        "sha256": "d736fc20d979831ab5c380973d01542de97857d975b60a4cf03efbd9e4e38997"
+      }
+    }
+  },
+  "baseline": {
+    "repository": "https://github.com/casablancahotelsoftware/RESTestBench",
+    "commit": "4decc1e36ea3dd41b64ce3e3ac6a85bc72df36ae",
+    "source_path": "tools/single_step_tool/single_step_tool.py",
+    "prompt_sha256": "55f7ee149580c7c4cde586cd6533d8e88e3d79a42393ef3b22ad14524129cd94"
+  }
+}

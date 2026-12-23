@@ -1,0 +1,49 @@
+{
+  "case_id": "F1",
+  "service": "fastapi_items",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 1,
+    "assertion_sites": [
+      18,
+      39,
+      43,
+      51,
+      57,
+      60,
+      66
+    ],
+    "skip_sites": 0,
+    "trace_id_present": true
+  },
+  "reference": {
+    "status": "collection_or_setup_error",
+    "counts": {
+      "passed": 0,
+      "failed": 0,
+      "skipped": 0,
+      "error": 1,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": false,
+    "assertion_sites_executed": [],
+    "assertion_observed": false,
+    "assertion_failure": false,
+    "returncode": 1,
+    "output": "E                                                                        [100%]\n==================================== ERRORS ====================================\n_ ERROR at setup of test_partial_update_price_persists_and_preserves_other_fields _\ntest_generated.py:18: in existing_item\n    assert response.status_code == 200, f\"Failed to fetch item {item_id}\"\nE   AssertionError: Failed to fetch item existing-item-id\nE   assert 500 == 200\nE    +  where 500 = <Response [500]>.status_code\n=========================== short test summary info ============================\nERROR test_generated.py::test_partial_update_price_persists_and_preserves_other_fields\n1 error in 0.06s\n",
+    "collected": 1
+  },
+  "mutants": [],
+  "listed_mutants": 2,
+  "id": "F1-vague-traceable-20b-3",
+  "strategy": "traceable",
+  "model": "openai/gpt-oss-20b",
+  "wording": "vague",
+  "repeat": 3,
+  "generation_status": "returned",
+  "prompt_sha256": "dc7282faae112ef49149814df3516192e7c08c386898d82afdfac2669f2f73ac",
+  "source_sha256": "d3866875015dc0dac49f697280e02f8499dfd756aecb2c2db52f31affc3ffcf6"
+}

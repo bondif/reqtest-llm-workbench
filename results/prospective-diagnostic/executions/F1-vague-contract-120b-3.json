@@ -1,0 +1,52 @@
+{
+  "case_id": "F1",
+  "service": "fastapi_items",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 1,
+    "assertion_sites": [
+      21,
+      25,
+      45,
+      52,
+      56,
+      62,
+      66,
+      70
+    ],
+    "skip_sites": 0,
+    "trace_id_present": true
+  },
+  "reference": {
+    "status": "assertion_failure",
+    "counts": {
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "error": 0,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": false,
+    "assertion_sites_executed": [
+      21
+    ],
+    "assertion_observed": true,
+    "assertion_failure": true,
+    "returncode": 1,
+    "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n________ test_partial_update_price_persists_and_preserves_other_fields _________\ntest_generated.py:21: in test_partial_update_price_persists_and_preserves_other_fields\n    assert get_resp.status_code == 200, f\"GET /items/{item_id} failed: {get_resp.text}\"\nE   AssertionError: GET /items/1 failed: Internal Server Error\nE   assert 500 == 200\nE    +  where 500 = <Response [500]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_partial_update_price_persists_and_preserves_other_fields\n1 failed in 0.07s\n",
+    "collected": 1
+  },
+  "mutants": [],
+  "listed_mutants": 2,
+  "id": "F1-vague-contract-120b-3",
+  "strategy": "contract",
+  "model": "openai/gpt-oss-120b",
+  "wording": "vague",
+  "repeat": 3,
+  "generation_status": "returned",
+  "prompt_sha256": "96341241715fd942b388bbd64dcfac822fd7915e24f3f19afecd73e3bb7cdb6c",
+  "source_sha256": "7e66c642ceaa341202c707103f2e07ed60f0d1c14505e70d2e34ee146f64c27e"
+}

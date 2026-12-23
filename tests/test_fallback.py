@@ -115,3 +115,17 @@ def test_selected_suite_tool_replays_copy_from_selection(tmp_path, monkeypatch):
 
     assert cost == 0.0
     assert target.read_text(encoding="utf-8") == "assert True\n"
+
+
+def test_strict_fallback_rejects_skipped_only_reference(tmp_path):
+    code = "def test_x():\n    assert True\n"
+    trace = _make_arm(tmp_path / "trace", "fastapi", [(1, True, "import pytest\ndef test_x():\n    pytest.skip()\n")])
+    contract = _make_arm(tmp_path / "contract", "fastapi", [(1, True, code)])
+    for run, summary in ((trace, "1 skipped in 0.1s"), (contract, "1 passed in 0.1s")):
+        path = run / "fastapi" / "execution_results.json"
+        data = json.loads(path.read_text(encoding="utf-8"))
+        data["results"][0]["output"] = summary
+        path.write_text(json.dumps(data), encoding="utf-8")
+    result = select_fallback(trace, contract, "fastapi", tmp_path / "selected", strict=True)
+    assert result["reference_gate"] == "strict_pytest"
+    assert result["tests"][0]["selection"] == "contract_fallback"

@@ -1,0 +1,121 @@
+{
+  "case_id": "T3",
+  "service": "flaskrestx_todos",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 1,
+    "assertion_sites": [
+      16,
+      18,
+      19,
+      20,
+      23,
+      25,
+      28,
+      39,
+      41,
+      42,
+      46,
+      47,
+      51,
+      55,
+      57,
+      59
+    ],
+    "skip_sites": 0,
+    "trace_id_present": false
+  },
+  "reference": {
+    "status": "reference_pass",
+    "counts": {
+      "passed": 1,
+      "failed": 0,
+      "skipped": 0,
+      "error": 0,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": true,
+    "assertion_sites_executed": [
+      39,
+      41,
+      42,
+      46,
+      47,
+      51,
+      55,
+      57,
+      59
+    ],
+    "assertion_observed": true,
+    "assertion_failure": false,
+    "returncode": 0,
+    "output": ".                                                                        [100%]\n1 passed in 0.06s\n",
+    "collected": 1
+  },
+  "mutants": [
+    {
+      "mutant_id": "T3-no-delete",
+      "status": "assertion_failure",
+      "counts": {
+        "passed": 0,
+        "failed": 1,
+        "skipped": 0,
+        "error": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "strict_pass": false,
+      "assertion_sites_executed": [
+        39,
+        41,
+        42,
+        46,
+        47,
+        51
+      ],
+      "assertion_observed": true,
+      "assertion_failure": true,
+      "returncode": 1,
+      "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n______ test_delete_todo_removes_from_collection_and_individual_retrieval _______\ntest_generated.py:51: in test_delete_todo_removes_from_collection_and_individual_retrieval\n    assert get_after_del.status_code == 404, f\"Expected 404, got {get_after_del.status_code}\"\nE   AssertionError: Expected 404, got 200\nE   assert 200 == 404\nE    +  where 200 = <Response [200]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_delete_todo_removes_from_collection_and_individual_retrieval\n1 failed in 0.07s\n",
+      "collected": 1
+    },
+    {
+      "mutant_id": "T3-wrong-status",
+      "status": "assertion_failure",
+      "counts": {
+        "passed": 0,
+        "failed": 1,
+        "skipped": 0,
+        "error": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "strict_pass": false,
+      "assertion_sites_executed": [
+        39,
+        41,
+        42,
+        46
+      ],
+      "assertion_observed": true,
+      "assertion_failure": true,
+      "returncode": 1,
+      "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n______ test_delete_todo_removes_from_collection_and_individual_retrieval _______\ntest_generated.py:46: in test_delete_todo_removes_from_collection_and_individual_retrieval\n    assert del_resp.status_code == 204, f\"Expected 204, got {del_resp.status_code}\"\nE   AssertionError: Expected 204, got 200\nE   assert 200 == 204\nE    +  where 200 = <Response [200]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_delete_todo_removes_from_collection_and_individual_retrieval\n1 failed in 0.07s\n",
+      "collected": 1
+    }
+  ],
+  "listed_mutants": 2,
+  "id": "T3-vague-published_prompt-20b-2",
+  "strategy": "published_prompt",
+  "model": "openai/gpt-oss-20b",
+  "wording": "vague",
+  "repeat": 2,
+  "generation_status": "returned",
+  "prompt_sha256": "93967f989142d411fcd8c2a07e3b4540871d468aa638433eb507659f9f57a05a",
+  "source_sha256": "e82d145784dd7ff0ae6673a684430048fa8e0b7e11a9ec17a578094fdee17a35"
+}

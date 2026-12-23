@@ -1,0 +1,709 @@
+{
+  "strategy": "contract",
+  "static_linter": "reqtest.api_contract.lint_generated_test",
+  "spec_sha256": "98ef98a33dd1d6d111d10e0e6d6b705a2774ed6cf62bf3c2f522301b943b55a4",
+  "retrieval": {
+    "servers": [],
+    "securitySchemes": {},
+    "operations": [
+      {
+        "method": "POST",
+        "path": "/players/",
+        "operationId": "post_async_players__post",
+        "summary": "Creates a new Player",
+        "description": "Endpoint to create a new player.\n\nArgs:\n    player_model (PlayerRequestModel): The Pydantic model representing the Player\n    to create.\n    async_session (AsyncSession): The async version of a SQLAlchemy ORM session.\n\nReturns:\n    PlayerRe",
+        "tags": [
+          "Players"
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "type": "object",
+              "required": [
+                "firstName",
+                "lastName",
+                "squadNumber",
+                "position"
+              ],
+              "properties": {
+                "firstName": {
+                  "type": "string"
+                },
+                "middleName": {
+                  "type": "string",
+                  "nullable": true,
+                  "alternatives": [
+                    {
+                      "type": "string"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "lastName": {
+                  "type": "string"
+                },
+                "dateOfBirth": {
+                  "type": "string",
+                  "nullable": true,
+                  "alternatives": [
+                    {
+                      "type": "string"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "squadNumber": {
+                  "type": "integer"
+                },
+                "position": {
+                  "type": "string"
+                },
+                "abbrPosition": {
+                  "type": "string",
+                  "nullable": true,
+                  "alternatives": [
+                    {
+                      "type": "string"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "team": {
+                  "type": "string",
+                  "nullable": true,
+                  "alternatives": [
+                    {
+                      "type": "string"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "league": {
+                  "type": "string",
+                  "nullable": true,
+                  "alternatives": [
+                    {
+                      "type": "string"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "starting11": {
+                  "type": "boolean",
+                  "nullable": true,
+                  "alternatives": [
+                    {
+                      "type": "boolean"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "successResponses": {
+          "201": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "type": "object",
+                "required": [
+                  "id",
+                  "firstName",
+                  "lastName",
+                  "squadNumber",
+                  "position"
+                ],
+                "properties": {
+                  "id": {
+                    "type": "string",
+                    "format": "uuid"
+                  },
+                  "firstName": {
+                    "type": "string"
+                  },
+                  "middleName": {
+                    "type": "string",
+                    "nullable": true,
+                    "alternatives": [
+                      {
+                        "type": "string"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "lastName": {
+                    "type": "string"
+                  },
+                  "dateOfBirth": {
+                    "type": "string",
+                    "nullable": true,
+                    "alternatives": [
+                      {
+                        "type": "string"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "squadNumber": {
+                    "type": "integer"
+                  },
+                  "position": {
+                    "type": "string"
+                  },
+                  "abbrPosition": {
+                    "type": "string",
+                    "nullable": true,
+                    "alternatives": [
+                      {
+                        "type": "string"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "team": {
+                    "type": "string",
+                    "nullable": true,
+                    "alternatives": [
+                      {
+                        "type": "string"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "league": {
+                    "type": "string",
+                    "nullable": true,
+                    "alternatives": [
+                      {
+                        "type": "string"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "starting11": {
+                    "type": "boolean",
+                    "nullable": true,
+                    "alternatives": [
+                      {
+                        "type": "boolean"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        },
+        "errorResponses": {
+          "422": {
+            "description": "Unprocessable Entity - request body validation failed"
+          }
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/players/",
+        "operationId": "get_all_async_players__get",
+        "summary": "Retrieves a collection of Players",
+        "description": "Endpoint to retrieve all players.\n\nArgs:\n    async_session (AsyncSession): The async version of a SQLAlchemy ORM session.\n\nReturns:\n    List[PlayerResponseModel]: A list of Pydantic models representing all players.",
+        "tags": [
+          "Players"
+        ],
+        "successResponses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "type": "array",
+                "items": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/health",
+        "operationId": "health_check_health_get",
+        "summary": "Health Check",
+        "description": "Simple health check endpoint.\nReturns a JSON response with a single key \"status\" and value \"ok\".",
+        "tags": [
+          "Health"
+        ],
+        "successResponses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "type": "unspecified"
+              }
+            }
+          }
+        }
+      },
+      {
+        "method": "DELETE",
+        "path": "/players/squadnumber/{squad_number}",
+        "operationId": "delete_async_players_squadnumber__squad_number__delete",
+        "summary": "Deletes an existing Player",
+        "description": "Endpoint to delete an existing Player.\n\nArgs:\n    squad_number (int): The Squad Number of the Player to delete.\n    async_session (AsyncSession): The async version of a SQLAlchemy ORM session.\n\nRaises:\n    HTTPException: HTTP 404 Not Found ",
+        "tags": [
+          "Players"
+        ],
+        "parameters": [
+          {
+            "name": "squad_number",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer"
+            }
+          }
+        ],
+        "successResponses": {
+          "204": {
+            "description": "Successful Response"
+          }
+        },
+        "errorResponses": {
+          "422": {
+            "description": "Validation Error"
+          }
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/players/{player_id}",
+        "operationId": "get_by_id_async_players__player_id__get",
+        "summary": "Retrieves a Player by its UUID",
+        "description": "Endpoint to retrieve a Player by its UUID.\n\nArgs:\n    player_id (UUID): The UUID of the Player to retrieve.\n    async_session (AsyncSession): The async version of a SQLAlchemy ORM session.\n\nReturns:\n    PlayerResponseModel: The Pydantic mod",
+        "tags": [
+          "Players"
+        ],
+        "parameters": [
+          {
+            "name": "player_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          }
+        ],
+        "successResponses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "type": "object",
+                "required": [
+                  "id",
+                  "firstName",
+                  "lastName",
+                  "squadNumber",
+                  "position"
+                ],
+                "properties": {
+                  "id": {
+                    "type": "string",
+                    "format": "uuid"
+                  },
+                  "firstName": {
+                    "type": "string"
+                  },
+                  "middleName": {
+                    "type": "string",
+                    "nullable": true,
+                    "alternatives": [
+                      {
+                        "type": "string"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "lastName": {
+                    "type": "string"
+                  },
+                  "dateOfBirth": {
+                    "type": "string",
+                    "nullable": true,
+                    "alternatives": [
+                      {
+                        "type": "string"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "squadNumber": {
+                    "type": "integer"
+                  },
+                  "position": {
+                    "type": "string"
+                  },
+                  "abbrPosition": {
+                    "type": "string",
+                    "nullable": true,
+                    "alternatives": [
+                      {
+                        "type": "string"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "team": {
+                    "type": "string",
+                    "nullable": true,
+                    "alternatives": [
+                      {
+                        "type": "string"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "league": {
+                    "type": "string",
+                    "nullable": true,
+                    "alternatives": [
+                      {
+                        "type": "string"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "starting11": {
+                    "type": "boolean",
+                    "nullable": true,
+                    "alternatives": [
+                      {
+                        "type": "boolean"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        },
+        "errorResponses": {
+          "422": {
+            "description": "Validation Error"
+          }
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/players/squadnumber/{squad_number}",
+        "operationId": "get_by_squad_number_async_players_squadnumber__squad_number__get",
+        "summary": "Retrieves a Player by its Squad Number",
+        "description": "Endpoint to retrieve a Player by its Squad Number.\n\nArgs:\n    squad_number (int): The Squad Number of the Player to retrieve.\n    async_session (AsyncSession): The async version of a SQLAlchemy ORM session.\n\nReturns:\n    PlayerResponseModel",
+        "tags": [
+          "Players"
+        ],
+        "parameters": [
+          {
+            "name": "squad_number",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer"
+            }
+          }
+        ],
+        "successResponses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "type": "object",
+                "required": [
+                  "id",
+                  "firstName",
+                  "lastName",
+                  "squadNumber",
+                  "position"
+                ],
+                "properties": {
+                  "id": {
+                    "type": "string",
+                    "format": "uuid"
+                  },
+                  "firstName": {
+                    "type": "string"
+                  },
+                  "middleName": {
+                    "type": "string",
+                    "nullable": true,
+                    "alternatives": [
+                      {
+                        "type": "string"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "lastName": {
+                    "type": "string"
+                  },
+                  "dateOfBirth": {
+                    "type": "string",
+                    "nullable": true,
+                    "alternatives": [
+                      {
+                        "type": "string"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "squadNumber": {
+                    "type": "integer"
+                  },
+                  "position": {
+                    "type": "string"
+                  },
+                  "abbrPosition": {
+                    "type": "string",
+                    "nullable": true,
+                    "alternatives": [
+                      {
+                        "type": "string"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "team": {
+                    "type": "string",
+                    "nullable": true,
+                    "alternatives": [
+                      {
+                        "type": "string"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "league": {
+                    "type": "string",
+                    "nullable": true,
+                    "alternatives": [
+                      {
+                        "type": "string"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "starting11": {
+                    "type": "boolean",
+                    "nullable": true,
+                    "alternatives": [
+                      {
+                        "type": "boolean"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        },
+        "errorResponses": {
+          "422": {
+            "description": "Validation Error"
+          }
+        }
+      },
+      {
+        "method": "PUT",
+        "path": "/players/squadnumber/{squad_number}",
+        "operationId": "put_async_players_squadnumber__squad_number__put",
+        "summary": "Updates an existing Player",
+        "description": "Endpoint to entirely update an existing Player.\n\nArgs:\n    squad_number (int): The Squad Number of the Player to update.\n    player_model (PlayerRequestModel): The Pydantic model representing the Player\n    to update.\n    async_session (Asy",
+        "tags": [
+          "Players"
+        ],
+        "parameters": [
+          {
+            "name": "squad_number",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "type": "object",
+              "required": [
+                "firstName",
+                "lastName",
+                "squadNumber",
+                "position"
+              ],
+              "properties": {
+                "firstName": {
+                  "type": "string"
+                },
+                "middleName": {
+                  "type": "string",
+                  "nullable": true,
+                  "alternatives": [
+                    {
+                      "type": "string"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "lastName": {
+                  "type": "string"
+                },
+                "dateOfBirth": {
+                  "type": "string",
+                  "nullable": true,
+                  "alternatives": [
+                    {
+                      "type": "string"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "squadNumber": {
+                  "type": "integer"
+                },
+                "position": {
+                  "type": "string"
+                },
+                "abbrPosition": {
+                  "type": "string",
+                  "nullable": true,
+                  "alternatives": [
+                    {
+                      "type": "string"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "team": {
+                  "type": "string",
+                  "nullable": true,
+                  "alternatives": [
+                    {
+                      "type": "string"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "league": {
+                  "type": "string",
+                  "nullable": true,
+                  "alternatives": [
+                    {
+                      "type": "string"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "starting11": {
+                  "type": "boolean",
+                  "nullable": true,
+                  "alternatives": [
+                    {
+                      "type": "boolean"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "successResponses": {
+          "204": {
+            "description": "Successful Response"
+          }
+        },
+        "errorResponses": {
+          "422": {
+            "description": "Unprocessable Entity - request body validation failed"
+          }
+        }
+      }
+    ],
+    "spec_source": "cached specification",
+    "cached_spec_sha256": "8bb3d80fdfc87b53424a1256b3894b3a1bded0218cc3adc8c47f97eaa167708a"
+  },
+  "effective_service_base_url": "http://127.0.0.1:8000",
+  "prompt_context_sha256": "344a8a3270a72f4b59017dac3ccaa5e225425f9fbca59524d02c49f520ee52b6",
+  "initial_findings": [],
+  "repair_attempts": 0,
+  "remaining_findings": [],
+  "interpretation": "Static triage only; not a semantic correctness or execution guarantee."
+}

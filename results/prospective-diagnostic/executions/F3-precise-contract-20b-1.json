@@ -1,0 +1,101 @@
+{
+  "case_id": "F3",
+  "service": "fastapi_items",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 1,
+    "assertion_sites": [
+      68,
+      71,
+      74,
+      82,
+      85,
+      88
+    ],
+    "skip_sites": 0,
+    "trace_id_present": true
+  },
+  "reference": {
+    "status": "reference_pass",
+    "counts": {
+      "passed": 1,
+      "failed": 0,
+      "skipped": 0,
+      "error": 0,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": true,
+    "assertion_sites_executed": [
+      68,
+      71,
+      74,
+      82,
+      85,
+      88
+    ],
+    "assertion_observed": true,
+    "assertion_failure": false,
+    "returncode": 0,
+    "output": ".                                                                        [100%]\n1 passed in 0.08s\n",
+    "collected": 1
+  },
+  "mutants": [
+    {
+      "mutant_id": "F3-ignore-null",
+      "status": "assertion_failure",
+      "counts": {
+        "passed": 0,
+        "failed": 1,
+        "skipped": 0,
+        "error": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "strict_pass": false,
+      "assertion_sites_executed": [
+        68
+      ],
+      "assertion_observed": true,
+      "assertion_failure": true,
+      "returncode": 1,
+      "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_____________ test_patch_description_null_preserves_name_and_tags ______________\ntest_generated.py:68: in test_patch_description_null_preserves_name_and_tags\n    assert patched_item[\"description\"] is None, (\nE   AssertionError: Expected description to be null, got The bartenders\nE   assert 'The bartenders' is None\n=========================== short test summary info ============================\nFAILED test_generated.py::test_patch_description_null_preserves_name_and_tags\n1 failed in 0.08s\n",
+      "collected": 1
+    },
+    {
+      "mutant_id": "F3-reset-name",
+      "status": "assertion_failure",
+      "counts": {
+        "passed": 0,
+        "failed": 1,
+        "skipped": 0,
+        "error": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "strict_pass": false,
+      "assertion_sites_executed": [
+        68,
+        71
+      ],
+      "assertion_observed": true,
+      "assertion_failure": true,
+      "returncode": 1,
+      "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_____________ test_patch_description_null_preserves_name_and_tags ______________\ntest_generated.py:71: in test_patch_description_null_preserves_name_and_tags\n    assert patched_item[\"name\"] == original_name, (\nE   AssertionError: Name changed from Bar to None\nE   assert None == 'Bar'\n=========================== short test summary info ============================\nFAILED test_generated.py::test_patch_description_null_preserves_name_and_tags\n1 failed in 0.09s\n",
+      "collected": 1
+    }
+  ],
+  "listed_mutants": 2,
+  "id": "F3-precise-contract-20b-1",
+  "strategy": "contract",
+  "model": "openai/gpt-oss-20b",
+  "wording": "precise",
+  "repeat": 1,
+  "generation_status": "returned",
+  "prompt_sha256": "5b2a04ba84657052313256175bf2b66102f206cd089dd6a814e430ece53314d4",
+  "source_sha256": "97b01e4ea7538397bd5f9b7cfba98f4b3eecf13b3b402d608179841fce3c4d83"
+}

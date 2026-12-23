@@ -1,0 +1,65 @@
+{
+  "case_id": "T4",
+  "service": "flaskrestx_todos",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 3,
+    "assertion_sites": [
+      52,
+      65,
+      77,
+      78,
+      81,
+      95,
+      101,
+      102,
+      121,
+      126,
+      130,
+      133,
+      134
+    ],
+    "skip_sites": 0,
+    "trace_id_present": true
+  },
+  "reference": {
+    "status": "assertion_failure",
+    "counts": {
+      "passed": 0,
+      "failed": 3,
+      "skipped": 0,
+      "error": 0,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": false,
+    "assertion_sites_executed": [
+      65,
+      77,
+      78,
+      95,
+      101,
+      121,
+      126,
+      130,
+      133
+    ],
+    "assertion_observed": true,
+    "assertion_failure": true,
+    "returncode": 1,
+    "output": "FFF                                                                      [100%]\n=================================== FAILURES ===================================\n____________ test_get_missing_todo_returns_404_and_identifies_todo _____________\ntest_generated.py:78: in test_get_missing_todo_returns_404_and_identifies_todo\n    assert \"error\" in payload, \"Error payload must contain an 'error' key\"\nE   AssertionError: Error payload must contain an 'error' key\nE   assert 'error' in {'message': \"Todo nonexistent-todo-12345 doesn't exist\"}\n________________ test_get_missing_todo_without_body_returns_404 ________________\ntest_generated.py:101: in test_get_missing_todo_without_body_returns_404\n    assert \"error\" in payload, \"When error payload exists, it must contain 'error' key\"\nE   AssertionError: When error payload exists, it must contain 'error' key\nE   assert 'error' in {'message': \"Todo nonexistent-todo-12345 doesn't exist\"}\n_____________________ test_create_and_delete_then_missing ______________________\ntest_generated.py:133: in test_create_and_delete_then_missing\n    assert \"error\" in payload, \"Error payload must contain 'error' key after deletion\"\nE   AssertionError: Error payload must contain 'error' key after deletion\nE   assert 'error' in {'message': \"Todo todo4 doesn't exist. You have requested this URI [/todos/todo4] but did you mean /todos/ ?\"}\n=========================== short test summary info ============================\nFAILED test_generated.py::test_get_missing_todo_returns_404_and_identifies_todo\nFAILED test_generated.py::test_get_missing_todo_without_body_returns_404 - As...\nFAILED test_generated.py::test_create_and_delete_then_missing - AssertionErro...\n3 failed in 0.09s\n",
+    "collected": 3
+  },
+  "mutants": [],
+  "listed_mutants": 2,
+  "id": "T4-vague-traceable-120b-2",
+  "strategy": "traceable",
+  "model": "openai/gpt-oss-120b",
+  "wording": "vague",
+  "repeat": 2,
+  "generation_status": "returned",
+  "prompt_sha256": "fba16fd8c963b0b121dbc0f69ee9a14ef77576a987e80c91658473d73c0057dd",
+  "source_sha256": "dccce0a3455b2f310a34abd9445bd31bf2fe26bc382ff25eddf39c4b1e57df22"
+}

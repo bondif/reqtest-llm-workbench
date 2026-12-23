@@ -1,0 +1,123 @@
+{
+  "case_id": "F3",
+  "service": "fastapi_items",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 2,
+    "assertion_sites": [
+      27,
+      31,
+      32,
+      35,
+      36,
+      45,
+      49,
+      50,
+      53,
+      54
+    ],
+    "skip_sites": 0,
+    "trace_id_present": false
+  },
+  "reference": {
+    "status": "reference_pass",
+    "counts": {
+      "passed": 2,
+      "failed": 0,
+      "skipped": 0,
+      "error": 0,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": true,
+    "assertion_sites_executed": [
+      27,
+      31,
+      32,
+      35,
+      36,
+      45,
+      49,
+      50,
+      53,
+      54
+    ],
+    "assertion_observed": true,
+    "assertion_failure": false,
+    "returncode": 0,
+    "output": "..                                                                       [100%]\n2 passed in 0.08s\n",
+    "collected": 2
+  },
+  "mutants": [
+    {
+      "mutant_id": "F3-ignore-null",
+      "status": "assertion_failure",
+      "counts": {
+        "passed": 0,
+        "failed": 2,
+        "skipped": 0,
+        "error": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "strict_pass": false,
+      "assertion_sites_executed": [
+        27,
+        31,
+        32,
+        45,
+        49,
+        50,
+        53,
+        54
+      ],
+      "assertion_observed": true,
+      "assertion_failure": true,
+      "returncode": 1,
+      "output": "FF                                                                       [100%]\n=================================== FAILURES ===================================\n_______________________ test_patch_item_description_null _______________________\ntest_generated.py:32: in test_patch_item_description_null\n    assert patch_data[\"description\"] is None, \"Description was not set to null\"\nE   AssertionError: Description was not set to null\nE   assert 'The bartenders' is None\n__________________________ test_get_item_after_patch ___________________________\ntest_generated.py:54: in test_get_item_after_patch\n    assert get_data[\"description\"] is None, \"Description is not null after PATCH\"\nE   AssertionError: Description is not null after PATCH\nE   assert 'The bartenders' is None\n=========================== short test summary info ============================\nFAILED test_generated.py::test_patch_item_description_null - AssertionError: ...\nFAILED test_generated.py::test_get_item_after_patch - AssertionError: Descrip...\n2 failed in 0.09s\n",
+      "collected": 2
+    },
+    {
+      "mutant_id": "F3-reset-name",
+      "status": "assertion_failure",
+      "counts": {
+        "passed": 0,
+        "failed": 2,
+        "skipped": 0,
+        "error": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "strict_pass": false,
+      "assertion_sites_executed": [
+        27,
+        31,
+        32,
+        35,
+        36,
+        45,
+        49,
+        50,
+        53
+      ],
+      "assertion_observed": true,
+      "assertion_failure": true,
+      "returncode": 1,
+      "output": "FF                                                                       [100%]\n=================================== FAILURES ===================================\n_______________________ test_patch_item_description_null _______________________\ntest_generated.py:36: in test_patch_item_description_null\n    assert patch_data[\"name\"] == \"Bar\", f\"Name changed unexpectedly: {patch_data['name']}\"\nE   AssertionError: Name changed unexpectedly: None\nE   assert None == 'Bar'\n__________________________ test_get_item_after_patch ___________________________\ntest_generated.py:53: in test_get_item_after_patch\n    assert get_data[\"name\"] == \"Bar\", f\"Name changed unexpectedly: {get_data['name']}\"\nE   AssertionError: Name changed unexpectedly: None\nE   assert None == 'Bar'\n=========================== short test summary info ============================\nFAILED test_generated.py::test_patch_item_description_null - AssertionError: ...\nFAILED test_generated.py::test_get_item_after_patch - AssertionError: Name ch...\n2 failed in 0.08s\n",
+      "collected": 2
+    }
+  ],
+  "listed_mutants": 2,
+  "id": "F3-precise-basic-20b-2",
+  "strategy": "basic",
+  "model": "openai/gpt-oss-20b",
+  "wording": "precise",
+  "repeat": 2,
+  "generation_status": "returned",
+  "prompt_sha256": "31fc8220a37cebe9f5fc3e3fb2627d18767f782fe01f3ee9ca420086b79b735f",
+  "source_sha256": "8bc6c08ade6ce4dca20d97ac331df6cbd22ae50c1c7d5c05d2def33b57b55ce8"
+}

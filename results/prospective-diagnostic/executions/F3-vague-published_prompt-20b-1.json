@@ -1,0 +1,30 @@
+{
+  "case_id": "F3",
+  "service": "fastapi_items",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": false,
+    "test_functions": 0,
+    "assertion_sites": [],
+    "skip_sites": 0,
+    "trace_id_present": false
+  },
+  "reference": {
+    "status": "syntax_error",
+    "counts": null,
+    "strict_pass": false,
+    "assertion_sites_executed": null,
+    "assertion_observed": null,
+    "assertion_failure": false
+  },
+  "mutants": [],
+  "listed_mutants": 2,
+  "id": "F3-vague-published_prompt-20b-1",
+  "strategy": "published_prompt",
+  "model": "openai/gpt-oss-20b",
+  "wording": "vague",
+  "repeat": 1,
+  "generation_status": "returned",
+  "prompt_sha256": "f3baca30c5b73ff5a35795c1a1fd8ee3df4e68dbd77deb51f1a0508175a9dd24",
+  "source_sha256": "9d6ae66b40f69757ae862b35fbba8c6225fe430a10b8a1673e6ed12a4f063c67"
+}

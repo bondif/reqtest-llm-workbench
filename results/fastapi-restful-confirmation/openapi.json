@@ -1,0 +1,500 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "python-samples-fastapi-restful",
+    "description": "\ud83e\uddea Proof of Concept for a RESTful API made with Python 3 and FastAPI",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/players/": {
+      "get": {
+        "tags": [
+          "Players"
+        ],
+        "summary": "Retrieves a collection of Players",
+        "description": "Endpoint to retrieve all players.\n\nArgs:\n    async_session (AsyncSession): The async version of a SQLAlchemy ORM session.\n\nReturns:\n    List[PlayerResponseModel]: A list of Pydantic models representing all players.",
+        "operationId": "get_all_async_players__get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "items": {
+                    "$ref": "#/components/schemas/PlayerResponseModel"
+                  },
+                  "type": "array",
+                  "title": "Response Get All Async Players  Get"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "Players"
+        ],
+        "summary": "Creates a new Player",
+        "description": "Endpoint to create a new player.\n\nArgs:\n    player_model (PlayerRequestModel): The Pydantic model representing the Player\n    to create.\n    async_session (AsyncSession): The async version of a SQLAlchemy ORM session.\n\nReturns:\n    PlayerResponseModel: The created Player with its generated UUID.\n\nRaises:\n    HTTPException: HTTP 409 Conflict error if the Player already exists.\n    HTTPException: HTTP 422 Unprocessable Entity if request body fails Pydantic\n    validation (missing or invalid required fields).",
+        "operationId": "post_async_players__post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/PlayerRequestModel"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "201": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PlayerResponseModel"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Unprocessable Entity - request body validation failed"
+          }
+        }
+      }
+    },
+    "/players/{player_id}": {
+      "get": {
+        "tags": [
+          "Players"
+        ],
+        "summary": "Retrieves a Player by its UUID",
+        "description": "Endpoint to retrieve a Player by its UUID.\n\nArgs:\n    player_id (UUID): The UUID of the Player to retrieve.\n    async_session (AsyncSession): The async version of a SQLAlchemy ORM session.\n\nReturns:\n    PlayerResponseModel: The Pydantic model representing the matching Player.\n\nRaises:\n    HTTPException: Not found error if the Player with the specified UUID does not\n    exist.",
+        "operationId": "get_by_id_async_players__player_id__get",
+        "parameters": [
+          {
+            "name": "player_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid",
+              "title": "The UUID of the Player"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PlayerResponseModel"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/players/squadnumber/{squad_number}": {
+      "get": {
+        "tags": [
+          "Players"
+        ],
+        "summary": "Retrieves a Player by its Squad Number",
+        "description": "Endpoint to retrieve a Player by its Squad Number.\n\nArgs:\n    squad_number (int): The Squad Number of the Player to retrieve.\n    async_session (AsyncSession): The async version of a SQLAlchemy ORM session.\n\nReturns:\n    PlayerResponseModel: The Pydantic model representing the matching Player.\n\nRaises:\n    HTTPException: HTTP 404 Not Found error if the Player with the specified\n    Squad Number does not exist.",
+        "operationId": "get_by_squad_number_async_players_squadnumber__squad_number__get",
+        "parameters": [
+          {
+            "name": "squad_number",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "title": "The Squad Number of the Player"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PlayerResponseModel"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "Players"
+        ],
+        "summary": "Updates an existing Player",
+        "description": "Endpoint to entirely update an existing Player.\n\nArgs:\n    squad_number (int): The Squad Number of the Player to update.\n    player_model (PlayerRequestModel): The Pydantic model representing the Player\n    to update.\n    async_session (AsyncSession): The async version of a SQLAlchemy ORM session.\n\nRaises:\n    HTTPException: HTTP 400 Bad Request if squad_number in the request body does\n    not match the path parameter. The path parameter is the authoritative source\n    of identity on PUT; a mismatch makes the request semantically ambiguous (not\n    a validation failure).\n    HTTPException: HTTP 404 Not Found error if the Player with the specified Squad\n    Number does not exist.\n    HTTPException: HTTP 422 Unprocessable Entity if request body fails Pydantic\n    validation (missing or invalid required fields).",
+        "operationId": "put_async_players_squadnumber__squad_number__put",
+        "parameters": [
+          {
+            "name": "squad_number",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "title": "The Squad Number of the Player"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/PlayerRequestModel"
+              }
+            }
+          }
+        },
+        "responses": {
+          "204": {
+            "description": "Successful Response"
+          },
+          "422": {
+            "description": "Unprocessable Entity - request body validation failed"
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "Players"
+        ],
+        "summary": "Deletes an existing Player",
+        "description": "Endpoint to delete an existing Player.\n\nArgs:\n    squad_number (int): The Squad Number of the Player to delete.\n    async_session (AsyncSession): The async version of a SQLAlchemy ORM session.\n\nRaises:\n    HTTPException: HTTP 404 Not Found error if the Player with the specified Squad\n    Number does not exist.",
+        "operationId": "delete_async_players_squadnumber__squad_number__delete",
+        "parameters": [
+          {
+            "name": "squad_number",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "title": "The Squad Number of the Player"
+            }
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "Successful Response"
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/health": {
+      "get": {
+        "tags": [
+          "Health"
+        ],
+        "summary": "Health Check",
+        "description": "Simple health check endpoint.\nReturns a JSON response with a single key \"status\" and value \"ok\".",
+        "operationId": "health_check_health_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "HTTPValidationError": {
+        "properties": {
+          "detail": {
+            "items": {
+              "$ref": "#/components/schemas/ValidationError"
+            },
+            "type": "array",
+            "title": "Detail"
+          }
+        },
+        "type": "object",
+        "title": "HTTPValidationError"
+      },
+      "PlayerRequestModel": {
+        "properties": {
+          "firstName": {
+            "type": "string",
+            "title": "Firstname"
+          },
+          "middleName": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Middlename"
+          },
+          "lastName": {
+            "type": "string",
+            "title": "Lastname"
+          },
+          "dateOfBirth": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Dateofbirth"
+          },
+          "squadNumber": {
+            "type": "integer",
+            "title": "Squadnumber"
+          },
+          "position": {
+            "type": "string",
+            "title": "Position"
+          },
+          "abbrPosition": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Abbrposition"
+          },
+          "team": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Team"
+          },
+          "league": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "League"
+          },
+          "starting11": {
+            "anyOf": [
+              {
+                "type": "boolean"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Starting11"
+          }
+        },
+        "type": "object",
+        "required": [
+          "firstName",
+          "lastName",
+          "squadNumber",
+          "position"
+        ],
+        "title": "PlayerRequestModel",
+        "description": "Pydantic model representing the data required for Create and Update operations\non a football Player.\n\nAttributes:\n    first_name (str): The first name of the Player.\n    middle_name (Optional[str]): The middle name of the Player, if any.\n    last_name (str): The last name of the Player.\n    date_of_birth (Optional[str]): The date of birth of the Player, if provided.\n    squad_number (int): The unique squad number assigned to the Player.\n    position (str): The playing position of the Player.\n    abbr_position (Optional[str]): The abbreviated form of the Player's position,\n    if any.\n    team (Optional[str]): The team to which the Player belongs, if any.\n    league (Optional[str]): The league where the team plays, if any.\n    starting11 (Optional[bool]): Indicates if the Player is in the starting 11,\n    if provided."
+      },
+      "PlayerResponseModel": {
+        "properties": {
+          "id": {
+            "type": "string",
+            "format": "uuid",
+            "title": "Id"
+          },
+          "firstName": {
+            "type": "string",
+            "title": "Firstname"
+          },
+          "middleName": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Middlename"
+          },
+          "lastName": {
+            "type": "string",
+            "title": "Lastname"
+          },
+          "dateOfBirth": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Dateofbirth"
+          },
+          "squadNumber": {
+            "type": "integer",
+            "title": "Squadnumber"
+          },
+          "position": {
+            "type": "string",
+            "title": "Position"
+          },
+          "abbrPosition": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Abbrposition"
+          },
+          "team": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Team"
+          },
+          "league": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "League"
+          },
+          "starting11": {
+            "anyOf": [
+              {
+                "type": "boolean"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Starting11"
+          }
+        },
+        "type": "object",
+        "required": [
+          "id",
+          "firstName",
+          "lastName",
+          "squadNumber",
+          "position"
+        ],
+        "title": "PlayerResponseModel",
+        "description": "Pydantic model representing a football Player with a UUID for Retrieve operations.\n\nAttributes:\n    id (UUID): The unique identifier for the Player (UUID v4 for API-created\n        records, UUID v5 for migration-seeded records).\n    first_name (str): The first name of the Player.\n    middle_name (Optional[str]): The middle name of the Player, if any.\n    last_name (str): The last name of the Player.\n    date_of_birth (Optional[str]): The date of birth of the Player, if provided.\n    squad_number (int): The unique squad number assigned to the Player.\n    position (str): The playing position of the Player.\n    abbr_position (Optional[str]): The abbreviated form of the Player's position,\n    if any.\n    team (Optional[str]): The team to which the Player belongs, if any.\n    league (Optional[str]): The league where the team plays, if any.\n    starting11 (Optional[bool]): Indicates if the Player is in the starting 11,\n    if provided."
+      },
+      "ValidationError": {
+        "properties": {
+          "loc": {
+            "items": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "integer"
+                }
+              ]
+            },
+            "type": "array",
+            "title": "Location"
+          },
+          "msg": {
+            "type": "string",
+            "title": "Message"
+          },
+          "type": {
+            "type": "string",
+            "title": "Error Type"
+          },
+          "input": {
+            "title": "Input"
+          },
+          "ctx": {
+            "type": "object",
+            "title": "Context"
+          }
+        },
+        "type": "object",
+        "required": [
+          "loc",
+          "msg",
+          "type"
+        ],
+        "title": "ValidationError"
+      }
+    }
+  }
+}

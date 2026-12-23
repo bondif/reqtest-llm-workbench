@@ -1,0 +1,62 @@
+{
+  "case_id": "F2",
+  "service": "fastapi_items",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 3,
+    "assertion_sites": [
+      40,
+      50,
+      54,
+      57,
+      78,
+      80,
+      82,
+      97,
+      100,
+      101,
+      104
+    ],
+    "skip_sites": 0,
+    "trace_id_present": false
+  },
+  "reference": {
+    "status": "assertion_failure",
+    "counts": {
+      "passed": 4,
+      "failed": 1,
+      "skipped": 0,
+      "error": 0,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": false,
+    "assertion_sites_executed": [
+      40,
+      50,
+      54,
+      57,
+      78,
+      80,
+      82,
+      97
+    ],
+    "assertion_observed": true,
+    "assertion_failure": true,
+    "returncode": 1,
+    "output": "....F                                                                    [100%]\n=================================== FAILURES ===================================\n_______________________ test_invalid_item_id_returns_422 _______________________\ntest_generated.py:97: in test_invalid_item_id_returns_422\n    assert resp.status_code == 422\nE   assert 500 == 422\nE    +  where 500 = <Response [500]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_invalid_item_id_returns_422 - assert 500 == 422\n1 failed, 4 passed in 0.12s\n",
+    "collected": 5
+  },
+  "mutants": [],
+  "listed_mutants": 2,
+  "id": "F2-fixture_ids-120b-1",
+  "strategy": "fixture_ids",
+  "model": "openai/gpt-oss-120b",
+  "wording": "vague",
+  "repeat": 1,
+  "generation_status": "returned",
+  "prompt_sha256": "37234bd7de29294825b9a3f1da59a9bdee1478b9340b62c1994866e6ede06a79",
+  "source_sha256": "e618a8e268ad32c025f7bd21df3c955a12d6134ffeaaf13acb5bd4a9496e813d"
+}

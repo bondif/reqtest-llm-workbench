@@ -1,0 +1,1115 @@
+{
+  "rows": [
+    {
+      "case_id": "F1",
+      "service": "fastapi_items",
+      "static": {
+        "nonempty": true,
+        "syntax_valid": true,
+        "test_functions": 1,
+        "assertion_sites": [
+          6,
+          8,
+          10
+        ],
+        "skip_sites": 0,
+        "trace_id_present": false
+      },
+      "reference": {
+        "status": "reference_pass",
+        "counts": {
+          "passed": 1,
+          "failed": 0,
+          "skipped": 0,
+          "error": 0,
+          "xfailed": 0,
+          "xpassed": 0,
+          "deselected": 0
+        },
+        "strict_pass": true,
+        "assertion_sites_executed": [
+          6,
+          8,
+          10
+        ],
+        "assertion_observed": true,
+        "assertion_failure": false,
+        "returncode": 0,
+        "output": ".                                                                        [100%]\n1 passed in 0.07s\n",
+        "collected": 1
+      },
+      "mutants": [
+        {
+          "mutant_id": "F1-ignore-price",
+          "status": "assertion_failure",
+          "counts": {
+            "passed": 0,
+            "failed": 1,
+            "skipped": 0,
+            "error": 0,
+            "xfailed": 0,
+            "xpassed": 0,
+            "deselected": 0
+          },
+          "strict_pass": false,
+          "assertion_sites_executed": [
+            6,
+            8,
+            10
+          ],
+          "assertion_observed": true,
+          "assertion_failure": true,
+          "returncode": 1,
+          "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n________________________________ test_reference ________________________________\ntest_generated.py:10: in test_reference\n    assert d['price'] == 12.75 and d['name'] == 'Bar' and d['tax'] == 20.2\nE   assert (62.0 == 12.75)\n=========================== short test summary info ============================\nFAILED test_generated.py::test_reference - assert (62.0 == 12.75)\n1 failed in 0.07s\n",
+          "collected": 1
+        },
+        {
+          "mutant_id": "F1-reset-omitted",
+          "status": "assertion_failure",
+          "counts": {
+            "passed": 0,
+            "failed": 1,
+            "skipped": 0,
+            "error": 0,
+            "xfailed": 0,
+            "xpassed": 0,
+            "deselected": 0
+          },
+          "strict_pass": false,
+          "assertion_sites_executed": [
+            6,
+            8,
+            10
+          ],
+          "assertion_observed": true,
+          "assertion_failure": true,
+          "returncode": 1,
+          "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n________________________________ test_reference ________________________________\ntest_generated.py:10: in test_reference\n    assert d['price'] == 12.75 and d['name'] == 'Bar' and d['tax'] == 20.2\nE   AssertionError: assert (12.75 == 12.75 and None == 'Bar')\n=========================== short test summary info ============================\nFAILED test_generated.py::test_reference - AssertionError: assert (12.75 == 1...\n1 failed in 0.07s\n",
+          "collected": 1
+        }
+      ],
+      "listed_mutants": 2
+    },
+    {
+      "case_id": "F2",
+      "service": "fastapi_items",
+      "static": {
+        "nonempty": true,
+        "syntax_valid": true,
+        "test_functions": 1,
+        "assertion_sites": [
+          6,
+          8
+        ],
+        "skip_sites": 0,
+        "trace_id_present": false
+      },
+      "reference": {
+        "status": "reference_pass",
+        "counts": {
+          "passed": 1,
+          "failed": 0,
+          "skipped": 0,
+          "error": 0,
+          "xfailed": 0,
+          "xpassed": 0,
+          "deselected": 0
+        },
+        "strict_pass": true,
+        "assertion_sites_executed": [
+          6,
+          8
+        ],
+        "assertion_observed": true,
+        "assertion_failure": false,
+        "returncode": 0,
+        "output": ".                                                                        [100%]\n1 passed in 0.05s\n",
+        "collected": 1
+      },
+      "mutants": [
+        {
+          "mutant_id": "F2-ignore-tags",
+          "status": "assertion_failure",
+          "counts": {
+            "passed": 0,
+            "failed": 1,
+            "skipped": 0,
+            "error": 0,
+            "xfailed": 0,
+            "xpassed": 0,
+            "deselected": 0
+          },
+          "strict_pass": false,
+          "assertion_sites_executed": [
+            6,
+            8
+          ],
+          "assertion_observed": true,
+          "assertion_failure": true,
+          "returncode": 1,
+          "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n________________________________ test_reference ________________________________\ntest_generated.py:8: in test_reference\n    assert d['tags'] == ['sale', 'new'] and d['description'] == 'The bartenders'\nE   AssertionError: assert ([] == ['sale', 'new']\nE     \nE     Right contains 2 more items, first extra item: 'sale'\nE     Use -v to get more diff)\n=========================== short test summary info ============================\nFAILED test_generated.py::test_reference - AssertionError: assert ([] == ['sa...\n1 failed in 0.08s\n",
+          "collected": 1
+        },
+        {
+          "mutant_id": "F2-reset-description",
+          "status": "assertion_failure",
+          "counts": {
+            "passed": 0,
+            "failed": 1,
+            "skipped": 0,
+            "error": 0,
+            "xfailed": 0,
+            "xpassed": 0,
+            "deselected": 0
+          },
+          "strict_pass": false,
+          "assertion_sites_executed": [
+            6,
+            8
+          ],
+          "assertion_observed": true,
+          "assertion_failure": true,
+          "returncode": 1,
+          "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n________________________________ test_reference ________________________________\ntest_generated.py:8: in test_reference\n    assert d['tags'] == ['sale', 'new'] and d['description'] == 'The bartenders'\nE   AssertionError: assert (['sale', 'new'] == ['sale', 'new']\nE     \nE     Use -v to get more diff and None == 'The bartenders')\n=========================== short test summary info ============================\nFAILED test_generated.py::test_reference - AssertionError: assert (['sale', '...\n1 failed in 0.06s\n",
+          "collected": 1
+        }
+      ],
+      "listed_mutants": 2
+    },
+    {
+      "case_id": "F3",
+      "service": "fastapi_items",
+      "static": {
+        "nonempty": true,
+        "syntax_valid": true,
+        "test_functions": 1,
+        "assertion_sites": [
+          6,
+          8
+        ],
+        "skip_sites": 0,
+        "trace_id_present": false
+      },
+      "reference": {
+        "status": "reference_pass",
+        "counts": {
+          "passed": 1,
+          "failed": 0,
+          "skipped": 0,
+          "error": 0,
+          "xfailed": 0,
+          "xpassed": 0,
+          "deselected": 0
+        },
+        "strict_pass": true,
+        "assertion_sites_executed": [
+          6,
+          8
+        ],
+        "assertion_observed": true,
+        "assertion_failure": false,
+        "returncode": 0,
+        "output": ".                                                                        [100%]\n1 passed in 0.11s\n",
+        "collected": 1
+      },
+      "mutants": [
+        {
+          "mutant_id": "F3-ignore-null",
+          "status": "assertion_failure",
+          "counts": {
+            "passed": 0,
+            "failed": 1,
+            "skipped": 0,
+            "error": 0,
+            "xfailed": 0,
+            "xpassed": 0,
+            "deselected": 0
+          },
+          "strict_pass": false,
+          "assertion_sites_executed": [
+            6,
+            8
+          ],
+          "assertion_observed": true,
+          "assertion_failure": true,
+          "returncode": 1,
+          "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n________________________________ test_reference ________________________________\ntest_generated.py:8: in test_reference\n    assert d['description'] is None and d['name'] == 'Bar'\nE   AssertionError: assert ('The bartenders' is None)\n=========================== short test summary info ============================\nFAILED test_generated.py::test_reference - AssertionError: assert ('The barte...\n1 failed in 0.06s\n",
+          "collected": 1
+        },
+        {
+          "mutant_id": "F3-reset-name",
+          "status": "assertion_failure",
+          "counts": {
+            "passed": 0,
+            "failed": 1,
+            "skipped": 0,
+            "error": 0,
+            "xfailed": 0,
+            "xpassed": 0,
+            "deselected": 0
+          },
+          "strict_pass": false,
+          "assertion_sites_executed": [
+            6,
+            8
+          ],
+          "assertion_observed": true,
+          "assertion_failure": true,
+          "returncode": 1,
+          "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n________________________________ test_reference ________________________________\ntest_generated.py:8: in test_reference\n    assert d['description'] is None and d['name'] == 'Bar'\nE   AssertionError: assert (None is None and None == 'Bar')\n=========================== short test summary info ============================\nFAILED test_generated.py::test_reference - AssertionError: assert (None is No...\n1 failed in 0.05s\n",
+          "collected": 1
+        }
+      ],
+      "listed_mutants": 2
+    },
+    {
+      "case_id": "F4",
+      "service": "fastapi_items",
+      "static": {
+        "nonempty": true,
+        "syntax_valid": true,
+        "test_functions": 1,
+        "assertion_sites": [
+          6,
+          8
+        ],
+        "skip_sites": 0,
+        "trace_id_present": false
+      },
+      "reference": {
+        "status": "reference_pass",
+        "counts": {
+          "passed": 1,
+          "failed": 0,
+          "skipped": 0,
+          "error": 0,
+          "xfailed": 0,
+          "xpassed": 0,
+          "deselected": 0
+        },
+        "strict_pass": true,
+        "assertion_sites_executed": [
+          6,
+          8
+        ],
+        "assertion_observed": true,
+        "assertion_failure": false,
+        "returncode": 0,
+        "output": ".                                                                        [100%]\n1 passed in 0.07s\n",
+        "collected": 1
+      },
+      "mutants": [
+        {
+          "mutant_id": "F4-tax",
+          "status": "assertion_failure",
+          "counts": {
+            "passed": 0,
+            "failed": 1,
+            "skipped": 0,
+            "error": 0,
+            "xfailed": 0,
+            "xpassed": 0,
+            "deselected": 0
+          },
+          "strict_pass": false,
+          "assertion_sites_executed": [
+            6,
+            8
+          ],
+          "assertion_observed": true,
+          "assertion_failure": true,
+          "returncode": 1,
+          "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n________________________________ test_reference ________________________________\ntest_generated.py:8: in test_reference\n    assert d['name'] == 'Foo' and d['tax'] == 10.5 and d['tags'] == []\nE   AssertionError: assert ('Foo' == 'Foo'\nE     \nE       Foo and 0.0 == 10.5)\n=========================== short test summary info ============================\nFAILED test_generated.py::test_reference - AssertionError: assert ('Foo' == '...\n1 failed in 0.09s\n",
+          "collected": 1
+        },
+        {
+          "mutant_id": "F4-tags",
+          "status": "assertion_failure",
+          "counts": {
+            "passed": 0,
+            "failed": 1,
+            "skipped": 0,
+            "error": 0,
+            "xfailed": 0,
+            "xpassed": 0,
+            "deselected": 0
+          },
+          "strict_pass": false,
+          "assertion_sites_executed": [
+            6,
+            8
+          ],
+          "assertion_observed": true,
+          "assertion_failure": true,
+          "returncode": 1,
+          "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n________________________________ test_reference ________________________________\ntest_generated.py:8: in test_reference\n    assert d['name'] == 'Foo' and d['tax'] == 10.5 and d['tags'] == []\nE   AssertionError: assert ('Foo' == 'Foo'\nE     \nE       Foo and 10.5 == 10.5 and ['default'] == []\nE     \nE     Left contains one more item: 'default'\nE     Use -v to get more diff)\n=========================== short test summary info ============================\nFAILED test_generated.py::test_reference - AssertionError: assert ('Foo' == '...\n1 failed in 0.05s\n",
+          "collected": 1
+        }
+      ],
+      "listed_mutants": 2
+    },
+    {
+      "case_id": "T1",
+      "service": "flaskrestx_todos",
+      "static": {
+        "nonempty": true,
+        "syntax_valid": true,
+        "test_functions": 1,
+        "assertion_sites": [
+          6,
+          8
+        ],
+        "skip_sites": 0,
+        "trace_id_present": false
+      },
+      "reference": {
+        "status": "reference_pass",
+        "counts": {
+          "passed": 1,
+          "failed": 0,
+          "skipped": 0,
+          "error": 0,
+          "xfailed": 0,
+          "xpassed": 0,
+          "deselected": 0
+        },
+        "strict_pass": true,
+        "assertion_sites_executed": [
+          6,
+          8
+        ],
+        "assertion_observed": true,
+        "assertion_failure": false,
+        "returncode": 0,
+        "output": ".                                                                        [100%]\n1 passed in 0.05s\n",
+        "collected": 1
+      },
+      "mutants": [
+        {
+          "mutant_id": "T1-no-store",
+          "status": "assertion_failure",
+          "counts": {
+            "passed": 0,
+            "failed": 1,
+            "skipped": 0,
+            "error": 0,
+            "xfailed": 0,
+            "xpassed": 0,
+            "deselected": 0
+          },
+          "strict_pass": false,
+          "assertion_sites_executed": [
+            6,
+            8
+          ],
+          "assertion_observed": true,
+          "assertion_failure": true,
+          "returncode": 1,
+          "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n________________________________ test_reference ________________________________\ntest_generated.py:8: in test_reference\n    assert any(x['id'] and x['todo']['task'] == 'Check invoices' for x in d)\nE   assert False\nE    +  where False = any(<generator object test_reference.<locals>.<genexpr> at 0x704819c79150>)\n=========================== short test summary info ============================\nFAILED test_generated.py::test_reference - assert False\n1 failed in 0.06s\n",
+          "collected": 1
+        },
+        {
+          "mutant_id": "T1-wrong-status",
+          "status": "assertion_failure",
+          "counts": {
+            "passed": 0,
+            "failed": 1,
+            "skipped": 0,
+            "error": 0,
+            "xfailed": 0,
+            "xpassed": 0,
+            "deselected": 0
+          },
+          "strict_pass": false,
+          "assertion_sites_executed": [
+            6
+          ],
+          "assertion_observed": true,
+          "assertion_failure": true,
+          "returncode": 1,
+          "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n________________________________ test_reference ________________________________\ntest_generated.py:6: in test_reference\n    assert r.status_code == 201 and r.json()['task'] == 'Check invoices'\nE   assert (200 == 201)\nE    +  where 200 = <Response [200]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_reference - assert (200 == 201)\n1 failed in 0.05s\n",
+          "collected": 1
+        }
+      ],
+      "listed_mutants": 2
+    },
+    {
+      "case_id": "T2",
+      "service": "flaskrestx_todos",
+      "static": {
+        "nonempty": true,
+        "syntax_valid": true,
+        "test_functions": 1,
+        "assertion_sites": [
+          6,
+          7,
+          8
+        ],
+        "skip_sites": 0,
+        "trace_id_present": false
+      },
+      "reference": {
+        "status": "reference_pass",
+        "counts": {
+          "passed": 1,
+          "failed": 0,
+          "skipped": 0,
+          "error": 0,
+          "xfailed": 0,
+          "xpassed": 0,
+          "deselected": 0
+        },
+        "strict_pass": true,
+        "assertion_sites_executed": [
+          6,
+          7,
+          8
+        ],
+        "assertion_observed": true,
+        "assertion_failure": false,
+        "returncode": 0,
+        "output": ".                                                                        [100%]\n1 passed in 0.05s\n",
+        "collected": 1
+      },
+      "mutants": [
+        {
+          "mutant_id": "T2-no-store",
+          "status": "assertion_failure",
+          "counts": {
+            "passed": 0,
+            "failed": 1,
+            "skipped": 0,
+            "error": 0,
+            "xfailed": 0,
+            "xpassed": 0,
+            "deselected": 0
+          },
+          "strict_pass": false,
+          "assertion_sites_executed": [
+            6,
+            7
+          ],
+          "assertion_observed": true,
+          "assertion_failure": true,
+          "returncode": 1,
+          "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n________________________________ test_reference ________________________________\ntest_generated.py:7: in test_reference\n    assert requests.get(BASE + '/todos/todo1', timeout=3).json()['task'] == 'Review budget'\nE   AssertionError: assert 'build an API' == 'Review budget'\nE     \nE     - Review budget\nE     + build an API\n=========================== short test summary info ============================\nFAILED test_generated.py::test_reference - AssertionError: assert 'build an A...\n1 failed in 0.06s\n",
+          "collected": 1
+        },
+        {
+          "mutant_id": "T2-overwrite-other",
+          "status": "assertion_failure",
+          "counts": {
+            "passed": 0,
+            "failed": 1,
+            "skipped": 0,
+            "error": 0,
+            "xfailed": 0,
+            "xpassed": 0,
+            "deselected": 0
+          },
+          "strict_pass": false,
+          "assertion_sites_executed": [
+            6,
+            7,
+            8
+          ],
+          "assertion_observed": true,
+          "assertion_failure": true,
+          "returncode": 1,
+          "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n________________________________ test_reference ________________________________\ntest_generated.py:8: in test_reference\n    assert requests.get(BASE + '/todos/todo2', timeout=3).json()['task'] == '?????'\nE   AssertionError: assert 'Review budget' == '?????'\nE     \nE     - ?????\nE     + Review budget\n=========================== short test summary info ============================\nFAILED test_generated.py::test_reference - AssertionError: assert 'Review bud...\n1 failed in 0.06s\n",
+          "collected": 1
+        }
+      ],
+      "listed_mutants": 2
+    },
+    {
+      "case_id": "T3",
+      "service": "flaskrestx_todos",
+      "static": {
+        "nonempty": true,
+        "syntax_valid": true,
+        "test_functions": 1,
+        "assertion_sites": [
+          6,
+          7,
+          8
+        ],
+        "skip_sites": 0,
+        "trace_id_present": false
+      },
+      "reference": {
+        "status": "reference_pass",
+        "counts": {
+          "passed": 1,
+          "failed": 0,
+          "skipped": 0,
+          "error": 0,
+          "xfailed": 0,
+          "xpassed": 0,
+          "deselected": 0
+        },
+        "strict_pass": true,
+        "assertion_sites_executed": [
+          6,
+          7,
+          8
+        ],
+        "assertion_observed": true,
+        "assertion_failure": false,
+        "returncode": 0,
+        "output": ".                                                                        [100%]\n1 passed in 0.05s\n",
+        "collected": 1
+      },
+      "mutants": [
+        {
+          "mutant_id": "T3-no-delete",
+          "status": "assertion_failure",
+          "counts": {
+            "passed": 0,
+            "failed": 1,
+            "skipped": 0,
+            "error": 0,
+            "xfailed": 0,
+            "xpassed": 0,
+            "deselected": 0
+          },
+          "strict_pass": false,
+          "assertion_sites_executed": [
+            6,
+            7
+          ],
+          "assertion_observed": true,
+          "assertion_failure": true,
+          "returncode": 1,
+          "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n________________________________ test_reference ________________________________\ntest_generated.py:7: in test_reference\n    assert requests.get(BASE + '/todos/todo1', timeout=3).status_code == 404\nE   AssertionError: assert 200 == 404\nE    +  where 200 = <Response [200]>.status_code\nE    +    where <Response [200]> = <function get at 0x700d00bce7a0>(('http://127.0.0.1:8000' + '/todos/todo1'), timeout=3)\nE    +      where <function get at 0x700d00bce7a0> = requests.get\n=========================== short test summary info ============================\nFAILED test_generated.py::test_reference - AssertionError: assert 200 == 404\n1 failed in 0.07s\n",
+          "collected": 1
+        },
+        {
+          "mutant_id": "T3-wrong-status",
+          "status": "assertion_failure",
+          "counts": {
+            "passed": 0,
+            "failed": 1,
+            "skipped": 0,
+            "error": 0,
+            "xfailed": 0,
+            "xpassed": 0,
+            "deselected": 0
+          },
+          "strict_pass": false,
+          "assertion_sites_executed": [
+            6
+          ],
+          "assertion_observed": true,
+          "assertion_failure": true,
+          "returncode": 1,
+          "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n________________________________ test_reference ________________________________\ntest_generated.py:6: in test_reference\n    assert r.status_code == 204\nE   assert 200 == 204\nE    +  where 200 = <Response [200]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_reference - assert 200 == 204\n1 failed in 0.06s\n",
+          "collected": 1
+        }
+      ],
+      "listed_mutants": 2
+    },
+    {
+      "case_id": "T4",
+      "service": "flaskrestx_todos",
+      "static": {
+        "nonempty": true,
+        "syntax_valid": true,
+        "test_functions": 1,
+        "assertion_sites": [
+          6
+        ],
+        "skip_sites": 0,
+        "trace_id_present": false
+      },
+      "reference": {
+        "status": "reference_pass",
+        "counts": {
+          "passed": 1,
+          "failed": 0,
+          "skipped": 0,
+          "error": 0,
+          "xfailed": 0,
+          "xpassed": 0,
+          "deselected": 0
+        },
+        "strict_pass": true,
+        "assertion_sites_executed": [
+          6
+        ],
+        "assertion_observed": true,
+        "assertion_failure": false,
+        "returncode": 0,
+        "output": ".                                                                        [100%]\n1 passed in 0.06s\n",
+        "collected": 1
+      },
+      "mutants": [
+        {
+          "mutant_id": "T4-wrong-status",
+          "status": "assertion_failure",
+          "counts": {
+            "passed": 0,
+            "failed": 1,
+            "skipped": 0,
+            "error": 0,
+            "xfailed": 0,
+            "xpassed": 0,
+            "deselected": 0
+          },
+          "strict_pass": false,
+          "assertion_sites_executed": [
+            6
+          ],
+          "assertion_observed": true,
+          "assertion_failure": true,
+          "returncode": 1,
+          "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n________________________________ test_reference ________________________________\ntest_generated.py:6: in test_reference\n    assert r.status_code == 404 and 'does-not-exist' in r.json()['message']\nE   assert (400 == 404)\nE    +  where 400 = <Response [400]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_reference - assert (400 == 404)\n1 failed in 0.07s\n",
+          "collected": 1
+        },
+        {
+          "mutant_id": "T4-no-id",
+          "status": "assertion_failure",
+          "counts": {
+            "passed": 0,
+            "failed": 1,
+            "skipped": 0,
+            "error": 0,
+            "xfailed": 0,
+            "xpassed": 0,
+            "deselected": 0
+          },
+          "strict_pass": false,
+          "assertion_sites_executed": [
+            6
+          ],
+          "assertion_observed": true,
+          "assertion_failure": true,
+          "returncode": 1,
+          "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n________________________________ test_reference ________________________________\ntest_generated.py:6: in test_reference\n    assert r.status_code == 404 and 'does-not-exist' in r.json()['message']\nE   AssertionError: assert (404 == 404 and 'does-not-exist' in 'Missing item')\nE    +  where 404 = <Response [404]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_reference - AssertionError: assert (404 == 404...\n1 failed in 0.05s\n",
+          "collected": 1
+        }
+      ],
+      "listed_mutants": 2
+    }
+  ],
+  "schemas": {
+    "fastapi_items": {
+      "openapi": "3.1.0",
+      "info": {
+        "title": "FastAPI",
+        "version": "0.1.0"
+      },
+      "paths": {
+        "/items/{item_id}": {
+          "get": {
+            "summary": "Read Item",
+            "operationId": "read_item_items__item_id__get",
+            "parameters": [
+              {
+                "name": "item_id",
+                "in": "path",
+                "required": true,
+                "schema": {
+                  "type": "string",
+                  "title": "Item Id"
+                }
+              }
+            ],
+            "responses": {
+              "200": {
+                "description": "Successful Response",
+                "content": {
+                  "application/json": {
+                    "schema": {
+                      "$ref": "#/components/schemas/Item"
+                    }
+                  }
+                }
+              },
+              "422": {
+                "description": "Validation Error",
+                "content": {
+                  "application/json": {
+                    "schema": {
+                      "$ref": "#/components/schemas/HTTPValidationError"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "patch": {
+            "summary": "Update Item",
+            "operationId": "update_item_items__item_id__patch",
+            "parameters": [
+              {
+                "name": "item_id",
+                "in": "path",
+                "required": true,
+                "schema": {
+                  "type": "string",
+                  "title": "Item Id"
+                }
+              }
+            ],
+            "requestBody": {
+              "required": true,
+              "content": {
+                "application/json": {
+                  "schema": {
+                    "$ref": "#/components/schemas/Item"
+                  }
+                }
+              }
+            },
+            "responses": {
+              "200": {
+                "description": "Successful Response",
+                "content": {
+                  "application/json": {
+                    "schema": {
+                      "$ref": "#/components/schemas/Item"
+                    }
+                  }
+                }
+              },
+              "422": {
+                "description": "Validation Error",
+                "content": {
+                  "application/json": {
+                    "schema": {
+                      "$ref": "#/components/schemas/HTTPValidationError"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "components": {
+        "schemas": {
+          "HTTPValidationError": {
+            "properties": {
+              "detail": {
+                "items": {
+                  "$ref": "#/components/schemas/ValidationError"
+                },
+                "type": "array",
+                "title": "Detail"
+              }
+            },
+            "type": "object",
+            "title": "HTTPValidationError"
+          },
+          "Item": {
+            "properties": {
+              "name": {
+                "anyOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "title": "Name"
+              },
+              "description": {
+                "anyOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "title": "Description"
+              },
+              "price": {
+                "anyOf": [
+                  {
+                    "type": "number"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "title": "Price"
+              },
+              "tax": {
+                "type": "number",
+                "title": "Tax",
+                "default": 10.5
+              },
+              "tags": {
+                "items": {
+                  "type": "string"
+                },
+                "type": "array",
+                "title": "Tags",
+                "default": []
+              }
+            },
+            "type": "object",
+            "title": "Item"
+          },
+          "ValidationError": {
+            "properties": {
+              "loc": {
+                "items": {
+                  "anyOf": [
+                    {
+                      "type": "string"
+                    },
+                    {
+                      "type": "integer"
+                    }
+                  ]
+                },
+                "type": "array",
+                "title": "Location"
+              },
+              "msg": {
+                "type": "string",
+                "title": "Message"
+              },
+              "type": {
+                "type": "string",
+                "title": "Error Type"
+              }
+            },
+            "type": "object",
+            "required": [
+              "loc",
+              "msg",
+              "type"
+            ],
+            "title": "ValidationError"
+          }
+        }
+      }
+    },
+    "flaskrestx_todos": {
+      "swagger": "2.0",
+      "basePath": "/",
+      "paths": {
+        "/todos/": {
+          "post": {
+            "responses": {
+              "201": {
+                "description": "Success",
+                "schema": {
+                  "$ref": "#/definitions/Todo"
+                }
+              }
+            },
+            "summary": "Create a todo",
+            "operationId": "post_todo_list",
+            "parameters": [
+              {
+                "name": "task",
+                "in": "formData",
+                "type": "string",
+                "required": true,
+                "description": "The task details"
+              },
+              {
+                "name": "X-Fields",
+                "in": "header",
+                "type": "string",
+                "format": "mask",
+                "description": "An optional fields mask"
+              }
+            ],
+            "consumes": [
+              "application/x-www-form-urlencoded",
+              "multipart/form-data"
+            ],
+            "tags": [
+              "todos"
+            ]
+          },
+          "get": {
+            "responses": {
+              "200": {
+                "description": "Success",
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/definitions/ListedTodo"
+                  }
+                }
+              }
+            },
+            "summary": "List all todos",
+            "operationId": "get_todo_list",
+            "parameters": [
+              {
+                "name": "X-Fields",
+                "in": "header",
+                "type": "string",
+                "format": "mask",
+                "description": "An optional fields mask"
+              }
+            ],
+            "tags": [
+              "todos"
+            ]
+          }
+        },
+        "/todos/{todo_id}": {
+          "parameters": [
+            {
+              "description": "The Todo ID",
+              "name": "todo_id",
+              "in": "path",
+              "required": true,
+              "type": "string"
+            }
+          ],
+          "delete": {
+            "responses": {
+              "404": {
+                "description": "Todo not found"
+              },
+              "204": {
+                "description": "Todo deleted"
+              }
+            },
+            "summary": "Delete a given resource",
+            "operationId": "delete_todo",
+            "tags": [
+              "todos"
+            ]
+          },
+          "get": {
+            "responses": {
+              "404": {
+                "description": "Todo not found"
+              },
+              "200": {
+                "description": "Success",
+                "schema": {
+                  "$ref": "#/definitions/Todo"
+                }
+              }
+            },
+            "summary": "Fetch a given resource",
+            "description": "todo_id should be in todo1, todo2, todo3",
+            "operationId": "get_todo",
+            "parameters": [
+              {
+                "name": "X-Fields",
+                "in": "header",
+                "type": "string",
+                "format": "mask",
+                "description": "An optional fields mask"
+              }
+            ],
+            "tags": [
+              "todos"
+            ]
+          },
+          "put": {
+            "responses": {
+              "404": {
+                "description": "Todo not found"
+              },
+              "200": {
+                "description": "Success",
+                "schema": {
+                  "$ref": "#/definitions/Todo"
+                }
+              }
+            },
+            "summary": "Update a given resource",
+            "operationId": "put_todo",
+            "parameters": [
+              {
+                "name": "task",
+                "in": "formData",
+                "type": "string",
+                "required": true,
+                "description": "The task details"
+              },
+              {
+                "name": "X-Fields",
+                "in": "header",
+                "type": "string",
+                "format": "mask",
+                "description": "An optional fields mask"
+              }
+            ],
+            "consumes": [
+              "application/x-www-form-urlencoded",
+              "multipart/form-data"
+            ],
+            "tags": [
+              "todos"
+            ]
+          }
+        }
+      },
+      "info": {
+        "title": "Todo API",
+        "version": "1.0",
+        "description": "A simple TODO API"
+      },
+      "produces": [
+        "application/json"
+      ],
+      "consumes": [
+        "application/json"
+      ],
+      "tags": [
+        {
+          "name": "todos",
+          "description": "TODO operations"
+        }
+      ],
+      "definitions": {
+        "Todo": {
+          "required": [
+            "task"
+          ],
+          "properties": {
+            "task": {
+              "type": "string",
+              "description": "The task details"
+            }
+          },
+          "type": "object"
+        },
+        "ListedTodo": {
+          "required": [
+            "id"
+          ],
+          "properties": {
+            "id": {
+              "type": "string",
+              "description": "The todo ID"
+            },
+            "todo": {
+              "description": "The Todo",
+              "allOf": [
+                {
+                  "$ref": "#/definitions/Todo"
+                }
+              ]
+            }
+          },
+          "type": "object"
+        }
+      },
+      "responses": {
+        "ParseError": {
+          "description": "When a mask can't be parsed"
+        },
+        "MaskError": {
+          "description": "When any error occurs on mask"
+        }
+      }
+    }
+  }
+}

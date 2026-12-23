@@ -1,0 +1,20 @@
+{
+  "arm": "raitg_reqonly",
+  "requirement_id": "R-TASK-028",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0,
+  "status": "complete",
+  "verification_initial_ok": false,
+  "verification_initial_violations": [
+    "[structural] need >=3 tests, got 0",
+    "[coverage] suite missing a positive case",
+    "[coverage] suite missing a negative case",
+    "[coverage] suite missing a boundary case"
+  ],
+  "repair_calls": 1,
+  "test_count": 3,
+  "raw_response": "{\"requirement_id\":\"R-TASK-028\",\"reasoning\":\"Implemented a mutation\u2011resilient test suite covering the idempotency requirement for DELETE /tasks/{task_id}. Three deterministic, self\u2011contained tests are provided: a positive case that verifies a successful delete, a boundary case that confirms idempotency by deleting twice, and a negative case that ensures a 404 is returned for a non\u2011existent task. Each test uses exact assertions, tests both sides of comparison operators where applicable, and asserts on concrete constants to maximize mutation kill rate.\",\"tests\":[{\"name\":\"test_delete_existing_task_returns_200\",\"kind\":\"positive\",\"heuristic\":\"EP\",\"preconditions\":[\"Create a new task via POST /tasks\"],\"actions\":[\"Send DELETE /tasks/{task_id}\"],\"expected\":[\"Status code 200\",\"Response JSON contains 'id' equal to task_id",
+  "elapsed_seconds": 5.647030399995856,
+  "generated_sha256": "7e0ed1bdded05fa4e5429977d641df9e13c03fca7b4170fcd979e6b57444f431",
+  "generated_file": "R-TASK-028.py"
+}

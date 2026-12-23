@@ -1,0 +1,8 @@
+{
+  "strategy": "traceable",
+  "error_type": "InvalidGeneratedTest",
+  "error": [
+    "Generated source is empty."
+  ],
+  "spec_path": "C:\\Users\\Mohamed\\Desktop\\softwarex_st_llm_paper\\results\\raitg-remaining-apps\\no-openapi-for-traceable.json"
+}

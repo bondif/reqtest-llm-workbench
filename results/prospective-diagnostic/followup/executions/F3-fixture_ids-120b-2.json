@@ -1,0 +1,52 @@
+{
+  "case_id": "F3",
+  "service": "fastapi_items",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 1,
+    "assertion_sites": [
+      46,
+      58,
+      61,
+      63,
+      64,
+      65,
+      69,
+      70
+    ],
+    "skip_sites": 0,
+    "trace_id_present": false
+  },
+  "reference": {
+    "status": "assertion_failure",
+    "counts": {
+      "passed": 0,
+      "failed": 3,
+      "skipped": 0,
+      "error": 0,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": false,
+    "assertion_sites_executed": [
+      46
+    ],
+    "assertion_observed": true,
+    "assertion_failure": true,
+    "returncode": 1,
+    "output": "FFF                                                                      [100%]\n=================================== FAILURES ===================================\n_ test_partial_update_description_clears_or_sets[foo-Initial description-None-None] _\ntest_generated.py:46: in test_partial_update_description_clears_or_sets\n    assert original.get(\"description\") == initial_desc\nE   AssertionError: assert None == 'Initial description'\nE    +  where None = <built-in method get of dict object at 0x73a25a77b0c0>('description')\nE    +    where <built-in method get of dict object at 0x73a25a77b0c0> = {'description': None, 'name': 'Foo', 'price': 50.2, 'tags': [], ...}.get\n______ test_partial_update_description_clears_or_sets[bar-None-None-None] ______\ntest_generated.py:46: in test_partial_update_description_clears_or_sets\n    assert original.get(\"description\") == initial_desc\nE   AssertionError: assert 'The bartenders' == None\nE    +  where 'The bartenders' = <built-in method get of dict object at 0x73a2597f3180>('description')\nE    +    where <built-in method get of dict object at 0x73a2597f3180> = {'description': 'The bartenders', 'name': 'Bar', 'price': 62.0, 'tags': [], ...}.get\n_ test_partial_update_description_clears_or_sets[baz-Old desc-New desc-New desc] _\ntest_generated.py:46: in test_partial_update_description_clears_or_sets\n    assert original.get(\"description\") == initial_desc\nE   AssertionError: assert None == 'Old desc'\nE    +  where None = <built-in method get of dict object at 0x73a2597ef480>('description')\nE    +    where <built-in method get of dict object at 0x73a2597ef480> = {'description': None, 'name': 'Baz', 'price': 50.2, 'tags': [], ...}.get\n=========================== short test summary info ============================\nFAILED test_generated.py::test_partial_update_description_clears_or_sets[foo-Initial description-None-None]\nFAILED test_generated.py::test_partial_update_description_clears_or_sets[bar-None-None-None]\nFAILED test_generated.py::test_partial_update_description_clears_or_sets[baz-Old desc-New desc-New desc]\n3 failed in 0.08s\n",
+    "collected": 3
+  },
+  "mutants": [],
+  "listed_mutants": 2,
+  "id": "F3-fixture_ids-120b-2",
+  "strategy": "fixture_ids",
+  "model": "openai/gpt-oss-120b",
+  "wording": "vague",
+  "repeat": 2,
+  "generation_status": "returned",
+  "prompt_sha256": "e8a5ac4699a939f20220b2927885bc1635b2083345fd5c6e322bd74ce36ac9e7",
+  "source_sha256": "9e0930b434aafb7578ee75e31094fd50beb411a611131aa3752678687d1e0230"
+}

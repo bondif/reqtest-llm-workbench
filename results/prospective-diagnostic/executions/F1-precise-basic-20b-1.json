@@ -1,0 +1,111 @@
+{
+  "case_id": "F1",
+  "service": "fastapi_items",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 1,
+    "assertion_sites": [
+      17,
+      21,
+      22,
+      26,
+      27,
+      31,
+      35,
+      36,
+      37
+    ],
+    "skip_sites": 0,
+    "trace_id_present": false
+  },
+  "reference": {
+    "status": "reference_pass",
+    "counts": {
+      "passed": 1,
+      "failed": 0,
+      "skipped": 0,
+      "error": 0,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": true,
+    "assertion_sites_executed": [
+      17,
+      21,
+      22,
+      26,
+      27,
+      31,
+      35,
+      36,
+      37
+    ],
+    "assertion_observed": true,
+    "assertion_failure": false,
+    "returncode": 0,
+    "output": ".                                                                        [100%]\n1 passed in 0.06s\n",
+    "collected": 1
+  },
+  "mutants": [
+    {
+      "mutant_id": "F1-ignore-price",
+      "status": "assertion_failure",
+      "counts": {
+        "passed": 0,
+        "failed": 1,
+        "skipped": 0,
+        "error": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "strict_pass": false,
+      "assertion_sites_executed": [
+        17,
+        21,
+        22
+      ],
+      "assertion_observed": true,
+      "assertion_failure": true,
+      "returncode": 1,
+      "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n______________________ test_patch_item_updates_price_only ______________________\ntest_generated.py:22: in test_patch_item_updates_price_only\n    assert patched_item[\"price\"] == 12.75, f\"Expected price 12.75, got {patched_item['price']}\"\nE   AssertionError: Expected price 12.75, got 62.0\nE   assert 62.0 == 12.75\n=========================== short test summary info ============================\nFAILED test_generated.py::test_patch_item_updates_price_only - AssertionError...\n1 failed in 0.07s\n",
+      "collected": 1
+    },
+    {
+      "mutant_id": "F1-reset-omitted",
+      "status": "assertion_failure",
+      "counts": {
+        "passed": 0,
+        "failed": 1,
+        "skipped": 0,
+        "error": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "strict_pass": false,
+      "assertion_sites_executed": [
+        17,
+        21,
+        22,
+        26
+      ],
+      "assertion_observed": true,
+      "assertion_failure": true,
+      "returncode": 1,
+      "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n______________________ test_patch_item_updates_price_only ______________________\ntest_generated.py:26: in test_patch_item_updates_price_only\n    assert patched_item.get(\"name\") == \"Bar\", f\"Name changed: {patched_item.get('name')}\"\nE   AssertionError: Name changed: None\nE   assert None == 'Bar'\nE    +  where None = <built-in method get of dict object at 0x71a3f9a95840>('name')\nE    +    where <built-in method get of dict object at 0x71a3f9a95840> = {'description': None, 'name': None, 'price': 12.75, 'tags': [], ...}.get\n=========================== short test summary info ============================\nFAILED test_generated.py::test_patch_item_updates_price_only - AssertionError...\n1 failed in 0.06s\n",
+      "collected": 1
+    }
+  ],
+  "listed_mutants": 2,
+  "id": "F1-precise-basic-20b-1",
+  "strategy": "basic",
+  "model": "openai/gpt-oss-20b",
+  "wording": "precise",
+  "repeat": 1,
+  "generation_status": "returned",
+  "prompt_sha256": "368c25d24a9c71868dce24351dab0cbbb03bd190bee6f09d0627aa2423d9bd04",
+  "source_sha256": "a7167ca89665aa26df0038ce9cd9bac686fde4bfc5e7fdec061f539ad672fafc"
+}

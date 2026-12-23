@@ -1,0 +1,59 @@
+{
+  "case_id": "F2",
+  "service": "fastapi_items",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 1,
+    "assertion_sites": [
+      18,
+      22,
+      23,
+      30,
+      33,
+      34,
+      35,
+      37,
+      38,
+      42,
+      45,
+      47,
+      49,
+      50,
+      51
+    ],
+    "skip_sites": 0,
+    "trace_id_present": false
+  },
+  "reference": {
+    "status": "assertion_failure",
+    "counts": {
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "error": 0,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": false,
+    "assertion_sites_executed": [
+      18
+    ],
+    "assertion_observed": true,
+    "assertion_failure": true,
+    "returncode": 1,
+    "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n________________ test_partial_tag_update_preserves_description _________________\ntest_generated.py:18: in test_partial_tag_update_preserves_description\n    assert resp.status_code == 200, f\"Setup PATCH failed: {resp.text}\"\nE   AssertionError: Setup PATCH failed: Internal Server Error\nE   assert 500 == 200\nE    +  where 500 = <Response [500]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_partial_tag_update_preserves_description - Ass...\n1 failed in 0.07s\n",
+    "collected": 1
+  },
+  "mutants": [],
+  "listed_mutants": 2,
+  "id": "F2-vague-published_prompt-120b-3",
+  "strategy": "published_prompt",
+  "model": "openai/gpt-oss-120b",
+  "wording": "vague",
+  "repeat": 3,
+  "generation_status": "returned",
+  "prompt_sha256": "6c67903a38b511bafdc60d30f47fff6456e1a0b3b3fa8edeba88b42ff78eee84",
+  "source_sha256": "f46fc1b2fd206b5f01d3cac5c2c76a01cbb6dd13bfdceea46de028b61c357e60"
+}

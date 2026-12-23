@@ -1,0 +1,71 @@
+{
+  "case_id": "F4",
+  "service": "fastapi_items",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 4,
+    "assertion_sites": [
+      28,
+      32,
+      33,
+      36,
+      37,
+      38,
+      52,
+      56,
+      59,
+      60,
+      73,
+      75,
+      76,
+      84,
+      86,
+      87
+    ],
+    "skip_sites": 0,
+    "trace_id_present": false
+  },
+  "reference": {
+    "status": "assertion_failure",
+    "counts": {
+      "passed": 2,
+      "failed": 2,
+      "skipped": 0,
+      "error": 0,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": false,
+    "assertion_sites_executed": [
+      28,
+      32,
+      33,
+      36,
+      37,
+      38,
+      52,
+      56,
+      59,
+      60,
+      73,
+      84
+    ],
+    "assertion_observed": true,
+    "assertion_failure": true,
+    "returncode": 1,
+    "output": "..FF                                                                     [100%]\n=================================== FAILURES ===================================\n______________________ test_update_item_missing_required _______________________\ntest_generated.py:73: in test_update_item_missing_required\n    assert resp.status_code == 422, f\"Expected 422, got {resp.status_code}\"\nE   AssertionError: Expected 422, got 200\nE   assert 200 == 422\nE    +  where 200 = <Response [200]>.status_code\n__________________________ test_read_item_invalid_id ___________________________\ntest_generated.py:84: in test_read_item_invalid_id\n    assert resp.status_code == 422, f\"Expected 422, got {resp.status_code}\"\nE   AssertionError: Expected 422, got 500\nE   assert 500 == 422\nE    +  where 500 = <Response [500]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_update_item_missing_required - AssertionError:...\nFAILED test_generated.py::test_read_item_invalid_id - AssertionError: Expecte...\n2 failed, 2 passed in 0.09s\n",
+    "collected": 4
+  },
+  "mutants": [],
+  "listed_mutants": 2,
+  "id": "F4-fresh_basic-20b-2",
+  "strategy": "fresh_basic",
+  "model": "openai/gpt-oss-20b",
+  "wording": "vague",
+  "repeat": 2,
+  "generation_status": "returned",
+  "prompt_sha256": "387d37629cad2cdb985337514eabc30b95a43a1c59b6667d2d6d38f3e9fef595",
+  "source_sha256": "b4851619cbdaa3ca80e859f3e2f917524038c5f519c95e5f06c082f247322429"
+}

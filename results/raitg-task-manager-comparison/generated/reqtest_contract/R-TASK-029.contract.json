@@ -1,0 +1,410 @@
+{
+  "strategy": "contract",
+  "static_linter": "reqtest.api_contract.lint_generated_test",
+  "spec_sha256": "8a1b8e48d9cc4a6643528e500900d95947bb9f41fc5a0f8833511399344f84ba",
+  "retrieval": {
+    "servers": [],
+    "securitySchemes": {},
+    "operations": [
+      {
+        "method": "GET",
+        "path": "/tasks/",
+        "operationId": "read_tasks_tasks__get",
+        "summary": "Read Tasks",
+        "description": "Get all tasks with optional filtering",
+        "tags": [
+          "Tasks"
+        ],
+        "parameters": [
+          {
+            "name": "skip",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer"
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer"
+            }
+          },
+          {
+            "name": "completed",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "unspecified"
+            }
+          }
+        ],
+        "successResponses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "type": "array",
+                "items": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "errorResponses": {
+          "422": {
+            "description": "Validation Error"
+          }
+        }
+      },
+      {
+        "method": "POST",
+        "path": "/tasks/",
+        "operationId": "create_task_tasks__post",
+        "summary": "Create Task",
+        "description": "Create a new task",
+        "tags": [
+          "Tasks"
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "type": "object",
+              "required": [
+                "title"
+              ],
+              "properties": {
+                "title": {
+                  "type": "string"
+                },
+                "description": {
+                  "type": "string",
+                  "nullable": true,
+                  "alternatives": [
+                    {
+                      "type": "string"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "completed": {
+                  "type": "boolean"
+                }
+              }
+            }
+          }
+        },
+        "successResponses": {
+          "201": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "type": "object",
+                "required": [
+                  "title",
+                  "id",
+                  "created_at"
+                ],
+                "properties": {
+                  "title": {
+                    "type": "string"
+                  },
+                  "description": {
+                    "type": "string",
+                    "nullable": true,
+                    "alternatives": [
+                      {
+                        "type": "string"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "completed": {
+                    "type": "boolean"
+                  },
+                  "id": {
+                    "type": "integer"
+                  },
+                  "created_at": {
+                    "type": "string",
+                    "format": "date-time"
+                  },
+                  "updated_at": {
+                    "type": "string",
+                    "nullable": true,
+                    "alternatives": [
+                      {
+                        "type": "string",
+                        "format": "date-time"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        },
+        "errorResponses": {
+          "422": {
+            "description": "Validation Error"
+          }
+        }
+      },
+      {
+        "method": "PUT",
+        "path": "/tasks/{task_id}",
+        "operationId": "update_task_tasks__task_id__put",
+        "summary": "Update Task",
+        "description": "Update a specific task",
+        "tags": [
+          "Tasks"
+        ],
+        "parameters": [
+          {
+            "name": "task_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "type": "object",
+              "properties": {
+                "title": {
+                  "type": "string",
+                  "nullable": true,
+                  "alternatives": [
+                    {
+                      "type": "string"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "description": {
+                  "type": "string",
+                  "nullable": true,
+                  "alternatives": [
+                    {
+                      "type": "string"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "completed": {
+                  "type": "boolean",
+                  "nullable": true,
+                  "alternatives": [
+                    {
+                      "type": "boolean"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "successResponses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "type": "object",
+                "required": [
+                  "title",
+                  "id",
+                  "created_at"
+                ],
+                "properties": {
+                  "title": {
+                    "type": "string"
+                  },
+                  "description": {
+                    "type": "string",
+                    "nullable": true,
+                    "alternatives": [
+                      {
+                        "type": "string"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "completed": {
+                    "type": "boolean"
+                  },
+                  "id": {
+                    "type": "integer"
+                  },
+                  "created_at": {
+                    "type": "string",
+                    "format": "date-time"
+                  },
+                  "updated_at": {
+                    "type": "string",
+                    "nullable": true,
+                    "alternatives": [
+                      {
+                        "type": "string",
+                        "format": "date-time"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        },
+        "errorResponses": {
+          "422": {
+            "description": "Validation Error"
+          }
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/tasks/{task_id}",
+        "operationId": "read_task_tasks__task_id__get",
+        "summary": "Read Task",
+        "description": "Get a specific task by ID",
+        "tags": [
+          "Tasks"
+        ],
+        "parameters": [
+          {
+            "name": "task_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer"
+            }
+          }
+        ],
+        "successResponses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "type": "object",
+                "required": [
+                  "title",
+                  "id",
+                  "created_at"
+                ],
+                "properties": {
+                  "title": {
+                    "type": "string"
+                  },
+                  "description": {
+                    "type": "string",
+                    "nullable": true,
+                    "alternatives": [
+                      {
+                        "type": "string"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "completed": {
+                    "type": "boolean"
+                  },
+                  "id": {
+                    "type": "integer"
+                  },
+                  "created_at": {
+                    "type": "string",
+                    "format": "date-time"
+                  },
+                  "updated_at": {
+                    "type": "string",
+                    "nullable": true,
+                    "alternatives": [
+                      {
+                        "type": "string",
+                        "format": "date-time"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        },
+        "errorResponses": {
+          "422": {
+            "description": "Validation Error"
+          }
+        }
+      },
+      {
+        "method": "DELETE",
+        "path": "/tasks/{task_id}",
+        "operationId": "delete_task_tasks__task_id__delete",
+        "summary": "Delete Task",
+        "description": "Delete a specific task",
+        "tags": [
+          "Tasks"
+        ],
+        "parameters": [
+          {
+            "name": "task_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer"
+            }
+          }
+        ],
+        "successResponses": {
+          "204": {
+            "description": "Successful Response"
+          }
+        },
+        "errorResponses": {
+          "422": {
+            "description": "Validation Error"
+          }
+        }
+      }
+    ],
+    "spec_source": "cached specification",
+    "cached_spec_sha256": "8afdb300d63cef2bd888ea73fc6dc320a8f89fb0d48ad610f264d3a5f7afa56a"
+  },
+  "effective_service_base_url": "http://testserver",
+  "prompt_context_sha256": "c7f92b61efc06569f9cf4a9cad890f7895d796e218ac5c709cfe8f357e806299",
+  "initial_findings": [],
+  "repair_attempts": 0,
+  "remaining_findings": [],
+  "interpretation": "Static triage only; not a semantic correctness or execution guarantee."
+}

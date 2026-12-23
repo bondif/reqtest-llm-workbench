@@ -1,0 +1,125 @@
+{
+  "case_id": "F2",
+  "service": "fastapi_items",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 1,
+    "assertion_sites": [
+      23,
+      26,
+      27,
+      34,
+      38,
+      41,
+      44,
+      47,
+      53,
+      57,
+      58,
+      64
+    ],
+    "skip_sites": 0,
+    "trace_id_present": true
+  },
+  "reference": {
+    "status": "reference_pass",
+    "counts": {
+      "passed": 1,
+      "failed": 0,
+      "skipped": 0,
+      "error": 0,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": true,
+    "assertion_sites_executed": [
+      23,
+      26,
+      27,
+      34,
+      38,
+      41,
+      44,
+      47,
+      53,
+      57,
+      58,
+      64
+    ],
+    "assertion_observed": true,
+    "assertion_failure": false,
+    "returncode": 0,
+    "output": ".                                                                        [100%]\n1 passed in 0.11s\n",
+    "collected": 1
+  },
+  "mutants": [
+    {
+      "mutant_id": "F2-ignore-tags",
+      "status": "assertion_failure",
+      "counts": {
+        "passed": 0,
+        "failed": 1,
+        "skipped": 0,
+        "error": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "strict_pass": false,
+      "assertion_sites_executed": [
+        23,
+        26,
+        27,
+        34,
+        38,
+        41,
+        44
+      ],
+      "assertion_observed": true,
+      "assertion_failure": true,
+      "returncode": 1,
+      "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n____________ test_patch_item_updates_tags_and_preserves_description ____________\ntest_generated.py:44: in test_patch_item_updates_tags_and_preserves_description\n    assert patched_item[\"tags\"] == [\"sale\", \"new\"], \"Tags were not updated correctly\"\nE   AssertionError: Tags were not updated correctly\nE   assert [] == ['sale', 'new']\nE     \nE     Right contains 2 more items, first extra item: 'sale'\nE     Use -v to get more diff\n=========================== short test summary info ============================\nFAILED test_generated.py::test_patch_item_updates_tags_and_preserves_description\n1 failed in 0.07s\n",
+      "collected": 1
+    },
+    {
+      "mutant_id": "F2-reset-description",
+      "status": "assertion_failure",
+      "counts": {
+        "passed": 0,
+        "failed": 1,
+        "skipped": 0,
+        "error": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "strict_pass": false,
+      "assertion_sites_executed": [
+        23,
+        26,
+        27,
+        34,
+        38,
+        41,
+        44,
+        47
+      ],
+      "assertion_observed": true,
+      "assertion_failure": true,
+      "returncode": 1,
+      "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n____________ test_patch_item_updates_tags_and_preserves_description ____________\ntest_generated.py:47: in test_patch_item_updates_tags_and_preserves_description\n    assert patched_item[\"description\"] == \"The bartenders\", (\nE   AssertionError: Description was altered by PATCH\nE   assert None == 'The bartenders'\n=========================== short test summary info ============================\nFAILED test_generated.py::test_patch_item_updates_tags_and_preserves_description\n1 failed in 0.09s\n",
+      "collected": 1
+    }
+  ],
+  "listed_mutants": 2,
+  "id": "F2-precise-contract-120b-1",
+  "strategy": "contract",
+  "model": "openai/gpt-oss-120b",
+  "wording": "precise",
+  "repeat": 1,
+  "generation_status": "returned",
+  "prompt_sha256": "2c8c7dc0d184f9b3220082a12ffaa4b122fe928a1dfd53c4d1c06797fd996efc",
+  "source_sha256": "ea9c61893b9ce70ae05c8761d742a2a78dba83496d227c4fa0843a78e2d4fbde"
+}

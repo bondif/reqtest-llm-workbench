@@ -1,0 +1,20 @@
+{
+  "arm": "raitg_reqonly",
+  "requirement_id": "R-TASK-035",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0,
+  "status": "complete",
+  "verification_initial_ok": false,
+  "verification_initial_violations": [
+    "[structural] need >=3 tests, got 0",
+    "[coverage] suite missing a positive case",
+    "[coverage] suite missing a negative case",
+    "[coverage] suite missing a boundary case"
+  ],
+  "repair_calls": 1,
+  "test_count": 3,
+  "raw_response": "",
+  "elapsed_seconds": 5.463917899993248,
+  "generated_sha256": "859b67482c94e381d100dceca8d2440fcd6afbd088f53e97904581e87779c3b3",
+  "generated_file": "R-TASK-035.py"
+}

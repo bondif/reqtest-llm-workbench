@@ -1,0 +1,124 @@
+{
+  "case_id": "F1",
+  "service": "fastapi_items",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 3,
+    "assertion_sites": [
+      21,
+      25,
+      26,
+      44,
+      48,
+      49,
+      50,
+      58,
+      61,
+      62,
+      63
+    ],
+    "skip_sites": 0,
+    "trace_id_present": false
+  },
+  "reference": {
+    "status": "reference_pass",
+    "counts": {
+      "passed": 3,
+      "failed": 0,
+      "skipped": 0,
+      "error": 0,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": true,
+    "assertion_sites_executed": [
+      21,
+      25,
+      26,
+      44,
+      48,
+      49,
+      50,
+      58,
+      61,
+      62,
+      63
+    ],
+    "assertion_observed": true,
+    "assertion_failure": false,
+    "returncode": 0,
+    "output": "...                                                                      [100%]\n3 passed in 0.07s\n",
+    "collected": 3
+  },
+  "mutants": [
+    {
+      "mutant_id": "F1-ignore-price",
+      "status": "assertion_failure",
+      "counts": {
+        "passed": 1,
+        "failed": 2,
+        "skipped": 0,
+        "error": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "strict_pass": false,
+      "assertion_sites_executed": [
+        21,
+        25,
+        26,
+        44,
+        48,
+        58,
+        61
+      ],
+      "assertion_observed": true,
+      "assertion_failure": true,
+      "returncode": 1,
+      "output": ".FF                                                                      [100%]\n=================================== FAILURES ===================================\n_______________________________ test_patch_price _______________________________\ntest_generated.py:48: in test_patch_price\n    assert data.get(\"price\") == pytest.approx(new_price), \"Price not updated in response\"\nE   AssertionError: Price not updated in response\nE   assert 62.0 == 12.75 ± 1.3e-05\nE     \nE     comparison failed\nE     Obtained: 62.0\nE     Expected: 12.75 ± 1.3e-05\n_____________________________ test_get_after_patch _____________________________\ntest_generated.py:61: in test_get_after_patch\n    assert data.get(\"price\") == pytest.approx(12.75), \"Persisted price is incorrect\"\nE   AssertionError: Persisted price is incorrect\nE   assert 62.0 == 12.75 ± 1.3e-05\nE     \nE     comparison failed\nE     Obtained: 62.0\nE     Expected: 12.75 ± 1.3e-05\n=========================== short test summary info ============================\nFAILED test_generated.py::test_patch_price - AssertionError: Price not update...\nFAILED test_generated.py::test_get_after_patch - AssertionError: Persisted pr...\n2 failed, 1 passed in 0.11s\n",
+      "collected": 3
+    },
+    {
+      "mutant_id": "F1-reset-omitted",
+      "status": "assertion_failure",
+      "counts": {
+        "passed": 1,
+        "failed": 2,
+        "skipped": 0,
+        "error": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "strict_pass": false,
+      "assertion_sites_executed": [
+        21,
+        25,
+        26,
+        44,
+        48,
+        49,
+        58,
+        61,
+        62
+      ],
+      "assertion_observed": true,
+      "assertion_failure": true,
+      "returncode": 1,
+      "output": ".FF                                                                      [100%]\n=================================== FAILURES ===================================\n_______________________________ test_patch_price _______________________________\ntest_generated.py:49: in test_patch_price\n    assert data.get(\"name\") == \"Bar\", \"Name should remain unchanged after PATCH\"\nE   AssertionError: Name should remain unchanged after PATCH\nE   assert None == 'Bar'\nE    +  where None = <built-in method get of dict object at 0x71c3d022e080>('name')\nE    +    where <built-in method get of dict object at 0x71c3d022e080> = {'description': None, 'name': None, 'price': 12.75, 'tags': [], ...}.get\n_____________________________ test_get_after_patch _____________________________\ntest_generated.py:62: in test_get_after_patch\n    assert data.get(\"name\") == \"Bar\", \"Persisted name changed unexpectedly\"\nE   AssertionError: Persisted name changed unexpectedly\nE   assert None == 'Bar'\nE    +  where None = <built-in method get of dict object at 0x71c3d0063240>('name')\nE    +    where <built-in method get of dict object at 0x71c3d0063240> = {'description': None, 'name': None, 'price': 12.75, 'tags': [], ...}.get\n=========================== short test summary info ============================\nFAILED test_generated.py::test_patch_price - AssertionError: Name should rema...\nFAILED test_generated.py::test_get_after_patch - AssertionError: Persisted na...\n2 failed, 1 passed in 0.09s\n",
+      "collected": 3
+    }
+  ],
+  "listed_mutants": 2,
+  "id": "F1-precise-basic-120b-1",
+  "strategy": "basic",
+  "model": "openai/gpt-oss-120b",
+  "wording": "precise",
+  "repeat": 1,
+  "generation_status": "returned",
+  "prompt_sha256": "368c25d24a9c71868dce24351dab0cbbb03bd190bee6f09d0627aa2423d9bd04",
+  "source_sha256": "8cc1fc76f83d3c4ce436d17e852614f088469c76125dbbf7c8c29a7faf72285b"
+}

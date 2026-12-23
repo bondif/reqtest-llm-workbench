@@ -1,0 +1,56 @@
+{
+  "case_id": "F3",
+  "service": "fastapi_items",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 1,
+    "assertion_sites": [
+      53,
+      54,
+      66,
+      70,
+      71,
+      74,
+      75,
+      76,
+      77,
+      81,
+      82,
+      83,
+      84,
+      85
+    ],
+    "skip_sites": 0,
+    "trace_id_present": true
+  },
+  "reference": {
+    "status": "collection_or_setup_error",
+    "counts": {
+      "passed": 0,
+      "failed": 0,
+      "skipped": 0,
+      "error": 1,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": false,
+    "assertion_sites_executed": [],
+    "assertion_observed": false,
+    "assertion_failure": false,
+    "returncode": 1,
+    "output": "E                                                                        [100%]\n==================================== ERRORS ====================================\n__________ ERROR at setup of test_null_description_clears_description __________\ntest_generated.py:39: in initial_item\n    return create_item(\ntest_generated.py:18: in create_item\n    resp.raise_for_status()\n/usr/local/lib/python3.11/site-packages/requests/models.py:1024: in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nE   requests.exceptions.HTTPError: 405 Client Error: Method Not Allowed for url: http://127.0.0.1:8000/items/test-item-123\n=========================== short test summary info ============================\nERROR test_generated.py::test_null_description_clears_description - requests....\n1 error in 0.06s\n",
+    "collected": 1
+  },
+  "mutants": [],
+  "listed_mutants": 2,
+  "id": "F3-vague-traceable-20b-2",
+  "strategy": "traceable",
+  "model": "openai/gpt-oss-20b",
+  "wording": "vague",
+  "repeat": 2,
+  "generation_status": "returned",
+  "prompt_sha256": "51be0f5a434e28980d9c7d655d8bd496f54f1117d54853d5b33ffcd4b52bc8ee",
+  "source_sha256": "09f59e38744b37d1636e7daed9f395c49d8523de206c7f73281ae2f91c023640"
+}

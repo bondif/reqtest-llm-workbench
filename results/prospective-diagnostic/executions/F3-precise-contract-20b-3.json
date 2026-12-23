@@ -1,0 +1,114 @@
+{
+  "case_id": "F3",
+  "service": "fastapi_items",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 1,
+    "assertion_sites": [
+      30,
+      34,
+      35,
+      39,
+      43,
+      44,
+      47,
+      50,
+      55
+    ],
+    "skip_sites": 0,
+    "trace_id_present": true
+  },
+  "reference": {
+    "status": "reference_pass",
+    "counts": {
+      "passed": 1,
+      "failed": 0,
+      "skipped": 0,
+      "error": 0,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": true,
+    "assertion_sites_executed": [
+      30,
+      34,
+      35,
+      39,
+      43,
+      44,
+      47,
+      50,
+      55
+    ],
+    "assertion_observed": true,
+    "assertion_failure": false,
+    "returncode": 0,
+    "output": ".                                                                        [100%]\n1 passed in 0.08s\n",
+    "collected": 1
+  },
+  "mutants": [
+    {
+      "mutant_id": "F3-ignore-null",
+      "status": "assertion_failure",
+      "counts": {
+        "passed": 0,
+        "failed": 1,
+        "skipped": 0,
+        "error": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "strict_pass": false,
+      "assertion_sites_executed": [
+        30,
+        34,
+        35
+      ],
+      "assertion_observed": true,
+      "assertion_failure": true,
+      "returncode": 1,
+      "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_______________________ test_patch_item_description_null _______________________\ntest_generated.py:35: in test_patch_item_description_null\n    assert patch_data[\"description\"] is None, \"PATCH response 'description' is not null\"\nE   AssertionError: PATCH response 'description' is not null\nE   assert 'The bartenders' is None\n=========================== short test summary info ============================\nFAILED test_generated.py::test_patch_item_description_null - AssertionError: ...\n1 failed in 0.07s\n",
+      "collected": 1
+    },
+    {
+      "mutant_id": "F3-reset-name",
+      "status": "assertion_failure",
+      "counts": {
+        "passed": 0,
+        "failed": 1,
+        "skipped": 0,
+        "error": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "strict_pass": false,
+      "assertion_sites_executed": [
+        30,
+        34,
+        35,
+        39,
+        43,
+        44,
+        47
+      ],
+      "assertion_observed": true,
+      "assertion_failure": true,
+      "returncode": 1,
+      "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_______________________ test_patch_item_description_null _______________________\ntest_generated.py:47: in test_patch_item_description_null\n    assert get_data[\"name\"] == \"Bar\", f\"Name changed: expected 'Bar', got {get_data['name']}\"\nE   AssertionError: Name changed: expected 'Bar', got None\nE   assert None == 'Bar'\n=========================== short test summary info ============================\nFAILED test_generated.py::test_patch_item_description_null - AssertionError: ...\n1 failed in 0.07s\n",
+      "collected": 1
+    }
+  ],
+  "listed_mutants": 2,
+  "id": "F3-precise-contract-20b-3",
+  "strategy": "contract",
+  "model": "openai/gpt-oss-20b",
+  "wording": "precise",
+  "repeat": 3,
+  "generation_status": "returned",
+  "prompt_sha256": "5b2a04ba84657052313256175bf2b66102f206cd089dd6a814e430ece53314d4",
+  "source_sha256": "9295c0fde4517b6f388e1ce97b92c75dd03cf8eb7e97efc53b99d6afba59431f"
+}

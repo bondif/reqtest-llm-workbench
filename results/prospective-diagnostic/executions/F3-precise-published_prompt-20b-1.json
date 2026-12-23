@@ -1,0 +1,63 @@
+{
+  "case_id": "F3",
+  "service": "fastapi_items",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 1,
+    "assertion_sites": [
+      35,
+      37,
+      38,
+      39,
+      43,
+      45,
+      46,
+      47,
+      49,
+      50,
+      51
+    ],
+    "skip_sites": 1,
+    "trace_id_present": false
+  },
+  "reference": {
+    "status": "assertion_failure",
+    "counts": {
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "error": 0,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": false,
+    "assertion_sites_executed": [
+      35,
+      37,
+      38,
+      39,
+      43,
+      45,
+      46,
+      47,
+      49
+    ],
+    "assertion_observed": true,
+    "assertion_failure": true,
+    "returncode": 1,
+    "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_______________ test_patch_item_description_null_preserves_name ________________\ntest_generated.py:49: in test_patch_item_description_null_preserves_name\n    assert get_data.get(\"price\") == 10.0, \"Price changed unexpectedly\"\nE   AssertionError: Price changed unexpectedly\nE   assert 62.0 == 10.0\nE    +  where 62.0 = <built-in method get of dict object at 0x77ed15135740>('price')\nE    +    where <built-in method get of dict object at 0x77ed15135740> = {'description': None, 'name': 'Bar', 'price': 62.0, 'tags': [], ...}.get\n=========================== short test summary info ============================\nFAILED test_generated.py::test_patch_item_description_null_preserves_name - A...\n1 failed in 0.08s\n",
+    "collected": 1
+  },
+  "mutants": [],
+  "listed_mutants": 2,
+  "id": "F3-precise-published_prompt-20b-1",
+  "strategy": "published_prompt",
+  "model": "openai/gpt-oss-20b",
+  "wording": "precise",
+  "repeat": 1,
+  "generation_status": "returned",
+  "prompt_sha256": "d4624c755cef57870720866ff5c1956f3e9bdbfc737c051f15390d7d3be3db55",
+  "source_sha256": "16e41e1cb32272649fbf65aa55fc519e9e1e0ac69ac0a6a1166b334fa94c2326"
+}

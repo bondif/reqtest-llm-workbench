@@ -1,0 +1,37 @@
+{
+  "case_id": "T3",
+  "service": "flaskrestx_todos",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 1,
+    "assertion_sites": [
+      25,
+      31,
+      60,
+      64,
+      68,
+      71
+    ],
+    "skip_sites": 0,
+    "trace_id_present": true
+  },
+  "reference": {
+    "status": "timeout",
+    "counts": null,
+    "strict_pass": false,
+    "assertion_sites_executed": null,
+    "assertion_observed": null,
+    "assertion_failure": false
+  },
+  "mutants": [],
+  "listed_mutants": 2,
+  "id": "T3-precise-contract-120b-1",
+  "strategy": "contract",
+  "model": "openai/gpt-oss-120b",
+  "wording": "precise",
+  "repeat": 1,
+  "generation_status": "returned",
+  "prompt_sha256": "71f55c30f5ab9ea4ad2ca303baa8c978cccae81760fe8d534b062a7f527d4b29",
+  "source_sha256": "2d6cd17910812ea3b44269c83a7fb9295d789f534bd7475a90957f9b9dd3232a"
+}

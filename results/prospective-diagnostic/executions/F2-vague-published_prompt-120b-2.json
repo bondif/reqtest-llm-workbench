@@ -1,0 +1,58 @@
+{
+  "case_id": "F2",
+  "service": "fastapi_items",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 1,
+    "assertion_sites": [
+      26,
+      30,
+      41,
+      43,
+      44,
+      46,
+      53,
+      55,
+      58,
+      59,
+      62,
+      63,
+      67,
+      69,
+      72,
+      73
+    ],
+    "skip_sites": 0,
+    "trace_id_present": false
+  },
+  "reference": {
+    "status": "collection_or_setup_error",
+    "counts": {
+      "passed": 0,
+      "failed": 0,
+      "skipped": 0,
+      "error": 1,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": false,
+    "assertion_sites_executed": [],
+    "assertion_observed": false,
+    "assertion_failure": false,
+    "returncode": 1,
+    "output": "E                                                                        [100%]\n==================================== ERRORS ====================================\n_______ ERROR at setup of test_partial_tags_update_preserves_description _______\ntest_generated.py:26: in fresh_item\n    assert resp.status_code == 200, f\"Setup failed, status {resp.status_code}\"\nE   AssertionError: Setup failed, status 500\nE   assert 500 == 200\nE    +  where 500 = <Response [500]>.status_code\n=========================== short test summary info ============================\nERROR test_generated.py::test_partial_tags_update_preserves_description - Ass...\n1 error in 0.08s\n",
+    "collected": 1
+  },
+  "mutants": [],
+  "listed_mutants": 2,
+  "id": "F2-vague-published_prompt-120b-2",
+  "strategy": "published_prompt",
+  "model": "openai/gpt-oss-120b",
+  "wording": "vague",
+  "repeat": 2,
+  "generation_status": "returned",
+  "prompt_sha256": "6c67903a38b511bafdc60d30f47fff6456e1a0b3b3fa8edeba88b42ff78eee84",
+  "source_sha256": "97ca57d0b71ac9eb38554d7c6ce09d36075f40530228e6e0b0901f0604e066e5"
+}

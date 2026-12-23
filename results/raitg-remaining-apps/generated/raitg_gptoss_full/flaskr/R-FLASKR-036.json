@@ -1,0 +1,46 @@
+{
+  "arm": "raitg_gptoss_full",
+  "app": "flaskr",
+  "requirement_id": "R-FLASKR-036",
+  "provider": "Groq",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0,
+  "max_completion_tokens": 8000,
+  "status": "complete",
+  "test_count": 3,
+  "verification_initial_ok": false,
+  "verification_initial_violations": [
+    "[logical] test[0] positive has empty preconditions",
+    "[logical] test[0] has no actions",
+    "[logical] test[0] has no expected outcomes",
+    "[logical] test[1] has no actions",
+    "[logical] test[1] has no expected outcomes",
+    "[logical] test[2] boundary has empty preconditions",
+    "[logical] test[2] has no actions",
+    "[logical] test[2] has no expected outcomes",
+    "[coverage] test[0] missing trace to R-FLASKR-036",
+    "[coverage] test[1] missing trace to R-FLASKR-036",
+    "[coverage] test[2] missing trace to R-FLASKR-036",
+    "[redundancy] test[1] is a semantic duplicate of an earlier test",
+    "[redundancy] test[2] is a semantic duplicate of an earlier test"
+  ],
+  "repair_attempted": true,
+  "repair_accepted": true,
+  "raw_response_sha256": "66986ce3c6d7cafa51eed2a57347ab774c3d0c029c0017f9e468ecbaa2ac029c",
+  "generated_sha256": "ba15df7aa773964458e1563d7957f5b6de2daffea23121a90e4421b5f782bdb3",
+  "inference_calls": [
+    {
+      "prompt_tokens": 4398,
+      "completion_tokens": 3139,
+      "estimated_cost_usd": 0.00127155,
+      "latency_seconds": 4.016688499948941
+    },
+    {
+      "prompt_tokens": 1617,
+      "completion_tokens": 2726,
+      "estimated_cost_usd": 0.0009390749999999999,
+      "latency_seconds": 3.3201154000125825
+    }
+  ],
+  "elapsed_seconds": 7.456600100034848
+}

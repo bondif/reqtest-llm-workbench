@@ -1,0 +1,57 @@
+{
+  "case_id": "F2",
+  "service": "fastapi_items",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 2,
+    "assertion_sites": [
+      12,
+      24,
+      38,
+      62,
+      63,
+      64,
+      66,
+      74,
+      75,
+      94
+    ],
+    "skip_sites": 0,
+    "trace_id_present": true
+  },
+  "reference": {
+    "status": "assertion_failure",
+    "counts": {
+      "passed": 1,
+      "failed": 1,
+      "skipped": 0,
+      "error": 0,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": false,
+    "assertion_sites_executed": [
+      24,
+      62,
+      63,
+      94
+    ],
+    "assertion_observed": true,
+    "assertion_failure": true,
+    "returncode": 1,
+    "output": "F.                                                                       [100%]\n=================================== FAILURES ===================================\n______________ test_patch_updates_tags_and_preserves_description _______________\ntest_generated.py:63: in test_patch_updates_tags_and_preserves_description\n    assert patched.get(\"name\") == \"bar\", \"Item name should remain unchanged\"\nE   AssertionError: Item name should remain unchanged\nE   assert 'Bar' == 'bar'\nE     \nE     - bar\nE     + Bar\n=========================== short test summary info ============================\nFAILED test_generated.py::test_patch_updates_tags_and_preserves_description\n1 failed, 1 passed in 0.08s\n",
+    "collected": 2
+  },
+  "mutants": [],
+  "listed_mutants": 2,
+  "id": "F2-precise-contract-120b-2",
+  "strategy": "contract",
+  "model": "openai/gpt-oss-120b",
+  "wording": "precise",
+  "repeat": 2,
+  "generation_status": "returned",
+  "prompt_sha256": "2c8c7dc0d184f9b3220082a12ffaa4b122fe928a1dfd53c4d1c06797fd996efc",
+  "source_sha256": "19fd1304e666d62bf0a4b487a3ff8c2a48b541a01d0063e6a4844c24db7dd91b"
+}

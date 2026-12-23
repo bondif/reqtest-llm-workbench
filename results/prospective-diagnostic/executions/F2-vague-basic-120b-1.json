@@ -1,0 +1,52 @@
+{
+  "case_id": "F2",
+  "service": "fastapi_items",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 1,
+    "assertion_sites": [
+      30,
+      34,
+      47,
+      50,
+      55,
+      59,
+      62,
+      68,
+      70,
+      71
+    ],
+    "skip_sites": 0,
+    "trace_id_present": false
+  },
+  "reference": {
+    "status": "collection_or_setup_error",
+    "counts": {
+      "passed": 0,
+      "failed": 0,
+      "skipped": 0,
+      "error": 1,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": false,
+    "assertion_sites_executed": [],
+    "assertion_observed": false,
+    "assertion_failure": false,
+    "returncode": 1,
+    "output": "E                                                                        [100%]\n==================================== ERRORS ====================================\n_______ ERROR at setup of test_partial_update_tags_preserves_description _______\ntest_generated.py:30: in ensure_item_exists\n    assert resp.status_code == 200, f\"Failed to initialise item: {resp.text}\"\nE   AssertionError: Failed to initialise item: Internal Server Error\nE   assert 500 == 200\nE    +  where 500 = <Response [500]>.status_code\n=========================== short test summary info ============================\nERROR test_generated.py::test_partial_update_tags_preserves_description - Ass...\n1 error in 0.10s\n",
+    "collected": 1
+  },
+  "mutants": [],
+  "listed_mutants": 2,
+  "id": "F2-vague-basic-120b-1",
+  "strategy": "basic",
+  "model": "openai/gpt-oss-120b",
+  "wording": "vague",
+  "repeat": 1,
+  "generation_status": "returned",
+  "prompt_sha256": "0ea44928264079ccfe0f229b0ad50dd5166652f10e6bd704903b4472b1d2e80c",
+  "source_sha256": "d597da779665d00f1d86ec27a2376eb10102d57d4fc8c7488fe1a34856c70c57"
+}

@@ -1,0 +1,67 @@
+{
+  "case_id": "T2",
+  "service": "flaskrestx_todos",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 1,
+    "assertion_sites": [
+      23,
+      25,
+      26,
+      27,
+      32,
+      34,
+      35,
+      36,
+      41,
+      43,
+      44,
+      48
+    ],
+    "skip_sites": 0,
+    "trace_id_present": true
+  },
+  "reference": {
+    "status": "assertion_failure",
+    "counts": {
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "error": 0,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": false,
+    "assertion_sites_executed": [
+      23,
+      25,
+      26,
+      27,
+      32,
+      34,
+      35,
+      36,
+      41,
+      43,
+      44,
+      48
+    ],
+    "assertion_observed": true,
+    "assertion_failure": true,
+    "returncode": 1,
+    "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n____________________________ test_put_update_todo1 _____________________________\ntest_generated.py:48: in test_put_update_todo1\n    assert get_todo2_json[\"task\"] == expected_initial_task_todo2, (\nE   AssertionError: GET todo2 task changed from 'Initial task for todo2' to '?????'\nE   assert '?????' == 'Initial task for todo2'\nE     \nE     - Initial task for todo2\nE     + ?????\n=========================== short test summary info ============================\nFAILED test_generated.py::test_put_update_todo1 - AssertionError: GET todo2 t...\n1 failed in 0.06s\n",
+    "collected": 1
+  },
+  "mutants": [],
+  "listed_mutants": 2,
+  "id": "T2-precise-contract-20b-1",
+  "strategy": "contract",
+  "model": "openai/gpt-oss-20b",
+  "wording": "precise",
+  "repeat": 1,
+  "generation_status": "returned",
+  "prompt_sha256": "5b3dea4cc122117c0b84b8a22389f4bc1ab272d7bd6c70ccc06aa6be9bfa8894",
+  "source_sha256": "5d37ab022af0f148b6ae4ee23f8cd0db22a568525584062b3152611586abe1d6"
+}

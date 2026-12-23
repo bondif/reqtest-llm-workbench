@@ -1,0 +1,128 @@
+{
+  "case_id": "F2",
+  "service": "fastapi_items",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 3,
+    "assertion_sites": [
+      34,
+      40,
+      42,
+      46,
+      47,
+      58,
+      60,
+      61,
+      62,
+      75,
+      77,
+      78,
+      80
+    ],
+    "skip_sites": 0,
+    "trace_id_present": false
+  },
+  "reference": {
+    "status": "reference_pass",
+    "counts": {
+      "passed": 3,
+      "failed": 0,
+      "skipped": 0,
+      "error": 0,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": true,
+    "assertion_sites_executed": [
+      34,
+      40,
+      42,
+      46,
+      47,
+      58,
+      60,
+      61,
+      62,
+      75,
+      77,
+      78,
+      80
+    ],
+    "assertion_observed": true,
+    "assertion_failure": false,
+    "returncode": 0,
+    "output": "...                                                                      [100%]\n3 passed in 0.08s\n",
+    "collected": 3
+  },
+  "mutants": [
+    {
+      "mutant_id": "F2-ignore-tags",
+      "status": "assertion_failure",
+      "counts": {
+        "passed": 1,
+        "failed": 2,
+        "skipped": 0,
+        "error": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "strict_pass": false,
+      "assertion_sites_executed": [
+        34,
+        40,
+        58,
+        75,
+        77,
+        78,
+        80
+      ],
+      "assertion_observed": true,
+      "assertion_failure": true,
+      "returncode": 1,
+      "output": "FF.                                                                      [100%]\n=================================== FAILURES ===================================\n_________________________ test_patch_updates_only_tags _________________________\ntest_generated.py:40: in test_patch_updates_only_tags\n    assert patched_item[\"tags\"] == [\"sale\", \"new\"]\nE   AssertionError: assert [] == ['sale', 'new']\nE     \nE     Right contains 2 more items, first extra item: 'sale'\nE     Use -v to get more diff\n_______________________ test_patch_with_partial_payload ________________________\ntest_generated.py:58: in test_patch_with_partial_payload\n    assert patched_item[\"tags\"] == [\"discount\"]\nE   AssertionError: assert [] == ['discount']\nE     \nE     Right contains one more item: 'discount'\nE     Use -v to get more diff\n=========================== short test summary info ============================\nFAILED test_generated.py::test_patch_updates_only_tags - AssertionError: asse...\nFAILED test_generated.py::test_patch_with_partial_payload - AssertionError: a...\n2 failed, 1 passed in 0.08s\n",
+      "collected": 3
+    },
+    {
+      "mutant_id": "F2-reset-description",
+      "status": "assertion_failure",
+      "counts": {
+        "passed": 1,
+        "failed": 2,
+        "skipped": 0,
+        "error": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "strict_pass": false,
+      "assertion_sites_executed": [
+        34,
+        40,
+        42,
+        58,
+        60,
+        75,
+        77,
+        78,
+        80
+      ],
+      "assertion_observed": true,
+      "assertion_failure": true,
+      "returncode": 1,
+      "output": "FF.                                                                      [100%]\n=================================== FAILURES ===================================\n_________________________ test_patch_updates_only_tags _________________________\ntest_generated.py:42: in test_patch_updates_only_tags\n    assert patched_item[\"description\"] == \"The bartenders\"\nE   AssertionError: assert None == 'The bartenders'\n_______________________ test_patch_with_partial_payload ________________________\ntest_generated.py:60: in test_patch_with_partial_payload\n    assert patched_item[\"description\"] == \"The bartenders\"\nE   AssertionError: assert None == 'The bartenders'\n=========================== short test summary info ============================\nFAILED test_generated.py::test_patch_updates_only_tags - AssertionError: asse...\nFAILED test_generated.py::test_patch_with_partial_payload - AssertionError: a...\n2 failed, 1 passed in 0.07s\n",
+      "collected": 3
+    }
+  ],
+  "listed_mutants": 2,
+  "id": "F2-precise-basic-20b-3",
+  "strategy": "basic",
+  "model": "openai/gpt-oss-20b",
+  "wording": "precise",
+  "repeat": 3,
+  "generation_status": "returned",
+  "prompt_sha256": "9e86e67e235ed1cd7a0c5af73eea9e0d6adda104a1e5beaf4e1ad39ee63fe494",
+  "source_sha256": "ce598f8053a9dc6d02b6d87081dc4ae4aebc68dfec829dcaedb560343fe6712c"
+}

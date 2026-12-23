@@ -1,0 +1,48 @@
+{
+  "case_id": "T3",
+  "service": "flaskrestx_todos",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 1,
+    "assertion_sites": [
+      44,
+      50,
+      56,
+      62
+    ],
+    "skip_sites": 0,
+    "trace_id_present": true
+  },
+  "reference": {
+    "status": "assertion_failure",
+    "counts": {
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "error": 0,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": false,
+    "assertion_sites_executed": [
+      44
+    ],
+    "assertion_observed": true,
+    "assertion_failure": true,
+    "returncode": 1,
+    "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n________________________ test_delete_todo1_persistence _________________________\ntest_generated.py:44: in test_delete_todo1_persistence\n    assert del_resp.status_code == 204, (\nE   AssertionError: Expected 204 on delete, got 404\nE   assert 404 == 204\nE    +  where 404 = <Response [404]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_delete_todo1_persistence - AssertionError: Exp...\n1 failed in 0.11s\n",
+    "collected": 1
+  },
+  "mutants": [],
+  "listed_mutants": 2,
+  "id": "T3-precise-contract-20b-1",
+  "strategy": "contract",
+  "model": "openai/gpt-oss-20b",
+  "wording": "precise",
+  "repeat": 1,
+  "generation_status": "returned",
+  "prompt_sha256": "71f55c30f5ab9ea4ad2ca303baa8c978cccae81760fe8d534b062a7f527d4b29",
+  "source_sha256": "a47924d2067bc1844e9c7f86167a4499e0accd08fe361132d03ebfad1682e379"
+}

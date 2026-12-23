@@ -1,0 +1,66 @@
+{
+  "case_id": "T3",
+  "service": "flaskrestx_todos",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 5,
+    "assertion_sites": [
+      16,
+      23,
+      30,
+      40,
+      47,
+      74,
+      77,
+      84,
+      89,
+      93,
+      100,
+      103,
+      106,
+      113,
+      123,
+      128,
+      134
+    ],
+    "skip_sites": 0,
+    "trace_id_present": true
+  },
+  "reference": {
+    "status": "assertion_failure",
+    "counts": {
+      "passed": 1,
+      "failed": 4,
+      "skipped": 0,
+      "error": 0,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": false,
+    "assertion_sites_executed": [
+      16,
+      74,
+      84,
+      100,
+      113,
+      134
+    ],
+    "assertion_observed": true,
+    "assertion_failure": true,
+    "returncode": 1,
+    "output": "FFFF.                                                                    [100%]\n=================================== FAILURES ===================================\n___________________________ test_create_and_get_todo ___________________________\ntest_generated.py:74: in test_create_and_get_todo\n    assert todo_id, \"Response must contain 'id'\"\nE   AssertionError: Response must contain 'id'\nE   assert None\n_______________________ test_list_contains_created_todo ________________________\ntest_generated.py:84: in test_list_contains_created_todo\n    assert todo_id, \"Response must contain 'id'\"\nE   AssertionError: Response must contain 'id'\nE   assert None\n_______________________________ test_update_todo _______________________________\ntest_generated.py:100: in test_update_todo\n    assert todo_id, \"Response must contain 'id'\"\nE   AssertionError: Response must contain 'id'\nE   assert None\n___________ test_delete_todo_removes_from_collection_and_individual ____________\ntest_generated.py:113: in test_delete_todo_removes_from_collection_and_individual\n    assert todo_id, \"Response must contain 'id'\"\nE   AssertionError: Response must contain 'id'\nE   assert None\n=========================== short test summary info ============================\nFAILED test_generated.py::test_create_and_get_todo - AssertionError: Response...\nFAILED test_generated.py::test_list_contains_created_todo - AssertionError: R...\nFAILED test_generated.py::test_update_todo - AssertionError: Response must co...\nFAILED test_generated.py::test_delete_todo_removes_from_collection_and_individual\n4 failed, 1 passed in 0.11s\n",
+    "collected": 5
+  },
+  "mutants": [],
+  "listed_mutants": 2,
+  "id": "T3-vague-contract-120b-3",
+  "strategy": "contract",
+  "model": "openai/gpt-oss-120b",
+  "wording": "vague",
+  "repeat": 3,
+  "generation_status": "returned",
+  "prompt_sha256": "8a4a95a65e1da80c34524b2b2b4518b521d9ab04ecf92c030ea69619a58d5829",
+  "source_sha256": "902c161d25ecd5aed683cb83b6c5e9f623cb103f0d829af44f6ccf9bc3d35ecc"
+}

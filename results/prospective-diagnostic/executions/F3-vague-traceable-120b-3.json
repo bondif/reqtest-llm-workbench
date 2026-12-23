@@ -1,0 +1,54 @@
+{
+  "case_id": "F3",
+  "service": "fastapi_items",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 1,
+    "assertion_sites": [
+      23,
+      26,
+      27,
+      47,
+      49,
+      50,
+      58,
+      63,
+      65,
+      69,
+      71,
+      72
+    ],
+    "skip_sites": 0,
+    "trace_id_present": true
+  },
+  "reference": {
+    "status": "collection_or_setup_error",
+    "counts": {
+      "passed": 0,
+      "failed": 0,
+      "skipped": 0,
+      "error": 1,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": false,
+    "assertion_sites_executed": [],
+    "assertion_observed": false,
+    "assertion_failure": false,
+    "returncode": 1,
+    "output": "E                                                                        [100%]\n==================================== ERRORS ====================================\n___ ERROR at setup of test_partial_update_clears_description_preserves_name ____\ntest_generated.py:23: in ensure_item_exists\n    assert resp.status_code == 200, f\"Failed to initialize item: {resp.text}\"\nE   AssertionError: Failed to initialize item: Internal Server Error\nE   assert 500 == 200\nE    +  where 500 = <Response [500]>.status_code\n=========================== short test summary info ============================\nERROR test_generated.py::test_partial_update_clears_description_preserves_name\n1 error in 0.07s\n",
+    "collected": 1
+  },
+  "mutants": [],
+  "listed_mutants": 2,
+  "id": "F3-vague-traceable-120b-3",
+  "strategy": "traceable",
+  "model": "openai/gpt-oss-120b",
+  "wording": "vague",
+  "repeat": 3,
+  "generation_status": "returned",
+  "prompt_sha256": "51be0f5a434e28980d9c7d655d8bd496f54f1117d54853d5b33ffcd4b52bc8ee",
+  "source_sha256": "634145001b4a1bce288c977f32e3170440d9508bbabb2aa0e6818445254805dc"
+}

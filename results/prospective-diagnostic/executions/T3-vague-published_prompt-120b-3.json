@@ -1,0 +1,139 @@
+{
+  "case_id": "T3",
+  "service": "flaskrestx_todos",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 1,
+    "assertion_sites": [
+      13,
+      15,
+      16,
+      20,
+      22,
+      26,
+      28,
+      32,
+      34,
+      35,
+      39,
+      43,
+      47,
+      49,
+      51
+    ],
+    "skip_sites": 0,
+    "trace_id_present": false
+  },
+  "reference": {
+    "status": "reference_pass",
+    "counts": {
+      "passed": 1,
+      "failed": 0,
+      "skipped": 0,
+      "error": 0,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": true,
+    "assertion_sites_executed": [
+      13,
+      15,
+      16,
+      20,
+      22,
+      26,
+      28,
+      32,
+      34,
+      35,
+      39,
+      43,
+      47,
+      49,
+      51
+    ],
+    "assertion_observed": true,
+    "assertion_failure": false,
+    "returncode": 0,
+    "output": ".                                                                        [100%]\n1 passed in 0.07s\n",
+    "collected": 1
+  },
+  "mutants": [
+    {
+      "mutant_id": "T3-no-delete",
+      "status": "assertion_failure",
+      "counts": {
+        "passed": 0,
+        "failed": 1,
+        "skipped": 0,
+        "error": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "strict_pass": false,
+      "assertion_sites_executed": [
+        13,
+        15,
+        16,
+        20,
+        22,
+        26,
+        28,
+        32,
+        34,
+        35,
+        39,
+        43
+      ],
+      "assertion_observed": true,
+      "assertion_failure": true,
+      "returncode": 1,
+      "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n__________ test_delete_todo_removes_it_from_individual_and_collection __________\ntest_generated.py:43: in test_delete_todo_removes_it_from_individual_and_collection\n    assert get_after_del.status_code == 404, \"Deleted todo should return 404 on individual GET\"\nE   AssertionError: Deleted todo should return 404 on individual GET\nE   assert 200 == 404\nE    +  where 200 = <Response [200]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_delete_todo_removes_it_from_individual_and_collection\n1 failed in 0.08s\n",
+      "collected": 1
+    },
+    {
+      "mutant_id": "T3-wrong-status",
+      "status": "assertion_failure",
+      "counts": {
+        "passed": 0,
+        "failed": 1,
+        "skipped": 0,
+        "error": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "strict_pass": false,
+      "assertion_sites_executed": [
+        13,
+        15,
+        16,
+        20,
+        22,
+        26,
+        28,
+        32,
+        34,
+        35,
+        39
+      ],
+      "assertion_observed": true,
+      "assertion_failure": true,
+      "returncode": 1,
+      "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n__________ test_delete_todo_removes_it_from_individual_and_collection __________\ntest_generated.py:39: in test_delete_todo_removes_it_from_individual_and_collection\n    assert del_resp.status_code == 204, f\"Delete failed: {del_resp.text}\"\nE   AssertionError: Delete failed: \"\"\nE     \nE   assert 200 == 204\nE    +  where 200 = <Response [200]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_delete_todo_removes_it_from_individual_and_collection\n1 failed in 0.08s\n",
+      "collected": 1
+    }
+  ],
+  "listed_mutants": 2,
+  "id": "T3-vague-published_prompt-120b-3",
+  "strategy": "published_prompt",
+  "model": "openai/gpt-oss-120b",
+  "wording": "vague",
+  "repeat": 3,
+  "generation_status": "returned",
+  "prompt_sha256": "93967f989142d411fcd8c2a07e3b4540871d468aa638433eb507659f9f57a05a",
+  "source_sha256": "583ea9342fae7eeaa02b6a0ba7b534805cecee85b94962fe0eb10c77e6041570"
+}

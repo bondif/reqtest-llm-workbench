@@ -1,0 +1,71 @@
+{
+  "case_id": "F4",
+  "service": "fastapi_items",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 3,
+    "assertion_sites": [
+      28,
+      32,
+      33,
+      36,
+      37,
+      38,
+      52,
+      56,
+      60,
+      61,
+      64,
+      65,
+      73,
+      75,
+      76
+    ],
+    "skip_sites": 0,
+    "trace_id_present": false
+  },
+  "reference": {
+    "status": "assertion_failure",
+    "counts": {
+      "passed": 2,
+      "failed": 1,
+      "skipped": 0,
+      "error": 0,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": false,
+    "assertion_sites_executed": [
+      28,
+      32,
+      33,
+      36,
+      37,
+      38,
+      52,
+      56,
+      60,
+      61,
+      64,
+      65,
+      73
+    ],
+    "assertion_observed": true,
+    "assertion_failure": true,
+    "returncode": 1,
+    "output": "..F                                                                      [100%]\n=================================== FAILURES ===================================\n__________________________ test_read_item_invalid_id ___________________________\ntest_generated.py:73: in test_read_item_invalid_id\n    assert resp.status_code == 422, f\"Expected 422, got {resp.status_code}\"\nE   AssertionError: Expected 422, got 500\nE   assert 500 == 422\nE    +  where 500 = <Response [500]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_read_item_invalid_id - AssertionError: Expecte...\n1 failed, 2 passed in 0.06s\n",
+    "collected": 3
+  },
+  "mutants": [],
+  "listed_mutants": 2,
+  "id": "F4-fresh_basic-20b-1",
+  "strategy": "fresh_basic",
+  "model": "openai/gpt-oss-20b",
+  "wording": "vague",
+  "repeat": 1,
+  "generation_status": "returned",
+  "prompt_sha256": "387d37629cad2cdb985337514eabc30b95a43a1c59b6667d2d6d38f3e9fef595",
+  "source_sha256": "6c835de2197585e8bef59f1ad2cc255bac25d98916af33e5c52be3308885e38a"
+}

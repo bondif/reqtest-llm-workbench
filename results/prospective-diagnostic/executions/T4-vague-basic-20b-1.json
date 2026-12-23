@@ -1,0 +1,121 @@
+{
+  "case_id": "T4",
+  "service": "flaskrestx_todos",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 5,
+    "assertion_sites": [
+      47,
+      49,
+      61,
+      63,
+      75,
+      82,
+      91,
+      97,
+      99
+    ],
+    "skip_sites": 0,
+    "trace_id_present": false
+  },
+  "reference": {
+    "status": "reference_pass",
+    "counts": {
+      "passed": 5,
+      "failed": 0,
+      "skipped": 0,
+      "error": 0,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": true,
+    "assertion_sites_executed": [
+      47,
+      49,
+      61,
+      63,
+      75,
+      82,
+      91,
+      97,
+      99
+    ],
+    "assertion_observed": true,
+    "assertion_failure": false,
+    "returncode": 0,
+    "output": ".....                                                                    [100%]\n5 passed in 0.12s\n",
+    "collected": 5
+  },
+  "mutants": [
+    {
+      "mutant_id": "T4-wrong-status",
+      "status": "assertion_failure",
+      "counts": {
+        "passed": 3,
+        "failed": 2,
+        "skipped": 0,
+        "error": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "strict_pass": false,
+      "assertion_sites_executed": [
+        47,
+        49,
+        61,
+        63,
+        75,
+        82,
+        97,
+        99
+      ],
+      "assertion_observed": true,
+      "assertion_failure": true,
+      "returncode": 1,
+      "output": "..FF.                                                                    [100%]\n=================================== FAILURES ===================================\n_______________________________ test_delete_todo _______________________________\ntest_generated.py:75: in test_delete_todo\n    assert resp.status_code == 404, f\"Expected 404 after deletion, got {resp.status_code}\"\nE   AssertionError: Expected 404 after deletion, got 400\nE   assert 400 == 404\nE    +  where 400 = <Response [400]>.status_code\n_____________________ test_missing_todo_returns_not_found ______________________\ntest_generated.py:82: in test_missing_todo_returns_not_found\n    assert resp.status_code == 404, f\"Expected 404, got {resp.status_code}\"\nE   AssertionError: Expected 404, got 400\nE   assert 400 == 404\nE    +  where 400 = <Response [400]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_delete_todo - AssertionError: Expected 404 aft...\nFAILED test_generated.py::test_missing_todo_returns_not_found - AssertionErro...\n2 failed, 3 passed in 0.10s\n",
+      "collected": 5
+    },
+    {
+      "mutant_id": "T4-no-id",
+      "status": "assertion_failure",
+      "counts": {
+        "passed": 4,
+        "failed": 1,
+        "skipped": 0,
+        "error": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "strict_pass": false,
+      "assertion_sites_executed": [
+        47,
+        49,
+        61,
+        63,
+        75,
+        82,
+        91,
+        97,
+        99
+      ],
+      "assertion_observed": true,
+      "assertion_failure": true,
+      "returncode": 1,
+      "output": "...F.                                                                    [100%]\n=================================== FAILURES ===================================\n_____________________ test_missing_todo_returns_not_found ______________________\ntest_generated.py:91: in test_missing_todo_returns_not_found\n    assert missing_id in body_str, f\"Missing ID '{missing_id}' not found in response body: {body_str}\"\nE   AssertionError: Missing ID 'nonexistent-12345' not found in response body: {\"message\": \"Missing item\"}\nE   assert 'nonexistent-12345' in '{\"message\": \"Missing item\"}'\n=========================== short test summary info ============================\nFAILED test_generated.py::test_missing_todo_returns_not_found - AssertionErro...\n1 failed, 4 passed in 0.09s\n",
+      "collected": 5
+    }
+  ],
+  "listed_mutants": 2,
+  "id": "T4-vague-basic-20b-1",
+  "strategy": "basic",
+  "model": "openai/gpt-oss-20b",
+  "wording": "vague",
+  "repeat": 1,
+  "generation_status": "returned",
+  "prompt_sha256": "1fdbbb90dd420536e8f0995b575951d5de00bdfb8ff6238734a6f7cece283a18",
+  "source_sha256": "ff294b589e26596c04db135b3edb48e6f50d4a399eae54caac981ffcbe9a97a2"
+}

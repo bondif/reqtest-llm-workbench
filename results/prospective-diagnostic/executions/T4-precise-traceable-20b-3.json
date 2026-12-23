@@ -1,0 +1,109 @@
+{
+  "case_id": "T4",
+  "service": "flaskrestx_todos",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 3,
+    "assertion_sites": [
+      89,
+      115,
+      130,
+      132,
+      147,
+      151
+    ],
+    "skip_sites": 0,
+    "trace_id_present": true
+  },
+  "reference": {
+    "status": "reference_pass",
+    "counts": {
+      "passed": 3,
+      "failed": 0,
+      "skipped": 0,
+      "error": 0,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": true,
+    "assertion_sites_executed": [
+      89,
+      115,
+      130,
+      132,
+      147,
+      151
+    ],
+    "assertion_observed": true,
+    "assertion_failure": false,
+    "returncode": 0,
+    "output": "...                                                                      [100%]\n3 passed in 0.09s\n",
+    "collected": 3
+  },
+  "mutants": [
+    {
+      "mutant_id": "T4-wrong-status",
+      "status": "assertion_failure",
+      "counts": {
+        "passed": 1,
+        "failed": 2,
+        "skipped": 0,
+        "error": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "strict_pass": false,
+      "assertion_sites_executed": [
+        89,
+        130,
+        132,
+        147,
+        151
+      ],
+      "assertion_observed": true,
+      "assertion_failure": true,
+      "returncode": 1,
+      "output": "F.F                                                                      [100%]\n=================================== FAILURES ===================================\n___________ test_get_nonexistent_todo_returns_404_and_identifies_id ____________\ntest_generated.py:89: in test_get_nonexistent_todo_returns_404_and_identifies_id\n    assert resp.status_code == 404, f\"Expected 404, got {resp.status_code}\"\nE   AssertionError: Expected 404, got 400\nE   assert 400 == 404\nE    +  where 400 = <Response [400]>.status_code\n_______________________________ test_delete_todo _______________________________\ntest_generated.py:151: in test_delete_todo\n    assert resp.status_code == 404, f\"Expected 404 after deletion, got {resp.status_code}\"\nE   AssertionError: Expected 404 after deletion, got 400\nE   assert 400 == 404\nE    +  where 400 = <Response [400]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_get_nonexistent_todo_returns_404_and_identifies_id\nFAILED test_generated.py::test_delete_todo - AssertionError: Expected 404 aft...\n2 failed, 1 passed in 0.10s\n",
+      "collected": 3
+    },
+    {
+      "mutant_id": "T4-no-id",
+      "status": "assertion_failure",
+      "counts": {
+        "passed": 2,
+        "failed": 1,
+        "skipped": 0,
+        "error": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "strict_pass": false,
+      "assertion_sites_executed": [
+        89,
+        115,
+        130,
+        132,
+        147,
+        151
+      ],
+      "assertion_observed": true,
+      "assertion_failure": true,
+      "returncode": 1,
+      "output": "F..                                                                      [100%]\n=================================== FAILURES ===================================\n___________ test_get_nonexistent_todo_returns_404_and_identifies_id ____________\ntest_generated.py:115: in test_get_nonexistent_todo_returns_404_and_identifies_id\n    assert missing_id in message, (\nE   AssertionError: Missing ID 'does-not-exist' not found in error message: Missing item\nE   assert 'does-not-exist' in 'Missing item'\n=========================== short test summary info ============================\nFAILED test_generated.py::test_get_nonexistent_todo_returns_404_and_identifies_id\n1 failed, 2 passed in 0.12s\n",
+      "collected": 3
+    }
+  ],
+  "listed_mutants": 2,
+  "id": "T4-precise-traceable-20b-3",
+  "strategy": "traceable",
+  "model": "openai/gpt-oss-20b",
+  "wording": "precise",
+  "repeat": 3,
+  "generation_status": "returned",
+  "prompt_sha256": "5cbf6787235e69703af6d1815abf6473668573cdf4ec4a8695d1ba9b3bf0f38a",
+  "source_sha256": "6329cce965ae63a38ff36c81733fd8bcef3a5f42eda2da197cdd5b1abafa8136"
+}

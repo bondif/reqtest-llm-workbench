@@ -1,0 +1,67 @@
+{
+  "case_id": "T2",
+  "service": "flaskrestx_todos",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 1,
+    "assertion_sites": [
+      23,
+      25,
+      26,
+      27,
+      32,
+      34,
+      35,
+      36,
+      41,
+      43,
+      44,
+      47
+    ],
+    "skip_sites": 0,
+    "trace_id_present": true
+  },
+  "reference": {
+    "status": "assertion_failure",
+    "counts": {
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "error": 0,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": false,
+    "assertion_sites_executed": [
+      23,
+      25,
+      26,
+      27,
+      32,
+      34,
+      35,
+      36,
+      41,
+      43,
+      44,
+      47
+    ],
+    "assertion_observed": true,
+    "assertion_failure": true,
+    "returncode": 1,
+    "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n____________________________ test_put_update_todo1 _____________________________\ntest_generated.py:47: in test_put_update_todo1\n    assert get_todo2_json[\"task\"] == \"Initial task for todo2\", (\nE   AssertionError: GET todo2 task changed unexpectedly: ?????\nE   assert '?????' == 'Initial task for todo2'\nE     \nE     - Initial task for todo2\nE     + ?????\n=========================== short test summary info ============================\nFAILED test_generated.py::test_put_update_todo1 - AssertionError: GET todo2 t...\n1 failed in 0.09s\n",
+    "collected": 1
+  },
+  "mutants": [],
+  "listed_mutants": 2,
+  "id": "T2-precise-contract-20b-3",
+  "strategy": "contract",
+  "model": "openai/gpt-oss-20b",
+  "wording": "precise",
+  "repeat": 3,
+  "generation_status": "returned",
+  "prompt_sha256": "5b3dea4cc122117c0b84b8a22389f4bc1ab272d7bd6c70ccc06aa6be9bfa8894",
+  "source_sha256": "e76231cb45ed4da714a4bcfba69588f61c81f2797b2aab15bbd826415cc6b0ab"
+}

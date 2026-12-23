@@ -1,0 +1,59 @@
+{
+  "case_id": "F1",
+  "service": "fastapi_items",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 3,
+    "assertion_sites": [
+      45,
+      46,
+      47,
+      48,
+      49,
+      59,
+      63,
+      67,
+      82,
+      84,
+      100,
+      103,
+      105
+    ],
+    "skip_sites": 0,
+    "trace_id_present": false
+  },
+  "reference": {
+    "status": "test_failure_other",
+    "counts": {
+      "passed": 1,
+      "failed": 2,
+      "skipped": 0,
+      "error": 0,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": false,
+    "assertion_sites_executed": [
+      100,
+      103,
+      105
+    ],
+    "assertion_observed": true,
+    "assertion_failure": false,
+    "returncode": 1,
+    "output": "FF.                                                                      [100%]\n=================================== FAILURES ===================================\n___________ test_partial_price_update_persists_and_preserves_fields ____________\ntest_generated.py:42: in test_partial_price_update_persists_and_preserves_fields\n    original = get_item(existing_item_id)\ntest_generated.py:10: in get_item\n    resp.raise_for_status()\n/usr/local/lib/python3.11/site-packages/requests/models.py:1024: in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nE   requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: http://127.0.0.1:8000/items/1\n________________ test_patch_without_price_keeps_original_price _________________\ntest_generated.py:75: in test_patch_without_price_keeps_original_price\n    original = get_item(existing_item_id)\ntest_generated.py:10: in get_item\n    resp.raise_for_status()\n/usr/local/lib/python3.11/site-packages/requests/models.py:1024: in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nE   requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: http://127.0.0.1:8000/items/1\n=========================== short test summary info ============================\nFAILED test_generated.py::test_partial_price_update_persists_and_preserves_fields\nFAILED test_generated.py::test_patch_without_price_keeps_original_price - req...\n2 failed, 1 passed in 0.10s\n",
+    "collected": 3
+  },
+  "mutants": [],
+  "listed_mutants": 2,
+  "id": "F1-fresh_basic-120b-1",
+  "strategy": "fresh_basic",
+  "model": "openai/gpt-oss-120b",
+  "wording": "vague",
+  "repeat": 1,
+  "generation_status": "returned",
+  "prompt_sha256": "29ea82257e1f26f1b27de28eabe7c537f9731919732fcb86b9ac3c5ea4858429",
+  "source_sha256": "8bcb995051b7d99a7c111fda379f87505c2d7a45731ef51892be55e38cc695d3"
+}

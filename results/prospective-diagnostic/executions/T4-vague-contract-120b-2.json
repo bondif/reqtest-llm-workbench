@@ -1,0 +1,60 @@
+{
+  "case_id": "T4",
+  "service": "flaskrestx_todos",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 4,
+    "assertion_sites": [
+      16,
+      20,
+      29,
+      38,
+      52,
+      53,
+      67,
+      69,
+      73,
+      85,
+      87,
+      95,
+      97
+    ],
+    "skip_sites": 0,
+    "trace_id_present": true
+  },
+  "reference": {
+    "status": "assertion_failure",
+    "counts": {
+      "passed": 1,
+      "failed": 3,
+      "skipped": 0,
+      "error": 0,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": false,
+    "assertion_sites_executed": [
+      16,
+      20,
+      95,
+      97
+    ],
+    "assertion_observed": true,
+    "assertion_failure": true,
+    "returncode": 1,
+    "output": "FFF.                                                                     [100%]\n=================================== FAILURES ===================================\n________________________ test_create_and_retrieve_todo _________________________\ntest_generated.py:47: in test_create_and_retrieve_todo\n    todo_id = _create_todo(task)\ntest_generated.py:20: in _create_todo\n    assert location, \"Location header missing after creation\"\nE   AssertionError: Location header missing after creation\nE   assert None\n___________________ test_update_todo_and_verify_persistence ____________________\ntest_generated.py:60: in test_update_todo_and_verify_persistence\n    todo_id = _create_todo(original_task)\ntest_generated.py:20: in _create_todo\n    assert location, \"Location header missing after creation\"\nE   AssertionError: Location header missing after creation\nE   assert None\n_____________________ test_delete_todo_and_confirm_removal _____________________\ntest_generated.py:78: in test_delete_todo_and_confirm_removal\n    todo_id = _create_todo(\"Task to be deleted\")\ntest_generated.py:20: in _create_todo\n    assert location, \"Location header missing after creation\"\nE   AssertionError: Location header missing after creation\nE   assert None\n=========================== short test summary info ============================\nFAILED test_generated.py::test_create_and_retrieve_todo - AssertionError: Loc...\nFAILED test_generated.py::test_update_todo_and_verify_persistence - Assertion...\nFAILED test_generated.py::test_delete_todo_and_confirm_removal - AssertionErr...\n3 failed, 1 passed in 0.07s\n",
+    "collected": 4
+  },
+  "mutants": [],
+  "listed_mutants": 2,
+  "id": "T4-vague-contract-120b-2",
+  "strategy": "contract",
+  "model": "openai/gpt-oss-120b",
+  "wording": "vague",
+  "repeat": 2,
+  "generation_status": "returned",
+  "prompt_sha256": "9a08fd1df5e625255265e4afe80cf989426f7a57fa7cacfe100dda3fb6204170",
+  "source_sha256": "6fc1a6abf0f591aaa0c214b12bb928876aa6a1f2002b49c37a9aa8495986fbf7"
+}

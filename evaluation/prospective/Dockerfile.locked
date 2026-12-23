@@ -1,0 +1,5 @@
+FROM python@sha256:61e01f72680f86a5279ad510818ab7b2ee9f049822589d4e34e33e044360356c
+WORKDIR /work
+COPY environment.lock /tmp/environment.lock
+RUN pip install --no-cache-dir -r /tmp/environment.lock
+ENV PYTHONDONTWRITEBYTECODE=1 PYTEST_DISABLE_PLUGIN_AUTOLOAD=1

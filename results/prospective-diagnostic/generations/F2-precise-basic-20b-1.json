@@ -1,0 +1,39 @@
+{
+  "id": "F2-precise-basic-20b-1",
+  "case_id": "F2",
+  "wording": "precise",
+  "strategy": "basic",
+  "model": "openai/gpt-oss-20b",
+  "repeat": 1,
+  "prompt_sha256": "9e86e67e235ed1cd7a0c5af73eea9e0d6adda104a1e5beaf4e1ad39ee63fe494",
+  "prompt": "Write an executable self-contained Python pytest suite using requests for HTTP calls. Return Python code only. Use base URL http://127.0.0.1:8000. Do not skip tests or use external configuration.\nRequirement: PATCH /items/bar with JSON {\"tags\":[\"sale\",\"new\"]} must store exactly those tags, preserve description The bartenders, and expose the change on a subsequent GET /items/bar.\nOpenAPI or Swagger specification:\n{\"components\":{\"schemas\":{\"HTTPValidationError\":{\"properties\":{\"detail\":{\"items\":{\"$ref\":\"#/components/schemas/ValidationError\"},\"title\":\"Detail\",\"type\":\"array\"}},\"title\":\"HTTPValidationError\",\"type\":\"object\"},\"Item\":{\"properties\":{\"description\":{\"anyOf\":[{\"type\":\"string\"},{\"type\":\"null\"}],\"title\":\"Description\"},\"name\":{\"anyOf\":[{\"type\":\"string\"},{\"type\":\"null\"}],\"title\":\"Name\"},\"price\":{\"anyOf\":[{\"type\":\"number\"},{\"type\":\"null\"}],\"title\":\"Price\"},\"tags\":{\"default\":[],\"items\":{\"type\":\"string\"},\"title\":\"Tags\",\"type\":\"array\"},\"tax\":{\"default\":10.5,\"title\":\"Tax\",\"type\":\"number\"}},\"title\":\"Item\",\"type\":\"object\"},\"ValidationError\":{\"properties\":{\"loc\":{\"items\":{\"anyOf\":[{\"type\":\"string\"},{\"type\":\"integer\"}]},\"title\":\"Location\",\"type\":\"array\"},\"msg\":{\"title\":\"Message\",\"type\":\"string\"},\"type\":{\"title\":\"Error Type\",\"type\":\"string\"}},\"required\":[\"loc\",\"msg\",\"type\"],\"title\":\"ValidationError\",\"type\":\"object\"}}},\"info\":{\"title\":\"FastAPI\",\"version\":\"0.1.0\"},\"openapi\":\"3.1.0\",\"paths\":{\"/items/{item_id}\":{\"get\":{\"operationId\":\"read_item_items__item_id__get\",\"parameters\":[{\"in\":\"path\",\"name\":\"item_id\",\"required\":true,\"schema\":{\"title\":\"Item Id\",\"type\":\"string\"}}],\"responses\":{\"200\":{\"content\":{\"application/json\":{\"schema\":{\"$ref\":\"#/components/schemas/Item\"}}},\"description\":\"Successful Response\"},\"422\":{\"content\":{\"application/json\":{\"schema\":{\"$ref\":\"#/components/schemas/HTTPValidationError\"}}},\"description\":\"Validation Error\"}},\"summary\":\"Read Item\"},\"patch\":{\"operationId\":\"update_item_items__item_id__patch\",\"parameters\":[{\"in\":\"path\",\"name\":\"item_id\",\"required\":true,\"schema\":{\"title\":\"Item Id\",\"type\":\"string\"}}],\"requestBody\":{\"content\":{\"application/json\":{\"schema\":{\"$ref\":\"#/components/schemas/Item\"}}},\"required\":true},\"responses\":{\"200\":{\"content\":{\"application/json\":{\"schema\":{\"$ref\":\"#/components/schemas/Item\"}}},\"description\":\"Successful Response\"},\"422\":{\"content\":{\"application/json\":{\"schema\":{\"$ref\":\"#/components/schemas/HTTPValidationError\"}}},\"description\":\"Validation Error\"}},\"summary\":\"Update Item\"}}}}",
+  "generation_status": "returned",
+  "raw": "```python\nimport json\nimport pytest\nimport requests\n\nBASE_URL = \"http://127.0.0.1:8000\"\n\n@pytest.fixture(scope=\"module\")\ndef item_id():\n    \"\"\"Assume the item 'bar' already exists in the test database.\"\"\"\n    return \"bar\"\n\ndef test_get_existing_item(item_id):\n    \"\"\"Verify that the item exists and has a description.\"\"\"\n    resp = requests.get(f\"{BASE_URL}/items/{item_id}\")\n    assert resp.status_code == 200, f\"GET returned {resp.status_code}\"\n    data = resp.json()\n    assert \"description\" in data, \"Item should have a description field\"\n    assert data[\"description\"] == \"The bartenders\", \"Description mismatch\"\n\ndef test_patch_item_tags(item_id):\n    \"\"\"PATCH /items/bar with new tags and verify the update.\"\"\"\n    patch_payload = {\"tags\": [\"sale\", \"new\"]}\n    resp = requests.patch(\n        f\"{BASE_URL}/items/{item_id}\",\n        headers={\"Content-Type\": \"application/json\"},\n        data=json.dumps(patch_payload),\n    )\n    assert resp.status_code == 200, f\"PATCH returned {resp.status_code}\"\n    updated = resp.json()\n    # Ensure only the tags field was updated\n    assert updated[\"tags\"] == [\"sale\", \"new\"], \"Tags were not updated correctly\"\n    # Ensure description remains unchanged\n    assert updated[\"description\"] == \"The bartenders\", \"Description was altered\"\n\ndef test_get_item_after_patch(item_id):\n    \"\"\"GET the item again to confirm the tags persist.\"\"\"\n    resp = requests.get(f\"{BASE_URL}/items/{item_id}\")\n    assert resp.status_code == 200, f\"GET after PATCH returned {resp.status_code}\"\n    data = resp.json()\n    assert data[\"tags\"] == [\"sale\", \"new\"], \"Tags did not persist after PATCH\"\n    assert data[\"description\"] == \"The bartenders\", \"Description changed after PATCH\"\n```",
+  "source": "import json\nimport pytest\nimport requests\n\nBASE_URL = \"http://127.0.0.1:8000\"\n\n@pytest.fixture(scope=\"module\")\ndef item_id():\n    \"\"\"Assume the item 'bar' already exists in the test database.\"\"\"\n    return \"bar\"\n\ndef test_get_existing_item(item_id):\n    \"\"\"Verify that the item exists and has a description.\"\"\"\n    resp = requests.get(f\"{BASE_URL}/items/{item_id}\")\n    assert resp.status_code == 200, f\"GET returned {resp.status_code}\"\n    data = resp.json()\n    assert \"description\" in data, \"Item should have a description field\"\n    assert data[\"description\"] == \"The bartenders\", \"Description mismatch\"\n\ndef test_patch_item_tags(item_id):\n    \"\"\"PATCH /items/bar with new tags and verify the update.\"\"\"\n    patch_payload = {\"tags\": [\"sale\", \"new\"]}\n    resp = requests.patch(\n        f\"{BASE_URL}/items/{item_id}\",\n        headers={\"Content-Type\": \"application/json\"},\n        data=json.dumps(patch_payload),\n    )\n    assert resp.status_code == 200, f\"PATCH returned {resp.status_code}\"\n    updated = resp.json()\n    # Ensure only the tags field was updated\n    assert updated[\"tags\"] == [\"sale\", \"new\"], \"Tags were not updated correctly\"\n    # Ensure description remains unchanged\n    assert updated[\"description\"] == \"The bartenders\", \"Description was altered\"\n\ndef test_get_item_after_patch(item_id):\n    \"\"\"GET the item again to confirm the tags persist.\"\"\"\n    resp = requests.get(f\"{BASE_URL}/items/{item_id}\")\n    assert resp.status_code == 200, f\"GET after PATCH returned {resp.status_code}\"\n    data = resp.json()\n    assert data[\"tags\"] == [\"sale\", \"new\"], \"Tags did not persist after PATCH\"\n    assert data[\"description\"] == \"The bartenders\", \"Description changed after PATCH\"\n",
+  "metadata": {
+    "latency_seconds": 1.1494358000345528,
+    "usage": {
+      "queue_time": 0.015840692,
+      "prompt_tokens": 661,
+      "prompt_time": 0.043746415,
+      "completion_tokens": 449,
+      "completion_time": 0.48223874,
+      "total_tokens": 1110,
+      "total_time": 0.525985155,
+      "completion_tokens_details": {
+        "reasoning_tokens": 37
+      }
+    },
+    "finish_reason": "stop",
+    "message_fields": [
+      "content",
+      "reasoning",
+      "role"
+    ],
+    "reasoning_effort": "low",
+    "json_mode": false,
+    "json_schema": false,
+    "estimated_cost_usd": 0.00027401
+  },
+  "timestamp_utc": "2026-12-23T19:51:50.735635+00:00"
+}

@@ -1,0 +1,67 @@
+{
+  "case_id": "F4",
+  "service": "fastapi_items",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 3,
+    "assertion_sites": [
+      20,
+      25,
+      26,
+      27,
+      28,
+      29,
+      40,
+      42,
+      43,
+      56,
+      60,
+      61,
+      64,
+      65,
+      69,
+      71,
+      83,
+      91,
+      93
+    ],
+    "skip_sites": 0,
+    "trace_id_present": true
+  },
+  "reference": {
+    "status": "assertion_failure",
+    "counts": {
+      "passed": 1,
+      "failed": 2,
+      "skipped": 0,
+      "error": 0,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": false,
+    "assertion_sites_executed": [
+      20,
+      40,
+      83,
+      91,
+      93
+    ],
+    "assertion_observed": true,
+    "assertion_failure": true,
+    "returncode": 1,
+    "output": "FF.                                                                      [100%]\n=================================== FAILURES ===================================\n___________________________ test_read_item_defaults ____________________________\ntest_generated.py:20: in test_read_item_defaults\n    assert resp.status_code == 200, f\"Unexpected status {resp.status_code}: {resp.text}\"\nE   AssertionError: Unexpected status 500: Internal Server Error\nE   assert 500 == 200\nE    +  where 500 = <Response [500]>.status_code\n___________________ test_update_item_and_verify_persistence ____________________\ntest_generated.py:40: in test_update_item_and_verify_persistence\n    assert init_resp.status_code == 200\nE   assert 500 == 200\nE    +  where 500 = <Response [500]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_read_item_defaults - AssertionError: Unexpecte...\nFAILED test_generated.py::test_update_item_and_verify_persistence - assert 50...\n2 failed, 1 passed in 0.07s\n",
+    "collected": 3
+  },
+  "mutants": [],
+  "listed_mutants": 2,
+  "id": "F4-vague-traceable-120b-1",
+  "strategy": "traceable",
+  "model": "openai/gpt-oss-120b",
+  "wording": "vague",
+  "repeat": 1,
+  "generation_status": "returned",
+  "prompt_sha256": "45641102a34c7f676e58dcf992e16c51d51d1966601681b2845a4b24a8394188",
+  "source_sha256": "9843dc58316c7758ecb2d447e399f4092f57a14679cd781885316cfa81b18f6f"
+}

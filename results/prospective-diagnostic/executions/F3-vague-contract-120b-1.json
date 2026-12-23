@@ -1,0 +1,56 @@
+{
+  "case_id": "F3",
+  "service": "fastapi_items",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 2,
+    "assertion_sites": [
+      11,
+      22,
+      38,
+      39,
+      40,
+      41,
+      58,
+      60,
+      65,
+      66,
+      70,
+      71,
+      92,
+      94
+    ],
+    "skip_sites": 0,
+    "trace_id_present": true
+  },
+  "reference": {
+    "status": "collection_or_setup_error",
+    "counts": {
+      "passed": 0,
+      "failed": 0,
+      "skipped": 0,
+      "error": 2,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": false,
+    "assertion_sites_executed": [],
+    "assertion_observed": false,
+    "assertion_failure": false,
+    "returncode": 1,
+    "output": "EE                                                                       [100%]\n==================================== ERRORS ====================================\n________ ERROR at setup of test_patch_clears_description_preserves_name ________\ntest_generated.py:35: in existing_item\n    item = get_item(item_id)\ntest_generated.py:11: in get_item\n    assert resp.status_code == 200, f\"GET failed: {resp.status_code}\"\nE   AssertionError: GET failed: 500\nE   assert 500 == 200\nE    +  where 500 = <Response [500]>.status_code\n_ ERROR at setup of test_patch_without_description_keeps_existing_description __\ntest_generated.py:35: in existing_item\n    item = get_item(item_id)\ntest_generated.py:11: in get_item\n    assert resp.status_code == 200, f\"GET failed: {resp.status_code}\"\nE   AssertionError: GET failed: 500\nE   assert 500 == 200\nE    +  where 500 = <Response [500]>.status_code\n=========================== short test summary info ============================\nERROR test_generated.py::test_patch_clears_description_preserves_name - Asser...\nERROR test_generated.py::test_patch_without_description_keeps_existing_description\n2 errors in 0.06s\n",
+    "collected": 2
+  },
+  "mutants": [],
+  "listed_mutants": 2,
+  "id": "F3-vague-contract-120b-1",
+  "strategy": "contract",
+  "model": "openai/gpt-oss-120b",
+  "wording": "vague",
+  "repeat": 1,
+  "generation_status": "returned",
+  "prompt_sha256": "e202064082b64e0a75894b5746496db7fbd3c18877bfc923236e6692f8ff91bc",
+  "source_sha256": "171440163b0b9b078dc523e70d4b8a67e039660116901f481d34821ead0865fa"
+}

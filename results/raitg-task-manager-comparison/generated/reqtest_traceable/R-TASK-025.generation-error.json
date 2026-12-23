@@ -1,0 +1,8 @@
+{
+  "strategy": "traceable",
+  "error_type": "InvalidGeneratedTest",
+  "error": [
+    "Generated Python has a syntax error at line 88: unterminated triple-quoted string literal (detected at line 89)."
+  ],
+  "spec_path": "C:\\Users\\Mohamed\\Desktop\\softwarex_st_llm_paper\\results\\raitg-task-manager-comparison\\generated\\reqtest_traceable\\openapi.json"
+}

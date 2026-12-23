@@ -1,0 +1,126 @@
+{
+  "case_id": "T1",
+  "service": "flaskrestx_todos",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 3,
+    "assertion_sites": [
+      21,
+      26,
+      30,
+      38,
+      54,
+      56,
+      60,
+      62,
+      66,
+      70,
+      71,
+      72,
+      77,
+      94,
+      96,
+      103,
+      105,
+      114
+    ],
+    "skip_sites": 0,
+    "trace_id_present": false
+  },
+  "reference": {
+    "status": "reference_pass",
+    "counts": {
+      "passed": 3,
+      "failed": 0,
+      "skipped": 0,
+      "error": 0,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": true,
+    "assertion_sites_executed": [
+      54,
+      56,
+      60,
+      62,
+      66,
+      70,
+      71,
+      72,
+      77,
+      94,
+      96,
+      103,
+      105,
+      114
+    ],
+    "assertion_observed": true,
+    "assertion_failure": false,
+    "returncode": 0,
+    "output": "...                                                                      [100%]\n3 passed in 0.08s\n",
+    "collected": 3
+  },
+  "mutants": [
+    {
+      "mutant_id": "T1-no-store",
+      "status": "assertion_failure",
+      "counts": {
+        "passed": 1,
+        "failed": 1,
+        "skipped": 0,
+        "error": 1,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "strict_pass": false,
+      "assertion_sites_executed": [
+        54,
+        56,
+        60,
+        62,
+        66,
+        114
+      ],
+      "assertion_observed": true,
+      "assertion_failure": true,
+      "returncode": 1,
+      "output": "FE.                                                                      [100%]\n==================================== ERRORS ====================================\n_____________ ERROR at setup of test_update_todo_and_verify_change _____________\ntest_generated.py:30: in fresh_todo\n    assert matching, \"Created todo not found in list\"\nE   AssertionError: Created todo not found in list\nE   assert []\n=================================== FAILURES ===================================\n__________________ test_create_todo_and_see_it_in_collection ___________________\ntest_generated.py:66: in test_create_todo_and_see_it_in_collection\n    assert matching, \"Newly created todo not found in the collection\"\nE   AssertionError: Newly created todo not found in the collection\nE   assert []\n=========================== short test summary info ============================\nFAILED test_generated.py::test_create_todo_and_see_it_in_collection - Asserti...\nERROR test_generated.py::test_update_todo_and_verify_change - AssertionError:...\n1 failed, 1 passed, 1 error in 0.08s\n",
+      "collected": 3
+    },
+    {
+      "mutant_id": "T1-wrong-status",
+      "status": "assertion_failure",
+      "counts": {
+        "passed": 1,
+        "failed": 1,
+        "skipped": 0,
+        "error": 1,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "strict_pass": false,
+      "assertion_sites_executed": [
+        54,
+        114
+      ],
+      "assertion_observed": true,
+      "assertion_failure": true,
+      "returncode": 1,
+      "output": "FE.                                                                      [100%]\n==================================== ERRORS ====================================\n_____________ ERROR at setup of test_update_todo_and_verify_change _____________\ntest_generated.py:21: in fresh_todo\n    assert resp.status_code == 201, f\"Unexpected status {resp.status_code}: {resp.text}\"\nE   AssertionError: Unexpected status 200: {\"task\": \"test-task-af3ab7a6-8ac6-458e-ac9b-a0791eab1369\"}\nE     \nE   assert 200 == 201\nE    +  where 200 = <Response [200]>.status_code\n=================================== FAILURES ===================================\n__________________ test_create_todo_and_see_it_in_collection ___________________\ntest_generated.py:54: in test_create_todo_and_see_it_in_collection\n    assert create_resp.status_code == 201, f\"Create failed: {create_resp.text}\"\nE   AssertionError: Create failed: {\"task\": \"integration-test-db1d38da-5508-43c4-adc3-8852bfd8399d\"}\nE     \nE   assert 200 == 201\nE    +  where 200 = <Response [200]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_create_todo_and_see_it_in_collection - Asserti...\nERROR test_generated.py::test_update_todo_and_verify_change - AssertionError:...\n1 failed, 1 passed, 1 error in 0.08s\n",
+      "collected": 3
+    }
+  ],
+  "listed_mutants": 2,
+  "id": "T1-vague-basic-120b-2",
+  "strategy": "basic",
+  "model": "openai/gpt-oss-120b",
+  "wording": "vague",
+  "repeat": 2,
+  "generation_status": "returned",
+  "prompt_sha256": "3828eb2ab8e0c02df934b04e93c1c3c6ad8fb7ebccddac48ae52654e9b3ae6be",
+  "source_sha256": "1fa0bda6e15f3ac6b54f61310c5dc99a07b9357b0901f9fe3a6d9cdb2be812e2"
+}

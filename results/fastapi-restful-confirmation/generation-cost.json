@@ -1,0 +1,8 @@
+{
+  "model": "openai/gpt-oss-20b",
+  "extension_model_cost_usd": 0.07417034999999994,
+  "model_total_cost_usd": 1.6328825249999999,
+  "project_total_cost_usd": 3.601696425,
+  "extension_cap_usd": 2.0,
+  "shared_project_cap_usd": 20.0
+}

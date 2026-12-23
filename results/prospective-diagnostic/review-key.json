@@ -1,0 +1,514 @@
+[
+  {
+    "anonymous_id": "P001",
+    "generation_id": "F1-precise-traceable-20b-2"
+  },
+  {
+    "anonymous_id": "P002",
+    "generation_id": "T3-precise-contract-120b-3"
+  },
+  {
+    "anonymous_id": "P003",
+    "generation_id": "T3-vague-contract-120b-2"
+  },
+  {
+    "anonymous_id": "P004",
+    "generation_id": "T3-vague-basic-120b-1"
+  },
+  {
+    "anonymous_id": "P005",
+    "generation_id": "T4-precise-contract-20b-1"
+  },
+  {
+    "anonymous_id": "P006",
+    "generation_id": "F2-vague-contract-20b-2"
+  },
+  {
+    "anonymous_id": "P007",
+    "generation_id": "F2-vague-traceable-120b-3"
+  },
+  {
+    "anonymous_id": "P008",
+    "generation_id": "F4-vague-traceable-20b-1"
+  },
+  {
+    "anonymous_id": "P009",
+    "generation_id": "T4-precise-published_prompt-120b-2"
+  },
+  {
+    "anonymous_id": "P010",
+    "generation_id": "F3-vague-published_prompt-20b-2"
+  },
+  {
+    "anonymous_id": "P011",
+    "generation_id": "F4-precise-basic-120b-1"
+  },
+  {
+    "anonymous_id": "P012",
+    "generation_id": "F4-precise-traceable-20b-1"
+  },
+  {
+    "anonymous_id": "P013",
+    "generation_id": "T3-precise-traceable-120b-2"
+  },
+  {
+    "anonymous_id": "P014",
+    "generation_id": "T3-precise-published_prompt-120b-2"
+  },
+  {
+    "anonymous_id": "P015",
+    "generation_id": "F2-precise-contract-20b-3"
+  },
+  {
+    "anonymous_id": "P016",
+    "generation_id": "T1-vague-traceable-20b-1"
+  },
+  {
+    "anonymous_id": "P017",
+    "generation_id": "F1-precise-basic-20b-2"
+  },
+  {
+    "anonymous_id": "P018",
+    "generation_id": "F2-precise-traceable-20b-3"
+  },
+  {
+    "anonymous_id": "P019",
+    "generation_id": "T4-vague-traceable-20b-2"
+  },
+  {
+    "anonymous_id": "P020",
+    "generation_id": "T1-precise-basic-20b-1"
+  },
+  {
+    "anonymous_id": "P021",
+    "generation_id": "T1-precise-contract-20b-3"
+  },
+  {
+    "anonymous_id": "P022",
+    "generation_id": "T3-precise-published_prompt-20b-1"
+  },
+  {
+    "anonymous_id": "P023",
+    "generation_id": "F1-precise-published_prompt-20b-3"
+  },
+  {
+    "anonymous_id": "P024",
+    "generation_id": "F4-precise-contract-20b-3"
+  },
+  {
+    "anonymous_id": "P025",
+    "generation_id": "T4-vague-published_prompt-20b-1"
+  },
+  {
+    "anonymous_id": "P026",
+    "generation_id": "T1-precise-traceable-120b-3"
+  },
+  {
+    "anonymous_id": "P027",
+    "generation_id": "T4-precise-contract-120b-3"
+  },
+  {
+    "anonymous_id": "P028",
+    "generation_id": "F2-vague-contract-120b-1"
+  },
+  {
+    "anonymous_id": "P029",
+    "generation_id": "F1-vague-traceable-20b-3"
+  },
+  {
+    "anonymous_id": "P030",
+    "generation_id": "F2-vague-basic-120b-3"
+  },
+  {
+    "anonymous_id": "P031",
+    "generation_id": "T3-vague-basic-20b-2"
+  },
+  {
+    "anonymous_id": "P032",
+    "generation_id": "T2-vague-contract-20b-2"
+  },
+  {
+    "anonymous_id": "P033",
+    "generation_id": "F4-vague-published_prompt-20b-2"
+  },
+  {
+    "anonymous_id": "P034",
+    "generation_id": "F4-precise-basic-20b-2"
+  },
+  {
+    "anonymous_id": "P035",
+    "generation_id": "F3-precise-published_prompt-20b-3"
+  },
+  {
+    "anonymous_id": "P036",
+    "generation_id": "T2-precise-contract-120b-3"
+  },
+  {
+    "anonymous_id": "P037",
+    "generation_id": "F1-precise-contract-20b-1"
+  },
+  {
+    "anonymous_id": "P038",
+    "generation_id": "T3-precise-basic-20b-1"
+  },
+  {
+    "anonymous_id": "P039",
+    "generation_id": "T1-vague-basic-20b-3"
+  },
+  {
+    "anonymous_id": "P040",
+    "generation_id": "T3-precise-basic-120b-3"
+  },
+  {
+    "anonymous_id": "P041",
+    "generation_id": "F3-precise-basic-20b-2"
+  },
+  {
+    "anonymous_id": "P042",
+    "generation_id": "T3-vague-published_prompt-20b-2"
+  },
+  {
+    "anonymous_id": "P043",
+    "generation_id": "T2-vague-traceable-20b-2"
+  },
+  {
+    "anonymous_id": "P044",
+    "generation_id": "F4-vague-basic-120b-3"
+  },
+  {
+    "anonymous_id": "P045",
+    "generation_id": "F3-precise-contract-20b-2"
+  },
+  {
+    "anonymous_id": "P046",
+    "generation_id": "T2-vague-published_prompt-120b-2"
+  },
+  {
+    "anonymous_id": "P047",
+    "generation_id": "F3-vague-contract-120b-3"
+  },
+  {
+    "anonymous_id": "P048",
+    "generation_id": "F4-vague-basic-20b-2"
+  },
+  {
+    "anonymous_id": "P049",
+    "generation_id": "T4-vague-basic-120b-2"
+  },
+  {
+    "anonymous_id": "P050",
+    "generation_id": "T4-vague-basic-20b-1"
+  },
+  {
+    "anonymous_id": "P051",
+    "generation_id": "T3-vague-traceable-20b-1"
+  },
+  {
+    "anonymous_id": "P052",
+    "generation_id": "F4-precise-traceable-120b-1"
+  },
+  {
+    "anonymous_id": "P053",
+    "generation_id": "T2-precise-published_prompt-120b-1"
+  },
+  {
+    "anonymous_id": "P054",
+    "generation_id": "F2-vague-traceable-20b-3"
+  },
+  {
+    "anonymous_id": "P055",
+    "generation_id": "F3-precise-basic-120b-2"
+  },
+  {
+    "anonymous_id": "P056",
+    "generation_id": "F1-vague-contract-20b-1"
+  },
+  {
+    "anonymous_id": "P057",
+    "generation_id": "F4-vague-traceable-120b-2"
+  },
+  {
+    "anonymous_id": "P058",
+    "generation_id": "T2-vague-basic-120b-3"
+  },
+  {
+    "anonymous_id": "P059",
+    "generation_id": "F3-precise-traceable-20b-1"
+  },
+  {
+    "anonymous_id": "P060",
+    "generation_id": "T1-precise-contract-120b-3"
+  },
+  {
+    "anonymous_id": "P061",
+    "generation_id": "F3-vague-basic-120b-1"
+  },
+  {
+    "anonymous_id": "P062",
+    "generation_id": "F3-vague-contract-20b-1"
+  },
+  {
+    "anonymous_id": "P063",
+    "generation_id": "F2-precise-basic-120b-3"
+  },
+  {
+    "anonymous_id": "P064",
+    "generation_id": "T1-vague-contract-120b-1"
+  },
+  {
+    "anonymous_id": "P065",
+    "generation_id": "F4-vague-contract-120b-1"
+  },
+  {
+    "anonymous_id": "P066",
+    "generation_id": "F3-precise-published_prompt-120b-2"
+  },
+  {
+    "anonymous_id": "P067",
+    "generation_id": "F2-vague-published_prompt-120b-3"
+  },
+  {
+    "anonymous_id": "P068",
+    "generation_id": "F3-vague-basic-20b-1"
+  },
+  {
+    "anonymous_id": "P069",
+    "generation_id": "T4-precise-basic-20b-2"
+  },
+  {
+    "anonymous_id": "P070",
+    "generation_id": "T3-vague-contract-20b-2"
+  },
+  {
+    "anonymous_id": "P071",
+    "generation_id": "F2-precise-traceable-120b-3"
+  },
+  {
+    "anonymous_id": "P072",
+    "generation_id": "T2-precise-published_prompt-20b-1"
+  },
+  {
+    "anonymous_id": "P073",
+    "generation_id": "F3-vague-published_prompt-120b-2"
+  },
+  {
+    "anonymous_id": "P074",
+    "generation_id": "T3-precise-traceable-20b-1"
+  },
+  {
+    "anonymous_id": "P075",
+    "generation_id": "F3-precise-traceable-120b-2"
+  },
+  {
+    "anonymous_id": "P076",
+    "generation_id": "T1-vague-contract-20b-2"
+  },
+  {
+    "anonymous_id": "P077",
+    "generation_id": "F4-vague-contract-20b-1"
+  },
+  {
+    "anonymous_id": "P078",
+    "generation_id": "T3-vague-published_prompt-120b-3"
+  },
+  {
+    "anonymous_id": "P079",
+    "generation_id": "F1-precise-published_prompt-120b-3"
+  },
+  {
+    "anonymous_id": "P080",
+    "generation_id": "F1-precise-contract-120b-1"
+  },
+  {
+    "anonymous_id": "P081",
+    "generation_id": "F2-vague-published_prompt-20b-2"
+  },
+  {
+    "anonymous_id": "P082",
+    "generation_id": "F1-vague-basic-20b-1"
+  },
+  {
+    "anonymous_id": "P083",
+    "generation_id": "T1-precise-traceable-20b-3"
+  },
+  {
+    "anonymous_id": "P084",
+    "generation_id": "F1-vague-published_prompt-20b-2"
+  },
+  {
+    "anonymous_id": "P085",
+    "generation_id": "T2-vague-traceable-120b-2"
+  },
+  {
+    "anonymous_id": "P086",
+    "generation_id": "T1-vague-traceable-120b-3"
+  },
+  {
+    "anonymous_id": "P087",
+    "generation_id": "F1-vague-basic-120b-1"
+  },
+  {
+    "anonymous_id": "P088",
+    "generation_id": "F4-precise-published_prompt-20b-2"
+  },
+  {
+    "anonymous_id": "P089",
+    "generation_id": "T1-precise-published_prompt-120b-2"
+  },
+  {
+    "anonymous_id": "P090",
+    "generation_id": "T4-precise-basic-120b-1"
+  },
+  {
+    "anonymous_id": "P091",
+    "generation_id": "T2-vague-published_prompt-20b-1"
+  },
+  {
+    "anonymous_id": "P092",
+    "generation_id": "T4-precise-traceable-120b-2"
+  },
+  {
+    "anonymous_id": "P093",
+    "generation_id": "T4-vague-contract-120b-3"
+  },
+  {
+    "anonymous_id": "P094",
+    "generation_id": "T2-precise-basic-120b-2"
+  },
+  {
+    "anonymous_id": "P095",
+    "generation_id": "T3-precise-contract-20b-2"
+  },
+  {
+    "anonymous_id": "P096",
+    "generation_id": "F1-vague-contract-120b-2"
+  },
+  {
+    "anonymous_id": "P097",
+    "generation_id": "F2-precise-published_prompt-20b-3"
+  },
+  {
+    "anonymous_id": "P098",
+    "generation_id": "F4-precise-contract-120b-2"
+  },
+  {
+    "anonymous_id": "P099",
+    "generation_id": "T1-vague-published_prompt-20b-3"
+  },
+  {
+    "anonymous_id": "P100",
+    "generation_id": "F3-vague-traceable-20b-1"
+  },
+  {
+    "anonymous_id": "P101",
+    "generation_id": "T2-vague-contract-120b-2"
+  },
+  {
+    "anonymous_id": "P102",
+    "generation_id": "T1-vague-published_prompt-120b-2"
+  },
+  {
+    "anonymous_id": "P103",
+    "generation_id": "T4-vague-traceable-120b-2"
+  },
+  {
+    "anonymous_id": "P104",
+    "generation_id": "T3-vague-traceable-120b-1"
+  },
+  {
+    "anonymous_id": "P105",
+    "generation_id": "T2-precise-traceable-20b-3"
+  },
+  {
+    "anonymous_id": "P106",
+    "generation_id": "T4-precise-traceable-20b-3"
+  },
+  {
+    "anonymous_id": "P107",
+    "generation_id": "F4-vague-published_prompt-120b-2"
+  },
+  {
+    "anonymous_id": "P108",
+    "generation_id": "T1-vague-basic-120b-2"
+  },
+  {
+    "anonymous_id": "P109",
+    "generation_id": "F1-precise-basic-120b-2"
+  },
+  {
+    "anonymous_id": "P110",
+    "generation_id": "F2-vague-basic-20b-3"
+  },
+  {
+    "anonymous_id": "P111",
+    "generation_id": "T4-vague-published_prompt-120b-1"
+  },
+  {
+    "anonymous_id": "P112",
+    "generation_id": "F3-vague-traceable-120b-2"
+  },
+  {
+    "anonymous_id": "P113",
+    "generation_id": "T4-precise-published_prompt-20b-2"
+  },
+  {
+    "anonymous_id": "P114",
+    "generation_id": "F1-vague-published_prompt-120b-2"
+  },
+  {
+    "anonymous_id": "P115",
+    "generation_id": "T2-vague-basic-20b-2"
+  },
+  {
+    "anonymous_id": "P116",
+    "generation_id": "F1-precise-traceable-120b-2"
+  },
+  {
+    "anonymous_id": "P117",
+    "generation_id": "F1-vague-traceable-120b-1"
+  },
+  {
+    "anonymous_id": "P118",
+    "generation_id": "T2-precise-contract-20b-2"
+  },
+  {
+    "anonymous_id": "P119",
+    "generation_id": "F3-precise-contract-120b-2"
+  },
+  {
+    "anonymous_id": "P120",
+    "generation_id": "T1-precise-basic-120b-1"
+  },
+  {
+    "anonymous_id": "P121",
+    "generation_id": "T2-precise-basic-20b-3"
+  },
+  {
+    "anonymous_id": "P122",
+    "generation_id": "T4-vague-contract-20b-3"
+  },
+  {
+    "anonymous_id": "P123",
+    "generation_id": "F2-precise-basic-20b-3"
+  },
+  {
+    "anonymous_id": "P124",
+    "generation_id": "F4-precise-published_prompt-120b-1"
+  },
+  {
+    "anonymous_id": "P125",
+    "generation_id": "T2-precise-traceable-120b-3"
+  },
+  {
+    "anonymous_id": "P126",
+    "generation_id": "T1-precise-published_prompt-20b-3"
+  },
+  {
+    "anonymous_id": "P127",
+    "generation_id": "F2-precise-published_prompt-120b-3"
+  },
+  {
+    "anonymous_id": "P128",
+    "generation_id": "F2-precise-contract-120b-3"
+  }
+]

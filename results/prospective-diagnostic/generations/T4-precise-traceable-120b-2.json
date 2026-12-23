@@ -1,0 +1,42 @@
+{
+  "id": "T4-precise-traceable-120b-2",
+  "case_id": "T4",
+  "wording": "precise",
+  "strategy": "traceable",
+  "model": "openai/gpt-oss-120b",
+  "repeat": 2,
+  "prompt_sha256": "5cbf6787235e69703af6d1815abf6473668573cdf4ec4a8695d1ba9b3bf0f38a",
+  "prompt": "Write an executable self-contained Python pytest suite using requests for HTTP calls. Return Python code only. Use base URL http://127.0.0.1:8000. Do not skip tests or use external configuration.\nRequirement: GET /todos/does-not-exist on the fresh service must respond with HTTP 404; the JSON error message must identify does-not-exist as the missing todo.\nOpenAPI or Swagger specification:\n{\"basePath\":\"/\",\"consumes\":[\"application/json\"],\"definitions\":{\"ListedTodo\":{\"properties\":{\"id\":{\"description\":\"The todo ID\",\"type\":\"string\"},\"todo\":{\"allOf\":[{\"$ref\":\"#/definitions/Todo\"}],\"description\":\"The Todo\"}},\"required\":[\"id\"],\"type\":\"object\"},\"Todo\":{\"properties\":{\"task\":{\"description\":\"The task details\",\"type\":\"string\"}},\"required\":[\"task\"],\"type\":\"object\"}},\"info\":{\"description\":\"A simple TODO API\",\"title\":\"Todo API\",\"version\":\"1.0\"},\"paths\":{\"/todos/\":{\"get\":{\"operationId\":\"get_todo_list\",\"parameters\":[{\"description\":\"An optional fields mask\",\"format\":\"mask\",\"in\":\"header\",\"name\":\"X-Fields\",\"type\":\"string\"}],\"responses\":{\"200\":{\"description\":\"Success\",\"schema\":{\"items\":{\"$ref\":\"#/definitions/ListedTodo\"},\"type\":\"array\"}}},\"summary\":\"List all todos\",\"tags\":[\"todos\"]},\"post\":{\"consumes\":[\"application/x-www-form-urlencoded\",\"multipart/form-data\"],\"operationId\":\"post_todo_list\",\"parameters\":[{\"description\":\"The task details\",\"in\":\"formData\",\"name\":\"task\",\"required\":true,\"type\":\"string\"},{\"description\":\"An optional fields mask\",\"format\":\"mask\",\"in\":\"header\",\"name\":\"X-Fields\",\"type\":\"string\"}],\"responses\":{\"201\":{\"description\":\"Success\",\"schema\":{\"$ref\":\"#/definitions/Todo\"}}},\"summary\":\"Create a todo\",\"tags\":[\"todos\"]}},\"/todos/{todo_id}\":{\"delete\":{\"operationId\":\"delete_todo\",\"responses\":{\"204\":{\"description\":\"Todo deleted\"},\"404\":{\"description\":\"Todo not found\"}},\"summary\":\"Delete a given resource\",\"tags\":[\"todos\"]},\"get\":{\"description\":\"todo_id should be in todo1, todo2, todo3\",\"operationId\":\"get_todo\",\"parameters\":[{\"description\":\"An optional fields mask\",\"format\":\"mask\",\"in\":\"header\",\"name\":\"X-Fields\",\"type\":\"string\"}],\"responses\":{\"200\":{\"description\":\"Success\",\"schema\":{\"$ref\":\"#/definitions/Todo\"}},\"404\":{\"description\":\"Todo not found\"}},\"summary\":\"Fetch a given resource\",\"tags\":[\"todos\"]},\"parameters\":[{\"description\":\"The Todo ID\",\"in\":\"path\",\"name\":\"todo_id\",\"required\":true,\"type\":\"string\"}],\"put\":{\"consumes\":[\"application/x-www-form-urlencoded\",\"multipart/form-data\"],\"operationId\":\"put_todo\",\"parameters\":[{\"description\":\"The task details\",\"in\":\"formData\",\"name\":\"task\",\"required\":true,\"type\":\"string\"},{\"description\":\"An optional fields mask\",\"format\":\"mask\",\"in\":\"header\",\"name\":\"X-Fields\",\"type\":\"string\"}],\"responses\":{\"200\":{\"description\":\"Success\",\"schema\":{\"$ref\":\"#/definitions/Todo\"}},\"404\":{\"description\":\"Todo not found\"}},\"summary\":\"Update a given resource\",\"tags\":[\"todos\"]}}},\"produces\":[\"application/json\"],\"responses\":{\"MaskError\":{\"description\":\"When any error occurs on mask\"},\"ParseError\":{\"description\":\"When a mask can't be parsed\"}},\"swagger\":\"2.0\",\"tags\":[{\"description\":\"TODO operations\",\"name\":\"todos\"}]}\nInclude the exact source comment '# requirement_id: T4'. Check the requirement with explicit assertions and verify material effects where possible.",
+  "generation_status": "returned",
+  "raw": "```python\n# requirement_id: T4\nimport json\nimport pytest\nimport requests\n\nBASE_URL = \"http://127.0.0.1:8000\"\n\n\ndef test_get_nonexistent_todo_returns_404():\n    \"\"\"\n    Verify that requesting a todo that does not exist returns HTTP 404 and\n    that the JSON error message mentions the missing todo identifier.\n    \"\"\"\n    todo_id = \"does-not-exist\"\n    url = f\"{BASE_URL}/todos/{todo_id}\"\n    response = requests.get(url)\n\n    # Assert the status code is 404\n    assert response.status_code == 404, f\"Expected 404, got {response.status_code}\"\n\n    # Try to parse JSON; if parsing fails, the test should fail\n    try:\n        data = response.json()\n    except json.JSONDecodeError as exc:\n        pytest.fail(f\"Response is not valid JSON: {exc}\")\n\n    # The API spec does not define the exact shape of the error body,\n    # but the requirement states that the message must identify the missing todo.\n    # We therefore check that the identifier appears somewhere in the JSON payload.\n    # This works for both string messages and objects containing a 'message' field.\n    json_str = json.dumps(data).lower()\n    assert todo_id.lower() in json_str, (\n        f\"The error message does not contain the missing todo id '{todo_id}'. \"\n        f\"Response body: {data}\"\n    )\n```",
+  "source": "# requirement_id: T4\nimport json\nimport pytest\nimport requests\n\nBASE_URL = \"http://127.0.0.1:8000\"\n\n\ndef test_get_nonexistent_todo_returns_404():\n    \"\"\"\n    Verify that requesting a todo that does not exist returns HTTP 404 and\n    that the JSON error message mentions the missing todo identifier.\n    \"\"\"\n    todo_id = \"does-not-exist\"\n    url = f\"{BASE_URL}/todos/{todo_id}\"\n    response = requests.get(url)\n\n    # Assert the status code is 404\n    assert response.status_code == 404, f\"Expected 404, got {response.status_code}\"\n\n    # Try to parse JSON; if parsing fails, the test should fail\n    try:\n        data = response.json()\n    except json.JSONDecodeError as exc:\n        pytest.fail(f\"Response is not valid JSON: {exc}\")\n\n    # The API spec does not define the exact shape of the error body,\n    # but the requirement states that the message must identify the missing todo.\n    # We therefore check that the identifier appears somewhere in the JSON payload.\n    # This works for both string messages and objects containing a 'message' field.\n    json_str = json.dumps(data).lower()\n    assert todo_id.lower() in json_str, (\n        f\"The error message does not contain the missing todo id '{todo_id}'. \"\n        f\"Response body: {data}\"\n    )\n",
+  "metadata": {
+    "latency_seconds": 1.0742931999266148,
+    "usage": {
+      "queue_time": 0.048233784,
+      "prompt_tokens": 1591,
+      "prompt_time": 0.001910798,
+      "completion_tokens": 339,
+      "completion_time": 0.485996009,
+      "total_tokens": 1930,
+      "total_time": 0.487906807,
+      "prompt_tokens_details": {
+        "cached_tokens": 768
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 29
+      }
+    },
+    "finish_reason": "stop",
+    "message_fields": [
+      "content",
+      "reasoning",
+      "role"
+    ],
+    "reasoning_effort": "low",
+    "json_mode": false,
+    "json_schema": false,
+    "estimated_cost_usd": 0.00076572
+  },
+  "timestamp_utc": "2026-12-23T19:52:45.106743+00:00"
+}

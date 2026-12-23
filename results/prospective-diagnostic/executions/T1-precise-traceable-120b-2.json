@@ -1,0 +1,120 @@
+{
+  "case_id": "T1",
+  "service": "flaskrestx_todos",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 2,
+    "assertion_sites": [
+      27,
+      30,
+      36,
+      37,
+      51,
+      58,
+      61,
+      66,
+      67,
+      78,
+      83
+    ],
+    "skip_sites": 0,
+    "trace_id_present": true
+  },
+  "reference": {
+    "status": "reference_pass",
+    "counts": {
+      "passed": 2,
+      "failed": 0,
+      "skipped": 0,
+      "error": 0,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": true,
+    "assertion_sites_executed": [
+      27,
+      30,
+      36,
+      37,
+      51,
+      58,
+      61,
+      66,
+      67,
+      78,
+      83
+    ],
+    "assertion_observed": true,
+    "assertion_failure": false,
+    "returncode": 0,
+    "output": "..                                                                       [100%]\n2 passed in 0.06s\n",
+    "collected": 2
+  },
+  "mutants": [
+    {
+      "mutant_id": "T1-no-store",
+      "status": "assertion_failure",
+      "counts": {
+        "passed": 1,
+        "failed": 1,
+        "skipped": 0,
+        "error": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "strict_pass": false,
+      "assertion_sites_executed": [
+        27,
+        30,
+        36,
+        37,
+        51,
+        58,
+        61,
+        66,
+        67,
+        78
+      ],
+      "assertion_observed": true,
+      "assertion_failure": true,
+      "returncode": 1,
+      "output": ".F                                                                       [100%]\n=================================== FAILURES ===================================\n_____________________ test_get_todos_includes_created_item _____________________\ntest_generated.py:78: in test_get_todos_includes_created_item\n    assert matching, \"Created todo not found in list\"\nE   AssertionError: Created todo not found in list\nE   assert []\n=========================== short test summary info ============================\nFAILED test_generated.py::test_get_todos_includes_created_item - AssertionErr...\n1 failed, 1 passed in 0.09s\n",
+      "collected": 2
+    },
+    {
+      "mutant_id": "T1-wrong-status",
+      "status": "assertion_failure",
+      "counts": {
+        "passed": 0,
+        "failed": 2,
+        "skipped": 0,
+        "error": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "strict_pass": false,
+      "assertion_sites_executed": [
+        27,
+        51
+      ],
+      "assertion_observed": true,
+      "assertion_failure": true,
+      "returncode": 1,
+      "output": "FF                                                                       [100%]\n=================================== FAILURES ===================================\n________________ test_create_todo_returns_201_and_correct_body _________________\ntest_generated.py:27: in test_create_todo_returns_201_and_correct_body\n    assert response.status_code == 201, f\"Expected 201, got {response.status_code}\"\nE   AssertionError: Expected 201, got 200\nE   assert 200 == 201\nE    +  where 200 = <Response [200]>.status_code\n_____________________ test_get_todos_includes_created_item _____________________\ntest_generated.py:51: in test_get_todos_includes_created_item\n    assert create_resp.status_code == 201, \"Setup: failed to create todo\"\nE   AssertionError: Setup: failed to create todo\nE   assert 200 == 201\nE    +  where 200 = <Response [200]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_create_todo_returns_201_and_correct_body - Ass...\nFAILED test_generated.py::test_get_todos_includes_created_item - AssertionErr...\n2 failed in 0.06s\n",
+      "collected": 2
+    }
+  ],
+  "listed_mutants": 2,
+  "id": "T1-precise-traceable-120b-2",
+  "strategy": "traceable",
+  "model": "openai/gpt-oss-120b",
+  "wording": "precise",
+  "repeat": 2,
+  "generation_status": "returned",
+  "prompt_sha256": "6ef8d97b9784f64e8f772ad19bf77c6ff7adb424194193a7c20550d46a04576f",
+  "source_sha256": "56886dc9c89129faadc96fca1b0a5e0fed3fabc10e8f0df3c11b2a6ffe0faba9"
+}

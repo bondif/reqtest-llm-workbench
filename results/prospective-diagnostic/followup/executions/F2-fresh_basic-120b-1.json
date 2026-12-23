@@ -1,0 +1,56 @@
+{
+  "case_id": "F2",
+  "service": "fastapi_items",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 2,
+    "assertion_sites": [
+      30,
+      41,
+      44,
+      52,
+      55,
+      59,
+      61,
+      66,
+      82,
+      85,
+      89,
+      90
+    ],
+    "skip_sites": 0,
+    "trace_id_present": false
+  },
+  "reference": {
+    "status": "assertion_failure",
+    "counts": {
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "error": 1,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": false,
+    "assertion_sites_executed": [
+      82
+    ],
+    "assertion_observed": true,
+    "assertion_failure": true,
+    "returncode": 1,
+    "output": "EF                                                                       [100%]\n==================================== ERRORS ====================================\n_________ ERROR at setup of test_partial_update_preserves_description __________\ntest_generated.py:30: in initial_item\n    assert resp.status_code == 200, f\"Failed to initialise item: {resp.text}\"\nE   AssertionError: Failed to initialise item: Internal Server Error\nE   assert 500 == 200\nE    +  where 500 = <Response [500]>.status_code\n=================================== FAILURES ===================================\n____________________________ test_update_all_fields ____________________________\ntest_generated.py:82: in test_update_all_fields\n    assert resp.status_code == 200, f\"Full PATCH failed: {resp.text}\"\nE   AssertionError: Full PATCH failed: Internal Server Error\nE   assert 500 == 200\nE    +  where 500 = <Response [500]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_update_all_fields - AssertionError: Full PATCH...\nERROR test_generated.py::test_partial_update_preserves_description - Assertio...\n1 failed, 1 error in 0.06s\n",
+    "collected": 2
+  },
+  "mutants": [],
+  "listed_mutants": 2,
+  "id": "F2-fresh_basic-120b-1",
+  "strategy": "fresh_basic",
+  "model": "openai/gpt-oss-120b",
+  "wording": "vague",
+  "repeat": 1,
+  "generation_status": "returned",
+  "prompt_sha256": "0ea44928264079ccfe0f229b0ad50dd5166652f10e6bd704903b4472b1d2e80c",
+  "source_sha256": "229ec059f51031af1811f057fd1ca6ba86cb714025b19a25d8b0fba4e152e186"
+}

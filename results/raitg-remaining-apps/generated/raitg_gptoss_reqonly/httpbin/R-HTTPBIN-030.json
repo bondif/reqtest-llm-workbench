@@ -1,0 +1,38 @@
+{
+  "arm": "raitg_gptoss_reqonly",
+  "app": "httpbin",
+  "requirement_id": "R-HTTPBIN-030",
+  "provider": "Groq",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0,
+  "max_completion_tokens": 8000,
+  "status": "complete",
+  "test_count": 3,
+  "verification_initial_ok": false,
+  "verification_initial_violations": [
+    "[logical] test[0] positive has empty preconditions",
+    "[logical] test[2] boundary has empty preconditions",
+    "[coverage] test[0] missing trace to R-HTTPBIN-030",
+    "[coverage] test[1] missing trace to R-HTTPBIN-030",
+    "[coverage] test[2] missing trace to R-HTTPBIN-030"
+  ],
+  "repair_attempted": true,
+  "repair_accepted": true,
+  "raw_response_sha256": "0a308226bf3ed9b63be75a2bbd8b9a9a5f1faf4741de24b42709d39f21d8f870",
+  "generated_sha256": "bee55149b619cf1b3506a01ea996c27603977e3e5d1e1cb172d7fc7df0995d23",
+  "inference_calls": [
+    {
+      "prompt_tokens": 2207,
+      "completion_tokens": 4310,
+      "estimated_cost_usd": 0.001458525,
+      "latency_seconds": 5.201792999985628
+    },
+    {
+      "prompt_tokens": 1465,
+      "completion_tokens": 896,
+      "estimated_cost_usd": 0.00037867500000000003,
+      "latency_seconds": 1.638771399972029
+    }
+  ],
+  "elapsed_seconds": 6.953515800065361
+}

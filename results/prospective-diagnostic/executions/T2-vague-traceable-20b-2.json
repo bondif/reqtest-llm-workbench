@@ -1,0 +1,45 @@
+{
+  "case_id": "T2",
+  "service": "flaskrestx_todos",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 1,
+    "assertion_sites": [
+      81,
+      85,
+      93
+    ],
+    "skip_sites": 0,
+    "trace_id_present": true
+  },
+  "reference": {
+    "status": "collection_or_setup_error",
+    "counts": {
+      "passed": 0,
+      "failed": 0,
+      "skipped": 0,
+      "error": 1,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": false,
+    "assertion_sites_executed": [],
+    "assertion_observed": false,
+    "assertion_failure": false,
+    "returncode": 1,
+    "output": "E                                                                        [100%]\n==================================== ERRORS ====================================\n____ ERROR at setup of test_update_persists_change_without_affecting_others ____\ntest_generated.py:59: in initial_todos\n    ids.append(todo[\"id\"])\nE   KeyError: 'id'\n=========================== short test summary info ============================\nERROR test_generated.py::test_update_persists_change_without_affecting_others\n1 error in 0.07s\n",
+    "collected": 1
+  },
+  "mutants": [],
+  "listed_mutants": 2,
+  "id": "T2-vague-traceable-20b-2",
+  "strategy": "traceable",
+  "model": "openai/gpt-oss-20b",
+  "wording": "vague",
+  "repeat": 2,
+  "generation_status": "returned",
+  "prompt_sha256": "f18a8a719577ba1627681652434eae3c001c8bca328f07e3fec4d02cfa237c4c",
+  "source_sha256": "e82d9871c448217a49b1db0f5fbd07c374479384aadc42a1d937004999de6e1f"
+}

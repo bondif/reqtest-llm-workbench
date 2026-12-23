@@ -1,0 +1,127 @@
+{
+  "case_id": "F4",
+  "service": "fastapi_items",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 2,
+    "assertion_sites": [
+      19,
+      24,
+      27,
+      28,
+      30,
+      31,
+      32,
+      55,
+      59,
+      63,
+      66
+    ],
+    "skip_sites": 0,
+    "trace_id_present": true
+  },
+  "reference": {
+    "status": "reference_pass",
+    "counts": {
+      "passed": 2,
+      "failed": 0,
+      "skipped": 0,
+      "error": 0,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": true,
+    "assertion_sites_executed": [
+      19,
+      24,
+      27,
+      28,
+      30,
+      31,
+      32,
+      55,
+      59,
+      63,
+      66
+    ],
+    "assertion_observed": true,
+    "assertion_failure": false,
+    "returncode": 0,
+    "output": "..                                                                       [100%]\n2 passed in 0.06s\n",
+    "collected": 2
+  },
+  "mutants": [
+    {
+      "mutant_id": "F4-tax",
+      "status": "assertion_failure",
+      "counts": {
+        "passed": 1,
+        "failed": 1,
+        "skipped": 0,
+        "error": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "strict_pass": false,
+      "assertion_sites_executed": [
+        19,
+        24,
+        27,
+        28,
+        55,
+        59,
+        63,
+        66
+      ],
+      "assertion_observed": true,
+      "assertion_failure": true,
+      "returncode": 1,
+      "output": "F.                                                                       [100%]\n=================================== FAILURES ===================================\n____________________________ test_get_existing_item ____________________________\ntest_generated.py:28: in test_get_existing_item\n    assert data[\"tax\"] == 10.5, f\"Expected default tax 10.5, got {data['tax']}\"\nE   AssertionError: Expected default tax 10.5, got 0.0\nE   assert 0.0 == 10.5\n=========================== short test summary info ============================\nFAILED test_generated.py::test_get_existing_item - AssertionError: Expected d...\n1 failed, 1 passed in 0.10s\n",
+      "collected": 2
+    },
+    {
+      "mutant_id": "F4-tags",
+      "status": "assertion_failure",
+      "counts": {
+        "passed": 1,
+        "failed": 1,
+        "skipped": 0,
+        "error": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "strict_pass": false,
+      "assertion_sites_executed": [
+        19,
+        24,
+        27,
+        28,
+        30,
+        31,
+        32,
+        55,
+        59,
+        63,
+        66
+      ],
+      "assertion_observed": true,
+      "assertion_failure": true,
+      "returncode": 1,
+      "output": "F.                                                                       [100%]\n=================================== FAILURES ===================================\n____________________________ test_get_existing_item ____________________________\ntest_generated.py:32: in test_get_existing_item\n    assert data[\"tags\"] == [], f\"Expected empty tags list, got {data['tags']}\"\nE   AssertionError: Expected empty tags list, got ['default']\nE   assert ['default'] == []\nE     \nE     Left contains one more item: 'default'\nE     Use -v to get more diff\n=========================== short test summary info ============================\nFAILED test_generated.py::test_get_existing_item - AssertionError: Expected e...\n1 failed, 1 passed in 0.08s\n",
+      "collected": 2
+    }
+  ],
+  "listed_mutants": 2,
+  "id": "F4-precise-contract-120b-2",
+  "strategy": "contract",
+  "model": "openai/gpt-oss-120b",
+  "wording": "precise",
+  "repeat": 2,
+  "generation_status": "returned",
+  "prompt_sha256": "7f6d516fe622b0c3e0953be68ba85917f8f1cdf13dfcc6a55c12bec61bdb1e9a",
+  "source_sha256": "4c1d7b3570b3802493c3bc01fe169247443101baf8fc0fcb6cb8b633d40234a3"
+}

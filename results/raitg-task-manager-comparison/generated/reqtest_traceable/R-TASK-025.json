@@ -1,0 +1,9 @@
+{
+  "arm": "reqtest_traceable",
+  "requirement_id": "R-TASK-025",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0,
+  "status": "error",
+  "error_type": "ValueError",
+  "error": "Inference did not return a usable pytest file after one regeneration attempt"
+}

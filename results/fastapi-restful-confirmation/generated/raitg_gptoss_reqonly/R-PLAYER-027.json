@@ -1,0 +1,35 @@
+{
+  "arm": "raitg_gptoss_reqonly",
+  "requirement_id": "R-PLAYER-027",
+  "model": "openai/gpt-oss-20b",
+  "provider": "Groq",
+  "temperature": 0,
+  "max_completion_tokens": 8000,
+  "status": "complete",
+  "verification_initial_ok": false,
+  "verification_initial_violations": [
+    "[coverage] test[0] missing trace to R-PLAYER-027",
+    "[coverage] test[1] missing trace to R-PLAYER-027",
+    "[coverage] test[2] missing trace to R-PLAYER-027"
+  ],
+  "repair_attempted": true,
+  "repair_accepted": true,
+  "test_count": 3,
+  "raw_response_sha256": "1e588a87096c9ce27102ac2ab70e126d19ea74dfc7f167a7f98f4e8d8daa9c7d",
+  "inference_calls": [
+    {
+      "prompt_tokens": 2187,
+      "completion_tokens": 2601,
+      "latency_seconds": 3.4843370999442413,
+      "estimated_cost_usd": 0.000944325
+    },
+    {
+      "prompt_tokens": 1534,
+      "completion_tokens": 788,
+      "latency_seconds": 1.5668854999821633,
+      "estimated_cost_usd": 0.00035145
+    }
+  ],
+  "generated_sha256": "e05d426798b0a850f035aae9bb35f541cb6501bc7228b03d310966fb3841a6f0",
+  "elapsed_seconds": 5.144880800042301
+}

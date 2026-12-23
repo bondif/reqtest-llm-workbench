@@ -1,0 +1,47 @@
+{
+  "case_id": "F2",
+  "service": "fastapi_items",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 1,
+    "assertion_sites": [
+      32,
+      49,
+      53,
+      56,
+      62
+    ],
+    "skip_sites": 0,
+    "trace_id_present": true
+  },
+  "reference": {
+    "status": "collection_or_setup_error",
+    "counts": {
+      "passed": 0,
+      "failed": 0,
+      "skipped": 0,
+      "error": 1,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": false,
+    "assertion_sites_executed": [],
+    "assertion_observed": false,
+    "assertion_failure": false,
+    "returncode": 1,
+    "output": "E                                                                        [100%]\n==================================== ERRORS ====================================\n_______ ERROR at setup of test_partial_update_tags_preserves_description _______\ntest_generated.py:31: in existing_item\n    item = get_item(item_id)\ntest_generated.py:11: in get_item\n    resp.raise_for_status()\n/usr/local/lib/python3.11/site-packages/requests/models.py:1024: in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nE   requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: http://127.0.0.1:8000/items/test-item\n=========================== short test summary info ============================\nERROR test_generated.py::test_partial_update_tags_preserves_description - req...\n1 error in 0.07s\n",
+    "collected": 1
+  },
+  "mutants": [],
+  "listed_mutants": 2,
+  "id": "F2-vague-contract-20b-1",
+  "strategy": "contract",
+  "model": "openai/gpt-oss-20b",
+  "wording": "vague",
+  "repeat": 1,
+  "generation_status": "returned",
+  "prompt_sha256": "397a64e3b202f5c40a2956d8beb4c4e5a1c361acad484e73b75673819648a961",
+  "source_sha256": "f40b9b2dc2540ec05b8b58e07c72296ed8c6bd35628060930173bb952cc0b362"
+}

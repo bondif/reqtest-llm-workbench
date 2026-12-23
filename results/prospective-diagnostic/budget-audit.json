@@ -1,0 +1,17 @@
+{
+  "provider": "Groq",
+  "completed_calls": 432,
+  "model_calls": {
+    "openai/gpt-oss-120b": 216,
+    "openai/gpt-oss-20b": 216
+  },
+  "project_cost_usd": 0.26245745,
+  "cap_usd": 20,
+  "pending_reservations": 0,
+  "source_ledgers": [
+    "budget/20b.json",
+    "budget/120b.json",
+    "budget/project.json"
+  ],
+  "note": "The project record's default source-ledger names are informational defaults; actual isolated model ledger paths are listed here. Charges reconcile against per-call metadata and both model totals."
+}

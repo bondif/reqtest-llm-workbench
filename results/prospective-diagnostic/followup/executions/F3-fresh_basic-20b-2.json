@@ -1,0 +1,63 @@
+{
+  "case_id": "F3",
+  "service": "fastapi_items",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 5,
+    "assertion_sites": [
+      85,
+      98,
+      101,
+      104,
+      105,
+      106,
+      117,
+      118,
+      119,
+      120,
+      121,
+      132,
+      133,
+      134,
+      135,
+      136,
+      147,
+      148,
+      149,
+      150,
+      151
+    ],
+    "skip_sites": 0,
+    "trace_id_present": false
+  },
+  "reference": {
+    "status": "collection_or_setup_error",
+    "counts": {
+      "passed": 0,
+      "failed": 0,
+      "skipped": 0,
+      "error": 5,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": false,
+    "assertion_sites_executed": [],
+    "assertion_observed": false,
+    "assertion_failure": false,
+    "returncode": 1,
+    "output": "EEEEE                                                                    [100%]\n==================================== ERRORS ====================================\n_______________ ERROR at setup of test_get_item_returns_expected _______________\ntest_generated.py:75: in initial_item\n    return create_item(item_id, payload)\ntest_generated.py:32: in create_item\n    resp.raise_for_status()\n/usr/local/lib/python3.11/site-packages/requests/models.py:1024: in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nE   requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: http://127.0.0.1:8000/items/test-item-123\n_______ ERROR at setup of test_patch_null_description_clears_description _______\ntest_generated.py:75: in initial_item\n    return create_item(item_id, payload)\ntest_generated.py:32: in create_item\n    resp.raise_for_status()\n/usr/local/lib/python3.11/site-packages/requests/models.py:1024: in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nE   requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: http://127.0.0.1:8000/items/test-item-123\n______________ ERROR at setup of test_patch_null_name_clears_name ______________\ntest_generated.py:75: in initial_item\n    return create_item(item_id, payload)\ntest_generated.py:32: in create_item\n    resp.raise_for_status()\n/usr/local/lib/python3.11/site-packages/requests/models.py:1024: in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nE   requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: http://127.0.0.1:8000/items/test-item-123\n_____________ ERROR at setup of test_patch_null_price_clears_price _____________\ntest_generated.py:75: in initial_item\n    return create_item(item_id, payload)\ntest_generated.py:32: in create_item\n    resp.raise_for_status()\n/usr/local/lib/python3.11/site-packages/requests/models.py:1024: in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nE   requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: http://127.0.0.1:8000/items/test-item-123\n______________ ERROR at setup of test_patch_null_tags_clears_tags ______________\ntest_generated.py:75: in initial_item\n    return create_item(item_id, payload)\ntest_generated.py:32: in create_item\n    resp.raise_for_status()\n/usr/local/lib/python3.11/site-packages/requests/models.py:1024: in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nE   requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: http://127.0.0.1:8000/items/test-item-123\n=========================== short test summary info ============================\nERROR test_generated.py::test_get_item_returns_expected - requests.exceptions...\nERROR test_generated.py::test_patch_null_description_clears_description - req...\nERROR test_generated.py::test_patch_null_name_clears_name - requests.exceptio...\nERROR test_generated.py::test_patch_null_price_clears_price - requests.except...\nERROR test_generated.py::test_patch_null_tags_clears_tags - requests.exceptio...\n5 errors in 0.10s\n",
+    "collected": 5
+  },
+  "mutants": [],
+  "listed_mutants": 2,
+  "id": "F3-fresh_basic-20b-2",
+  "strategy": "fresh_basic",
+  "model": "openai/gpt-oss-20b",
+  "wording": "vague",
+  "repeat": 2,
+  "generation_status": "returned",
+  "prompt_sha256": "9d4115559f684f4b39556f219b4be9cb8d8c9404af71b7a702cd604b5ef80147",
+  "source_sha256": "f9a96c73b5bf49b91baf2ee20786ee46c5bc206771daeddf2128ed80e58dbbf8"
+}

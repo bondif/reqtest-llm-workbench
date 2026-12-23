@@ -1,0 +1,65 @@
+{
+  "case_id": "F4",
+  "service": "fastapi_items",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 3,
+    "assertion_sites": [
+      54,
+      55,
+      56,
+      59,
+      60,
+      61,
+      77,
+      79,
+      80,
+      87,
+      117,
+      118
+    ],
+    "skip_sites": 0,
+    "trace_id_present": true
+  },
+  "reference": {
+    "status": "test_failure_other",
+    "counts": {
+      "passed": 1,
+      "failed": 2,
+      "skipped": 0,
+      "error": 0,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": false,
+    "assertion_sites_executed": [
+      54,
+      55,
+      56,
+      59,
+      60,
+      61,
+      77,
+      79,
+      80,
+      87
+    ],
+    "assertion_observed": true,
+    "assertion_failure": false,
+    "returncode": 1,
+    "output": ".FF                                                                      [100%]\n=================================== FAILURES ===================================\n_____________________ test_patch_item_updates_and_persists _____________________\ntest_generated.py:97: in test_patch_item_updates_and_persists\n    patch_item(TEST_ITEM_ID, original_payload)\ntest_generated.py:34: in patch_item\n    resp.raise_for_status()\n/usr/local/lib/python3.11/site-packages/requests/models.py:1024: in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nE   requests.exceptions.HTTPError: 422 Client Error: Unprocessable Entity for url: http://127.0.0.1:8000/items/foo\n________________ test_read_item_after_patch_resets_to_defaults _________________\ntest_generated.py:111: in test_read_item_after_patch_resets_to_defaults\n    patch_item(TEST_ITEM_ID, reset_payload)\ntest_generated.py:34: in patch_item\n    resp.raise_for_status()\n/usr/local/lib/python3.11/site-packages/requests/models.py:1024: in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nE   requests.exceptions.HTTPError: 422 Client Error: Unprocessable Entity for url: http://127.0.0.1:8000/items/foo\n=========================== short test summary info ============================\nFAILED test_generated.py::test_patch_item_updates_and_persists - requests.exc...\nFAILED test_generated.py::test_read_item_after_patch_resets_to_defaults - req...\n2 failed, 1 passed in 0.08s\n",
+    "collected": 3
+  },
+  "mutants": [],
+  "listed_mutants": 2,
+  "id": "F4-vague-contract-20b-3",
+  "strategy": "contract",
+  "model": "openai/gpt-oss-20b",
+  "wording": "vague",
+  "repeat": 3,
+  "generation_status": "returned",
+  "prompt_sha256": "acaedf2aabf1ffccfb42e826bb6cc24bfa4ebc4fe130731a99f975d1aef463e6",
+  "source_sha256": "e3390df70a6057891dc81be9e4d760a4accdf10a602cb4bfd60e903e5aadf443"
+}

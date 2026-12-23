@@ -1,0 +1,152 @@
+{
+  "bootstrap": {
+    "unit": "requirement",
+    "replicates": 10000,
+    "seed": 20261010,
+    "interval": "percentile 95%"
+  },
+  "arms": {
+    "reqtest_traceable": {
+      "valid_requirements": 5,
+      "aggregate_mutants_killed": 1,
+      "aggregate_mutants_scorable": 46,
+      "mean_requirement_mutant_score": 0.0,
+      "unattributed_system_level_kills": [
+        "SUT2-M0040"
+      ]
+    },
+    "reqtest_contract": {
+      "valid_requirements": 12,
+      "aggregate_mutants_killed": 10,
+      "aggregate_mutants_scorable": 46,
+      "mean_requirement_mutant_score": 0.007065217391304347,
+      "unattributed_system_level_kills": [
+        "SUT2-M0040"
+      ]
+    },
+    "raitg_gptoss_reqonly": {
+      "valid_requirements": 0,
+      "aggregate_mutants_killed": 1,
+      "aggregate_mutants_scorable": 46,
+      "mean_requirement_mutant_score": 0.0,
+      "unattributed_system_level_kills": [
+        "SUT2-M0040"
+      ]
+    },
+    "raitg_gptoss_full": {
+      "valid_requirements": 0,
+      "aggregate_mutants_killed": 1,
+      "aggregate_mutants_scorable": 46,
+      "mean_requirement_mutant_score": 0.0,
+      "unattributed_system_level_kills": [
+        "SUT2-M0040"
+      ]
+    },
+    "raitg_published_reqonly": {
+      "valid_requirements": 5,
+      "aggregate_mutants_killed": 1,
+      "aggregate_mutants_scorable": 46,
+      "mean_requirement_mutant_score": 0.0,
+      "unattributed_system_level_kills": [
+        "SUT2-M0040"
+      ]
+    },
+    "raitg_published_full": {
+      "valid_requirements": 9,
+      "aggregate_mutants_killed": 11,
+      "aggregate_mutants_scorable": 46,
+      "mean_requirement_mutant_score": 0.005978260869565218,
+      "unattributed_system_level_kills": [
+        "SUT2-M0040"
+      ]
+    }
+  },
+  "comparisons": {
+    "reqtest_traceable_minus_raitg_published_full": {
+      "mean_requirement_mutant_score_difference": -0.005978260869565218,
+      "percentile_95_ci": [
+        -0.013043478260869565,
+        -0.0005434782608695652
+      ],
+      "validity_rate_difference": -0.1,
+      "validity_percentile_95_ci": [
+        -0.225,
+        0.0
+      ],
+      "requirement_wins_ties_losses": [
+        0,
+        36,
+        4
+      ]
+    },
+    "reqtest_contract_minus_raitg_published_full": {
+      "mean_requirement_mutant_score_difference": 0.0010869565217391304,
+      "percentile_95_ci": [
+        -0.009782608695652173,
+        0.01358695652173913
+      ],
+      "validity_rate_difference": 0.075,
+      "validity_percentile_95_ci": [
+        -0.05,
+        0.2
+      ],
+      "requirement_wins_ties_losses": [
+        3,
+        33,
+        4
+      ]
+    },
+    "reqtest_traceable_minus_raitg_gptoss_reqonly": {
+      "mean_requirement_mutant_score_difference": 0.0,
+      "percentile_95_ci": [
+        0.0,
+        0.0
+      ],
+      "validity_rate_difference": 0.125,
+      "validity_percentile_95_ci": [
+        0.025,
+        0.25
+      ],
+      "requirement_wins_ties_losses": [
+        0,
+        40,
+        0
+      ]
+    },
+    "reqtest_contract_minus_raitg_gptoss_full": {
+      "mean_requirement_mutant_score_difference": 0.007065217391304347,
+      "percentile_95_ci": [
+        0.0,
+        0.017934782608695653
+      ],
+      "validity_rate_difference": 0.3,
+      "validity_percentile_95_ci": [
+        0.175,
+        0.45
+      ],
+      "requirement_wins_ties_losses": [
+        3,
+        37,
+        0
+      ]
+    },
+    "reqtest_contract_minus_reqtest_traceable": {
+      "mean_requirement_mutant_score_difference": 0.007065217391304347,
+      "percentile_95_ci": [
+        0.0,
+        0.017934782608695653
+      ],
+      "validity_rate_difference": 0.175,
+      "validity_percentile_95_ci": [
+        0.075,
+        0.3
+      ],
+      "requirement_wins_ties_losses": [
+        3,
+        37,
+        0
+      ]
+    }
+  },
+  "interpretation": "Post-hoc second-service confirmation only; 40 public requirements from a corpus used by RAITG. No global originality or general superiority claim is supported by this single-sample extension."
+}

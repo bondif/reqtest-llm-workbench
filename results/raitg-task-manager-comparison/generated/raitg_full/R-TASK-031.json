@@ -1,0 +1,29 @@
+{
+  "arm": "raitg_full",
+  "requirement_id": "R-TASK-031",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0,
+  "status": "complete",
+  "verification_initial_ok": false,
+  "verification_initial_violations": [
+    "[logical] test[0] positive has empty preconditions",
+    "[logical] test[0] has no actions",
+    "[logical] test[0] has no expected outcomes",
+    "[logical] test[1] has no actions",
+    "[logical] test[1] has no expected outcomes",
+    "[logical] test[2] boundary has empty preconditions",
+    "[logical] test[2] has no actions",
+    "[logical] test[2] has no expected outcomes",
+    "[coverage] test[0] missing trace to R-TASK-031",
+    "[coverage] test[1] missing trace to R-TASK-031",
+    "[coverage] test[2] missing trace to R-TASK-031",
+    "[redundancy] test[1] is a semantic duplicate of an earlier test",
+    "[redundancy] test[2] is a semantic duplicate of an earlier test"
+  ],
+  "repair_calls": 1,
+  "test_count": 3,
+  "raw_response": "{\"requirement_id\":\"R-TASK-031\",\"reasoning\":\"The tests cover the requirement that task titles accept UTF-8 characters and are returned intact. A positive test verifies normal operation with a Unicode title. A negative test ensures the API rejects titles exceeding the maximum length (100 characters). A boundary test confirms that a title exactly at the maximum length is accepted. All tests use the in\u2011process FastAPI TestClient, assert exact status codes and response values, and are deterministic and idempotent.\",\"tests\":[{\"name\":\"test_unicode_title_positive\",\"kind\":\"positive\",\"heuristic\":\"EP\",\"preconditions\":[],\"actions\":[],\"expected\":[],\"trace\":[],\"executable\":\"from app.main import app\\nfrom fastapi.testclient import TestClient\\nclient = TestClient(app)\\nunicode_title = \\\"\u4efb\u52a1\u6807\u9898\ud83d\ude00\\\"\\npayload = {\\\"title\\\": unicode_title, \\\"description\\\": \\\"desc\\\", \\\"completed\\\": False}\\nresponse = client.post(\\\"/tasks/\\\", json=payload)\\nassert response.status_code == 201\\ndata = response.json()\\nassert data[\\\"title\\\"] == unicode_title\\nassert data[\\\"description\\\"] == \\\"desc\\\"\\nassert data[\\\"completed\\\"] is False\\n\"},{\"name\":\"test_title_too_long_negative\",\"kind\":\"negative\",\"heuristic\":\"NEG\",\"preconditions\":[],\"actions\":[],\"expected\":[],\"trace\":[],\"executable\":\"from app.main import app\\nfrom fastapi.testclient import TestClient\\nclient = TestClient(app)\\nlong_title = \\\"a\\\" * 101\\npayload = {\\\"title\\\": long_title, \\\"description\\\": \\\"desc\\\", \\\"completed\\\": False}\\nresponse = client.post(\\\"/tasks/\\\", json=payload)\\nassert response.status_code == 422\\n\"},{\"name\":\"test_title_boundary_value\",\"kind\":\"boundary\",\"heuristic\":\"BVA\",\"preconditions\":[],\"actions\":[],\"expected\":[],\"trace\":[],\"executable\":\"from app.main import app\\nfrom fastapi.testclient import TestClient\\nclient = TestClient(app)\\nboundary_title = \\\"\ud83d\ude00\\\" * 100\\npayload = {\\\"title\\\": boundary_title, \\\"description\\\": \\\"desc\\\", \\\"completed\\\": False}\\nresponse = client.post(\\\"/tasks/\\\", json=payload)\\nassert response.status_code == 201\\ndata = response.json()\\nassert data[\\\"title\\\"] == boundary_title\\n\"}]}",
+  "elapsed_seconds": 6.196121099987067,
+  "generated_sha256": "24daef079b3927c8de7e0f572e6697d51b90a5160d5c640c5ae9a38a5f337f4f",
+  "generated_file": "R-TASK-031.py"
+}

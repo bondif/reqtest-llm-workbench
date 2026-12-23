@@ -1,0 +1,61 @@
+{
+  "case_id": "F4",
+  "service": "fastapi_items",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 3,
+    "assertion_sites": [
+      40,
+      44,
+      47,
+      53,
+      57,
+      62,
+      65,
+      81,
+      85,
+      88,
+      93,
+      105,
+      109,
+      110,
+      113
+    ],
+    "skip_sites": 0,
+    "trace_id_present": true
+  },
+  "reference": {
+    "status": "assertion_failure",
+    "counts": {
+      "passed": 0,
+      "failed": 3,
+      "skipped": 0,
+      "error": 0,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": false,
+    "assertion_sites_executed": [
+      40,
+      81,
+      105
+    ],
+    "assertion_observed": true,
+    "assertion_failure": true,
+    "returncode": 1,
+    "output": "FFF                                                                      [100%]\n=================================== FAILURES ===================================\n___________________________ test_read_item_defaults ____________________________\ntest_generated.py:40: in test_read_item_defaults\n    assert resp.status_code == 200, f\"PATCH failed: {resp.text}\"\nE   AssertionError: PATCH failed: Internal Server Error\nE   assert 500 == 200\nE    +  where 500 = <Response [500]>.status_code\n_____________________ test_update_item_preserves_defaults ______________________\ntest_generated.py:81: in test_update_item_preserves_defaults\n    assert resp.status_code == 200, f\"PATCH update failed: {resp.text}\"\nE   AssertionError: PATCH update failed: Internal Server Error\nE   assert 500 == 200\nE    +  where 500 = <Response [500]>.status_code\n_______________________ test_invalid_item_id_returns_422 _______________________\ntest_generated.py:105: in test_invalid_item_id_returns_422\n    assert resp.status_code == 422, (\nE   AssertionError: Expected 422 for invalid item_id, got 404\nE   assert 404 == 422\nE    +  where 404 = <Response [404]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_read_item_defaults - AssertionError: PATCH fai...\nFAILED test_generated.py::test_update_item_preserves_defaults - AssertionErro...\nFAILED test_generated.py::test_invalid_item_id_returns_422 - AssertionError: ...\n3 failed in 0.11s\n",
+    "collected": 3
+  },
+  "mutants": [],
+  "listed_mutants": 2,
+  "id": "F4-vague-traceable-20b-2",
+  "strategy": "traceable",
+  "model": "openai/gpt-oss-20b",
+  "wording": "vague",
+  "repeat": 2,
+  "generation_status": "returned",
+  "prompt_sha256": "45641102a34c7f676e58dcf992e16c51d51d1966601681b2845a4b24a8394188",
+  "source_sha256": "9d1231e93eeaa7b21cf71e2420790efbbcff397eb72f0b98ce1184cd4fc0f637"
+}

@@ -16,8 +16,10 @@ from contextlib import contextmanager
 from functools import wraps
 
 GROQ_MODEL_PRICING = {
-    "openai/gpt-oss-120b": (0.15, 0.60),
-    "openai/gpt-oss-20b": (0.075, 0.30),
+    # Current published non-cached Groq rates (USD per million tokens).
+    # https://console.groq.com/docs/models
+    "openai/gpt-oss-120b": (0.33, 0.71),
+    "openai/gpt-oss-20b": (0.17, 0.36),
     # Groq published Qwen 3.8 27B pricing, checked 2026-10-11.
     "qwen/qwen3.8-27b": (0.80, 4.00),
 }
@@ -101,7 +103,7 @@ class ChatCompletions:
             if endpoint_host != "api.groq.com" or model not in GROQ_MODEL_PRICING:
                 supported = ", ".join(sorted(GROQ_MODEL_PRICING))
                 raise ValueError(f"A hard cost cap is supported only for Groq models {supported}; verify pricing before using another model")
-            # Groq's published prices, checked 2026-10-10. Fail closed for other
+            # Use Groq's published non-cached rates. Fail closed for other
             # models rather than implying an unknown-cost cap.
             self.input_cost_per_million, self.output_cost_per_million = GROQ_MODEL_PRICING[model]
             self.project_budget_limit_usd = min(20.0, float(os.getenv("REQTEST_PROJECT_COST_LIMIT_USD", "20")))

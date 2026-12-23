@@ -1,0 +1,65 @@
+{
+  "case_id": "F4",
+  "service": "fastapi_items",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 3,
+    "assertion_sites": [
+      31,
+      35,
+      36,
+      37,
+      38,
+      42,
+      59,
+      63,
+      64,
+      67,
+      68,
+      69,
+      70,
+      74,
+      77,
+      78,
+      79,
+      80,
+      92
+    ],
+    "skip_sites": 0,
+    "trace_id_present": false
+  },
+  "reference": {
+    "status": "assertion_failure",
+    "counts": {
+      "passed": 1,
+      "failed": 2,
+      "skipped": 0,
+      "error": 0,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": false,
+    "assertion_sites_executed": [
+      31,
+      59,
+      92
+    ],
+    "assertion_observed": true,
+    "assertion_failure": true,
+    "returncode": 1,
+    "output": "FF.                                                                      [100%]\n=================================== FAILURES ===================================\n___________________________ test_read_item_defaults ____________________________\ntest_generated.py:31: in test_read_item_defaults\n    assert resp.status_code == 200, f\"Unexpected status {resp.status_code}: {resp.text}\"\nE   AssertionError: Unexpected status 500: Internal Server Error\nE   assert 500 == 200\nE    +  where 500 = <Response [500]>.status_code\n_____________________ test_update_item_and_verify_defaults _____________________\ntest_generated.py:59: in test_update_item_and_verify_defaults\n    assert resp.status_code == 200, f\"Patch failed: {resp.status_code} {resp.text}\"\nE   AssertionError: Patch failed: 500 Internal Server Error\nE   assert 500 == 200\nE    +  where 500 = <Response [500]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_read_item_defaults - AssertionError: Unexpecte...\nFAILED test_generated.py::test_update_item_and_verify_defaults - AssertionErr...\n2 failed, 1 passed in 0.09s\n",
+    "collected": 3
+  },
+  "mutants": [],
+  "listed_mutants": 2,
+  "id": "F4-fresh_basic-120b-3",
+  "strategy": "fresh_basic",
+  "model": "openai/gpt-oss-120b",
+  "wording": "vague",
+  "repeat": 3,
+  "generation_status": "returned",
+  "prompt_sha256": "387d37629cad2cdb985337514eabc30b95a43a1c59b6667d2d6d38f3e9fef595",
+  "source_sha256": "255c6edddd0c04c49aa1fcd495ce0f87621cde5774ede288d0ac1586db65a066"
+}

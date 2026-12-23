@@ -1,0 +1,128 @@
+{
+  "case_id": "T1",
+  "service": "flaskrestx_todos",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 2,
+    "assertion_sites": [
+      34,
+      37,
+      38,
+      42,
+      45,
+      55,
+      59,
+      60,
+      71,
+      73,
+      77,
+      83,
+      88,
+      90,
+      91
+    ],
+    "skip_sites": 0,
+    "trace_id_present": true
+  },
+  "reference": {
+    "status": "reference_pass",
+    "counts": {
+      "passed": 2,
+      "failed": 0,
+      "skipped": 0,
+      "error": 0,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": true,
+    "assertion_sites_executed": [
+      34,
+      37,
+      38,
+      42,
+      45,
+      55,
+      59,
+      60,
+      71,
+      73,
+      77,
+      83,
+      88,
+      90,
+      91
+    ],
+    "assertion_observed": true,
+    "assertion_failure": false,
+    "returncode": 0,
+    "output": "..                                                                       [100%]\n2 passed in 0.11s\n",
+    "collected": 2
+  },
+  "mutants": [
+    {
+      "mutant_id": "T1-no-store",
+      "status": "assertion_failure",
+      "counts": {
+        "passed": 0,
+        "failed": 2,
+        "skipped": 0,
+        "error": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "strict_pass": false,
+      "assertion_sites_executed": [
+        34,
+        37,
+        38,
+        42,
+        45,
+        55,
+        71,
+        73,
+        77,
+        83
+      ],
+      "assertion_observed": true,
+      "assertion_failure": true,
+      "returncode": 1,
+      "output": "FF                                                                       [100%]\n=================================== FAILURES ===================================\n___________________ test_create_todo_and_verify_persistence ____________________\ntest_generated.py:55: in test_create_todo_and_verify_persistence\n    assert matching, \"Created todo not found in the todo collection\"\nE   AssertionError: Created todo not found in the todo collection\nE   assert []\n_____________________ test_get_single_todo_after_creation ______________________\ntest_generated.py:83: in test_get_single_todo_after_creation\n    assert matching, \"Created todo not present in list\"\nE   AssertionError: Created todo not present in list\nE   assert []\n=========================== short test summary info ============================\nFAILED test_generated.py::test_create_todo_and_verify_persistence - Assertion...\nFAILED test_generated.py::test_get_single_todo_after_creation - AssertionErro...\n2 failed in 0.10s\n",
+      "collected": 2
+    },
+    {
+      "mutant_id": "T1-wrong-status",
+      "status": "assertion_failure",
+      "counts": {
+        "passed": 0,
+        "failed": 2,
+        "skipped": 0,
+        "error": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "strict_pass": false,
+      "assertion_sites_executed": [
+        34,
+        71
+      ],
+      "assertion_observed": true,
+      "assertion_failure": true,
+      "returncode": 1,
+      "output": "FF                                                                       [100%]\n=================================== FAILURES ===================================\n___________________ test_create_todo_and_verify_persistence ____________________\ntest_generated.py:34: in test_create_todo_and_verify_persistence\n    assert post_resp.status_code == 201, f\"Expected 201, got {post_resp.status_code}\"\nE   AssertionError: Expected 201, got 200\nE   assert 200 == 201\nE    +  where 200 = <Response [200]>.status_code\n_____________________ test_get_single_todo_after_creation ______________________\ntest_generated.py:71: in test_get_single_todo_after_creation\n    assert post_resp.status_code == 201\nE   assert 200 == 201\nE    +  where 200 = <Response [200]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_create_todo_and_verify_persistence - Assertion...\nFAILED test_generated.py::test_get_single_todo_after_creation - assert 200 ==...\n2 failed in 0.08s\n",
+      "collected": 2
+    }
+  ],
+  "listed_mutants": 2,
+  "id": "T1-vague-contract-120b-2",
+  "strategy": "contract",
+  "model": "openai/gpt-oss-120b",
+  "wording": "vague",
+  "repeat": 2,
+  "generation_status": "returned",
+  "prompt_sha256": "8c8ef574e3a0b36f5d0842c1fcfc5420ed80a0d3f8b9d5777d002480a535110c",
+  "source_sha256": "7f05d124fc8f18ecf3ae11350448edd9fd89bc324f3c9cf1716c45f27699198a"
+}

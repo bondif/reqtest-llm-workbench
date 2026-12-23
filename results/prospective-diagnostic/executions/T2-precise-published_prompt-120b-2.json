@@ -1,0 +1,70 @@
+{
+  "case_id": "T2",
+  "service": "flaskrestx_todos",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 1,
+    "assertion_sites": [
+      20,
+      23,
+      45,
+      66,
+      68,
+      69,
+      70,
+      77,
+      79,
+      80,
+      81,
+      88,
+      90,
+      91,
+      93
+    ],
+    "skip_sites": 0,
+    "trace_id_present": false
+  },
+  "reference": {
+    "status": "assertion_failure",
+    "counts": {
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "error": 0,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": false,
+    "assertion_sites_executed": [
+      66,
+      68,
+      69,
+      70,
+      77,
+      79,
+      80,
+      81,
+      88,
+      90,
+      91,
+      93
+    ],
+    "assertion_observed": true,
+    "assertion_failure": true,
+    "returncode": 1,
+    "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_______________ test_put_updates_task_and_preserves_other_todos ________________\ntest_generated.py:93: in test_put_updates_task_and_preserves_other_todos\n    assert todo2_body[\"task\"] == \"initial task 2\", \"GET todo2 task was unexpectedly modified\"\nE   AssertionError: GET todo2 task was unexpectedly modified\nE   assert '?????' == 'initial task 2'\nE     \nE     - initial task 2\nE     + ?????\n=========================== short test summary info ============================\nFAILED test_generated.py::test_put_updates_task_and_preserves_other_todos - A...\n1 failed in 0.09s\n",
+    "collected": 1
+  },
+  "mutants": [],
+  "listed_mutants": 2,
+  "id": "T2-precise-published_prompt-120b-2",
+  "strategy": "published_prompt",
+  "model": "openai/gpt-oss-120b",
+  "wording": "precise",
+  "repeat": 2,
+  "generation_status": "returned",
+  "prompt_sha256": "75f6075cc5ff2f450a469b9cf53724bfa394ef11bc08bb3d17679214e0361f5e",
+  "source_sha256": "f5bc47acbd68164d9889fbc55f5e1085e495e059268a865dc3f6465fd56ba7b5"
+}

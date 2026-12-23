@@ -21,3 +21,9 @@ results/raitg-four-app-comparison/
 tasks.db
 evaluation/.claude_resources.json
 /paper/
+
+# Transient diagnostic execution and budget files
+results/prospective-diagnostic/progress.json
+results/prospective-diagnostic/generation-finished
+results/prospective-diagnostic/budget/*.lock
+results/prospective-diagnostic/**/*.tmp

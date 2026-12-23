@@ -1,0 +1,111 @@
+{
+  "case_id": "T1",
+  "service": "flaskrestx_todos",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 2,
+    "assertion_sites": [
+      20,
+      26,
+      27,
+      36,
+      42,
+      45,
+      50
+    ],
+    "skip_sites": 0,
+    "trace_id_present": false
+  },
+  "reference": {
+    "status": "reference_pass",
+    "counts": {
+      "passed": 2,
+      "failed": 0,
+      "skipped": 0,
+      "error": 0,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": true,
+    "assertion_sites_executed": [
+      20,
+      26,
+      27,
+      36,
+      42,
+      45,
+      50
+    ],
+    "assertion_observed": true,
+    "assertion_failure": false,
+    "returncode": 0,
+    "output": "..                                                                       [100%]\n2 passed in 0.06s\n",
+    "collected": 2
+  },
+  "mutants": [
+    {
+      "mutant_id": "T1-no-store",
+      "status": "assertion_failure",
+      "counts": {
+        "passed": 1,
+        "failed": 1,
+        "skipped": 0,
+        "error": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "strict_pass": false,
+      "assertion_sites_executed": [
+        20,
+        26,
+        27,
+        36,
+        42,
+        45
+      ],
+      "assertion_observed": true,
+      "assertion_failure": true,
+      "returncode": 1,
+      "output": ".F                                                                       [100%]\n=================================== FAILURES ===================================\n________________________________ test_list_todo ________________________________\ntest_generated.py:45: in test_list_todo\n    assert matching_items, \"No todo with task 'Check invoices' found in list\"\nE   AssertionError: No todo with task 'Check invoices' found in list\nE   assert []\n=========================== short test summary info ============================\nFAILED test_generated.py::test_list_todo - AssertionError: No todo with task ...\n1 failed, 1 passed in 0.06s\n",
+      "collected": 2
+    },
+    {
+      "mutant_id": "T1-wrong-status",
+      "status": "assertion_failure",
+      "counts": {
+        "passed": 1,
+        "failed": 1,
+        "skipped": 0,
+        "error": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "strict_pass": false,
+      "assertion_sites_executed": [
+        20,
+        36,
+        42,
+        45,
+        50
+      ],
+      "assertion_observed": true,
+      "assertion_failure": true,
+      "returncode": 1,
+      "output": "F.                                                                       [100%]\n=================================== FAILURES ===================================\n_______________________________ test_create_todo _______________________________\ntest_generated.py:20: in test_create_todo\n    assert response.status_code == 201, f\"Expected 201, got {response.status_code}\"\nE   AssertionError: Expected 201, got 200\nE   assert 200 == 201\nE    +  where 200 = <Response [200]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_create_todo - AssertionError: Expected 201, go...\n1 failed, 1 passed in 0.06s\n",
+      "collected": 2
+    }
+  ],
+  "listed_mutants": 2,
+  "id": "T1-precise-basic-20b-3",
+  "strategy": "basic",
+  "model": "openai/gpt-oss-20b",
+  "wording": "precise",
+  "repeat": 3,
+  "generation_status": "returned",
+  "prompt_sha256": "96f7f4f5470abd07083ef3cfd1e6f53f8072058445d8ab60c65a71df33ea20f0",
+  "source_sha256": "3c51c2efd239b83fa39375e721b245ec69607020bf57b7c7be55bd58f2ed4255"
+}

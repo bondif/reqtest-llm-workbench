@@ -1,0 +1,109 @@
+{
+  "case_id": "F1",
+  "service": "fastapi_items",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 1,
+    "assertion_sites": [
+      67,
+      68,
+      70,
+      71,
+      75,
+      76,
+      77,
+      80,
+      81
+    ],
+    "skip_sites": 0,
+    "trace_id_present": false
+  },
+  "reference": {
+    "status": "reference_pass",
+    "counts": {
+      "passed": 1,
+      "failed": 0,
+      "skipped": 0,
+      "error": 0,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": true,
+    "assertion_sites_executed": [
+      67,
+      68,
+      70,
+      71,
+      75,
+      76,
+      77,
+      80,
+      81
+    ],
+    "assertion_observed": true,
+    "assertion_failure": false,
+    "returncode": 0,
+    "output": ".                                                                        [100%]\n1 passed in 0.19s\n",
+    "collected": 1
+  },
+  "mutants": [
+    {
+      "mutant_id": "F1-ignore-price",
+      "status": "assertion_failure",
+      "counts": {
+        "passed": 0,
+        "failed": 1,
+        "skipped": 0,
+        "error": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "strict_pass": false,
+      "assertion_sites_executed": [
+        67,
+        68
+      ],
+      "assertion_observed": true,
+      "assertion_failure": true,
+      "returncode": 1,
+      "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n____________ test_patch_updates_price_without_altering_other_fields ____________\ntest_generated.py:68: in test_patch_updates_price_without_altering_other_fields\n    assert patched_item.get(\"price\") == 12.75, \"Price was not updated\"\nE   AssertionError: Price was not updated\nE   assert 62.0 == 12.75\nE    +  where 62.0 = <built-in method get of dict object at 0x7d383e9e5080>('price')\nE    +    where <built-in method get of dict object at 0x7d383e9e5080> = {'description': 'initial description', 'name': 'Bar', 'price': 62.0, 'tags': ['test'], ...}.get\n=========================== short test summary info ============================\nFAILED test_generated.py::test_patch_updates_price_without_altering_other_fields\n1 failed in 0.18s\n",
+      "collected": 1
+    },
+    {
+      "mutant_id": "F1-reset-omitted",
+      "status": "assertion_failure",
+      "counts": {
+        "passed": 0,
+        "failed": 1,
+        "skipped": 0,
+        "error": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "strict_pass": false,
+      "assertion_sites_executed": [
+        67,
+        68,
+        70
+      ],
+      "assertion_observed": true,
+      "assertion_failure": true,
+      "returncode": 1,
+      "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n____________ test_patch_updates_price_without_altering_other_fields ____________\ntest_generated.py:70: in test_patch_updates_price_without_altering_other_fields\n    assert patched_item.get(\"name\") == \"Bar\", \"Name should remain unchanged\"\nE   AssertionError: Name should remain unchanged\nE   assert None == 'Bar'\nE    +  where None = <built-in method get of dict object at 0x74ea2f911540>('name')\nE    +    where <built-in method get of dict object at 0x74ea2f911540> = {'description': None, 'name': None, 'price': 12.75, 'tags': [], ...}.get\n=========================== short test summary info ============================\nFAILED test_generated.py::test_patch_updates_price_without_altering_other_fields\n1 failed in 0.18s\n",
+      "collected": 1
+    }
+  ],
+  "listed_mutants": 2,
+  "id": "F1-precise-basic-120b-3",
+  "strategy": "basic",
+  "model": "openai/gpt-oss-120b",
+  "wording": "precise",
+  "repeat": 3,
+  "generation_status": "returned",
+  "prompt_sha256": "368c25d24a9c71868dce24351dab0cbbb03bd190bee6f09d0627aa2423d9bd04",
+  "source_sha256": "9f1b0df831e6a0f30d1f20c737fe8f010c3a5afa8043151bdbb167ce6210a282"
+}

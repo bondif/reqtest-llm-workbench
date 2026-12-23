@@ -1,0 +1,39 @@
+{
+  "id": "F4-precise-basic-20b-3",
+  "case_id": "F4",
+  "wording": "precise",
+  "strategy": "basic",
+  "model": "openai/gpt-oss-20b",
+  "repeat": 3,
+  "prompt_sha256": "6ce3a570b3276ed2bca7dcaea986617d8d5d5e00234f096b5824d57fe1c70b24",
+  "prompt": "Write an executable self-contained Python pytest suite using requests for HTTP calls. Return Python code only. Use base URL http://127.0.0.1:8000. Do not skip tests or use external configuration.\nRequirement: GET /items/foo on the initial service must return status 200 and the default tax 10.5 and an empty tags list for the existing item Foo.\nOpenAPI or Swagger specification:\n{\"components\":{\"schemas\":{\"HTTPValidationError\":{\"properties\":{\"detail\":{\"items\":{\"$ref\":\"#/components/schemas/ValidationError\"},\"title\":\"Detail\",\"type\":\"array\"}},\"title\":\"HTTPValidationError\",\"type\":\"object\"},\"Item\":{\"properties\":{\"description\":{\"anyOf\":[{\"type\":\"string\"},{\"type\":\"null\"}],\"title\":\"Description\"},\"name\":{\"anyOf\":[{\"type\":\"string\"},{\"type\":\"null\"}],\"title\":\"Name\"},\"price\":{\"anyOf\":[{\"type\":\"number\"},{\"type\":\"null\"}],\"title\":\"Price\"},\"tags\":{\"default\":[],\"items\":{\"type\":\"string\"},\"title\":\"Tags\",\"type\":\"array\"},\"tax\":{\"default\":10.5,\"title\":\"Tax\",\"type\":\"number\"}},\"title\":\"Item\",\"type\":\"object\"},\"ValidationError\":{\"properties\":{\"loc\":{\"items\":{\"anyOf\":[{\"type\":\"string\"},{\"type\":\"integer\"}]},\"title\":\"Location\",\"type\":\"array\"},\"msg\":{\"title\":\"Message\",\"type\":\"string\"},\"type\":{\"title\":\"Error Type\",\"type\":\"string\"}},\"required\":[\"loc\",\"msg\",\"type\"],\"title\":\"ValidationError\",\"type\":\"object\"}}},\"info\":{\"title\":\"FastAPI\",\"version\":\"0.1.0\"},\"openapi\":\"3.1.0\",\"paths\":{\"/items/{item_id}\":{\"get\":{\"operationId\":\"read_item_items__item_id__get\",\"parameters\":[{\"in\":\"path\",\"name\":\"item_id\",\"required\":true,\"schema\":{\"title\":\"Item Id\",\"type\":\"string\"}}],\"responses\":{\"200\":{\"content\":{\"application/json\":{\"schema\":{\"$ref\":\"#/components/schemas/Item\"}}},\"description\":\"Successful Response\"},\"422\":{\"content\":{\"application/json\":{\"schema\":{\"$ref\":\"#/components/schemas/HTTPValidationError\"}}},\"description\":\"Validation Error\"}},\"summary\":\"Read Item\"},\"patch\":{\"operationId\":\"update_item_items__item_id__patch\",\"parameters\":[{\"in\":\"path\",\"name\":\"item_id\",\"required\":true,\"schema\":{\"title\":\"Item Id\",\"type\":\"string\"}}],\"requestBody\":{\"content\":{\"application/json\":{\"schema\":{\"$ref\":\"#/components/schemas/Item\"}}},\"required\":true},\"responses\":{\"200\":{\"content\":{\"application/json\":{\"schema\":{\"$ref\":\"#/components/schemas/Item\"}}},\"description\":\"Successful Response\"},\"422\":{\"content\":{\"application/json\":{\"schema\":{\"$ref\":\"#/components/schemas/HTTPValidationError\"}}},\"description\":\"Validation Error\"}},\"summary\":\"Update Item\"}}}}",
+  "generation_status": "returned",
+  "raw": "```python\n# test_items.py\nimport json\nimport pytest\nimport requests\n\nBASE_URL = \"http://127.0.0.1:8000\"\n\n@pytest.fixture(scope=\"session\")\ndef session():\n    \"\"\"Return a requests session for reuse.\"\"\"\n    return requests.Session()\n\ndef test_get_existing_item(session):\n    \"\"\"\n    Verify that a GET request to /items/foo returns:\n    - HTTP 200\n    - JSON body containing the default tax of 10.5\n    - An empty list for the tags field\n    \"\"\"\n    url = f\"{BASE_URL}/items/foo\"\n    response = session.get(url)\n\n    # Assert status code\n    assert response.status_code == 200, f\"Expected 200, got {response.status_code}\"\n\n    # Parse JSON\n    try:\n        data = response.json()\n    except json.JSONDecodeError as exc:\n        pytest.fail(f\"Response is not valid JSON: {exc}\")\n\n    # Assert required fields exist\n    for field in (\"name\", \"price\", \"tax\", \"tags\"):\n        assert field in data, f\"Missing field '{field}' in response\"\n\n    # Assert default tax\n    assert data[\"tax\"] == 10.5, f\"Expected tax 10.5, got {data['tax']}\"\n\n    # Assert tags is an empty list\n    assert isinstance(data[\"tags\"], list), \"tags should be a list\"\n    assert len(data[\"tags\"]) == 0, f\"Expected empty tags list, got {data['tags']}\"\n\n    # Optional: print the response for debugging\n    # print(json.dumps(data, indent=2))\n```",
+  "source": "# test_items.py\nimport json\nimport pytest\nimport requests\n\nBASE_URL = \"http://127.0.0.1:8000\"\n\n@pytest.fixture(scope=\"session\")\ndef session():\n    \"\"\"Return a requests session for reuse.\"\"\"\n    return requests.Session()\n\ndef test_get_existing_item(session):\n    \"\"\"\n    Verify that a GET request to /items/foo returns:\n    - HTTP 200\n    - JSON body containing the default tax of 10.5\n    - An empty list for the tags field\n    \"\"\"\n    url = f\"{BASE_URL}/items/foo\"\n    response = session.get(url)\n\n    # Assert status code\n    assert response.status_code == 200, f\"Expected 200, got {response.status_code}\"\n\n    # Parse JSON\n    try:\n        data = response.json()\n    except json.JSONDecodeError as exc:\n        pytest.fail(f\"Response is not valid JSON: {exc}\")\n\n    # Assert required fields exist\n    for field in (\"name\", \"price\", \"tax\", \"tags\"):\n        assert field in data, f\"Missing field '{field}' in response\"\n\n    # Assert default tax\n    assert data[\"tax\"] == 10.5, f\"Expected tax 10.5, got {data['tax']}\"\n\n    # Assert tags is an empty list\n    assert isinstance(data[\"tags\"], list), \"tags should be a list\"\n    assert len(data[\"tags\"]) == 0, f\"Expected empty tags list, got {data['tags']}\"\n\n    # Optional: print the response for debugging\n    # print(json.dumps(data, indent=2))\n",
+  "metadata": {
+    "latency_seconds": 1.220491399988532,
+    "usage": {
+      "queue_time": 0.122500269,
+      "prompt_tokens": 655,
+      "prompt_time": 0.040592105,
+      "completion_tokens": 384,
+      "completion_time": 0.513981598,
+      "total_tokens": 1039,
+      "total_time": 0.554573703,
+      "completion_tokens_details": {
+        "reasoning_tokens": 38
+      }
+    },
+    "finish_reason": "stop",
+    "message_fields": [
+      "content",
+      "reasoning",
+      "role"
+    ],
+    "reasoning_effort": "low",
+    "json_mode": false,
+    "json_schema": false,
+    "estimated_cost_usd": 0.00024959000000000005
+  },
+  "timestamp_utc": "2026-12-23T19:56:58.904855+00:00"
+}

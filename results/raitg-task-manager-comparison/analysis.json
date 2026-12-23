@@ -1,0 +1,201 @@
+{
+  "sample_n_requirements": 40,
+  "sample_n_mutants": 54,
+  "bootstrap_replicates": 10000,
+  "bootstrap_seed": 20261010,
+  "arm_summaries": {
+    "raitg_reqonly": {
+      "valid_requirements": 2,
+      "valid_rate": 0.05,
+      "mean_requirement_mutant_kill_rate": 0.0018518518518518517,
+      "mutants_killed_by_any_valid_test": 4,
+      "mutants": 54,
+      "invalid_over_60s_or_empty": [
+        "R-TASK-006",
+        "R-TASK-008",
+        "R-TASK-011",
+        "R-TASK-012",
+        "R-TASK-013",
+        "R-TASK-014",
+        "R-TASK-015",
+        "R-TASK-017",
+        "R-TASK-018",
+        "R-TASK-019",
+        "R-TASK-022",
+        "R-TASK-023",
+        "R-TASK-027",
+        "R-TASK-038",
+        "R-TASK-039",
+        "R-TASK-040"
+      ]
+    },
+    "raitg_full": {
+      "valid_requirements": 2,
+      "valid_rate": 0.05,
+      "mean_requirement_mutant_kill_rate": 0.0032407407407407406,
+      "mutants_killed_by_any_valid_test": 5,
+      "mutants": 54,
+      "invalid_over_60s_or_empty": [
+        "R-TASK-003",
+        "R-TASK-008",
+        "R-TASK-010",
+        "R-TASK-011",
+        "R-TASK-012",
+        "R-TASK-013",
+        "R-TASK-014",
+        "R-TASK-015",
+        "R-TASK-016",
+        "R-TASK-020",
+        "R-TASK-022",
+        "R-TASK-023",
+        "R-TASK-024",
+        "R-TASK-025",
+        "R-TASK-026",
+        "R-TASK-027",
+        "R-TASK-028",
+        "R-TASK-030",
+        "R-TASK-033",
+        "R-TASK-036",
+        "R-TASK-038",
+        "R-TASK-039",
+        "R-TASK-040"
+      ]
+    },
+    "reqtest_traceable": {
+      "valid_requirements": 30,
+      "valid_rate": 0.75,
+      "mean_requirement_mutant_kill_rate": 0.06481481481481481,
+      "mutants_killed_by_any_valid_test": 22,
+      "mutants": 54,
+      "invalid_over_60s_or_empty": [
+        "R-TASK-021",
+        "R-TASK-025"
+      ]
+    },
+    "reqtest_contract": {
+      "valid_requirements": 32,
+      "valid_rate": 0.8,
+      "mean_requirement_mutant_kill_rate": 0.07592592592592592,
+      "mutants_killed_by_any_valid_test": 22,
+      "mutants": 54,
+      "invalid_over_60s_or_empty": [
+        "R-TASK-040"
+      ]
+    },
+    "raitg_published_reqonly": {
+      "valid_requirements": 31,
+      "valid_rate": 0.775,
+      "mean_requirement_mutant_kill_rate": 0.020833333333333332,
+      "mutants_killed_by_any_valid_test": 17,
+      "mutants": 54,
+      "invalid_over_60s_or_empty": []
+    },
+    "raitg_published_full": {
+      "valid_requirements": 29,
+      "valid_rate": 0.725,
+      "mean_requirement_mutant_kill_rate": 0.08009259259259259,
+      "mutants_killed_by_any_valid_test": 53,
+      "mutants": 54,
+      "invalid_over_60s_or_empty": []
+    }
+  },
+  "primary_comparisons": {
+    "reqtest_traceable_minus_raitg_reqonly": {
+      "mean_paired_requirement_mutant_kill_rate_difference": 0.06296296296296296,
+      "paired_bootstrap_95pct_percentile_CI": [
+        0.04212962962962963,
+        0.08472222222222223
+      ],
+      "positive_ties_negative_requirements": {
+        "positive": 25,
+        "tie": 14,
+        "negative": 1
+      },
+      "valid_rate_difference": 0.7,
+      "valid_rate_bootstrap_95pct_percentile_CI": [
+        0.55,
+        0.825
+      ],
+      "preregistered_advantage_criterion_met": true,
+      "exploratory_only": false
+    },
+    "reqtest_traceable_minus_raitg_full": {
+      "mean_paired_requirement_mutant_kill_rate_difference": 0.06157407407407407,
+      "paired_bootstrap_95pct_percentile_CI": [
+        0.041666666666666664,
+        0.08194444444444444
+      ],
+      "positive_ties_negative_requirements": {
+        "positive": 24,
+        "tie": 16,
+        "negative": 0
+      },
+      "valid_rate_difference": 0.7,
+      "valid_rate_bootstrap_95pct_percentile_CI": [
+        0.55,
+        0.825
+      ],
+      "preregistered_advantage_criterion_met": true,
+      "exploratory_only": false
+    }
+  },
+  "secondary_posthoc_comparisons": {
+    "reqtest_traceable_minus_raitg_published_reqonly": {
+      "mean_paired_requirement_mutant_kill_rate_difference": 0.043981481481481476,
+      "paired_bootstrap_95pct_percentile_CI": [
+        0.017129629629629627,
+        0.07037037037037037
+      ],
+      "positive_ties_negative_requirements": {
+        "positive": 21,
+        "tie": 15,
+        "negative": 4
+      },
+      "valid_rate_difference": -0.025,
+      "valid_rate_bootstrap_95pct_percentile_CI": [
+        -0.2,
+        0.15
+      ],
+      "preregistered_advantage_criterion_met": false,
+      "exploratory_only": true
+    },
+    "reqtest_traceable_minus_raitg_published_full": {
+      "mean_paired_requirement_mutant_kill_rate_difference": -0.015277777777777784,
+      "paired_bootstrap_95pct_percentile_CI": [
+        -0.10370370370370371,
+        0.05740740740740741
+      ],
+      "positive_ties_negative_requirements": {
+        "positive": 20,
+        "tie": 13,
+        "negative": 7
+      },
+      "valid_rate_difference": 0.025,
+      "valid_rate_bootstrap_95pct_percentile_CI": [
+        -0.175,
+        0.2
+      ],
+      "preregistered_advantage_criterion_met": false,
+      "exploratory_only": true
+    }
+  },
+  "within_reqtest_strategy_comparison": {
+    "comparison": "reqtest_contract_minus_reqtest_traceable",
+    "mean_paired_requirement_mutant_kill_rate_difference": 0.01111111111111111,
+    "paired_bootstrap_95pct_percentile_CI": [
+      -0.00972222222222222,
+      0.034722222222222224
+    ],
+    "valid_rate_difference": 0.05,
+    "valid_rate_bootstrap_95pct_percentile_CI": [
+      -0.1,
+      0.2
+    ],
+    "exploratory_only": true
+  },
+  "limitations": [
+    "Post-hoc public corpus previously used by RAITG; not an independent holdout.",
+    "Single benchmark application and single model.",
+    "Cluster bootstrap resamples requirements, not independently generated model seeds."
+  ]
+}

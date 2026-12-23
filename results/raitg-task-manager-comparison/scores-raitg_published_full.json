@@ -1,0 +1,907 @@
+{
+  "summary": {
+    "mutants": 54,
+    "killed": 53,
+    "valid_requirements": 29,
+    "requirements": 40,
+    "invalid_over_60s_or_empty": [],
+    "baseline_returncode": 2
+  },
+  "requirements": {
+    "R-TASK-001": {
+      "valid_on_original": true,
+      "killed_mutants": []
+    },
+    "R-TASK-002": {
+      "valid_on_original": true,
+      "killed_mutants": []
+    },
+    "R-TASK-003": {
+      "valid_on_original": true,
+      "killed_mutants": [
+        "SUT4-M0012",
+        "SUT4-M0025"
+      ]
+    },
+    "R-TASK-004": {
+      "valid_on_original": true,
+      "killed_mutants": [
+        "SUT4-M0001",
+        "SUT4-M0002",
+        "SUT4-M0003",
+        "SUT4-M0004",
+        "SUT4-M0005",
+        "SUT4-M0006",
+        "SUT4-M0007",
+        "SUT4-M0008",
+        "SUT4-M0009",
+        "SUT4-M0010",
+        "SUT4-M0011",
+        "SUT4-M0012",
+        "SUT4-M0013",
+        "SUT4-M0014",
+        "SUT4-M0015",
+        "SUT4-M0016",
+        "SUT4-M0017",
+        "SUT4-M0018",
+        "SUT4-M0019",
+        "SUT4-M0020",
+        "SUT4-M0021",
+        "SUT4-M0022",
+        "SUT4-M0023",
+        "SUT4-M0024",
+        "SUT4-M0025",
+        "SUT4-M0026",
+        "SUT4-M0027",
+        "SUT4-M0028",
+        "SUT4-M0029",
+        "SUT4-M0030",
+        "SUT4-M0031",
+        "SUT4-M0032",
+        "SUT4-M0033",
+        "SUT4-M0034",
+        "SUT4-M0035",
+        "SUT4-M0036",
+        "SUT4-M0037",
+        "SUT4-M0038",
+        "SUT4-M0039",
+        "SUT4-M0040",
+        "SUT4-M0041",
+        "SUT4-M0042",
+        "SUT4-M0043",
+        "SUT4-M0044",
+        "SUT4-M0045",
+        "SUT4-M0046",
+        "SUT4-M0048",
+        "SUT4-M0049",
+        "SUT4-M0050",
+        "SUT4-M0051",
+        "SUT4-M0052",
+        "SUT4-M0053",
+        "SUT4-M0054"
+      ]
+    },
+    "R-TASK-005": {
+      "valid_on_original": true,
+      "killed_mutants": [
+        "SUT4-M0005",
+        "SUT4-M0006",
+        "SUT4-M0007",
+        "SUT4-M0008",
+        "SUT4-M0009",
+        "SUT4-M0010",
+        "SUT4-M0011",
+        "SUT4-M0012",
+        "SUT4-M0013",
+        "SUT4-M0014",
+        "SUT4-M0015",
+        "SUT4-M0016",
+        "SUT4-M0017",
+        "SUT4-M0018",
+        "SUT4-M0019",
+        "SUT4-M0020",
+        "SUT4-M0021",
+        "SUT4-M0022",
+        "SUT4-M0023",
+        "SUT4-M0024",
+        "SUT4-M0025",
+        "SUT4-M0026",
+        "SUT4-M0027",
+        "SUT4-M0028",
+        "SUT4-M0029",
+        "SUT4-M0030",
+        "SUT4-M0031",
+        "SUT4-M0032",
+        "SUT4-M0033",
+        "SUT4-M0034",
+        "SUT4-M0035",
+        "SUT4-M0036",
+        "SUT4-M0037",
+        "SUT4-M0038",
+        "SUT4-M0039",
+        "SUT4-M0040",
+        "SUT4-M0041",
+        "SUT4-M0042",
+        "SUT4-M0043",
+        "SUT4-M0044",
+        "SUT4-M0045",
+        "SUT4-M0046",
+        "SUT4-M0048",
+        "SUT4-M0049",
+        "SUT4-M0050",
+        "SUT4-M0051",
+        "SUT4-M0052",
+        "SUT4-M0053",
+        "SUT4-M0054"
+      ]
+    },
+    "R-TASK-006": {
+      "valid_on_original": true,
+      "killed_mutants": [
+        "SUT4-M0005",
+        "SUT4-M0006",
+        "SUT4-M0013",
+        "SUT4-M0024"
+      ]
+    },
+    "R-TASK-007": {
+      "valid_on_original": true,
+      "killed_mutants": [
+        "SUT4-M0002",
+        "SUT4-M0005",
+        "SUT4-M0007",
+        "SUT4-M0008",
+        "SUT4-M0009",
+        "SUT4-M0010",
+        "SUT4-M0013",
+        "SUT4-M0024"
+      ]
+    },
+    "R-TASK-008": {
+      "valid_on_original": true,
+      "killed_mutants": []
+    },
+    "R-TASK-009": {
+      "valid_on_original": true,
+      "killed_mutants": [
+        "SUT4-M0005",
+        "SUT4-M0006",
+        "SUT4-M0007",
+        "SUT4-M0008",
+        "SUT4-M0009",
+        "SUT4-M0010",
+        "SUT4-M0011",
+        "SUT4-M0012",
+        "SUT4-M0013",
+        "SUT4-M0014",
+        "SUT4-M0015",
+        "SUT4-M0016",
+        "SUT4-M0017",
+        "SUT4-M0018",
+        "SUT4-M0019",
+        "SUT4-M0020",
+        "SUT4-M0021",
+        "SUT4-M0022",
+        "SUT4-M0023",
+        "SUT4-M0024",
+        "SUT4-M0025",
+        "SUT4-M0026",
+        "SUT4-M0027",
+        "SUT4-M0028",
+        "SUT4-M0029",
+        "SUT4-M0030",
+        "SUT4-M0031",
+        "SUT4-M0032",
+        "SUT4-M0033",
+        "SUT4-M0034",
+        "SUT4-M0035",
+        "SUT4-M0036",
+        "SUT4-M0037",
+        "SUT4-M0038",
+        "SUT4-M0039",
+        "SUT4-M0040",
+        "SUT4-M0041",
+        "SUT4-M0042",
+        "SUT4-M0043",
+        "SUT4-M0044",
+        "SUT4-M0045",
+        "SUT4-M0046",
+        "SUT4-M0048",
+        "SUT4-M0049",
+        "SUT4-M0050",
+        "SUT4-M0051",
+        "SUT4-M0052",
+        "SUT4-M0053",
+        "SUT4-M0054"
+      ]
+    },
+    "R-TASK-010": {
+      "valid_on_original": true,
+      "killed_mutants": []
+    },
+    "R-TASK-011": {
+      "valid_on_original": true,
+      "killed_mutants": []
+    },
+    "R-TASK-012": {
+      "valid_on_original": true,
+      "killed_mutants": []
+    },
+    "R-TASK-013": {
+      "valid_on_original": false,
+      "killed_mutants": []
+    },
+    "R-TASK-014": {
+      "valid_on_original": true,
+      "killed_mutants": []
+    },
+    "R-TASK-015": {
+      "valid_on_original": false,
+      "killed_mutants": []
+    },
+    "R-TASK-016": {
+      "valid_on_original": true,
+      "killed_mutants": [
+        "SUT4-M0012",
+        "SUT4-M0014",
+        "SUT4-M0018",
+        "SUT4-M0023",
+        "SUT4-M0025",
+        "SUT4-M0046",
+        "SUT4-M0051"
+      ]
+    },
+    "R-TASK-017": {
+      "valid_on_original": true,
+      "killed_mutants": []
+    },
+    "R-TASK-018": {
+      "valid_on_original": true,
+      "killed_mutants": [
+        "SUT4-M0011"
+      ]
+    },
+    "R-TASK-019": {
+      "valid_on_original": true,
+      "killed_mutants": []
+    },
+    "R-TASK-020": {
+      "valid_on_original": true,
+      "killed_mutants": []
+    },
+    "R-TASK-021": {
+      "valid_on_original": true,
+      "killed_mutants": []
+    },
+    "R-TASK-022": {
+      "valid_on_original": true,
+      "killed_mutants": []
+    },
+    "R-TASK-023": {
+      "valid_on_original": false,
+      "killed_mutants": []
+    },
+    "R-TASK-024": {
+      "valid_on_original": true,
+      "killed_mutants": []
+    },
+    "R-TASK-025": {
+      "valid_on_original": false,
+      "killed_mutants": []
+    },
+    "R-TASK-026": {
+      "valid_on_original": true,
+      "killed_mutants": []
+    },
+    "R-TASK-027": {
+      "valid_on_original": true,
+      "killed_mutants": []
+    },
+    "R-TASK-028": {
+      "valid_on_original": false,
+      "killed_mutants": []
+    },
+    "R-TASK-029": {
+      "valid_on_original": true,
+      "killed_mutants": []
+    },
+    "R-TASK-030": {
+      "valid_on_original": false,
+      "killed_mutants": []
+    },
+    "R-TASK-031": {
+      "valid_on_original": true,
+      "killed_mutants": []
+    },
+    "R-TASK-032": {
+      "valid_on_original": true,
+      "killed_mutants": []
+    },
+    "R-TASK-033": {
+      "valid_on_original": true,
+      "killed_mutants": []
+    },
+    "R-TASK-034": {
+      "valid_on_original": false,
+      "killed_mutants": []
+    },
+    "R-TASK-035": {
+      "valid_on_original": false,
+      "killed_mutants": []
+    },
+    "R-TASK-036": {
+      "valid_on_original": false,
+      "killed_mutants": []
+    },
+    "R-TASK-037": {
+      "valid_on_original": true,
+      "killed_mutants": []
+    },
+    "R-TASK-038": {
+      "valid_on_original": false,
+      "killed_mutants": []
+    },
+    "R-TASK-039": {
+      "valid_on_original": false,
+      "killed_mutants": []
+    },
+    "R-TASK-040": {
+      "valid_on_original": true,
+      "killed_mutants": []
+    }
+  },
+  "mutants": [
+    {
+      "mutant_id": "SUT4-M0001",
+      "killed": true,
+      "failing_requirements": [
+        "R-TASK-004"
+      ],
+      "pytest_returncode": 2
+    },
+    {
+      "mutant_id": "SUT4-M0002",
+      "killed": true,
+      "failing_requirements": [
+        "R-TASK-004",
+        "R-TASK-007"
+      ],
+      "pytest_returncode": 2
+    },
+    {
+      "mutant_id": "SUT4-M0003",
+      "killed": true,
+      "failing_requirements": [
+        "R-TASK-004"
+      ],
+      "pytest_returncode": 2
+    },
+    {
+      "mutant_id": "SUT4-M0004",
+      "killed": true,
+      "failing_requirements": [
+        "R-TASK-004"
+      ],
+      "pytest_returncode": 2
+    },
+    {
+      "mutant_id": "SUT4-M0005",
+      "killed": true,
+      "failing_requirements": [
+        "R-TASK-004",
+        "R-TASK-005",
+        "R-TASK-006",
+        "R-TASK-007",
+        "R-TASK-009"
+      ],
+      "pytest_returncode": 2
+    },
+    {
+      "mutant_id": "SUT4-M0006",
+      "killed": true,
+      "failing_requirements": [
+        "R-TASK-004",
+        "R-TASK-005",
+        "R-TASK-006",
+        "R-TASK-009"
+      ],
+      "pytest_returncode": 2
+    },
+    {
+      "mutant_id": "SUT4-M0007",
+      "killed": true,
+      "failing_requirements": [
+        "R-TASK-004",
+        "R-TASK-005",
+        "R-TASK-007",
+        "R-TASK-009"
+      ],
+      "pytest_returncode": 2
+    },
+    {
+      "mutant_id": "SUT4-M0008",
+      "killed": true,
+      "failing_requirements": [
+        "R-TASK-004",
+        "R-TASK-005",
+        "R-TASK-007",
+        "R-TASK-009"
+      ],
+      "pytest_returncode": 2
+    },
+    {
+      "mutant_id": "SUT4-M0009",
+      "killed": true,
+      "failing_requirements": [
+        "R-TASK-004",
+        "R-TASK-005",
+        "R-TASK-007",
+        "R-TASK-009"
+      ],
+      "pytest_returncode": 2
+    },
+    {
+      "mutant_id": "SUT4-M0010",
+      "killed": true,
+      "failing_requirements": [
+        "R-TASK-004",
+        "R-TASK-005",
+        "R-TASK-007",
+        "R-TASK-009"
+      ],
+      "pytest_returncode": 2
+    },
+    {
+      "mutant_id": "SUT4-M0011",
+      "killed": true,
+      "failing_requirements": [
+        "R-TASK-004",
+        "R-TASK-005",
+        "R-TASK-009",
+        "R-TASK-018"
+      ],
+      "pytest_returncode": 2
+    },
+    {
+      "mutant_id": "SUT4-M0012",
+      "killed": true,
+      "failing_requirements": [
+        "R-TASK-003",
+        "R-TASK-004",
+        "R-TASK-005",
+        "R-TASK-009",
+        "R-TASK-016"
+      ],
+      "pytest_returncode": 2
+    },
+    {
+      "mutant_id": "SUT4-M0013",
+      "killed": true,
+      "failing_requirements": [
+        "R-TASK-004",
+        "R-TASK-005",
+        "R-TASK-006",
+        "R-TASK-007",
+        "R-TASK-009"
+      ],
+      "pytest_returncode": 2
+    },
+    {
+      "mutant_id": "SUT4-M0014",
+      "killed": true,
+      "failing_requirements": [
+        "R-TASK-004",
+        "R-TASK-005",
+        "R-TASK-009",
+        "R-TASK-016"
+      ],
+      "pytest_returncode": 2
+    },
+    {
+      "mutant_id": "SUT4-M0015",
+      "killed": true,
+      "failing_requirements": [
+        "R-TASK-004",
+        "R-TASK-005",
+        "R-TASK-009"
+      ],
+      "pytest_returncode": 2
+    },
+    {
+      "mutant_id": "SUT4-M0016",
+      "killed": true,
+      "failing_requirements": [
+        "R-TASK-004",
+        "R-TASK-005",
+        "R-TASK-009"
+      ],
+      "pytest_returncode": 2
+    },
+    {
+      "mutant_id": "SUT4-M0017",
+      "killed": true,
+      "failing_requirements": [
+        "R-TASK-004",
+        "R-TASK-005",
+        "R-TASK-009"
+      ],
+      "pytest_returncode": 2
+    },
+    {
+      "mutant_id": "SUT4-M0018",
+      "killed": true,
+      "failing_requirements": [
+        "R-TASK-004",
+        "R-TASK-005",
+        "R-TASK-009",
+        "R-TASK-016"
+      ],
+      "pytest_returncode": 2
+    },
+    {
+      "mutant_id": "SUT4-M0019",
+      "killed": true,
+      "failing_requirements": [
+        "R-TASK-004",
+        "R-TASK-005",
+        "R-TASK-009"
+      ],
+      "pytest_returncode": 2
+    },
+    {
+      "mutant_id": "SUT4-M0020",
+      "killed": true,
+      "failing_requirements": [
+        "R-TASK-004",
+        "R-TASK-005",
+        "R-TASK-009"
+      ],
+      "pytest_returncode": 2
+    },
+    {
+      "mutant_id": "SUT4-M0021",
+      "killed": true,
+      "failing_requirements": [
+        "R-TASK-004",
+        "R-TASK-005",
+        "R-TASK-009"
+      ],
+      "pytest_returncode": 2
+    },
+    {
+      "mutant_id": "SUT4-M0022",
+      "killed": true,
+      "failing_requirements": [
+        "R-TASK-004",
+        "R-TASK-005",
+        "R-TASK-009"
+      ],
+      "pytest_returncode": 2
+    },
+    {
+      "mutant_id": "SUT4-M0023",
+      "killed": true,
+      "failing_requirements": [
+        "R-TASK-004",
+        "R-TASK-005",
+        "R-TASK-009",
+        "R-TASK-016"
+      ],
+      "pytest_returncode": 2
+    },
+    {
+      "mutant_id": "SUT4-M0024",
+      "killed": true,
+      "failing_requirements": [
+        "R-TASK-004",
+        "R-TASK-005",
+        "R-TASK-006",
+        "R-TASK-007",
+        "R-TASK-009"
+      ],
+      "pytest_returncode": 2
+    },
+    {
+      "mutant_id": "SUT4-M0025",
+      "killed": true,
+      "failing_requirements": [
+        "R-TASK-003",
+        "R-TASK-004",
+        "R-TASK-005",
+        "R-TASK-009",
+        "R-TASK-016"
+      ],
+      "pytest_returncode": 2
+    },
+    {
+      "mutant_id": "SUT4-M0026",
+      "killed": true,
+      "failing_requirements": [
+        "R-TASK-004",
+        "R-TASK-005",
+        "R-TASK-009"
+      ],
+      "pytest_returncode": 2
+    },
+    {
+      "mutant_id": "SUT4-M0027",
+      "killed": true,
+      "failing_requirements": [
+        "R-TASK-004",
+        "R-TASK-005",
+        "R-TASK-009"
+      ],
+      "pytest_returncode": 2
+    },
+    {
+      "mutant_id": "SUT4-M0028",
+      "killed": true,
+      "failing_requirements": [
+        "R-TASK-004",
+        "R-TASK-005",
+        "R-TASK-009"
+      ],
+      "pytest_returncode": 2
+    },
+    {
+      "mutant_id": "SUT4-M0029",
+      "killed": true,
+      "failing_requirements": [
+        "R-TASK-004",
+        "R-TASK-005",
+        "R-TASK-009"
+      ],
+      "pytest_returncode": 2
+    },
+    {
+      "mutant_id": "SUT4-M0030",
+      "killed": true,
+      "failing_requirements": [
+        "R-TASK-004",
+        "R-TASK-005",
+        "R-TASK-009"
+      ],
+      "pytest_returncode": 2
+    },
+    {
+      "mutant_id": "SUT4-M0031",
+      "killed": true,
+      "failing_requirements": [
+        "R-TASK-004",
+        "R-TASK-005",
+        "R-TASK-009"
+      ],
+      "pytest_returncode": 2
+    },
+    {
+      "mutant_id": "SUT4-M0032",
+      "killed": true,
+      "failing_requirements": [
+        "R-TASK-004",
+        "R-TASK-005",
+        "R-TASK-009"
+      ],
+      "pytest_returncode": 2
+    },
+    {
+      "mutant_id": "SUT4-M0033",
+      "killed": true,
+      "failing_requirements": [
+        "R-TASK-004",
+        "R-TASK-005",
+        "R-TASK-009"
+      ],
+      "pytest_returncode": 2
+    },
+    {
+      "mutant_id": "SUT4-M0034",
+      "killed": true,
+      "failing_requirements": [
+        "R-TASK-004",
+        "R-TASK-005",
+        "R-TASK-009"
+      ],
+      "pytest_returncode": 2
+    },
+    {
+      "mutant_id": "SUT4-M0035",
+      "killed": true,
+      "failing_requirements": [
+        "R-TASK-004",
+        "R-TASK-005",
+        "R-TASK-009"
+      ],
+      "pytest_returncode": 2
+    },
+    {
+      "mutant_id": "SUT4-M0036",
+      "killed": true,
+      "failing_requirements": [
+        "R-TASK-004",
+        "R-TASK-005",
+        "R-TASK-009"
+      ],
+      "pytest_returncode": 2
+    },
+    {
+      "mutant_id": "SUT4-M0037",
+      "killed": true,
+      "failing_requirements": [
+        "R-TASK-004",
+        "R-TASK-005",
+        "R-TASK-009"
+      ],
+      "pytest_returncode": 2
+    },
+    {
+      "mutant_id": "SUT4-M0038",
+      "killed": true,
+      "failing_requirements": [
+        "R-TASK-004",
+        "R-TASK-005",
+        "R-TASK-009"
+      ],
+      "pytest_returncode": 2
+    },
+    {
+      "mutant_id": "SUT4-M0039",
+      "killed": true,
+      "failing_requirements": [
+        "R-TASK-004",
+        "R-TASK-005",
+        "R-TASK-009"
+      ],
+      "pytest_returncode": 2
+    },
+    {
+      "mutant_id": "SUT4-M0040",
+      "killed": true,
+      "failing_requirements": [
+        "R-TASK-004",
+        "R-TASK-005",
+        "R-TASK-009"
+      ],
+      "pytest_returncode": 2
+    },
+    {
+      "mutant_id": "SUT4-M0041",
+      "killed": true,
+      "failing_requirements": [
+        "R-TASK-004",
+        "R-TASK-005",
+        "R-TASK-009"
+      ],
+      "pytest_returncode": 2
+    },
+    {
+      "mutant_id": "SUT4-M0042",
+      "killed": true,
+      "failing_requirements": [
+        "R-TASK-004",
+        "R-TASK-005",
+        "R-TASK-009"
+      ],
+      "pytest_returncode": 2
+    },
+    {
+      "mutant_id": "SUT4-M0043",
+      "killed": true,
+      "failing_requirements": [
+        "R-TASK-004",
+        "R-TASK-005",
+        "R-TASK-009"
+      ],
+      "pytest_returncode": 2
+    },
+    {
+      "mutant_id": "SUT4-M0044",
+      "killed": true,
+      "failing_requirements": [
+        "R-TASK-004",
+        "R-TASK-005",
+        "R-TASK-009"
+      ],
+      "pytest_returncode": 2
+    },
+    {
+      "mutant_id": "SUT4-M0045",
+      "killed": true,
+      "failing_requirements": [
+        "R-TASK-004",
+        "R-TASK-005",
+        "R-TASK-009"
+      ],
+      "pytest_returncode": 2
+    },
+    {
+      "mutant_id": "SUT4-M0046",
+      "killed": true,
+      "failing_requirements": [
+        "R-TASK-004",
+        "R-TASK-005",
+        "R-TASK-009",
+        "R-TASK-016"
+      ],
+      "pytest_returncode": 2
+    },
+    {
+      "mutant_id": "SUT4-M0047",
+      "killed": false,
+      "failing_requirements": [],
+      "pytest_returncode": 4
+    },
+    {
+      "mutant_id": "SUT4-M0048",
+      "killed": true,
+      "failing_requirements": [
+        "R-TASK-004",
+        "R-TASK-005",
+        "R-TASK-009"
+      ],
+      "pytest_returncode": 2
+    },
+    {
+      "mutant_id": "SUT4-M0049",
+      "killed": true,
+      "failing_requirements": [
+        "R-TASK-004",
+        "R-TASK-005",
+        "R-TASK-009"
+      ],
+      "pytest_returncode": 2
+    },
+    {
+      "mutant_id": "SUT4-M0050",
+      "killed": true,
+      "failing_requirements": [
+        "R-TASK-004",
+        "R-TASK-005",
+        "R-TASK-009"
+      ],
+      "pytest_returncode": 2
+    },
+    {
+      "mutant_id": "SUT4-M0051",
+      "killed": true,
+      "failing_requirements": [
+        "R-TASK-004",
+        "R-TASK-005",
+        "R-TASK-009",
+        "R-TASK-016"
+      ],
+      "pytest_returncode": 2
+    },
+    {
+      "mutant_id": "SUT4-M0052",
+      "killed": true,
+      "failing_requirements": [
+        "R-TASK-004",
+        "R-TASK-005",
+        "R-TASK-009"
+      ],
+      "pytest_returncode": 2
+    },
+    {
+      "mutant_id": "SUT4-M0053",
+      "killed": true,
+      "failing_requirements": [
+        "R-TASK-004",
+        "R-TASK-005",
+        "R-TASK-009"
+      ],
+      "pytest_returncode": 2
+    },
+    {
+      "mutant_id": "SUT4-M0054",
+      "killed": true,
+      "failing_requirements": [
+        "R-TASK-004",
+        "R-TASK-005",
+        "R-TASK-009"
+      ],
+      "pytest_returncode": 2
+    }
+  ],
+  "baseline_stdout": "\n============================== warnings summary ===============================\n..\\..\\..\\..\\data\\cache\\raitg-venv\\Lib\\site-packages\\fastapi\\testclient.py:1\n  C:\\Users\\Mohamed\\Desktop\\softwarex_st_llm_paper\\data\\cache\\raitg-venv\\Lib\\site-packages\\fastapi\\testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\napp\\database.py:18\n  C:\\Users\\Mohamed\\Desktop\\softwarex_st_llm_paper\\results\\raitg-task-manager-comparison\\scoring-sut\\raitg_published_full\\app\\database.py:18: MovedIn20Warning: The ``declarative_base()`` function is now available as sqlalchemy.orm.declarative_base(). (deprecated since: 2.0) (Background on SQLAlchemy 2.0 at: https://sqlalche.me/e/b8d9)\n    Base = declarative_base()\n\napp\\schemas.py:25\n  C:\\Users\\Mohamed\\Desktop\\softwarex_st_llm_paper\\results\\raitg-task-manager-comparison\\scoring-sut\\raitg_published_full\\app\\schemas.py:25: PydanticDeprecatedSince20: Support for class-based `config` is deprecated, use ConfigDict instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.14/migration/\n    class Task(TaskBase):\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nERROR ..\\..\\suites\\raitg_published_full\\test_r-task-013.py - PermissionError:...\nERROR ..\\..\\suites\\raitg_published_full\\test_r-task-015.py - assert 200 == 422\nERROR ..\\..\\suites\\raitg_published_full\\test_r-task-023.py - sqlalchemy.exc.O...\nERROR ..\\..\\suites\\raitg_published_full\\test_r-task-025.py - sqlalchemy.exc.O...\nERROR ..\\..\\suites\\raitg_published_full\\test_r-task-028.py - sqlalchemy.exc.O...\nERROR ..\\..\\suites\\raitg_published_full\\test_r-task-030.py - sqlalchemy.exc.O...\nERROR ..\\..\\suites\\raitg_published_full\\test_r-task-034.py - sqlalchemy.exc.O...\nERROR ..\\..\\suites\\raitg_published_full\\test_r-task-035.py - sqlalchemy.exc.O...\nERROR ..\\..\\suites\\raitg_published_full\\test_r-task-036.py - sqlalchemy.exc.O...\nERROR ..\\..\\suites\\raitg_published_full\\test_r-task-038.py - PermissionError:...\nERROR ..\\..\\suites\\raitg_published_full\\test_r-task-039.py - sqlalchemy.exc.O...\n!!!!!!!!!!!!!!!!!! Interrupted: 11 errors during collection !!!!!!!!!!!!!!!!!!!\n3 warnings, 11 errors in 3.83s\n",
+  "baseline_stderr": ""
+}

@@ -1,0 +1,107 @@
+{
+  "case_id": "T3",
+  "service": "flaskrestx_todos",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 1,
+    "assertion_sites": [
+      33,
+      55,
+      59,
+      60,
+      67,
+      71
+    ],
+    "skip_sites": 0,
+    "trace_id_present": false
+  },
+  "reference": {
+    "status": "reference_pass",
+    "counts": {
+      "passed": 1,
+      "failed": 0,
+      "skipped": 0,
+      "error": 0,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": true,
+    "assertion_sites_executed": [
+      33,
+      55,
+      59,
+      60,
+      67,
+      71
+    ],
+    "assertion_observed": true,
+    "assertion_failure": false,
+    "returncode": 0,
+    "output": ".                                                                        [100%]\n1 passed in 0.09s\n",
+    "collected": 1
+  },
+  "mutants": [
+    {
+      "mutant_id": "T3-no-delete",
+      "status": "assertion_failure",
+      "counts": {
+        "passed": 0,
+        "failed": 1,
+        "skipped": 0,
+        "error": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "strict_pass": false,
+      "assertion_sites_executed": [
+        33,
+        55,
+        59,
+        60,
+        67
+      ],
+      "assertion_observed": true,
+      "assertion_failure": true,
+      "returncode": 1,
+      "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_______ test_delete_existing_todo_removes_from_collection_and_individual _______\ntest_generated.py:67: in test_delete_existing_todo_removes_from_collection_and_individual\n    assert not any(t[\"id\"] == todo_id for t in todos_after), \"Todo still present in list after deletion\"\nE   AssertionError: Todo still present in list after deletion\nE   assert not True\nE    +  where True = any(<generator object test_delete_existing_todo_removes_from_collection_and_individual.<locals>.<genexpr> at 0x743c4f9a3e60>)\n=========================== short test summary info ============================\nFAILED test_generated.py::test_delete_existing_todo_removes_from_collection_and_individual\n1 failed in 0.07s\n",
+      "collected": 1
+    },
+    {
+      "mutant_id": "T3-wrong-status",
+      "status": "assertion_failure",
+      "counts": {
+        "passed": 0,
+        "failed": 1,
+        "skipped": 0,
+        "error": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "strict_pass": false,
+      "assertion_sites_executed": [
+        33,
+        55,
+        59,
+        60
+      ],
+      "assertion_observed": true,
+      "assertion_failure": true,
+      "returncode": 1,
+      "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_______ test_delete_existing_todo_removes_from_collection_and_individual _______\ntest_generated.py:63: in test_delete_existing_todo_removes_from_collection_and_individual\n    delete_todo(session, todo_id)\ntest_generated.py:33: in delete_todo\n    assert resp.status_code == 204, f\"Expected 204, got {resp.status_code}\"\nE   AssertionError: Expected 204, got 200\nE   assert 200 == 204\nE    +  where 200 = <Response [200]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_delete_existing_todo_removes_from_collection_and_individual\n1 failed in 0.09s\n",
+      "collected": 1
+    }
+  ],
+  "listed_mutants": 2,
+  "id": "T3-vague-basic-20b-2",
+  "strategy": "basic",
+  "model": "openai/gpt-oss-20b",
+  "wording": "vague",
+  "repeat": 2,
+  "generation_status": "returned",
+  "prompt_sha256": "576a0e9fd0336c9b10436d20a2cbbc5c7b212f305f373f2abf24176181358241",
+  "source_sha256": "9223afda6a3be15178723b99063f31ac8b8ffd3b5a6977a417d2424cfd9e2d06"
+}

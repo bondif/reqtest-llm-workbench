@@ -1,0 +1,53 @@
+{
+  "case_id": "F1",
+  "service": "fastapi_items",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 1,
+    "assertion_sites": [
+      12,
+      20,
+      21,
+      30,
+      33,
+      34,
+      38,
+      42,
+      44
+    ],
+    "skip_sites": 0,
+    "trace_id_present": false
+  },
+  "reference": {
+    "status": "assertion_failure",
+    "counts": {
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "error": 0,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": false,
+    "assertion_sites_executed": [
+      12
+    ],
+    "assertion_observed": true,
+    "assertion_failure": true,
+    "returncode": 1,
+    "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_______________ test_partial_price_update_persists_other_fields ________________\ntest_generated.py:12: in test_partial_price_update_persists_other_fields\n    assert get_resp.status_code == 200, f\"GET failed with {get_resp.status_code}\"\nE   AssertionError: GET failed with 500\nE   assert 500 == 200\nE    +  where 500 = <Response [500]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_partial_price_update_persists_other_fields - A...\n1 failed in 0.07s\n",
+    "collected": 1
+  },
+  "mutants": [],
+  "listed_mutants": 2,
+  "id": "F1-vague-published_prompt-120b-3",
+  "strategy": "published_prompt",
+  "model": "openai/gpt-oss-120b",
+  "wording": "vague",
+  "repeat": 3,
+  "generation_status": "returned",
+  "prompt_sha256": "39c0994ccef3fbba867979d7819dee78789b04789e491315e66df36de29c83c0",
+  "source_sha256": "e41ff8e6f126d834ea76ed5f295bb34c7e38a298b518c25590651c5bf2d1ff34"
+}

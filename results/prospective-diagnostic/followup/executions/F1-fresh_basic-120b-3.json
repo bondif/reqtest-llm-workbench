@@ -1,0 +1,47 @@
+{
+  "case_id": "F1",
+  "service": "fastapi_items",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 1,
+    "assertion_sites": [
+      42,
+      46,
+      51,
+      57,
+      61
+    ],
+    "skip_sites": 0,
+    "trace_id_present": false
+  },
+  "reference": {
+    "status": "collection_or_setup_error",
+    "counts": {
+      "passed": 0,
+      "failed": 0,
+      "skipped": 0,
+      "error": 1,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": false,
+    "assertion_sites_executed": [],
+    "assertion_observed": false,
+    "assertion_failure": false,
+    "returncode": 1,
+    "output": "E                                                                        [100%]\n==================================== ERRORS ====================================\n_ ERROR at setup of test_partial_price_update_persists_and_preserves_other_fields _\ntest_generated.py:24: in existing_item\n    resp.raise_for_status()\n/usr/local/lib/python3.11/site-packages/requests/models.py:1024: in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nE   requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: http://127.0.0.1:8000/items/test-item\n=========================== short test summary info ============================\nERROR test_generated.py::test_partial_price_update_persists_and_preserves_other_fields\n1 error in 0.08s\n",
+    "collected": 1
+  },
+  "mutants": [],
+  "listed_mutants": 2,
+  "id": "F1-fresh_basic-120b-3",
+  "strategy": "fresh_basic",
+  "model": "openai/gpt-oss-120b",
+  "wording": "vague",
+  "repeat": 3,
+  "generation_status": "returned",
+  "prompt_sha256": "29ea82257e1f26f1b27de28eabe7c537f9731919732fcb86b9ac3c5ea4858429",
+  "source_sha256": "b27cf593cf1703a511dd1f62d68f58559f547470d1bd7ecf9aee3c9d75cb7fd2"
+}

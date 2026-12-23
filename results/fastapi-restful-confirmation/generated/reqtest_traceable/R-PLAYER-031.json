@@ -1,0 +1,11 @@
+{
+  "arm": "reqtest_traceable",
+  "requirement_id": "R-PLAYER-031",
+  "status": "error",
+  "strategy": "traceable",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0,
+  "error_type": "ValueError",
+  "error": "Inference did not return a usable pytest file after one regeneration attempt",
+  "elapsed_seconds": 7.984562300029211
+}

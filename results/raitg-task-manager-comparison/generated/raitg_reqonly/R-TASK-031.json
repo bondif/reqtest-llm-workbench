@@ -1,0 +1,19 @@
+{
+  "arm": "raitg_reqonly",
+  "requirement_id": "R-TASK-031",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0,
+  "status": "complete",
+  "verification_initial_ok": false,
+  "verification_initial_violations": [
+    "[coverage] test[0] missing trace to R-TASK-031",
+    "[coverage] test[1] missing trace to R-TASK-031",
+    "[coverage] test[2] missing trace to R-TASK-031"
+  ],
+  "repair_calls": 1,
+  "test_count": 3,
+  "raw_response": "{\n  \"requirement_id\": \"R-TASK-031\",\n  \"reasoning\": \"This suite verifies that the task creation endpoint correctly handles Unicode titles, rejects invalid (null) titles, and accepts minimal-length titles. It applies equivalence partitioning, negative path, and boundary value analysis, asserting exact status codes and returned values to maximize mutation resilience.\",\n  \"tests\": [\n    {\n      \"name\": \"test_task_title_accepts_unicode_positive\",\n      \"kind\": \"positive\",\n      \"heuristic\": \"EP\",\n      \"preconditions\": [\n        \"FastAPI app is running in test client\"\n      ],\n      \"actions\": [\n        \"Send POST /tasks/ with title containing Unicode characters\"\n      ],\n      \"expected\": [\n        \"HTTP 201 response\",\n        \"Response JSON contains same title\"\n      ],\n      \"trace\": [\n        \"Send request\",\n        \"Check status code\",\n        \"Check title\"\n      ],\n      \"executable\": \"from fastapi.testclient import TestClient\\nfrom app.main import app\\n\\nclient = TestClient(app)\\nunicode_title = \\\"\u4efb\u52a1\u6807\u9898 \u2013 \ud83d\ude80\\\"\\npayload = {\\\"title\\\": unicode_title, \\\"description\\\": \\\"Test task\\\"}\\nresponse = client.post(\\\"/tasks/\\\", json=payload)\\nassert response.status_code == 201\\ndata = response.json()\\nassert data[\\\"title\\\"] == unicode_title\"\n    },\n    {\n      \"name\": \"test_task_title_accepts_unicode_negative\",\n      \"kind\": \"negative\",\n      \"heuristic\": \"NEG\",\n      \"preconditions\": [\n        \"FastAPI app is running\"\n      ],\n      \"actions\": [\n        \"Send POST /tasks/ with null title\"\n      ],\n      \"expected\": [\n        \"HTTP 400 response\"\n      ],\n      \"trace\": [\n        \"Send request\",\n        \"Check status code\"\n      ],\n      \"executable\": \"from fastapi.testclient import TestClient\\nfrom app.main import app\\n\\nclient = TestClient(app)\\npayload = {\\\"title\\\": None, \\\"description\\\": \\\"Test\\\"}\\nresponse = client.post(\\\"/tasks/\\\", json=payload)\\nassert response.status_code == 400\"\n    },\n    {\n      \"name\": \"test_task_title_accepts_unicode_boundary\",\n      \"kind\": \"boundary\",\n      \"heuristic\": \"BVA\",\n      \"preconditions\": [\n        \"FastAPI app is running\"\n      ],\n      \"actions\": [\n        \"Send POST /tasks/ with title of length 1\"\n      ],\n      \"expected\": [\n        \"HTTP 201 response\",\n        \"Response JSON contains same title\"\n      ],\n      \"trace\": [\n        \"Send request\",\n        \"Check status code\",\n        \"Check title\"\n      ],\n      \"executable\": \"from fastapi.testclient import TestClient\\nfrom app.main import app\\n\\nclient = TestClient(app)\\nunicode_title = \\\"a\\\"\\npayload = {\\\"title\\\": unicode_title, \\\"description\\\": \\\"Boundary test\\\"}\\nresponse = client.post(\\\"/tasks/\\\", json=payload)\\nassert response.status_code == 201\\ndata = response.json()\\nassert data[\\\"title\\\"] == unicode_title\"\n    }\n  ]\n}",
+  "elapsed_seconds": 4.189656500006095,
+  "generated_sha256": "ddd80842c2f0b9c873d3860ddb75a996b690cbecec5d07db326be02ec8116de0",
+  "generated_file": "R-TASK-031.py"
+}

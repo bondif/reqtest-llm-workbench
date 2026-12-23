@@ -1,0 +1,62 @@
+{
+  "case_id": "F4",
+  "service": "fastapi_items",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 3,
+    "assertion_sites": [
+      38,
+      42,
+      43,
+      45,
+      46,
+      47,
+      51,
+      70,
+      72,
+      76,
+      78,
+      95,
+      103,
+      113,
+      117,
+      118
+    ],
+    "skip_sites": 0,
+    "trace_id_present": true
+  },
+  "reference": {
+    "status": "assertion_failure",
+    "counts": {
+      "passed": 0,
+      "failed": 3,
+      "skipped": 0,
+      "error": 0,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": false,
+    "assertion_sites_executed": [
+      38,
+      70,
+      95
+    ],
+    "assertion_observed": true,
+    "assertion_failure": true,
+    "returncode": 1,
+    "output": "FFF                                                                      [100%]\n=================================== FAILURES ===================================\n___________________________ test_read_item_defaults ____________________________\ntest_generated.py:38: in test_read_item_defaults\n    assert resp.status_code == 200, f\"Unexpected status: {resp.status_code}\"\nE   AssertionError: Unexpected status: 500\nE   assert 500 == 200\nE    +  where 500 = <Response [500]>.status_code\n_________________________ test_update_item_and_persist _________________________\ntest_generated.py:70: in test_update_item_and_persist\n    assert patch_resp.status_code == 200, f\"PATCH failed: {patch_resp.status_code}\"\nE   AssertionError: PATCH failed: 500\nE   assert 500 == 200\nE    +  where 500 = <Response [500]>.status_code\n________________ test_partial_update_preserves_unchanged_fields ________________\ntest_generated.py:95: in test_partial_update_preserves_unchanged_fields\n    assert resp.status_code == 200\nE   assert 500 == 200\nE    +  where 500 = <Response [500]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_read_item_defaults - AssertionError: Unexpecte...\nFAILED test_generated.py::test_update_item_and_persist - AssertionError: PATC...\nFAILED test_generated.py::test_partial_update_preserves_unchanged_fields - as...\n3 failed in 0.10s\n",
+    "collected": 3
+  },
+  "mutants": [],
+  "listed_mutants": 2,
+  "id": "F4-vague-contract-120b-1",
+  "strategy": "contract",
+  "model": "openai/gpt-oss-120b",
+  "wording": "vague",
+  "repeat": 1,
+  "generation_status": "returned",
+  "prompt_sha256": "acaedf2aabf1ffccfb42e826bb6cc24bfa4ebc4fe130731a99f975d1aef463e6",
+  "source_sha256": "cff8954cb0631380dabacf4f703c26ac9fb5d7862ff0faab8453f07f641ae70e"
+}

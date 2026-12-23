@@ -1,0 +1,107 @@
+{
+  "case_id": "T3",
+  "service": "flaskrestx_todos",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 1,
+    "assertion_sites": [
+      58,
+      64,
+      68,
+      72,
+      78,
+      84
+    ],
+    "skip_sites": 0,
+    "trace_id_present": true
+  },
+  "reference": {
+    "status": "reference_pass",
+    "counts": {
+      "passed": 1,
+      "failed": 0,
+      "skipped": 0,
+      "error": 0,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": true,
+    "assertion_sites_executed": [
+      58,
+      64,
+      68,
+      72,
+      78,
+      84
+    ],
+    "assertion_observed": true,
+    "assertion_failure": false,
+    "returncode": 0,
+    "output": ".                                                                        [100%]\n1 passed in 0.06s\n",
+    "collected": 1
+  },
+  "mutants": [
+    {
+      "mutant_id": "T3-no-delete",
+      "status": "assertion_failure",
+      "counts": {
+        "passed": 0,
+        "failed": 1,
+        "skipped": 0,
+        "error": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "strict_pass": false,
+      "assertion_sites_executed": [
+        58,
+        64,
+        68,
+        72,
+        78
+      ],
+      "assertion_observed": true,
+      "assertion_failure": true,
+      "returncode": 1,
+      "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_____________________ test_delete_existing_todo_removes_it _____________________\ntest_generated.py:78: in test_delete_existing_todo_removes_it\n    assert resp_get_after.status_code == 404, (\nE   AssertionError: GET /todos/todo4 returned 200 after deletion\nE   assert 200 == 404\nE    +  where 200 = <Response [200]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_delete_existing_todo_removes_it - AssertionErr...\n1 failed in 0.07s\n",
+      "collected": 1
+    },
+    {
+      "mutant_id": "T3-wrong-status",
+      "status": "assertion_failure",
+      "counts": {
+        "passed": 0,
+        "failed": 1,
+        "skipped": 0,
+        "error": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "strict_pass": false,
+      "assertion_sites_executed": [
+        58,
+        64,
+        68,
+        72
+      ],
+      "assertion_observed": true,
+      "assertion_failure": true,
+      "returncode": 1,
+      "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_____________________ test_delete_existing_todo_removes_it _____________________\ntest_generated.py:72: in test_delete_existing_todo_removes_it\n    assert resp_del.status_code == 204, (\nE   AssertionError: DELETE /todos/todo4 returned 200 instead of 204\nE   assert 200 == 204\nE    +  where 200 = <Response [200]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_delete_existing_todo_removes_it - AssertionErr...\n1 failed in 0.08s\n",
+      "collected": 1
+    }
+  ],
+  "listed_mutants": 2,
+  "id": "T3-vague-traceable-20b-3",
+  "strategy": "traceable",
+  "model": "openai/gpt-oss-20b",
+  "wording": "vague",
+  "repeat": 3,
+  "generation_status": "returned",
+  "prompt_sha256": "63824d01c00cc840e1263c13ebb848df0c654c0ac61de4baaf620a9ae3c1da7b",
+  "source_sha256": "58b83f8591efdec86891f764ca7007f155d6da00a0743327b301512dae0fcbbf"
+}

@@ -1,0 +1,72 @@
+{
+  "case_id": "F4",
+  "service": "fastapi_items",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 5,
+    "assertion_sites": [
+      26,
+      31,
+      32,
+      34,
+      35,
+      36,
+      40,
+      53,
+      64,
+      68,
+      69,
+      73,
+      74,
+      76,
+      77,
+      80,
+      101,
+      105,
+      118,
+      133,
+      136,
+      138
+    ],
+    "skip_sites": 0,
+    "trace_id_present": false
+  },
+  "reference": {
+    "status": "assertion_failure",
+    "counts": {
+      "passed": 2,
+      "failed": 3,
+      "skipped": 0,
+      "error": 0,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": false,
+    "assertion_sites_executed": [
+      26,
+      53,
+      101,
+      118,
+      133,
+      136,
+      138
+    ],
+    "assertion_observed": true,
+    "assertion_failure": true,
+    "returncode": 1,
+    "output": "FFF..                                                                    [100%]\n=================================== FAILURES ===================================\n___________________________ test_read_item_defaults ____________________________\ntest_generated.py:26: in test_read_item_defaults\n    assert resp.status_code == 200, f\"Unexpected status {resp.status_code}: {resp.text}\"\nE   AssertionError: Unexpected status 500: Internal Server Error\nE   assert 500 == 200\nE    +  where 500 = <Response [500]>.status_code\n___________________________ test_update_item_partial ___________________________\ntest_generated.py:53: in test_update_item_partial\n    assert init_resp.status_code == 200, f\"Setup GET failed: {init_resp.text}\"\nE   AssertionError: Setup GET failed: Internal Server Error\nE   assert 500 == 200\nE    +  where 500 = <Response [500]>.status_code\n____________________________ test_update_item_full _____________________________\ntest_generated.py:101: in test_update_item_full\n    assert resp.status_code == 200, f\"Full PATCH failed: {resp.text}\"\nE   AssertionError: Full PATCH failed: Internal Server Error\nE   assert 500 == 200\nE    +  where 500 = <Response [500]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_read_item_defaults - AssertionError: Unexpecte...\nFAILED test_generated.py::test_update_item_partial - AssertionError: Setup GE...\nFAILED test_generated.py::test_update_item_full - AssertionError: Full PATCH ...\n3 failed, 2 passed in 0.09s\n",
+    "collected": 5
+  },
+  "mutants": [],
+  "listed_mutants": 2,
+  "id": "F4-vague-basic-120b-2",
+  "strategy": "basic",
+  "model": "openai/gpt-oss-120b",
+  "wording": "vague",
+  "repeat": 2,
+  "generation_status": "returned",
+  "prompt_sha256": "387d37629cad2cdb985337514eabc30b95a43a1c59b6667d2d6d38f3e9fef595",
+  "source_sha256": "0e67cd643f155a076ba244f804d9cf5432b82f47f8dd5f00df31207426daec1b"
+}

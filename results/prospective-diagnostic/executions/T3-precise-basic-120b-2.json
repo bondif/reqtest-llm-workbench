@@ -1,0 +1,49 @@
+{
+  "case_id": "T3",
+  "service": "flaskrestx_todos",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 1,
+    "assertion_sites": [
+      52,
+      65,
+      69,
+      73,
+      77
+    ],
+    "skip_sites": 0,
+    "trace_id_present": false
+  },
+  "reference": {
+    "status": "assertion_failure",
+    "counts": {
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "error": 0,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": false,
+    "assertion_sites_executed": [
+      65
+    ],
+    "assertion_observed": true,
+    "assertion_failure": true,
+    "returncode": 1,
+    "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_________________ test_delete_todo_returns_204_and_is_removed __________________\ntest_generated.py:65: in test_delete_todo_returns_204_and_is_removed\n    assert del_resp.status_code == 204, f\"Expected 204, got {del_resp.status_code}\"\nE   AssertionError: Expected 204, got 404\nE   assert 404 == 204\nE    +  where 404 = <Response [404]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_delete_todo_returns_204_and_is_removed - Asser...\n1 failed in 0.06s\n",
+    "collected": 1
+  },
+  "mutants": [],
+  "listed_mutants": 2,
+  "id": "T3-precise-basic-120b-2",
+  "strategy": "basic",
+  "model": "openai/gpt-oss-120b",
+  "wording": "precise",
+  "repeat": 2,
+  "generation_status": "returned",
+  "prompt_sha256": "8577331034137bc0abde8134c70518b57ab2cee73b991963fad1f81799309f2e",
+  "source_sha256": "fdf17fdd37d3f17a126a0416cb607771fa91ecf3f0d8fb0f06e0a2a99769aefe"
+}

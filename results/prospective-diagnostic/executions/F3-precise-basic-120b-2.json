@@ -1,0 +1,132 @@
+{
+  "case_id": "F3",
+  "service": "fastapi_items",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 3,
+    "assertion_sites": [
+      30,
+      37,
+      39,
+      40,
+      41,
+      42,
+      43,
+      54,
+      57,
+      58,
+      64,
+      66,
+      68,
+      69
+    ],
+    "skip_sites": 0,
+    "trace_id_present": false
+  },
+  "reference": {
+    "status": "reference_pass",
+    "counts": {
+      "passed": 3,
+      "failed": 0,
+      "skipped": 0,
+      "error": 0,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": true,
+    "assertion_sites_executed": [
+      37,
+      39,
+      40,
+      41,
+      42,
+      43,
+      54,
+      57,
+      58,
+      64,
+      66,
+      68,
+      69
+    ],
+    "assertion_observed": true,
+    "assertion_failure": false,
+    "returncode": 0,
+    "output": "...                                                                      [100%]\n3 passed in 0.06s\n",
+    "collected": 3
+  },
+  "mutants": [
+    {
+      "mutant_id": "F3-ignore-null",
+      "status": "assertion_failure",
+      "counts": {
+        "passed": 1,
+        "failed": 2,
+        "skipped": 0,
+        "error": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "strict_pass": false,
+      "assertion_sites_executed": [
+        37,
+        39,
+        40,
+        41,
+        42,
+        43,
+        54,
+        57,
+        58,
+        64,
+        66,
+        68,
+        69
+      ],
+      "assertion_observed": true,
+      "assertion_failure": true,
+      "returncode": 1,
+      "output": ".FF                                                                      [100%]\n=================================== FAILURES ===================================\n________________________ test_patch_description_to_null ________________________\ntest_generated.py:58: in test_patch_description_to_null\n    assert data[\"description\"] is None\nE   AssertionError: assert 'Initial description' is None\n______________________ test_get_reflects_null_description ______________________\ntest_generated.py:69: in test_get_reflects_null_description\n    assert data[\"description\"] is None\nE   AssertionError: assert 'Initial description' is None\n=========================== short test summary info ============================\nFAILED test_generated.py::test_patch_description_to_null - AssertionError: as...\nFAILED test_generated.py::test_get_reflects_null_description - AssertionError...\n2 failed, 1 passed in 0.08s\n",
+      "collected": 3
+    },
+    {
+      "mutant_id": "F3-reset-name",
+      "status": "assertion_failure",
+      "counts": {
+        "passed": 0,
+        "failed": 3,
+        "skipped": 0,
+        "error": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "strict_pass": false,
+      "assertion_sites_executed": [
+        37,
+        39,
+        54,
+        57,
+        64,
+        66
+      ],
+      "assertion_observed": true,
+      "assertion_failure": true,
+      "returncode": 1,
+      "output": "FFF                                                                      [100%]\n=================================== FAILURES ===================================\n______________________________ test_initial_state ______________________________\ntest_generated.py:39: in test_initial_state\n    assert data[\"name\"] == \"Bar\"\nE   AssertionError: assert None == 'Bar'\n________________________ test_patch_description_to_null ________________________\ntest_generated.py:57: in test_patch_description_to_null\n    assert data[\"name\"] == \"Bar\"\nE   AssertionError: assert None == 'Bar'\n______________________ test_get_reflects_null_description ______________________\ntest_generated.py:66: in test_get_reflects_null_description\n    assert data[\"name\"] == \"Bar\"\nE   AssertionError: assert None == 'Bar'\n=========================== short test summary info ============================\nFAILED test_generated.py::test_initial_state - AssertionError: assert None ==...\nFAILED test_generated.py::test_patch_description_to_null - AssertionError: as...\nFAILED test_generated.py::test_get_reflects_null_description - AssertionError...\n3 failed in 0.09s\n",
+      "collected": 3
+    }
+  ],
+  "listed_mutants": 2,
+  "id": "F3-precise-basic-120b-2",
+  "strategy": "basic",
+  "model": "openai/gpt-oss-120b",
+  "wording": "precise",
+  "repeat": 2,
+  "generation_status": "returned",
+  "prompt_sha256": "31fc8220a37cebe9f5fc3e3fb2627d18767f782fe01f3ee9ca420086b79b735f",
+  "source_sha256": "b14ad4b97c4c88a934c45538ab86dc35b5184f2928a059bfd005db03aba50456"
+}

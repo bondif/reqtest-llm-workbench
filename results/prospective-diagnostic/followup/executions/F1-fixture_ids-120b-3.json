@@ -1,0 +1,70 @@
+{
+  "case_id": "F1",
+  "service": "fastapi_items",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 3,
+    "assertion_sites": [
+      31,
+      32,
+      33,
+      34,
+      35,
+      45,
+      49,
+      53,
+      55,
+      65,
+      68,
+      69,
+      71,
+      82,
+      84,
+      85
+    ],
+    "skip_sites": 0,
+    "trace_id_present": false
+  },
+  "reference": {
+    "status": "assertion_failure",
+    "counts": {
+      "passed": 3,
+      "failed": 2,
+      "skipped": 0,
+      "error": 0,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": false,
+    "assertion_sites_executed": [
+      31,
+      32,
+      33,
+      34,
+      35,
+      45,
+      49,
+      53,
+      55,
+      65,
+      82
+    ],
+    "assertion_observed": true,
+    "assertion_failure": true,
+    "returncode": 1,
+    "output": "...FF                                                                    [100%]\n=================================== FAILURES ===================================\n___________________ test_patch_nonexistent_item_returns_422 ____________________\ntest_generated.py:65: in test_patch_nonexistent_item_returns_422\n    assert resp.status_code == 422\nE   assert 500 == 422\nE    +  where 500 = <Response [500]>.status_code\n_____________________ test_get_invalid_item_id_returns_422 _____________________\ntest_generated.py:82: in test_get_invalid_item_id_returns_422\n    assert resp.status_code == 422\nE   assert 404 == 422\nE    +  where 404 = <Response [404]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_patch_nonexistent_item_returns_422 - assert 50...\nFAILED test_generated.py::test_get_invalid_item_id_returns_422 - assert 404 =...\n2 failed, 3 passed in 0.09s\n",
+    "collected": 5
+  },
+  "mutants": [],
+  "listed_mutants": 2,
+  "id": "F1-fixture_ids-120b-3",
+  "strategy": "fixture_ids",
+  "model": "openai/gpt-oss-120b",
+  "wording": "vague",
+  "repeat": 3,
+  "generation_status": "returned",
+  "prompt_sha256": "dd9584167afa6d2cc9c71c9fe6056dd54a809bdc26234cb30e6ce98bca3211bd",
+  "source_sha256": "e0cafa6d402bcccbca239e94d95a3f07382965ba1ca53d6597adcffcf4eda8a8"
+}

@@ -1,0 +1,51 @@
+{
+  "case_id": "F2",
+  "service": "fastapi_items",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 3,
+    "assertion_sites": [
+      47,
+      50,
+      55,
+      58,
+      61,
+      78,
+      79,
+      98,
+      102
+    ],
+    "skip_sites": 1,
+    "trace_id_present": false
+  },
+  "reference": {
+    "status": "collection_or_setup_error",
+    "counts": {
+      "passed": 0,
+      "failed": 0,
+      "skipped": 0,
+      "error": 3,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": false,
+    "assertion_sites_executed": [],
+    "assertion_observed": false,
+    "assertion_failure": false,
+    "returncode": 1,
+    "output": "EEE                                                                      [100%]\n==================================== ERRORS ====================================\n_______ ERROR at setup of test_partial_update_tags_preserves_description _______\ntest_generated.py:30: in existing_item\n    return get_item(\"test-item\")\ntest_generated.py:10: in get_item\n    resp.raise_for_status()\n/usr/local/lib/python3.11/site-packages/requests/models.py:1024: in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nE   requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: http://127.0.0.1:8000/items/test-item\n_______ ERROR at setup of test_partial_update_tags_with_null_description _______\ntest_generated.py:30: in existing_item\n    return get_item(\"test-item\")\ntest_generated.py:10: in get_item\n    resp.raise_for_status()\n/usr/local/lib/python3.11/site-packages/requests/models.py:1024: in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nE   requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: http://127.0.0.1:8000/items/test-item\n__________ ERROR at setup of test_partial_update_tags_invalid_payload __________\ntest_generated.py:30: in existing_item\n    return get_item(\"test-item\")\ntest_generated.py:10: in get_item\n    resp.raise_for_status()\n/usr/local/lib/python3.11/site-packages/requests/models.py:1024: in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nE   requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: http://127.0.0.1:8000/items/test-item\n=========================== short test summary info ============================\nERROR test_generated.py::test_partial_update_tags_preserves_description - req...\nERROR test_generated.py::test_partial_update_tags_with_null_description - req...\nERROR test_generated.py::test_partial_update_tags_invalid_payload - requests....\n3 errors in 0.11s\n",
+    "collected": 3
+  },
+  "mutants": [],
+  "listed_mutants": 2,
+  "id": "F2-vague-basic-20b-1",
+  "strategy": "basic",
+  "model": "openai/gpt-oss-20b",
+  "wording": "vague",
+  "repeat": 1,
+  "generation_status": "returned",
+  "prompt_sha256": "0ea44928264079ccfe0f229b0ad50dd5166652f10e6bd704903b4472b1d2e80c",
+  "source_sha256": "74a7ce46c0fa43c848993128f19adad607884178f4dff9d7d18d35968f224334"
+}

@@ -1,0 +1,14 @@
+{
+  "arm": "reqtest_traceable",
+  "app": "flaskr",
+  "requirement_id": "R-FLASKR-025",
+  "strategy": "traceable",
+  "provider": "Groq",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0,
+  "max_completion_tokens": 8000,
+  "status": "error",
+  "error_type": "ValueError",
+  "error": "Inference did not return a usable pytest file after one regeneration attempt",
+  "elapsed_seconds": 18.411393300048076
+}

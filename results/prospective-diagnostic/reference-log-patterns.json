@@ -1,0 +1,229 @@
+{
+  "http_500": {
+    "count": 83,
+    "by_wording": {
+      "vague": 83
+    },
+    "by_service": {
+      "fastapi_items": 83
+    },
+    "ids": [
+      "F1-vague-basic-120b-2",
+      "F1-vague-basic-120b-3",
+      "F1-vague-contract-120b-1",
+      "F1-vague-contract-120b-2",
+      "F1-vague-contract-120b-3",
+      "F1-vague-contract-20b-1",
+      "F1-vague-contract-20b-2",
+      "F1-vague-contract-20b-3",
+      "F1-vague-published_prompt-120b-1",
+      "F1-vague-published_prompt-120b-2",
+      "F1-vague-published_prompt-120b-3",
+      "F1-vague-published_prompt-20b-1",
+      "F1-vague-published_prompt-20b-2",
+      "F1-vague-published_prompt-20b-3",
+      "F1-vague-traceable-120b-1",
+      "F1-vague-traceable-120b-2",
+      "F1-vague-traceable-120b-3",
+      "F1-vague-traceable-20b-1",
+      "F1-vague-traceable-20b-2",
+      "F1-vague-traceable-20b-3",
+      "F2-vague-basic-120b-1",
+      "F2-vague-basic-120b-2",
+      "F2-vague-basic-120b-3",
+      "F2-vague-basic-20b-1",
+      "F2-vague-basic-20b-2",
+      "F2-vague-basic-20b-3",
+      "F2-vague-contract-120b-1",
+      "F2-vague-contract-120b-2",
+      "F2-vague-contract-120b-3",
+      "F2-vague-contract-20b-1",
+      "F2-vague-contract-20b-2",
+      "F2-vague-contract-20b-3",
+      "F2-vague-published_prompt-120b-1",
+      "F2-vague-published_prompt-120b-2",
+      "F2-vague-published_prompt-120b-3",
+      "F2-vague-published_prompt-20b-1",
+      "F2-vague-published_prompt-20b-2",
+      "F2-vague-published_prompt-20b-3",
+      "F2-vague-traceable-120b-1",
+      "F2-vague-traceable-120b-2",
+      "F2-vague-traceable-120b-3",
+      "F2-vague-traceable-20b-1",
+      "F2-vague-traceable-20b-2",
+      "F2-vague-traceable-20b-3",
+      "F3-vague-basic-120b-1",
+      "F3-vague-basic-120b-2",
+      "F3-vague-basic-120b-3",
+      "F3-vague-basic-20b-1",
+      "F3-vague-basic-20b-2",
+      "F3-vague-basic-20b-3",
+      "F3-vague-contract-120b-1",
+      "F3-vague-contract-120b-2",
+      "F3-vague-contract-120b-3",
+      "F3-vague-contract-20b-1",
+      "F3-vague-contract-20b-2",
+      "F3-vague-contract-20b-3",
+      "F3-vague-published_prompt-120b-1",
+      "F3-vague-published_prompt-120b-2",
+      "F3-vague-published_prompt-120b-3",
+      "F3-vague-published_prompt-20b-2",
+      "F3-vague-published_prompt-20b-3",
+      "F3-vague-traceable-120b-1",
+      "F3-vague-traceable-120b-2",
+      "F3-vague-traceable-120b-3",
+      "F3-vague-traceable-20b-1",
+      "F4-vague-basic-120b-1",
+      "F4-vague-basic-120b-2",
+      "F4-vague-basic-120b-3",
+      "F4-vague-basic-20b-1",
+      "F4-vague-basic-20b-2",
+      "F4-vague-basic-20b-3",
+      "F4-vague-contract-120b-1",
+      "F4-vague-contract-120b-2",
+      "F4-vague-contract-120b-3",
+      "F4-vague-contract-20b-1",
+      "F4-vague-contract-20b-2",
+      "F4-vague-published_prompt-120b-1",
+      "F4-vague-published_prompt-20b-1",
+      "F4-vague-traceable-120b-1",
+      "F4-vague-traceable-120b-2",
+      "F4-vague-traceable-120b-3",
+      "F4-vague-traceable-20b-2",
+      "F4-vague-traceable-20b-3"
+    ]
+  },
+  "http_404": {
+    "count": 8,
+    "by_wording": {
+      "vague": 3,
+      "precise": 5
+    },
+    "by_service": {
+      "fastapi_items": 3,
+      "flaskrestx_todos": 5
+    },
+    "ids": [
+      "F4-vague-basic-120b-3",
+      "F4-vague-traceable-120b-2",
+      "F4-vague-traceable-20b-2",
+      "T3-precise-basic-120b-1",
+      "T3-precise-basic-120b-2",
+      "T3-precise-basic-120b-3",
+      "T3-precise-basic-20b-3",
+      "T3-precise-contract-20b-1"
+    ]
+  },
+  "http_400_or_422": {
+    "count": 1,
+    "by_wording": {
+      "vague": 1
+    },
+    "by_service": {
+      "fastapi_items": 1
+    },
+    "ids": [
+      "F4-vague-contract-20b-3"
+    ]
+  },
+  "setup_or_collection_assertion": {
+    "count": 23,
+    "by_wording": {
+      "vague": 22,
+      "precise": 1
+    },
+    "by_service": {
+      "fastapi_items": 22,
+      "flaskrestx_todos": 1
+    },
+    "ids": [
+      "F1-vague-contract-120b-2",
+      "F1-vague-traceable-120b-1",
+      "F1-vague-traceable-120b-2",
+      "F1-vague-traceable-120b-3",
+      "F1-vague-traceable-20b-1",
+      "F1-vague-traceable-20b-2",
+      "F1-vague-traceable-20b-3",
+      "F2-vague-basic-120b-1",
+      "F2-vague-basic-120b-2",
+      "F2-vague-basic-120b-3",
+      "F2-vague-published_prompt-120b-2",
+      "F2-vague-published_prompt-20b-1",
+      "F2-vague-published_prompt-20b-2",
+      "F2-vague-published_prompt-20b-3",
+      "F2-vague-traceable-120b-2",
+      "F3-vague-basic-120b-3",
+      "F3-vague-contract-120b-1",
+      "F3-vague-traceable-120b-3",
+      "F3-vague-traceable-20b-3",
+      "F4-vague-contract-20b-1",
+      "F4-vague-published_prompt-20b-1",
+      "F4-vague-traceable-120b-3",
+      "T3-precise-traceable-120b-2"
+    ]
+  },
+  "requests_http_error": {
+    "count": 30,
+    "by_wording": {
+      "vague": 30
+    },
+    "by_service": {
+      "fastapi_items": 30
+    },
+    "ids": [
+      "F1-vague-basic-120b-2",
+      "F1-vague-basic-120b-3",
+      "F1-vague-contract-20b-1",
+      "F1-vague-contract-20b-2",
+      "F1-vague-contract-20b-3",
+      "F2-vague-basic-20b-1",
+      "F2-vague-basic-20b-2",
+      "F2-vague-basic-20b-3",
+      "F2-vague-contract-120b-2",
+      "F2-vague-contract-120b-3",
+      "F2-vague-contract-20b-1",
+      "F2-vague-contract-20b-2",
+      "F2-vague-contract-20b-3",
+      "F2-vague-traceable-120b-3",
+      "F2-vague-traceable-20b-1",
+      "F2-vague-traceable-20b-2",
+      "F2-vague-traceable-20b-3",
+      "F3-vague-basic-120b-1",
+      "F3-vague-basic-120b-2",
+      "F3-vague-basic-20b-1",
+      "F3-vague-basic-20b-2",
+      "F3-vague-basic-20b-3",
+      "F3-vague-contract-20b-1",
+      "F3-vague-contract-20b-2",
+      "F3-vague-contract-20b-3",
+      "F3-vague-traceable-120b-1",
+      "F3-vague-traceable-20b-1",
+      "F3-vague-traceable-20b-2",
+      "F3-vague-traceable-20b-3",
+      "F4-vague-contract-20b-3"
+    ]
+  },
+  "key_error": {
+    "count": 11,
+    "by_wording": {
+      "vague": 10,
+      "precise": 1
+    },
+    "by_service": {
+      "flaskrestx_todos": 11
+    },
+    "ids": [
+      "T2-vague-contract-20b-1",
+      "T2-vague-contract-20b-2",
+      "T2-vague-contract-20b-3",
+      "T2-vague-published_prompt-20b-1",
+      "T2-vague-published_prompt-20b-2",
+      "T2-vague-published_prompt-20b-3",
+      "T2-vague-traceable-120b-2",
+      "T2-vague-traceable-20b-1",
+      "T2-vague-traceable-20b-2",
+      "T2-vague-traceable-20b-3",
+      "T4-precise-basic-20b-2"
+    ]
+  }
+}

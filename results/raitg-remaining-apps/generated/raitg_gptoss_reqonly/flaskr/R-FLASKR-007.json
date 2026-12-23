@@ -1,0 +1,36 @@
+{
+  "arm": "raitg_gptoss_reqonly",
+  "app": "flaskr",
+  "requirement_id": "R-FLASKR-007",
+  "provider": "Groq",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0,
+  "max_completion_tokens": 8000,
+  "status": "complete",
+  "test_count": 3,
+  "verification_initial_ok": false,
+  "verification_initial_violations": [
+    "[coverage] test[0] missing trace to R-FLASKR-007",
+    "[coverage] test[1] missing trace to R-FLASKR-007",
+    "[coverage] test[2] missing trace to R-FLASKR-007"
+  ],
+  "repair_attempted": true,
+  "repair_accepted": true,
+  "raw_response_sha256": "d9ddfdfd42ccd766262c9ce7351d62476dd0b8172b72e3afc59d989ddf8482ad",
+  "generated_sha256": "a7f156914a8a996fd7eb8d7ffae941e20ab826766067759ea9d2595e154fde10",
+  "inference_calls": [
+    {
+      "prompt_tokens": 2195,
+      "completion_tokens": 2481,
+      "estimated_cost_usd": 0.000908925,
+      "latency_seconds": 3.3624333000043407
+    },
+    {
+      "prompt_tokens": 1503,
+      "completion_tokens": 767,
+      "estimated_cost_usd": 0.000342825,
+      "latency_seconds": 1.7582609000382945
+    }
+  ],
+  "elapsed_seconds": 5.224185000057332
+}

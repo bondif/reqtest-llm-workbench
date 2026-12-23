@@ -1,0 +1,20 @@
+{
+  "arm": "raitg_full",
+  "requirement_id": "R-TASK-020",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0,
+  "status": "complete",
+  "verification_initial_ok": false,
+  "verification_initial_violations": [
+    "[structural] need >=3 tests, got 0",
+    "[coverage] suite missing a positive case",
+    "[coverage] suite missing a negative case",
+    "[coverage] suite missing a boundary case"
+  ],
+  "repair_calls": 1,
+  "test_count": 0,
+  "raw_response": "{\n  \"requirement_id\": \"R-TASK-020\",\n  \"reasoning\": \"The test suite validates the GET /docs endpoint for correct behavior, error handling for unsupported methods, and verifies the content type boundary. Exact assertions are used to detect subtle mutations such as comparison flips, constant changes, and boolean logic errors.\",\n  \"tests\": [\n    {\n      \"name\": \"test_docs_positive\",\n      \"kind\": \"positive\",\n      \"heuristic\": \"EP\",\n      \"preconditions\": [],\n      \"actions\": [\"GET /docs\"],\n      \"expected\": [\n        \"status code 200\",\n        \"body contains 'Swagger UI'\",\n        \"body contains 'Task Manager API'\"\n      ],\n      \"trace\": [\"GET /docs\"],\n      \"executable\": \"from fastapi.testclient import TestClient\\nfrom app.main import app\\nclient = TestClient(app)\\nr = client.get(\\\"/docs\\\")\\nassert r.status_code == 200\\nassert \\\"Swagger UI\\\" in r.text\\nassert \\\"Task Manager API\\\" in r.text\"\n    },\n    {\n      \"name\": \"test_docs_negative\",\n      \"kind\": \"negative\",\n      \"heuristic\": \"NEG\",\n      \"preconditions\": [],\n      \"actions\": [\"POST /docs\"],\n      \"expected\": [\n        \"status code 405\",\n        \"body contains 'Method Not Allowed'\"\n      ],\n      \"trace\": [\"POST /docs\"],\n      \"executable\": \"from fastapi.testclient import TestClient\\nfrom app.main import app\\nclient = TestClient(app)\\nr = client.post(\\\"/docs\\\")\\nassert r.status_code == 405\\nassert \\\"Method Not Allowed\\\" in r.text\"\n    },\n    {\n      \"name\": \"test_docs_boundary_content_type\",\n      \"kind\": \"boundary\",\n      \"heuristic\": \"BVA\",\n      \"preconditions\": [],\n      \"actions\": [\"GET /docs\"],\n      \"expected\": [\n        \"status code 200\",\n        \"content-type header equals 'text/html; charset=utf-8'\"\n      ],\n      \"trace\": [\"GET /docs\"],\n      \"executable\": \"from fastapi.testclient import TestClient\\nfrom app.main import app\\nclient = TestClient(app)\\",
+  "elapsed_seconds": 7.3891835999675095,
+  "generated_sha256": "5f0eb10d828aa23ac975eb5b38e916f90efd791f80aa0113deee614b5c43867c",
+  "generated_file": "R-TASK-020.py"
+}

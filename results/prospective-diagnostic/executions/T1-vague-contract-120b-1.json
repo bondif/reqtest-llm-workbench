@@ -1,0 +1,61 @@
+{
+  "case_id": "T1",
+  "service": "flaskrestx_todos",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 1,
+    "assertion_sites": [
+      43,
+      46,
+      47,
+      59,
+      61,
+      65,
+      71,
+      72,
+      73
+    ],
+    "skip_sites": 0,
+    "trace_id_present": true
+  },
+  "reference": {
+    "status": "test_failure_other",
+    "counts": {
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "error": 0,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": false,
+    "assertion_sites_executed": [
+      43,
+      46,
+      47,
+      59,
+      61,
+      65,
+      71,
+      72,
+      73
+    ],
+    "assertion_observed": true,
+    "assertion_failure": false,
+    "returncode": 1,
+    "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n___________________ test_create_todo_and_verify_persistence ____________________\ntest_generated.py:78: in test_create_todo_and_verify_persistence\n    clean_todos.created_id = listed_todo[\"id\"]\nE   AttributeError: 'NoneType' object has no attribute 'created_id'\n=========================== short test summary info ============================\nFAILED test_generated.py::test_create_todo_and_verify_persistence - Attribute...\n1 failed in 0.06s\n",
+    "collected": 1
+  },
+  "mutants": [],
+  "listed_mutants": 2,
+  "id": "T1-vague-contract-120b-1",
+  "strategy": "contract",
+  "model": "openai/gpt-oss-120b",
+  "wording": "vague",
+  "repeat": 1,
+  "generation_status": "returned",
+  "prompt_sha256": "8c8ef574e3a0b36f5d0842c1fcfc5420ed80a0d3f8b9d5777d002480a535110c",
+  "source_sha256": "963c9e1687599ce0528e1932035f35d8831341e6dd5cec803e4a4f5b47d66671"
+}

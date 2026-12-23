@@ -1,0 +1,13 @@
+{
+  "arm": "reqtest_contract",
+  "requirement_id": "R-PLAYER-006",
+  "status": "complete",
+  "strategy": "contract",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0,
+  "reported_cost_delta": 0.001644375,
+  "generated_sha256": "15bf69e18b7c8380bae8bb114b5230e35d60bdeada4a18db9a2f72195d3c5382",
+  "source_chars": 1830,
+  "elapsed_seconds": 6.290980099933222,
+  "contract_audit_sha256": "fd12da5c81a18259933c3c98aec91ae384a352afc14252c874bd7142937f4005"
+}

@@ -1,0 +1,5 @@
+import sqlite3\nfrom flaskr import create_app, cli\n\napp = create_app()\napp.app_context().push()\ndb_path = app.config['DATABASE']\nconn = sqlite3.connect(db_path)\nassert conn is not None\ncli.main(['init-db'])\ntry:\n    conn.execute('SELECT 1')\n    assert False, \"Connection should be closed but query succeeded\"\nexcept sqlite3.ProgrammingError:\n    pass\n
+
+import flaskr\nimport sqlite3\n\napp = flaskr\napp_instance = app.create_app()\napp_instance.app_context().push()\n\nclass DummyConn:\n    def __init__(self):\n        self.closed = False\n    def close(self):\n        raise RuntimeError(\"Close failed\")\n    def execute(self, *args, **kwargs):\n        pass\n\noriginal_get_db = app.get_db\n\ndef patched_get_db():\n    return DummyConn()\napp.get_db = patched_get_db\n\ntry:\n    app.cli.main(['init-db'])\n    assert False, \"Expected exception due to close failure\"\nexcept RuntimeError as e:\n    assert str(e) == \"Close failed\"\nfinally:\n    app.get_db = original_get_db\n
+
+from flaskr import create_app, cli\n\napp = create_app()\napp.app_context().push()\ncli.main(['init-db'])\nassert True

@@ -1,0 +1,110 @@
+{
+  "case_id": "T1",
+  "service": "flaskrestx_todos",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 1,
+    "assertion_sites": [
+      29,
+      39,
+      42,
+      43,
+      49,
+      58,
+      66,
+      72
+    ],
+    "skip_sites": 0,
+    "trace_id_present": true
+  },
+  "reference": {
+    "status": "reference_pass",
+    "counts": {
+      "passed": 1,
+      "failed": 0,
+      "skipped": 0,
+      "error": 0,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": true,
+    "assertion_sites_executed": [
+      29,
+      39,
+      42,
+      43,
+      49,
+      58,
+      66,
+      72
+    ],
+    "assertion_observed": true,
+    "assertion_failure": false,
+    "returncode": 0,
+    "output": ".                                                                        [100%]\n1 passed in 0.10s\n",
+    "collected": 1
+  },
+  "mutants": [
+    {
+      "mutant_id": "T1-no-store",
+      "status": "assertion_failure",
+      "counts": {
+        "passed": 0,
+        "failed": 1,
+        "skipped": 0,
+        "error": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "strict_pass": false,
+      "assertion_sites_executed": [
+        29,
+        39,
+        42,
+        43,
+        49,
+        58,
+        66
+      ],
+      "assertion_observed": true,
+      "assertion_failure": true,
+      "returncode": 1,
+      "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n___________________ test_create_todo_and_verify_persistence ____________________\ntest_generated.py:66: in test_create_todo_and_verify_persistence\n    assert matching_todos, (\nE   AssertionError: No todo with task 'Check invoices' found in the list\nE   assert []\n=========================== short test summary info ============================\nFAILED test_generated.py::test_create_todo_and_verify_persistence - Assertion...\n1 failed in 0.08s\n",
+      "collected": 1
+    },
+    {
+      "mutant_id": "T1-wrong-status",
+      "status": "assertion_failure",
+      "counts": {
+        "passed": 0,
+        "failed": 1,
+        "skipped": 0,
+        "error": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "strict_pass": false,
+      "assertion_sites_executed": [
+        29
+      ],
+      "assertion_observed": true,
+      "assertion_failure": true,
+      "returncode": 1,
+      "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n___________________ test_create_todo_and_verify_persistence ____________________\ntest_generated.py:29: in test_create_todo_and_verify_persistence\n    assert create_resp.status_code == 201, (\nE   AssertionError: Expected status 201, got 200\nE   assert 200 == 201\nE    +  where 200 = <Response [200]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_create_todo_and_verify_persistence - Assertion...\n1 failed in 0.07s\n",
+      "collected": 1
+    }
+  ],
+  "listed_mutants": 2,
+  "id": "T1-precise-contract-20b-1",
+  "strategy": "contract",
+  "model": "openai/gpt-oss-20b",
+  "wording": "precise",
+  "repeat": 1,
+  "generation_status": "returned",
+  "prompt_sha256": "a75d249deb553d10ede60ec423e59600e40a2183a564f3d14ddcef75b562c6c8",
+  "source_sha256": "77082b8ceb3c9f9673daa45fc1d31d52b719e356fcb5b5e00608583a7a2d4072"
+}

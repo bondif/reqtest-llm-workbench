@@ -1,0 +1,5 @@
+from fastapi.testclient import TestClient\nfrom main import app\nclient = TestClient(app)\nr = client.get("/players/")\nassert r.status_code == 200\ndata = r.json()\nassert isinstance(data, list)\nfor p in data:\n    assert isinstance(p, dict)\n    assert "id" in p
+
+from fastapi.testclient import TestClient\nfrom main import app\nclient = TestClient(app)\nr = client.get("/players/nonexistent")\nassert r.status_code == 404
+
+from fastapi.testclient import TestClient\nfrom main import app\nclient = TestClient(app)\npayload = {\"name\":\"Boundary Player\",\"team\":\"Boundary Team\"}\nr = client.post("/players/", json=payload)\nassert r.status_code == 201\nplayer = r.json()\nassert isinstance(player, dict) and "id" in player\nplayer_id = player["id"]\nassert isinstance(player_id, int) and player_id > 0\nr = client.get("/players/")\nassert r.status_code == 200\nplayers = r.json()\nassert isinstance(players, list)\nassert len(players) == 1\nassert players[0]["id"] == player_id\nr = client.delete(f'/players/{player_id}')\nassert r.status_code == 204

@@ -1,0 +1,85 @@
+{
+  "base_url": "http://127.0.0.1:8000",
+  "cases": [
+    {
+      "id": "F1", "service": "fastapi_items",
+      "precise": "PATCH /items/bar with JSON {\"price\": 12.75} must update price to 12.75 without changing the stored name Bar or tax 20.2. A subsequent GET /items/bar must return the updated price, unchanged name and unchanged tax.",
+      "vague": "A partial update of the price of an existing item must persist the new price and preserve other item information.",
+      "reference": "r = requests.patch(BASE + '/items/bar', json={'price': 12.75}, timeout=3); assert r.status_code == 200; r = requests.get(BASE + '/items/bar', timeout=3); assert r.status_code == 200; d = r.json(); assert d['price'] == 12.75 and d['name'] == 'Bar' and d['tax'] == 20.2",
+      "mutants": [
+        {"id": "F1-ignore-price", "old": "update_data = item.dict(exclude_unset=True)", "new": "update_data = item.dict(exclude_unset=True)\n    update_data.pop('price', None)"},
+        {"id": "F1-reset-omitted", "old": "item.dict(exclude_unset=True)", "new": "item.dict()"}
+      ]
+    },
+    {
+      "id": "F2", "service": "fastapi_items",
+      "precise": "PATCH /items/bar with JSON {\"tags\":[\"sale\",\"new\"]} must store exactly those tags, preserve description The bartenders, and expose the change on a subsequent GET /items/bar.",
+      "vague": "A partial update of an item's tags should be saved without discarding its existing description.",
+      "reference": "r = requests.patch(BASE + '/items/bar', json={'tags': ['sale', 'new']}, timeout=3); assert r.status_code == 200; d = requests.get(BASE + '/items/bar', timeout=3).json(); assert d['tags'] == ['sale', 'new'] and d['description'] == 'The bartenders'",
+      "mutants": [
+        {"id": "F2-ignore-tags", "old": "update_data = item.dict(exclude_unset=True)", "new": "update_data = item.dict(exclude_unset=True)\n    update_data.pop('tags', None)"},
+        {"id": "F2-reset-description", "old": "updated_item = stored_item_model.copy(update=update_data)", "new": "updated_item = stored_item_model.copy(update={**update_data, 'description': None})"}
+      ]
+    },
+    {
+      "id": "F3", "service": "fastapi_items",
+      "precise": "PATCH /items/bar with JSON {\"description\":null} must set its description to JSON null, not remove or replace the name Bar. A subsequent GET /items/bar must show both properties.",
+      "vague": "An explicitly null description in a partial item update must clear the description while preserving its name.",
+      "reference": "r = requests.patch(BASE + '/items/bar', json={'description': None}, timeout=3); assert r.status_code == 200; d = requests.get(BASE + '/items/bar', timeout=3).json(); assert d['description'] is None and d['name'] == 'Bar'",
+      "mutants": [
+        {"id": "F3-ignore-null", "old": "item.dict(exclude_unset=True)", "new": "item.dict(exclude_unset=True, exclude_none=True)"},
+        {"id": "F3-reset-name", "old": "updated_item = stored_item_model.copy(update=update_data)", "new": "updated_item = stored_item_model.copy(update={**update_data, 'name': None})"}
+      ]
+    },
+    {
+      "id": "F4", "service": "fastapi_items",
+      "precise": "GET /items/foo on the initial service must return status 200 and the default tax 10.5 and an empty tags list for the existing item Foo.",
+      "vague": "Reading the initial Foo item must supply the documented default tax and empty tags for omitted fields.",
+      "reference": "r = requests.get(BASE + '/items/foo', timeout=3); assert r.status_code == 200; d = r.json(); assert d['name'] == 'Foo' and d['tax'] == 10.5 and d['tags'] == []",
+      "mutants": [
+        {"id": "F4-tax", "old": "tax: float = 10.5", "new": "tax: float = 0.0"},
+        {"id": "F4-tags", "old": "tags: list[str] = []", "new": "tags: list[str] = ['default']"}
+      ]
+    },
+    {
+      "id": "T1", "service": "flaskrestx_todos",
+      "precise": "On the fresh service POST /todos/ using form field task=Check invoices must return HTTP 201 and JSON task Check invoices. GET /todos/ must list a new item containing that task with a nonempty ID.",
+      "vague": "Creating a todo from a task form must return success and make the new task visible in the todo collection.",
+      "reference": "r = requests.post(BASE + '/todos/', data={'task': 'Check invoices'}, timeout=3); assert r.status_code == 201 and r.json()['task'] == 'Check invoices'; d = requests.get(BASE + '/todos/', timeout=3).json(); assert any(x['id'] and x['todo']['task'] == 'Check invoices' for x in d)",
+      "mutants": [
+        {"id": "T1-no-store", "old": "TODOS[todo_id] = {\"task\": args[\"task\"]}\n        return TODOS[todo_id], 201", "new": "return {'task': args['task']}, 201"},
+        {"id": "T1-wrong-status", "old": "return TODOS[todo_id], 201", "new": "return TODOS[todo_id], 200"}
+      ]
+    },
+    {
+      "id": "T2", "service": "flaskrestx_todos",
+      "precise": "PUT /todos/todo1 with form field task=Review budget must change todo1's task and return the updated task. GET /todos/todo1 must show Review budget and GET /todos/todo2 must still return its initial task ?????.",
+      "vague": "Updating the task of an existing todo must persist the change without altering other todos.",
+      "reference": "r = requests.put(BASE + '/todos/todo1', data={'task': 'Review budget'}, timeout=3); assert r.status_code == 200 and r.json()['task'] == 'Review budget'; assert requests.get(BASE + '/todos/todo1', timeout=3).json()['task'] == 'Review budget'; assert requests.get(BASE + '/todos/todo2', timeout=3).json()['task'] == '?????'",
+      "mutants": [
+        {"id": "T2-no-store", "old": "TODOS[todo_id] = task\n        return task", "new": "return task"},
+        {"id": "T2-overwrite-other", "old": "TODOS[todo_id] = task\n        return task", "new": "TODOS[todo_id] = task\n        TODOS['todo2'] = task\n        return task"}
+      ]
+    },
+    {
+      "id": "T3", "service": "flaskrestx_todos",
+      "precise": "DELETE /todos/todo1 on a fresh service must return HTTP 204. A subsequent GET /todos/todo1 must return HTTP 404, and todo1 must no longer occur in GET /todos/.",
+      "vague": "Deleting an existing todo must remove it from individual retrieval and the collection.",
+      "reference": "r = requests.delete(BASE + '/todos/todo1', timeout=3); assert r.status_code == 204; assert requests.get(BASE + '/todos/todo1', timeout=3).status_code == 404; assert all(x['id'] != 'todo1' for x in requests.get(BASE + '/todos/', timeout=3).json())",
+      "mutants": [
+        {"id": "T3-no-delete", "old": "del TODOS[todo_id]\n        return", "new": "# mutation: deletion omitted\n        return"},
+        {"id": "T3-wrong-status", "old": "return \"\", 204", "new": "return '', 200"}
+      ]
+    },
+    {
+      "id": "T4", "service": "flaskrestx_todos",
+      "precise": "GET /todos/does-not-exist on the fresh service must respond with HTTP 404; the JSON error message must identify does-not-exist as the missing todo.",
+      "vague": "Retrieving a missing todo must yield a not-found error identifying the requested todo.",
+      "reference": "r = requests.get(BASE + '/todos/does-not-exist', timeout=3); assert r.status_code == 404 and 'does-not-exist' in r.json()['message']",
+      "mutants": [
+        {"id": "T4-wrong-status", "old": "api.abort(404, \"Todo {} doesn't exist\".format(todo_id))", "new": "api.abort(400, \"Todo {} doesn't exist\".format(todo_id))"},
+        {"id": "T4-no-id", "old": "api.abort(404, \"Todo {} doesn't exist\".format(todo_id))", "new": "api.abort(404, 'Missing item')"}
+      ]
+    }
+  ]
+}

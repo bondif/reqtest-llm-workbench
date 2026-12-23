@@ -1,0 +1,45 @@
+{
+  "arm": "raitg_gptoss_full",
+  "requirement_id": "R-PLAYER-040",
+  "model": "openai/gpt-oss-20b",
+  "provider": "Groq",
+  "temperature": 0,
+  "max_completion_tokens": 8000,
+  "status": "complete",
+  "verification_initial_ok": false,
+  "verification_initial_violations": [
+    "[logical] test[0] positive has empty preconditions",
+    "[logical] test[0] has no actions",
+    "[logical] test[0] has no expected outcomes",
+    "[logical] test[1] has no actions",
+    "[logical] test[1] has no expected outcomes",
+    "[logical] test[2] boundary has empty preconditions",
+    "[logical] test[2] has no actions",
+    "[logical] test[2] has no expected outcomes",
+    "[coverage] test[0] missing trace to R-PLAYER-040",
+    "[coverage] test[1] missing trace to R-PLAYER-040",
+    "[coverage] test[2] missing trace to R-PLAYER-040",
+    "[redundancy] test[1] is a semantic duplicate of an earlier test",
+    "[redundancy] test[2] is a semantic duplicate of an earlier test"
+  ],
+  "repair_attempted": true,
+  "repair_accepted": true,
+  "test_count": 3,
+  "raw_response_sha256": "db0f098c1b173d6291d22815511b7e621b8a4fa7f4cb89ab466e45fd5c26a8ca",
+  "inference_calls": [
+    {
+      "prompt_tokens": 7487,
+      "completion_tokens": 5351,
+      "latency_seconds": 6.914142100024037,
+      "estimated_cost_usd": 0.002166825
+    },
+    {
+      "prompt_tokens": 1793,
+      "completion_tokens": 2692,
+      "latency_seconds": 3.419516499969177,
+      "estimated_cost_usd": 0.000942075
+    }
+  ],
+  "generated_sha256": "133389fad09b428a1c9170281086188d8ccbfa364c14260c4f8e96a52c40d98c",
+  "elapsed_seconds": 10.44251439999789
+}

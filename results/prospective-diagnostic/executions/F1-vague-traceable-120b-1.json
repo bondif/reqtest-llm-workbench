@@ -1,0 +1,48 @@
+{
+  "case_id": "F1",
+  "service": "fastapi_items",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 1,
+    "assertion_sites": [
+      18,
+      41,
+      45,
+      49,
+      55,
+      59
+    ],
+    "skip_sites": 0,
+    "trace_id_present": true
+  },
+  "reference": {
+    "status": "collection_or_setup_error",
+    "counts": {
+      "passed": 0,
+      "failed": 0,
+      "skipped": 0,
+      "error": 1,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": false,
+    "assertion_sites_executed": [],
+    "assertion_observed": false,
+    "assertion_failure": false,
+    "returncode": 1,
+    "output": "E                                                                        [100%]\n==================================== ERRORS ====================================\n_ ERROR at setup of test_partial_price_update_persists_and_preserves_other_fields _\ntest_generated.py:18: in existing_item\n    assert resp.status_code == 200, f\"Pre‑condition failed: item {item_id} not found\"\nE   AssertionError: Pre‑condition failed: item test-item not found\nE   assert 500 == 200\nE    +  where 500 = <Response [500]>.status_code\n=========================== short test summary info ============================\nERROR test_generated.py::test_partial_price_update_persists_and_preserves_other_fields\n1 error in 0.07s\n",
+    "collected": 1
+  },
+  "mutants": [],
+  "listed_mutants": 2,
+  "id": "F1-vague-traceable-120b-1",
+  "strategy": "traceable",
+  "model": "openai/gpt-oss-120b",
+  "wording": "vague",
+  "repeat": 1,
+  "generation_status": "returned",
+  "prompt_sha256": "dc7282faae112ef49149814df3516192e7c08c386898d82afdfac2669f2f73ac",
+  "source_sha256": "05699f5022ff7672d44dc619eb1ea347647040b1b9347bf9fdcbcd538327a233"
+}

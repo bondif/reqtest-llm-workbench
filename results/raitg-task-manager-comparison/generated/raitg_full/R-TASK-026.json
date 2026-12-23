@@ -1,0 +1,20 @@
+{
+  "arm": "raitg_full",
+  "requirement_id": "R-TASK-026",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0,
+  "status": "complete",
+  "verification_initial_ok": false,
+  "verification_initial_violations": [
+    "[structural] need >=3 tests, got 0",
+    "[coverage] suite missing a positive case",
+    "[coverage] suite missing a negative case",
+    "[coverage] suite missing a boundary case"
+  ],
+  "repair_calls": 1,
+  "test_count": 0,
+  "raw_response": "{\n  \"requirement_id\": \"R-TASK-026\",\n  \"reasoning\": \"The tests verify that supported methods return 200 and the payload matches the created task, while unsupported methods (POST and HEAD on /tasks/{task_id}) return 405. They cover a positive case, a negative case, and a boundary case for HTTP method support.\",\n  \"tests\": [\n    {\n      \"name\": \"test_get_task_success\",\n      \"kind\": \"positive\",\n      \"heuristic\": \"EP\",\n      \"preconditions\": [\n        \"A task can be created via POST /tasks/\"\n      ],\n      \"actions\": [\n        \"Create a task via POST /tasks/\",\n        \"Retrieve the same task via GET /tasks/{task_id}\"\n      ],\n      \"expected\": [\n        \"POST returns 201 with task payload including id\",\n        \"GET returns 200 with identical payload\"\n      ],\n      \"trace\": [\n        \"POST /tasks/ -> 201\",\n        \"GET /tasks/{id} -> 200\"\n      ],\n      \"executable\": \"from app.main import app\\nfrom fastapi.testclient import TestClient\\nclient = TestClient(app)\\n\\n# Create a task\\npayload = {\\\"title\\\":\\\"Test Task\\\",\\\"description\\\":\\\"Desc\\\",\\\"completed\\\":False}\\nresp = client.post(\\\"/tasks/\\\", json=payload)\\nassert resp.status_code == 201\\ncreated = resp.json()\\nassert created[\\\"title\\\"] == \\\"Test Task\\\"\\nassert created[\\\"description\\\"] == \\\"Desc\\\"\\nassert created[\\\"completed\\\"] is False\\nassert \\\"id\\\" in created\\ntask_id = created[\\\"id\\\"]\\n\\n# Retrieve the task\\nresp = client.get(f\\\"/tasks/{task_id}\\\")\\nassert resp.status_code == 200\\nretrieved = resp.json()\\nassert retrieved == created\"\n    },\n    {\n      \"name\": \"test_post_on_task_id_returns_405\",\n      \"kind\": \"negative\",\n      \"heuristic\": \"NEG\",\n      \"preconditions\": [\n        \"A task exists at /tasks/{task_id}\"\n      ],\n      \"actions\": [\n        \"Attempt POST on /tasks/{task_id}\"\n      ],\n      \"expected\": [\n        \"Response status code is 405\"\n      ],\n      \"trace\": [\n        \"POST /tasks/{id} -> 405\"\n      ],\n      \"executable\": \"from app.main import app\\nfrom fastapi.testclient import TestClient\\nclient = TestClient(app)\\n\\n# Create a task to obtain a valid id\\npayload = {\\\"title\\\":\\\"Neg Task\\\",\\\"description\\\":\\\"Desc\\\",\\\"completed\\\":False}\\nresp = client.post(\\\"/tasks/\\\", json=payload)\\nassert resp.status_code == 201\\ntask_id = resp.json()[\\\"id\\\"]\\n\\n# Attempt unsupported POST on /tasks/{id}\\nresp = client.post(f\\\"/tasks/{task_id}\\\", json=payload)\\nassert resp.status_code == 405\"\n    },\n    {\n      \"name\": \"test_head_on_task_id_returns_405\",\n      \"kind\":",
+  "elapsed_seconds": 5.798568000085652,
+  "generated_sha256": "5f0eb10d828aa23ac975eb5b38e916f90efd791f80aa0113deee614b5c43867c",
+  "generated_file": "R-TASK-026.py"
+}

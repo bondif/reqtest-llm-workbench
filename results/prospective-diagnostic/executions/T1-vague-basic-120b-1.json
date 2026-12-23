@@ -1,0 +1,105 @@
+{
+  "case_id": "T1",
+  "service": "flaskrestx_todos",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 3,
+    "assertion_sites": [
+      27,
+      31,
+      39,
+      46,
+      56,
+      59,
+      65,
+      72,
+      81,
+      83
+    ],
+    "skip_sites": 0,
+    "trace_id_present": false
+  },
+  "reference": {
+    "status": "reference_pass",
+    "counts": {
+      "passed": 3,
+      "failed": 0,
+      "skipped": 0,
+      "error": 0,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": true,
+    "assertion_sites_executed": [
+      56,
+      59,
+      65,
+      72,
+      81,
+      83
+    ],
+    "assertion_observed": true,
+    "assertion_failure": false,
+    "returncode": 0,
+    "output": "...                                                                      [100%]\n3 passed in 0.08s\n",
+    "collected": 3
+  },
+  "mutants": [
+    {
+      "mutant_id": "T1-no-store",
+      "status": "collection_or_setup_error",
+      "counts": {
+        "passed": 1,
+        "failed": 0,
+        "skipped": 0,
+        "error": 2,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "strict_pass": false,
+      "assertion_sites_executed": [
+        56,
+        59
+      ],
+      "assertion_observed": true,
+      "assertion_failure": false,
+      "returncode": 1,
+      "output": ".EE                                                                      [100%]\n==================================== ERRORS ====================================\n_________ ERROR at setup of test_created_todo_is_visible_in_collection _________\ntest_generated.py:39: in created_todo_id\n    assert todo_id is not None, \"Created todo not found in list\"\nE   AssertionError: Created todo not found in list\nE   assert None is not None\n__________ ERROR at setup of test_get_todo_by_id_returns_correct_task __________\ntest_generated.py:39: in created_todo_id\n    assert todo_id is not None, \"Created todo not found in list\"\nE   AssertionError: Created todo not found in list\nE   assert None is not None\n=========================== short test summary info ============================\nERROR test_generated.py::test_created_todo_is_visible_in_collection - Asserti...\nERROR test_generated.py::test_get_todo_by_id_returns_correct_task - Assertion...\n1 passed, 2 errors in 0.08s\n",
+      "collected": 3
+    },
+    {
+      "mutant_id": "T1-wrong-status",
+      "status": "assertion_failure",
+      "counts": {
+        "passed": 0,
+        "failed": 1,
+        "skipped": 0,
+        "error": 2,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "strict_pass": false,
+      "assertion_sites_executed": [
+        56
+      ],
+      "assertion_observed": true,
+      "assertion_failure": true,
+      "returncode": 1,
+      "output": "FEE                                                                      [100%]\n==================================== ERRORS ====================================\n_________ ERROR at setup of test_created_todo_is_visible_in_collection _________\ntest_generated.py:27: in created_todo_id\n    assert resp.status_code == 201, f\"Failed to create todo: {resp.text}\"\nE   AssertionError: Failed to create todo: {\"task\": \"test-task-45cc57f6-22ef-4024-8d8a-770ea89e855d\"}\nE     \nE   assert 200 == 201\nE    +  where 200 = <Response [200]>.status_code\n__________ ERROR at setup of test_get_todo_by_id_returns_correct_task __________\ntest_generated.py:27: in created_todo_id\n    assert resp.status_code == 201, f\"Failed to create todo: {resp.text}\"\nE   AssertionError: Failed to create todo: {\"task\": \"test-task-c101191a-1f9a-4303-ad3d-4e6c51823e01\"}\nE     \nE   assert 200 == 201\nE    +  where 200 = <Response [200]>.status_code\n=================================== FAILURES ===================================\n_______________________ test_create_todo_returns_success _______________________\ntest_generated.py:56: in test_create_todo_returns_success\n    assert resp.status_code == 201, f\"Expected 201, got {resp.status_code}: {resp.text}\"\nE   AssertionError: Expected 201, got 200: {\"task\": \"test-task-4c4f77fa-5183-4599-913e-bfc56a7a3999\"}\nE     \nE   assert 200 == 201\nE    +  where 200 = <Response [200]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_create_todo_returns_success - AssertionError: ...\nERROR test_generated.py::test_created_todo_is_visible_in_collection - Asserti...\nERROR test_generated.py::test_get_todo_by_id_returns_correct_task - Assertion...\n1 failed, 2 errors in 0.08s\n",
+      "collected": 3
+    }
+  ],
+  "listed_mutants": 2,
+  "id": "T1-vague-basic-120b-1",
+  "strategy": "basic",
+  "model": "openai/gpt-oss-120b",
+  "wording": "vague",
+  "repeat": 1,
+  "generation_status": "returned",
+  "prompt_sha256": "3828eb2ab8e0c02df934b04e93c1c3c6ad8fb7ebccddac48ae52654e9b3ae6be",
+  "source_sha256": "4fc23ed8f9a577cb3721980929e07a4905a374a5e235d4722e696870f389c9ab"
+}

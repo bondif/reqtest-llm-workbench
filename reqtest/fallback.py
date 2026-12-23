@@ -12,6 +12,8 @@ import re
 import shutil
 from typing import Any
 
+from .diagnostics import source_evidence, execution_evidence
+
 
 class FallbackSelectionError(ValueError):
     """Raised when candidate runs are incomplete or cannot be safely paired."""
@@ -103,11 +105,22 @@ def _arm(run_dir: Path, service: str, name: str) -> dict[str, dict[str, Any]]:
     }
 
 
+def _reference_pass(row: dict[str, Any], strict: bool) -> bool:
+    execution = row["valid_execution"]
+    if not strict:
+        return execution["passed"]
+    if not execution["passed"]:
+        return False
+    static = source_evidence(row["source_path"].read_text(encoding="utf-8-sig"))
+    return execution_evidence(static, execution.get("return_code"), execution.get("output", ""))["strict_pass"]
+
+
 def select_fallback(
     traceable_run: str | Path,
     contract_run: str | Path,
     service: str,
     output_dir: str | Path,
+    *, strict: bool = False,
 ) -> dict[str, Any]:
     """Select traceable-if-valid, else contract-if-valid, into a fresh output.
 
@@ -147,10 +160,10 @@ def select_fallback(
     for req_id in sorted(trace, key=lambda value: (not value.isdigit(), int(value) if value.isdigit() else value)):
         trace_row = trace[req_id]
         contract_row = contract[req_id]
-        if trace_row["valid_execution"]["passed"]:
+        if _reference_pass(trace_row, strict):
             arm = "traceable"
             chosen = trace_row
-        elif contract_row["valid_execution"]["passed"]:
+        elif _reference_pass(contract_row, strict):
             arm = "contract_fallback"
             chosen = contract_row
         else:
@@ -172,14 +185,15 @@ def select_fallback(
             "source_arm": "traceable" if arm == "traceable" else "contract" if arm == "contract_fallback" else None,
             "source_sha256": _sha256(chosen["source_path"]) if chosen else None,
             "selected_valid_pass": bool(chosen),
-            "traceable_valid_pass": bool(trace_row["valid_execution"]["passed"]),
-            "contract_valid_pass": bool(contract_row["valid_execution"]["passed"]),
+            "traceable_valid_pass": bool(_reference_pass(trace_row, strict)),
+            "contract_valid_pass": bool(_reference_pass(contract_row, strict)),
         })
     selection = {
         "tool_name": "ReqTestValidationGatedFallback",
         "service": service,
         "rule": "select traceable if it passes on the valid implementation; else contract if it passes; else score zero",
         "selection_uses_mutant_results": False,
+        "reference_gate": "strict_pytest" if strict else "benchmark",
         "selection_counts": counts,
         "requirement_count": len(selected),
         "traceable_run": str(trace_dir),
@@ -208,6 +222,7 @@ def select_portfolio(
     candidate_runs: list[str | Path],
     service: str,
     output_dir: str | Path,
+    *, strict: bool = False,
 ) -> dict[str, Any]:
     """Select the earliest reference-valid candidate for each requirement.
 
@@ -254,7 +269,7 @@ def select_portfolio(
     selected_rows: list[dict[str, Any]] = []
     out_dir.mkdir(parents=True)
     for req_id in ordered_ids:
-        chosen_index = next((idx for idx, arm in enumerate(arms) if arm[req_id]["valid_execution"]["passed"]), None)
+        chosen_index = next((idx for idx, arm in enumerate(arms) if _reference_pass(arm[req_id], strict)), None)
         chosen = arms[chosen_index][req_id] if chosen_index is not None else None
         label = labels[chosen_index] if chosen_index is not None else None
         counts[label or "neither_valid"] += 1
@@ -272,7 +287,7 @@ def select_portfolio(
             "test_file": str(target.relative_to(out_dir)).replace("\\", "/"),
             "source_sha256": _sha256(chosen["source_path"]) if chosen else None,
             "selected_valid_pass": chosen is not None,
-            "candidate_valid_passes": {arm_label: bool(arm[req_id]["valid_execution"]["passed"])
+            "candidate_valid_passes": {arm_label: bool(_reference_pass(arm[req_id], strict))
                                        for arm_label, arm in zip(labels, arms)},
         })
 
@@ -292,6 +307,7 @@ def select_portfolio(
         "rule": "for each requirement select the earliest candidate that passes the unmutated reference; otherwise score zero",
         "candidate_priority_order": labels,
         "selection_uses_mutant_results": False,
+        "reference_gate": "strict_pytest" if strict else "benchmark",
         "selection_counts": counts,
         "requirement_count": len(selected_rows),
         "candidate_runs": input_records,

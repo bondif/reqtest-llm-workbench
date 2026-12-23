@@ -18,6 +18,7 @@ from .api_contract import lint_generated_test
 from .alloy import generate_alloy_tests
 from .budget import budget_status, reconcile_reservation
 from .fallback import select_fallback, select_portfolio
+from .diagnostics import source_evidence, execution_evidence
 
 
 def _effective_cost_cap(model, base_url, requested):
@@ -199,6 +200,11 @@ def main(argv=None):
     lint.add_argument("source", help="generated test source file")
     lint.add_argument("--api-base-url", help="expected API base URL supplied by the runner")
     lint.add_argument("--credential", action="append", default=[], help="credential environment variable explicitly supplied to the runner (repeatable)")
+    diagnostic = commands.add_parser("diagnose", help="inspect Python test structure and saved pytest evidence")
+    diagnostic.add_argument("source", help="generated Python file")
+    diagnostic.add_argument("--requirement-id")
+    diagnostic.add_argument("--pytest-output", help="saved pytest terminal output")
+    diagnostic.add_argument("--returncode", type=int, help="recorded pytest process exit code")
     fallback = commands.add_parser("select-fallback", help="select saved API test suites using valid-reference execution only")
     fallback.add_argument("--traceable-run", required=True, help="RESTestBench output root for the traceable arm")
     fallback.add_argument("--contract-run", required=True, help="RESTestBench output root for the contract arm")
@@ -209,6 +215,8 @@ def main(argv=None):
                            help="candidate run root, repeated in selection priority order; supply at least two")
     portfolio.add_argument("--service", required=True, help="RESTestBench service name, such as fastapi")
     portfolio.add_argument("--out", required=True, help="new output directory for selected test files and provenance")
+    fallback.add_argument("--strict", action="store_true", help="require a recorded executed passing test and valid source")
+    portfolio.add_argument("--strict", action="store_true", help="require a recorded executed passing test and valid source")
     args = parser.parse_args(argv)
     try:
         if args.command == "budget":
@@ -220,10 +228,10 @@ def main(argv=None):
                 ), indent=2))
         elif args.command == "select-fallback":
             print(json.dumps(select_fallback(
-                args.traceable_run, args.contract_run, args.service, args.out
+                args.traceable_run, args.contract_run, args.service, args.out, strict=args.strict
             ), indent=2))
         elif args.command == "select-portfolio":
-            print(json.dumps(select_portfolio(args.runs, args.service, args.out), indent=2))
+            print(json.dumps(select_portfolio(args.runs, args.service, args.out, strict=args.strict), indent=2))
         elif args.command == "inspect":
             rows = load_records(args.dataset, args.limit or None)
             print(json.dumps({"records": len(rows), "fields": sorted(set().union(*(r.keys() for r in rows)) if rows else set()), "languages": LANGUAGES,
@@ -406,6 +414,15 @@ def main(argv=None):
             Path(args.out).parent.mkdir(parents=True, exist_ok=True)
             Path(args.out).write_text(json.dumps(result, indent=2), encoding="utf-8")
             print(json.dumps({"rated_rows": result["rated_rows"], "reviewers": result["reviewers"], "report": args.out}, indent=2))
+        elif args.command == "diagnose":
+            static = source_evidence(Path(args.source).read_text(encoding="utf-8-sig"), args.requirement_id)
+            result = {"static": static}
+            if args.pytest_output is not None or args.returncode is not None:
+                if args.pytest_output is None or args.returncode is None:
+                    raise ValueError("--pytest-output and --returncode must be supplied together")
+                output = Path(args.pytest_output).read_text(encoding="utf-8-sig")
+                result["execution"] = execution_evidence(static, args.returncode, output)
+            print(json.dumps(result, indent=2))
         elif args.command == "lint-contract":
             requirement = Path(args.requirement).read_text(encoding="utf-8")
             source = Path(args.source).read_text(encoding="utf-8")

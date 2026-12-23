@@ -1,0 +1,60 @@
+{
+  "case_id": "F3",
+  "service": "fastapi_items",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 3,
+    "assertion_sites": [
+      53,
+      54,
+      59,
+      63,
+      65,
+      69,
+      70,
+      78,
+      82,
+      84,
+      86,
+      95,
+      97,
+      100
+    ],
+    "skip_sites": 0,
+    "trace_id_present": true
+  },
+  "reference": {
+    "status": "assertion_failure",
+    "counts": {
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "error": 2,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": false,
+    "assertion_sites_executed": [
+      95,
+      97,
+      100
+    ],
+    "assertion_observed": true,
+    "assertion_failure": true,
+    "returncode": 1,
+    "output": "EEF                                                                      [100%]\n==================================== ERRORS ====================================\n__________ ERROR at setup of test_null_description_clears_description __________\ntest_generated.py:39: in initial_item\n    return create_item(\ntest_generated.py:18: in create_item\n    resp.raise_for_status()\n/usr/local/lib/python3.11/site-packages/requests/models.py:1024: in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nE   requests.exceptions.HTTPError: 405 Client Error: Method Not Allowed for url: http://127.0.0.1:8000/items/test-item-123\n_________ ERROR at setup of test_partial_update_preserves_other_fields _________\ntest_generated.py:39: in initial_item\n    return create_item(\ntest_generated.py:18: in create_item\n    resp.raise_for_status()\n/usr/local/lib/python3.11/site-packages/requests/models.py:1024: in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nE   requests.exceptions.HTTPError: 405 Client Error: Method Not Allowed for url: http://127.0.0.1:8000/items/test-item-123\n=================================== FAILURES ===================================\n________________________ test_invalid_patch_returns_422 ________________________\ntest_generated.py:100: in test_invalid_patch_returns_422\n    assert [\"price\"] in locations, \"Error location for 'price' not reported\"\nE   AssertionError: Error location for 'price' not reported\nE   assert ['price'] in [['body', 'price']]\n=========================== short test summary info ============================\nFAILED test_generated.py::test_invalid_patch_returns_422 - AssertionError: Er...\nERROR test_generated.py::test_null_description_clears_description - requests....\nERROR test_generated.py::test_partial_update_preserves_other_fields - request...\n1 failed, 2 errors in 0.08s\n",
+    "collected": 3
+  },
+  "mutants": [],
+  "listed_mutants": 2,
+  "id": "F3-vague-traceable-20b-3",
+  "strategy": "traceable",
+  "model": "openai/gpt-oss-20b",
+  "wording": "vague",
+  "repeat": 3,
+  "generation_status": "returned",
+  "prompt_sha256": "51be0f5a434e28980d9c7d655d8bd496f54f1117d54853d5b33ffcd4b52bc8ee",
+  "source_sha256": "46232407684168ab10ca1c6919dcf32089e987a33d4e4e27032f0d2f6e2f0179"
+}

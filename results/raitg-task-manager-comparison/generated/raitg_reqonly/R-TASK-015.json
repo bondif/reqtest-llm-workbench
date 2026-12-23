@@ -1,0 +1,20 @@
+{
+  "arm": "raitg_reqonly",
+  "requirement_id": "R-TASK-015",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0,
+  "status": "complete",
+  "verification_initial_ok": false,
+  "verification_initial_violations": [
+    "[structural] need >=3 tests, got 0",
+    "[coverage] suite missing a positive case",
+    "[coverage] suite missing a negative case",
+    "[coverage] suite missing a boundary case"
+  ],
+  "repair_calls": 1,
+  "test_count": 0,
+  "raw_response": "{\n  \"requirement_id\": \"R-TASK-015\",\n  \"reasoning\": \"Three deterministic, idempotent tests covering positive, negative, and boundary scenarios for marking a task complete via the PUT /tasks/{task_id} endpoint. Each test uses the in\u2011process FastAPI TestClient, asserts exact status codes and payloads, and follows mutation\u2011resilient practices.\",\n  \"tests\": [\n    {\n      \"name\": \"test_mark_task_complete_positive\",\n      \"kind\": \"positive\",\n      \"heuristic\": \"EP\",\n      \"preconditions\": [\n        \"Create a task via POST /tasks\"\n      ],\n      \"actions\": [\n        \"PUT /tasks/{task_id} with payload {\\\"completed\\\": true}\"\n      ],\n      \"expected\": [\n        \"HTTP 200 and completed true\"\n      ],\n      \"trace\": [\n        \"PUT /tasks/{task_id}\"\n      ],\n      \"executable\": \"from app.main import app\\nfrom fastapi.testclient import TestClient\\nclient = TestClient(app)\\n# Create task\\nr = client.post(\\\"/tasks\\\", json={\\\"title\\\":\\\"Test Task\\\"})\\nassert r.status_code == 201\\ntask = r.json()\\nassert \\\"id\\\" in task\\n# Mark complete\\nr = client.put(f\\\"/tasks/{task['id']}\\\", json={\\\"completed\\\": True})\\nassert r.status_code == 200\\nresp = r.json()\\nassert resp[\\\"completed\\\"] is True\\nassert resp[\\\"id\\\"] == task[\\\"id\\\"]\"\n    },\n    {\n      \"name\": \"test_mark_task_complete_negative_invalid_payload\",\n     ",
+  "elapsed_seconds": 5.837000099942088,
+  "generated_sha256": "5f0eb10d828aa23ac975eb5b38e916f90efd791f80aa0113deee614b5c43867c",
+  "generated_file": "R-TASK-015.py"
+}

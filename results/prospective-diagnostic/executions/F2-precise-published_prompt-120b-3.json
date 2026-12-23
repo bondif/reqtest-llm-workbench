@@ -1,0 +1,132 @@
+{
+  "case_id": "F2",
+  "service": "fastapi_items",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 1,
+    "assertion_sites": [
+      13,
+      15,
+      17,
+      18,
+      29,
+      31,
+      34,
+      35,
+      36,
+      37,
+      43,
+      45,
+      48,
+      51
+    ],
+    "skip_sites": 0,
+    "trace_id_present": false
+  },
+  "reference": {
+    "status": "reference_pass",
+    "counts": {
+      "passed": 1,
+      "failed": 0,
+      "skipped": 0,
+      "error": 0,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": true,
+    "assertion_sites_executed": [
+      13,
+      15,
+      17,
+      18,
+      29,
+      31,
+      34,
+      35,
+      36,
+      37,
+      43,
+      45,
+      48,
+      51
+    ],
+    "assertion_observed": true,
+    "assertion_failure": false,
+    "returncode": 0,
+    "output": ".                                                                        [100%]\n1 passed in 0.06s\n",
+    "collected": 1
+  },
+  "mutants": [
+    {
+      "mutant_id": "F2-ignore-tags",
+      "status": "assertion_failure",
+      "counts": {
+        "passed": 0,
+        "failed": 1,
+        "skipped": 0,
+        "error": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "strict_pass": false,
+      "assertion_sites_executed": [
+        13,
+        15,
+        17,
+        18,
+        29,
+        31,
+        34,
+        35
+      ],
+      "assertion_observed": true,
+      "assertion_failure": true,
+      "returncode": 1,
+      "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n____________ test_patch_item_preserves_description_and_updates_tags ____________\ntest_generated.py:35: in test_patch_item_preserves_description_and_updates_tags\n    assert patched_data[\"tags\"] == NEW_TAGS, f\"PATCH tags mismatch: expected {NEW_TAGS}, got {patched_data['tags']}\"\nE   AssertionError: PATCH tags mismatch: expected ['sale', 'new'], got []\nE   assert [] == ['sale', 'new']\nE     \nE     Right contains 2 more items, first extra item: 'sale'\nE     Use -v to get more diff\n=========================== short test summary info ============================\nFAILED test_generated.py::test_patch_item_preserves_description_and_updates_tags\n1 failed in 0.12s\n",
+      "collected": 1
+    },
+    {
+      "mutant_id": "F2-reset-description",
+      "status": "assertion_failure",
+      "counts": {
+        "passed": 0,
+        "failed": 1,
+        "skipped": 0,
+        "error": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "strict_pass": false,
+      "assertion_sites_executed": [
+        13,
+        15,
+        17,
+        18,
+        29,
+        31,
+        34,
+        35,
+        36,
+        37
+      ],
+      "assertion_observed": true,
+      "assertion_failure": true,
+      "returncode": 1,
+      "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n____________ test_patch_item_preserves_description_and_updates_tags ____________\ntest_generated.py:37: in test_patch_item_preserves_description_and_updates_tags\n    assert patched_data[\"description\"] == EXPECTED_DESCRIPTION, (\nE   AssertionError: PATCH description changed: expected 'The bartenders', got 'None'\nE   assert None == 'The bartenders'\n=========================== short test summary info ============================\nFAILED test_generated.py::test_patch_item_preserves_description_and_updates_tags\n1 failed in 0.08s\n",
+      "collected": 1
+    }
+  ],
+  "listed_mutants": 2,
+  "id": "F2-precise-published_prompt-120b-3",
+  "strategy": "published_prompt",
+  "model": "openai/gpt-oss-120b",
+  "wording": "precise",
+  "repeat": 3,
+  "generation_status": "returned",
+  "prompt_sha256": "0b95689635a3f93f8199fe65b997593e066ff183428b0b398b18c99aedcf6c75",
+  "source_sha256": "160b7b1e3922e48e68ca3e04837687c9709ddfe949f86ba6f3cc6fecccb720a0"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "T2-precise-basic-20b-1",
+  "case_id": "T2",
+  "wording": "precise",
+  "strategy": "basic",
+  "model": "openai/gpt-oss-20b",
+  "repeat": 1,
+  "prompt_sha256": "f7bd77b53ef78d77111abb9398c6e4b4be89da51d297e792cb1aa59c39cbee37",
+  "prompt": "Write an executable self-contained Python pytest suite using requests for HTTP calls. Return Python code only. Use base URL http://127.0.0.1:8000. Do not skip tests or use external configuration.\nRequirement: PUT /todos/todo1 with form field task=Review budget must change todo1's task and return the updated task. GET /todos/todo1 must show Review budget and GET /todos/todo2 must still return its initial task ?????.\nOpenAPI or Swagger specification:\n{\"basePath\":\"/\",\"consumes\":[\"application/json\"],\"definitions\":{\"ListedTodo\":{\"properties\":{\"id\":{\"description\":\"The todo ID\",\"type\":\"string\"},\"todo\":{\"allOf\":[{\"$ref\":\"#/definitions/Todo\"}],\"description\":\"The Todo\"}},\"required\":[\"id\"],\"type\":\"object\"},\"Todo\":{\"properties\":{\"task\":{\"description\":\"The task details\",\"type\":\"string\"}},\"required\":[\"task\"],\"type\":\"object\"}},\"info\":{\"description\":\"A simple TODO API\",\"title\":\"Todo API\",\"version\":\"1.0\"},\"paths\":{\"/todos/\":{\"get\":{\"operationId\":\"get_todo_list\",\"parameters\":[{\"description\":\"An optional fields mask\",\"format\":\"mask\",\"in\":\"header\",\"name\":\"X-Fields\",\"type\":\"string\"}],\"responses\":{\"200\":{\"description\":\"Success\",\"schema\":{\"items\":{\"$ref\":\"#/definitions/ListedTodo\"},\"type\":\"array\"}}},\"summary\":\"List all todos\",\"tags\":[\"todos\"]},\"post\":{\"consumes\":[\"application/x-www-form-urlencoded\",\"multipart/form-data\"],\"operationId\":\"post_todo_list\",\"parameters\":[{\"description\":\"The task details\",\"in\":\"formData\",\"name\":\"task\",\"required\":true,\"type\":\"string\"},{\"description\":\"An optional fields mask\",\"format\":\"mask\",\"in\":\"header\",\"name\":\"X-Fields\",\"type\":\"string\"}],\"responses\":{\"201\":{\"description\":\"Success\",\"schema\":{\"$ref\":\"#/definitions/Todo\"}}},\"summary\":\"Create a todo\",\"tags\":[\"todos\"]}},\"/todos/{todo_id}\":{\"delete\":{\"operationId\":\"delete_todo\",\"responses\":{\"204\":{\"description\":\"Todo deleted\"},\"404\":{\"description\":\"Todo not found\"}},\"summary\":\"Delete a given resource\",\"tags\":[\"todos\"]},\"get\":{\"description\":\"todo_id should be in todo1, todo2, todo3\",\"operationId\":\"get_todo\",\"parameters\":[{\"description\":\"An optional fields mask\",\"format\":\"mask\",\"in\":\"header\",\"name\":\"X-Fields\",\"type\":\"string\"}],\"responses\":{\"200\":{\"description\":\"Success\",\"schema\":{\"$ref\":\"#/definitions/Todo\"}},\"404\":{\"description\":\"Todo not found\"}},\"summary\":\"Fetch a given resource\",\"tags\":[\"todos\"]},\"parameters\":[{\"description\":\"The Todo ID\",\"in\":\"path\",\"name\":\"todo_id\",\"required\":true,\"type\":\"string\"}],\"put\":{\"consumes\":[\"application/x-www-form-urlencoded\",\"multipart/form-data\"],\"operationId\":\"put_todo\",\"parameters\":[{\"description\":\"The task details\",\"in\":\"formData\",\"name\":\"task\",\"required\":true,\"type\":\"string\"},{\"description\":\"An optional fields mask\",\"format\":\"mask\",\"in\":\"header\",\"name\":\"X-Fields\",\"type\":\"string\"}],\"responses\":{\"200\":{\"description\":\"Success\",\"schema\":{\"$ref\":\"#/definitions/Todo\"}},\"404\":{\"description\":\"Todo not found\"}},\"summary\":\"Update a given resource\",\"tags\":[\"todos\"]}}},\"produces\":[\"application/json\"],\"responses\":{\"MaskError\":{\"description\":\"When any error occurs on mask\"},\"ParseError\":{\"description\":\"When a mask can't be parsed\"}},\"swagger\":\"2.0\",\"tags\":[{\"description\":\"TODO operations\",\"name\":\"todos\"}]}",
+  "generation_status": "returned",
+  "raw": "```python\n# test_todo_api.py\nimport pytest\nimport requests\n\nBASE_URL = \"http://127.0.0.1:8000\"\n\n@pytest.fixture(scope=\"module\")\ndef session():\n    \"\"\"A requests session for the test module.\"\"\"\n    return requests.Session()\n\ndef test_put_updates_todo1(session):\n    # Update todo1's task\n    put_url = f\"{BASE_URL}/todos/todo1\"\n    response = session.put(put_url, data={\"task\": \"Review budget\"})\n    assert response.status_code == 200, f\"PUT failed: {response.text}\"\n    json_resp = response.json()\n    assert json_resp.get(\"task\") == \"Review budget\", \"Updated task not returned\"\n\n    # Verify GET reflects the change\n    get_url = f\"{BASE_URL}/todos/todo1\"\n    get_resp = session.get(get_url)\n    assert get_resp.status_code == 200, f\"GET after PUT failed: {get_resp.text}\"\n    get_json = get_resp.json()\n    assert get_json.get(\"task\") == \"Review budget\", \"GET did not return updated task\"\n\ndef test_todo2_still_initial(session):\n    # GET todo2 and ensure it still has its initial task\n    get_url = f\"{BASE_URL}/todos/todo2\"\n    get_resp = session.get(get_url)\n    assert get_resp.status_code == 200, f\"GET todo2 failed: {get_resp.text}\"\n    get_json = get_resp.json()\n    # The initial task for todo2 is assumed to be \"Initial task for todo2\"\n    # Adjust this string if the server uses a different default.\n    expected_initial_task = \"Initial task for todo2\"\n    assert get_json.get(\"task\") == expected_initial_task, (\n        f\"todo2 task changed unexpectedly: {get_json.get('task')}\"\n    )\n```",
+  "source": "# test_todo_api.py\nimport pytest\nimport requests\n\nBASE_URL = \"http://127.0.0.1:8000\"\n\n@pytest.fixture(scope=\"module\")\ndef session():\n    \"\"\"A requests session for the test module.\"\"\"\n    return requests.Session()\n\ndef test_put_updates_todo1(session):\n    # Update todo1's task\n    put_url = f\"{BASE_URL}/todos/todo1\"\n    response = session.put(put_url, data={\"task\": \"Review budget\"})\n    assert response.status_code == 200, f\"PUT failed: {response.text}\"\n    json_resp = response.json()\n    assert json_resp.get(\"task\") == \"Review budget\", \"Updated task not returned\"\n\n    # Verify GET reflects the change\n    get_url = f\"{BASE_URL}/todos/todo1\"\n    get_resp = session.get(get_url)\n    assert get_resp.status_code == 200, f\"GET after PUT failed: {get_resp.text}\"\n    get_json = get_resp.json()\n    assert get_json.get(\"task\") == \"Review budget\", \"GET did not return updated task\"\n\ndef test_todo2_still_initial(session):\n    # GET todo2 and ensure it still has its initial task\n    get_url = f\"{BASE_URL}/todos/todo2\"\n    get_resp = session.get(get_url)\n    assert get_resp.status_code == 200, f\"GET todo2 failed: {get_resp.text}\"\n    get_json = get_resp.json()\n    # The initial task for todo2 is assumed to be \"Initial task for todo2\"\n    # Adjust this string if the server uses a different default.\n    expected_initial_task = \"Initial task for todo2\"\n    assert get_json.get(\"task\") == expected_initial_task, (\n        f\"todo2 task changed unexpectedly: {get_json.get('task')}\"\n    )\n",
+  "metadata": {
+    "latency_seconds": 1.3644574000500143,
+    "usage": {
+      "queue_time": 0.016840067,
+      "prompt_tokens": 814,
+      "prompt_time": 0.008492464,
+      "completion_tokens": 444,
+      "completion_time": 0.498555745,
+      "total_tokens": 1258,
+      "total_time": 0.507048209,
+      "prompt_tokens_details": {
+        "cached_tokens": 768
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 49
+      }
+    },
+    "finish_reason": "stop",
+    "message_fields": [
+      "content",
+      "reasoning",
+      "role"
+    ],
+    "reasoning_effort": "low",
+    "json_mode": false,
+    "json_schema": false,
+    "estimated_cost_usd": 0.00029822000000000003
+  },
+  "timestamp_utc": "2026-12-23T20:00:09.957318+00:00"
+}

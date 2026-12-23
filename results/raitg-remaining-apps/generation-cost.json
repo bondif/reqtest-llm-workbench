@@ -1,0 +1,12 @@
+{
+  "provider": "Groq",
+  "model": "openai/gpt-oss-20b",
+  "extension_start_model_usd": 1.978643475,
+  "extension_end_model_usd": 2.471040075,
+  "extension_model_cost_usd": 0.49239659999999996,
+  "model_extension_cap_usd": 2.0,
+  "extension_start_project_usd": 3.947469975,
+  "extension_end_project_usd": 4.439866575,
+  "project_hard_cap_usd": 20.0,
+  "max_completion_tokens": 8000
+}

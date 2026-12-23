@@ -1,0 +1,99 @@
+{
+  "case_id": "T4",
+  "service": "flaskrestx_todos",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 1,
+    "assertion_sites": [
+      16,
+      27,
+      35,
+      38
+    ],
+    "skip_sites": 0,
+    "trace_id_present": false
+  },
+  "reference": {
+    "status": "reference_pass",
+    "counts": {
+      "passed": 1,
+      "failed": 0,
+      "skipped": 0,
+      "error": 0,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": true,
+    "assertion_sites_executed": [
+      16,
+      27,
+      35,
+      38
+    ],
+    "assertion_observed": true,
+    "assertion_failure": false,
+    "returncode": 0,
+    "output": ".                                                                        [100%]\n1 passed in 0.10s\n",
+    "collected": 1
+  },
+  "mutants": [
+    {
+      "mutant_id": "T4-wrong-status",
+      "status": "assertion_failure",
+      "counts": {
+        "passed": 0,
+        "failed": 1,
+        "skipped": 0,
+        "error": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "strict_pass": false,
+      "assertion_sites_executed": [
+        16
+      ],
+      "assertion_observed": true,
+      "assertion_failure": true,
+      "returncode": 1,
+      "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n___________________ test_get_missing_todo_returns_not_found ____________________\ntest_generated.py:16: in test_get_missing_todo_returns_not_found\n    assert response.status_code == 404, (\nE   AssertionError: Expected 404 Not Found, got 400 with body: {\"message\": \"Todo nonexistent-todo-id-12345 doesn't exist\"}\nE     \nE   assert 400 == 404\nE    +  where 400 = <Response [400]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_get_missing_todo_returns_not_found - Assertion...\n1 failed in 0.08s\n",
+      "collected": 1
+    },
+    {
+      "mutant_id": "T4-no-id",
+      "status": "assertion_failure",
+      "counts": {
+        "passed": 0,
+        "failed": 1,
+        "skipped": 0,
+        "error": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "strict_pass": false,
+      "assertion_sites_executed": [
+        16,
+        27,
+        35,
+        38
+      ],
+      "assertion_observed": true,
+      "assertion_failure": true,
+      "returncode": 1,
+      "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n___________________ test_get_missing_todo_returns_not_found ____________________\ntest_generated.py:38: in test_get_missing_todo_returns_not_found\n    assert missing_todo_id in error_msg, (\nE   AssertionError: Error message does not reference the missing todo_id 'nonexistent-todo-id-12345': Missing item\nE   assert 'nonexistent-todo-id-12345' in 'Missing item'\n=========================== short test summary info ============================\nFAILED test_generated.py::test_get_missing_todo_returns_not_found - Assertion...\n1 failed in 0.11s\n",
+      "collected": 1
+    }
+  ],
+  "listed_mutants": 2,
+  "id": "T4-vague-published_prompt-20b-2",
+  "strategy": "published_prompt",
+  "model": "openai/gpt-oss-20b",
+  "wording": "vague",
+  "repeat": 2,
+  "generation_status": "returned",
+  "prompt_sha256": "f5686972f533b007c08d33146dd8bde720b718e392748ab4686c1862a18d157c",
+  "source_sha256": "55282e7a80bf62927bf863bd9958fac52627183edc84a105340513493719f752"
+}

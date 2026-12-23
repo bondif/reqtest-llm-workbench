@@ -1,0 +1,138 @@
+{
+  "case_id": "T2",
+  "service": "flaskrestx_todos",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 1,
+    "assertion_sites": [
+      13,
+      15,
+      16,
+      17,
+      24,
+      26,
+      27,
+      28,
+      42,
+      44,
+      45,
+      46,
+      50,
+      52,
+      53,
+      54,
+      58,
+      60,
+      61,
+      62
+    ],
+    "skip_sites": 0,
+    "trace_id_present": false
+  },
+  "reference": {
+    "status": "reference_pass",
+    "counts": {
+      "passed": 1,
+      "failed": 0,
+      "skipped": 0,
+      "error": 0,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": true,
+    "assertion_sites_executed": [
+      42,
+      44,
+      45,
+      46,
+      50,
+      52,
+      53,
+      54,
+      58,
+      60,
+      61,
+      62
+    ],
+    "assertion_observed": true,
+    "assertion_failure": false,
+    "returncode": 0,
+    "output": ".                                                                        [100%]\n1 passed in 0.06s\n",
+    "collected": 1
+  },
+  "mutants": [
+    {
+      "mutant_id": "T2-no-store",
+      "status": "assertion_failure",
+      "counts": {
+        "passed": 0,
+        "failed": 1,
+        "skipped": 0,
+        "error": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "strict_pass": false,
+      "assertion_sites_executed": [
+        42,
+        44,
+        45,
+        46,
+        50,
+        52,
+        53,
+        54
+      ],
+      "assertion_observed": true,
+      "assertion_failure": true,
+      "returncode": 1,
+      "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n____________________________ test_put_and_get_todos ____________________________\ntest_generated.py:54: in test_put_and_get_todos\n    assert get1_json[\"task\"] == \"Review budget\", \"GET todo1 task not updated\"\nE   AssertionError: GET todo1 task not updated\nE   assert 'build an API' == 'Review budget'\nE     \nE     - Review budget\nE     + build an API\n=========================== short test summary info ============================\nFAILED test_generated.py::test_put_and_get_todos - AssertionError: GET todo1 ...\n1 failed in 0.07s\n",
+      "collected": 1
+    },
+    {
+      "mutant_id": "T2-overwrite-other",
+      "status": "assertion_failure",
+      "counts": {
+        "passed": 0,
+        "failed": 1,
+        "skipped": 0,
+        "error": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "strict_pass": false,
+      "assertion_sites_executed": [
+        42,
+        44,
+        45,
+        46,
+        50,
+        52,
+        53,
+        54,
+        58,
+        60,
+        61,
+        62
+      ],
+      "assertion_observed": true,
+      "assertion_failure": true,
+      "returncode": 1,
+      "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n____________________________ test_put_and_get_todos ____________________________\ntest_generated.py:62: in test_put_and_get_todos\n    assert get2_json[\"task\"] == \"?????\", \"GET todo2 task was unexpectedly changed\"\nE   AssertionError: GET todo2 task was unexpectedly changed\nE   assert 'Review budget' == '?????'\nE     \nE     - ?????\nE     + Review budget\n=========================== short test summary info ============================\nFAILED test_generated.py::test_put_and_get_todos - AssertionError: GET todo2 ...\n1 failed in 0.08s\n",
+      "collected": 1
+    }
+  ],
+  "listed_mutants": 2,
+  "id": "T2-precise-published_prompt-20b-2",
+  "strategy": "published_prompt",
+  "model": "openai/gpt-oss-20b",
+  "wording": "precise",
+  "repeat": 2,
+  "generation_status": "returned",
+  "prompt_sha256": "75f6075cc5ff2f450a469b9cf53724bfa394ef11bc08bb3d17679214e0361f5e",
+  "source_sha256": "9c0e99a434cab7fa9c1f76cdaa41983af97f1e5a1a9ca0d760ed61c227dcd3d5"
+}

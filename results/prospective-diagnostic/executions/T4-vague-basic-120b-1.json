@@ -1,0 +1,107 @@
+{
+  "case_id": "T4",
+  "service": "flaskrestx_todos",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 2,
+    "assertion_sites": [
+      28,
+      38,
+      53,
+      55,
+      56,
+      67,
+      81
+    ],
+    "skip_sites": 0,
+    "trace_id_present": false
+  },
+  "reference": {
+    "status": "reference_pass",
+    "counts": {
+      "passed": 2,
+      "failed": 0,
+      "skipped": 0,
+      "error": 0,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": true,
+    "assertion_sites_executed": [
+      53,
+      55,
+      56,
+      67,
+      81
+    ],
+    "assertion_observed": true,
+    "assertion_failure": false,
+    "returncode": 0,
+    "output": "..                                                                       [100%]\n2 passed in 0.07s\n",
+    "collected": 2
+  },
+  "mutants": [
+    {
+      "mutant_id": "T4-wrong-status",
+      "status": "assertion_failure",
+      "counts": {
+        "passed": 1,
+        "failed": 1,
+        "skipped": 0,
+        "error": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "strict_pass": false,
+      "assertion_sites_executed": [
+        53,
+        55,
+        56,
+        67
+      ],
+      "assertion_observed": true,
+      "assertion_failure": true,
+      "returncode": 1,
+      "output": ".F                                                                       [100%]\n=================================== FAILURES ===================================\n___________________ test_get_missing_todo_returns_not_found ____________________\ntest_generated.py:67: in test_get_missing_todo_returns_not_found\n    assert resp.status_code == 404, f\"Expected 404, got {resp.status_code}\"\nE   AssertionError: Expected 404, got 400\nE   assert 400 == 404\nE    +  where 400 = <Response [400]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_get_missing_todo_returns_not_found - Assertion...\n1 failed, 1 passed in 0.06s\n",
+      "collected": 2
+    },
+    {
+      "mutant_id": "T4-no-id",
+      "status": "assertion_failure",
+      "counts": {
+        "passed": 1,
+        "failed": 1,
+        "skipped": 0,
+        "error": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "strict_pass": false,
+      "assertion_sites_executed": [
+        53,
+        55,
+        56,
+        67,
+        81
+      ],
+      "assertion_observed": true,
+      "assertion_failure": true,
+      "returncode": 1,
+      "output": ".F                                                                       [100%]\n=================================== FAILURES ===================================\n___________________ test_get_missing_todo_returns_not_found ____________________\ntest_generated.py:81: in test_get_missing_todo_returns_not_found\n    assert id_in_payload, f\"Response does not identify missing todo: {payload}\"\nE   AssertionError: Response does not identify missing todo: {'message': 'Missing item'}\nE   assert False\n=========================== short test summary info ============================\nFAILED test_generated.py::test_get_missing_todo_returns_not_found - Assertion...\n1 failed, 1 passed in 0.08s\n",
+      "collected": 2
+    }
+  ],
+  "listed_mutants": 2,
+  "id": "T4-vague-basic-120b-1",
+  "strategy": "basic",
+  "model": "openai/gpt-oss-120b",
+  "wording": "vague",
+  "repeat": 1,
+  "generation_status": "returned",
+  "prompt_sha256": "1fdbbb90dd420536e8f0995b575951d5de00bdfb8ff6238734a6f7cece283a18",
+  "source_sha256": "edbebf66513a0132a002742411904ef942b1f82fe6f90a2cb28c8cfa49f9e8b5"
+}

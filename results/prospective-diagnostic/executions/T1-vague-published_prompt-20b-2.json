@@ -1,0 +1,123 @@
+{
+  "case_id": "T1",
+  "service": "flaskrestx_todos",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 1,
+    "assertion_sites": [
+      15,
+      17,
+      18,
+      19,
+      23,
+      25,
+      30,
+      31,
+      32,
+      34,
+      35,
+      39
+    ],
+    "skip_sites": 0,
+    "trace_id_present": false
+  },
+  "reference": {
+    "status": "reference_pass",
+    "counts": {
+      "passed": 1,
+      "failed": 0,
+      "skipped": 0,
+      "error": 0,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": true,
+    "assertion_sites_executed": [
+      15,
+      17,
+      18,
+      19,
+      23,
+      25,
+      30,
+      31,
+      32,
+      34,
+      35,
+      39
+    ],
+    "assertion_observed": true,
+    "assertion_failure": false,
+    "returncode": 0,
+    "output": ".                                                                        [100%]\n1 passed in 0.06s\n",
+    "collected": 1
+  },
+  "mutants": [
+    {
+      "mutant_id": "T1-no-store",
+      "status": "assertion_failure",
+      "counts": {
+        "passed": 0,
+        "failed": 1,
+        "skipped": 0,
+        "error": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "strict_pass": false,
+      "assertion_sites_executed": [
+        15,
+        17,
+        18,
+        19,
+        23,
+        25,
+        30,
+        31,
+        32,
+        34,
+        35,
+        39
+      ],
+      "assertion_observed": true,
+      "assertion_failure": true,
+      "returncode": 1,
+      "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n__________________________ test_create_and_list_todo ___________________________\ntest_generated.py:39: in test_create_and_list_todo\n    assert found, \"Created todo not found in the list of todos\"\nE   AssertionError: Created todo not found in the list of todos\nE   assert False\n=========================== short test summary info ============================\nFAILED test_generated.py::test_create_and_list_todo - AssertionError: Created...\n1 failed in 0.08s\n",
+      "collected": 1
+    },
+    {
+      "mutant_id": "T1-wrong-status",
+      "status": "assertion_failure",
+      "counts": {
+        "passed": 0,
+        "failed": 1,
+        "skipped": 0,
+        "error": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "strict_pass": false,
+      "assertion_sites_executed": [
+        15
+      ],
+      "assertion_observed": true,
+      "assertion_failure": true,
+      "returncode": 1,
+      "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n__________________________ test_create_and_list_todo ___________________________\ntest_generated.py:15: in test_create_and_list_todo\n    assert create_resp.status_code == 201, f\"Expected 201, got {create_resp.status_code}\"\nE   AssertionError: Expected 201, got 200\nE   assert 200 == 201\nE    +  where 200 = <Response [200]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_create_and_list_todo - AssertionError: Expecte...\n1 failed in 0.08s\n",
+      "collected": 1
+    }
+  ],
+  "listed_mutants": 2,
+  "id": "T1-vague-published_prompt-20b-2",
+  "strategy": "published_prompt",
+  "model": "openai/gpt-oss-20b",
+  "wording": "vague",
+  "repeat": 2,
+  "generation_status": "returned",
+  "prompt_sha256": "8e1867ad0f6d8ac6c61e01e76123dbde4e551ac0ac9dfa963e56942b51c5e824",
+  "source_sha256": "c8207a058d32558e2a2866c24dbe982c55c9d3df2dd75f7922e791dfe5c64b7d"
+}

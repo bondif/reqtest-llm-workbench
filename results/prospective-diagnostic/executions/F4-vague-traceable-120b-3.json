@@ -1,0 +1,68 @@
+{
+  "case_id": "F4",
+  "service": "fastapi_items",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 3,
+    "assertion_sites": [
+      35,
+      38,
+      39,
+      42,
+      60,
+      69,
+      75,
+      76,
+      79,
+      80,
+      81,
+      97,
+      99,
+      100,
+      111,
+      118,
+      122,
+      125,
+      141,
+      144,
+      146
+    ],
+    "skip_sites": 0,
+    "trace_id_present": true
+  },
+  "reference": {
+    "status": "assertion_failure",
+    "counts": {
+      "passed": 1,
+      "failed": 1,
+      "skipped": 0,
+      "error": 1,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": false,
+    "assertion_sites_executed": [
+      97,
+      141,
+      144,
+      146
+    ],
+    "assertion_observed": true,
+    "assertion_failure": true,
+    "returncode": 1,
+    "output": "EF.                                                                      [100%]\n==================================== ERRORS ====================================\n_______________ ERROR at setup of test_get_item_returns_defaults _______________\ntest_generated.py:60: in existing_item_id\n    assert resp.status_code == 200, f\"Setup PATCH failed: {resp.text}\"\nE   AssertionError: Setup PATCH failed: Internal Server Error\nE   assert 500 == 200\nE    +  where 500 = <Response [500]>.status_code\n=================================== FAILURES ===================================\n______________________ test_patch_item_updates_all_fields ______________________\ntest_generated.py:97: in test_patch_item_updates_all_fields\n    assert resp.status_code == 200, f\"Initial PATCH failed: {resp.text}\"\nE   AssertionError: Initial PATCH failed: Internal Server Error\nE   assert 500 == 200\nE    +  where 500 = <Response [500]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_patch_item_updates_all_fields - AssertionError...\nERROR test_generated.py::test_get_item_returns_defaults - AssertionError: Set...\n1 failed, 1 passed, 1 error in 0.10s\n",
+    "collected": 3
+  },
+  "mutants": [],
+  "listed_mutants": 2,
+  "id": "F4-vague-traceable-120b-3",
+  "strategy": "traceable",
+  "model": "openai/gpt-oss-120b",
+  "wording": "vague",
+  "repeat": 3,
+  "generation_status": "returned",
+  "prompt_sha256": "45641102a34c7f676e58dcf992e16c51d51d1966601681b2845a4b24a8394188",
+  "source_sha256": "71a72c207913c2559b76aafb5349e9b4585b957968a1814fd60d607af50fb019"
+}

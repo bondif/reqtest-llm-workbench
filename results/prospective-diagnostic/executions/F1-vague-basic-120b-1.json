@@ -1,0 +1,121 @@
+{
+  "case_id": "F1",
+  "service": "fastapi_items",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 3,
+    "assertion_sites": [
+      27,
+      30,
+      52,
+      56,
+      59,
+      63,
+      67,
+      69,
+      85,
+      90,
+      102,
+      105
+    ],
+    "skip_sites": 0,
+    "trace_id_present": false
+  },
+  "reference": {
+    "status": "reference_pass",
+    "counts": {
+      "passed": 3,
+      "failed": 0,
+      "skipped": 0,
+      "error": 0,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": true,
+    "assertion_sites_executed": [
+      52,
+      56,
+      59,
+      63,
+      67,
+      69,
+      85,
+      90,
+      102,
+      105
+    ],
+    "assertion_observed": true,
+    "assertion_failure": false,
+    "returncode": 0,
+    "output": "...                                                                      [100%]\n3 passed in 0.12s\n",
+    "collected": 3
+  },
+  "mutants": [
+    {
+      "mutant_id": "F1-ignore-price",
+      "status": "assertion_failure",
+      "counts": {
+        "passed": 2,
+        "failed": 1,
+        "skipped": 0,
+        "error": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "strict_pass": false,
+      "assertion_sites_executed": [
+        52,
+        56,
+        85,
+        90,
+        102,
+        105
+      ],
+      "assertion_observed": true,
+      "assertion_failure": true,
+      "returncode": 1,
+      "output": "F..                                                                      [100%]\n=================================== FAILURES ===================================\n________ test_partial_price_update_persists_and_preserves_other_fields _________\ntest_generated.py:56: in test_partial_price_update_persists_and_preserves_other_fields\n    assert patched_item[\"price\"] == pytest.approx(new_price), \"Price not updated in response\"\nE   AssertionError: Price not updated in response\nE   assert 50.2 == 51.43 ± 5.1e-05\nE     \nE     comparison failed\nE     Obtained: 50.2\nE     Expected: 51.43 ± 5.1e-05\n=========================== short test summary info ============================\nFAILED test_generated.py::test_partial_price_update_persists_and_preserves_other_fields\n1 failed, 2 passed in 0.09s\n",
+      "collected": 3
+    },
+    {
+      "mutant_id": "F1-reset-omitted",
+      "status": "assertion_failure",
+      "counts": {
+        "passed": 1,
+        "failed": 2,
+        "skipped": 0,
+        "error": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "strict_pass": false,
+      "assertion_sites_executed": [
+        52,
+        56,
+        59,
+        85,
+        90,
+        102,
+        105
+      ],
+      "assertion_observed": true,
+      "assertion_failure": true,
+      "returncode": 1,
+      "output": "FF.                                                                      [100%]\n=================================== FAILURES ===================================\n________ test_partial_price_update_persists_and_preserves_other_fields _________\ntest_generated.py:59: in test_partial_price_update_persists_and_preserves_other_fields\n    assert patched_item.get(field) == original.get(field), f\"Field '{field}' was altered\"\nE   AssertionError: Field 'name' was altered\nE   assert None == 'Foo'\nE    +  where None = <built-in method get of dict object at 0x75e31b5c5c80>('name')\nE    +    where <built-in method get of dict object at 0x75e31b5c5c80> = {'description': None, 'name': None, 'price': 51.43, 'tags': [], ...}.get\nE    +  and   'Foo' = <built-in method get of dict object at 0x75e31b5c5cc0>('name')\nE    +    where <built-in method get of dict object at 0x75e31b5c5cc0> = {'description': None, 'name': 'Foo', 'price': 50.2, 'tags': [], ...}.get\n_______________________ test_price_update_is_idempotent ________________________\ntest_generated.py:90: in test_price_update_is_idempotent\n    assert updated.get(key) == value, f\"Field '{key}' changed on idempotent PATCH\"\nE   AssertionError: Field 'name' changed on idempotent PATCH\nE   assert None == 'Foo'\nE    +  where None = <built-in method get of dict object at 0x75e31b620d40>('name')\nE    +    where <built-in method get of dict object at 0x75e31b620d40> = {'description': None, 'name': None, 'price': 50.2, 'tags': [], ...}.get\n=========================== short test summary info ============================\nFAILED test_generated.py::test_partial_price_update_persists_and_preserves_other_fields\nFAILED test_generated.py::test_price_update_is_idempotent - AssertionError: F...\n2 failed, 1 passed in 0.09s\n",
+      "collected": 3
+    }
+  ],
+  "listed_mutants": 2,
+  "id": "F1-vague-basic-120b-1",
+  "strategy": "basic",
+  "model": "openai/gpt-oss-120b",
+  "wording": "vague",
+  "repeat": 1,
+  "generation_status": "returned",
+  "prompt_sha256": "29ea82257e1f26f1b27de28eabe7c537f9731919732fcb86b9ac3c5ea4858429",
+  "source_sha256": "92dd37fd82b46c79f3753bb94ffa1c2f2cf412a8e4a1a7887238008a0ab9d7b2"
+}

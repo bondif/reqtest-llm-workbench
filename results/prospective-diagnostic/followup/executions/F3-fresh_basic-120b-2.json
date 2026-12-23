@@ -1,0 +1,58 @@
+{
+  "case_id": "F3",
+  "service": "fastapi_items",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 2,
+    "assertion_sites": [
+      29,
+      33,
+      49,
+      53,
+      55,
+      58,
+      59,
+      60,
+      68,
+      71,
+      73,
+      74,
+      75,
+      76
+    ],
+    "skip_sites": 0,
+    "trace_id_present": false
+  },
+  "reference": {
+    "status": "assertion_failure",
+    "counts": {
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "error": 1,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": false,
+    "assertion_sites_executed": [
+      68
+    ],
+    "assertion_observed": true,
+    "assertion_failure": true,
+    "returncode": 1,
+    "output": "EF                                                                       [100%]\n==================================== ERRORS ====================================\n___________ ERROR at setup of test_partial_update_clears_description ___________\ntest_generated.py:29: in ensure_item_exists\n    assert resp.status_code == 200, f\"Failed to create initial item: {resp.text}\"\nE   AssertionError: Failed to create initial item: Internal Server Error\nE   assert 500 == 200\nE    +  where 500 = <Response [500]>.status_code\n=================================== FAILURES ===================================\n____________________ test_get_reflects_cleared_description _____________________\ntest_generated.py:68: in test_get_reflects_cleared_description\n    assert resp.status_code == 200, f\"GET failed: {resp.text}\"\nE   AssertionError: GET failed: Internal Server Error\nE   assert 500 == 200\nE    +  where 500 = <Response [500]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_get_reflects_cleared_description - AssertionEr...\nERROR test_generated.py::test_partial_update_clears_description - AssertionEr...\n1 failed, 1 error in 0.06s\n",
+    "collected": 2
+  },
+  "mutants": [],
+  "listed_mutants": 2,
+  "id": "F3-fresh_basic-120b-2",
+  "strategy": "fresh_basic",
+  "model": "openai/gpt-oss-120b",
+  "wording": "vague",
+  "repeat": 2,
+  "generation_status": "returned",
+  "prompt_sha256": "9d4115559f684f4b39556f219b4be9cb8d8c9404af71b7a702cd604b5ef80147",
+  "source_sha256": "93cc6a1e3c325e3e0a57bcfe929f86dacee2e7eb004984b695ac871c0d74b8e9"
+}

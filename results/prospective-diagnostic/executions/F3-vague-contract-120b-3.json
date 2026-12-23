@@ -1,0 +1,55 @@
+{
+  "case_id": "F3",
+  "service": "fastapi_items",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 1,
+    "assertion_sites": [
+      11,
+      22,
+      44,
+      45,
+      46,
+      47,
+      53,
+      54,
+      58,
+      59,
+      65
+    ],
+    "skip_sites": 0,
+    "trace_id_present": true
+  },
+  "reference": {
+    "status": "assertion_failure",
+    "counts": {
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "error": 0,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": false,
+    "assertion_sites_executed": [
+      11
+    ],
+    "assertion_observed": true,
+    "assertion_failure": true,
+    "returncode": 1,
+    "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n___________________ test_patch_null_description_clears_field ___________________\ntest_generated.py:41: in test_patch_null_description_clears_field\n    original = get_item(existing_item_id)\ntest_generated.py:11: in get_item\n    assert resp.status_code == 200, f\"GET failed: {resp.status_code}\"\nE   AssertionError: GET failed: 500\nE   assert 500 == 200\nE    +  where 500 = <Response [500]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_patch_null_description_clears_field - Assertio...\n1 failed in 0.06s\n",
+    "collected": 1
+  },
+  "mutants": [],
+  "listed_mutants": 2,
+  "id": "F3-vague-contract-120b-3",
+  "strategy": "contract",
+  "model": "openai/gpt-oss-120b",
+  "wording": "vague",
+  "repeat": 3,
+  "generation_status": "returned",
+  "prompt_sha256": "e202064082b64e0a75894b5746496db7fbd3c18877bfc923236e6692f8ff91bc",
+  "source_sha256": "ecfa20b11c752d8944e2df56f9f5b34bd1aab879d0aeeb8b62438eacc16e4cf8"
+}

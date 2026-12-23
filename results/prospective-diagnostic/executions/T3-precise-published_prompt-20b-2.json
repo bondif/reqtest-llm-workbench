@@ -1,0 +1,116 @@
+{
+  "case_id": "T3",
+  "service": "flaskrestx_todos",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 1,
+    "assertion_sites": [
+      11,
+      13,
+      14,
+      17,
+      19,
+      31,
+      33,
+      34,
+      38,
+      42,
+      46,
+      48,
+      50
+    ],
+    "skip_sites": 0,
+    "trace_id_present": false
+  },
+  "reference": {
+    "status": "reference_pass",
+    "counts": {
+      "passed": 1,
+      "failed": 0,
+      "skipped": 0,
+      "error": 0,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": true,
+    "assertion_sites_executed": [
+      31,
+      33,
+      34,
+      38,
+      42,
+      46,
+      48,
+      50
+    ],
+    "assertion_observed": true,
+    "assertion_failure": false,
+    "returncode": 0,
+    "output": ".                                                                        [100%]\n1 passed in 0.08s\n",
+    "collected": 1
+  },
+  "mutants": [
+    {
+      "mutant_id": "T3-no-delete",
+      "status": "assertion_failure",
+      "counts": {
+        "passed": 0,
+        "failed": 1,
+        "skipped": 0,
+        "error": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "strict_pass": false,
+      "assertion_sites_executed": [
+        31,
+        33,
+        34,
+        38,
+        42
+      ],
+      "assertion_observed": true,
+      "assertion_failure": true,
+      "returncode": 1,
+      "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_____________________ test_delete_todo_and_verify_absence ______________________\ntest_generated.py:42: in test_delete_todo_and_verify_absence\n    assert get_after_del.status_code == 404, f\"GET /todos/{todo_id} after delete returned {get_after_del.status_code}\"\nE   AssertionError: GET /todos/todo4 after delete returned 200\nE   assert 200 == 404\nE    +  where 200 = <Response [200]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_delete_todo_and_verify_absence - AssertionErro...\n1 failed in 0.07s\n",
+      "collected": 1
+    },
+    {
+      "mutant_id": "T3-wrong-status",
+      "status": "assertion_failure",
+      "counts": {
+        "passed": 0,
+        "failed": 1,
+        "skipped": 0,
+        "error": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "strict_pass": false,
+      "assertion_sites_executed": [
+        31,
+        33,
+        34,
+        38
+      ],
+      "assertion_observed": true,
+      "assertion_failure": true,
+      "returncode": 1,
+      "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_____________________ test_delete_todo_and_verify_absence ______________________\ntest_generated.py:38: in test_delete_todo_and_verify_absence\n    assert del_resp.status_code == 204, f\"DELETE /todos/{todo_id} returned {del_resp.status_code}\"\nE   AssertionError: DELETE /todos/todo4 returned 200\nE   assert 200 == 204\nE    +  where 200 = <Response [200]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_delete_todo_and_verify_absence - AssertionErro...\n1 failed in 0.07s\n",
+      "collected": 1
+    }
+  ],
+  "listed_mutants": 2,
+  "id": "T3-precise-published_prompt-20b-2",
+  "strategy": "published_prompt",
+  "model": "openai/gpt-oss-20b",
+  "wording": "precise",
+  "repeat": 2,
+  "generation_status": "returned",
+  "prompt_sha256": "47d5257985af3b0b7091ad73a18e13d6c971ffaecfdc52f229e75262678e70c9",
+  "source_sha256": "dfdfddbb97a696527e62af99aa2868ec30dc71d10fca0fe7b24fd9bd3f986f51"
+}

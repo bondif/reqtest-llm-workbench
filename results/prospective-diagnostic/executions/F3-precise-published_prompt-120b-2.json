@@ -1,0 +1,123 @@
+{
+  "case_id": "F3",
+  "service": "fastapi_items",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 1,
+    "assertion_sites": [
+      28,
+      31,
+      32,
+      33,
+      34,
+      35,
+      48,
+      51,
+      52,
+      53,
+      55,
+      56,
+      57,
+      61,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68
+    ],
+    "skip_sites": 0,
+    "trace_id_present": false
+  },
+  "reference": {
+    "status": "reference_pass",
+    "counts": {
+      "passed": 1,
+      "failed": 0,
+      "skipped": 0,
+      "error": 0,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": true,
+    "assertion_sites_executed": [
+      48,
+      51,
+      52,
+      53,
+      55,
+      56,
+      57,
+      61,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68
+    ],
+    "assertion_observed": true,
+    "assertion_failure": false,
+    "returncode": 0,
+    "output": ".                                                                        [100%]\n1 passed in 0.09s\n",
+    "collected": 1
+  },
+  "mutants": [
+    {
+      "mutant_id": "F3-ignore-null",
+      "status": "assertion_failure",
+      "counts": {
+        "passed": 0,
+        "failed": 1,
+        "skipped": 0,
+        "error": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "strict_pass": false,
+      "assertion_sites_executed": [
+        48,
+        51,
+        52,
+        53
+      ],
+      "assertion_observed": true,
+      "assertion_failure": true,
+      "returncode": 1,
+      "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n________________ test_patch_description_to_null_preserves_name _________________\ntest_generated.py:53: in test_patch_description_to_null_preserves_name\n    assert patched_data.get(\"description\") is None, \"Description must be null after PATCH\"\nE   AssertionError: Description must be null after PATCH\nE   assert 'Initial description' is None\nE    +  where 'Initial description' = <built-in method get of dict object at 0x728aeadcd840>('description')\nE    +    where <built-in method get of dict object at 0x728aeadcd840> = {'description': 'Initial description', 'name': 'Bar', 'price': 12.34, 'tags': ['test'], ...}.get\n=========================== short test summary info ============================\nFAILED test_generated.py::test_patch_description_to_null_preserves_name - Ass...\n1 failed in 0.08s\n",
+      "collected": 1
+    },
+    {
+      "mutant_id": "F3-reset-name",
+      "status": "collection_or_setup_error",
+      "counts": {
+        "passed": 0,
+        "failed": 0,
+        "skipped": 0,
+        "error": 1,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "strict_pass": false,
+      "assertion_sites_executed": [],
+      "assertion_observed": false,
+      "assertion_failure": false,
+      "returncode": 1,
+      "output": "E                                                                        [100%]\n==================================== ERRORS ====================================\n_______ ERROR at setup of test_patch_description_to_null_preserves_name ________\ntest_generated.py:31: in ensure_item_exists\n    assert data.get(\"name\") == \"Bar\"\nE   AssertionError: assert None == 'Bar'\nE    +  where None = <built-in method get of dict object at 0x7c45c2ac1980>('name')\nE    +    where <built-in method get of dict object at 0x7c45c2ac1980> = {'description': 'Initial description', 'name': None, 'price': 12.34, 'tags': ['test'], ...}.get\n=========================== short test summary info ============================\nERROR test_generated.py::test_patch_description_to_null_preserves_name - Asse...\n1 error in 0.07s\n",
+      "collected": 1
+    }
+  ],
+  "listed_mutants": 2,
+  "id": "F3-precise-published_prompt-120b-2",
+  "strategy": "published_prompt",
+  "model": "openai/gpt-oss-120b",
+  "wording": "precise",
+  "repeat": 2,
+  "generation_status": "returned",
+  "prompt_sha256": "d4624c755cef57870720866ff5c1956f3e9bdbfc737c051f15390d7d3be3db55",
+  "source_sha256": "53c70f6a929690217ffd9b7c7cf27de77137f06e891e8fbf83424816111bfe54"
+}

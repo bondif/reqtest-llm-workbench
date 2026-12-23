@@ -135,8 +135,8 @@ def test_groq_20b_pricing_is_loaded_for_hard_cap(tmp_path, monkeypatch):
     monkeypatch.setenv("REQTEST_BUDGET_LEDGER", str(tmp_path / "20b-ledger.json"))
     client = ChatCompletions("openai/gpt-oss-20b", base_url="https://api.groq.com/openai/v1",
                              api_key="test", max_cost_usd=18)
-    assert client.input_cost_per_million == 0.075
-    assert client.output_cost_per_million == 0.30
+    assert client.input_cost_per_million == 0.17
+    assert client.output_cost_per_million == 0.36
 
 
 def test_groq_qwen38_pricing_reasoning_control_and_budget_ledger(tmp_path, monkeypatch):

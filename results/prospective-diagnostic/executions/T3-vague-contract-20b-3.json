@@ -1,0 +1,123 @@
+{
+  "case_id": "T3",
+  "service": "flaskrestx_todos",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 2,
+    "assertion_sites": [
+      27,
+      28,
+      62,
+      64,
+      65,
+      70,
+      74,
+      78,
+      83,
+      98
+    ],
+    "skip_sites": 0,
+    "trace_id_present": true
+  },
+  "reference": {
+    "status": "reference_pass",
+    "counts": {
+      "passed": 2,
+      "failed": 0,
+      "skipped": 0,
+      "error": 0,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": true,
+    "assertion_sites_executed": [
+      27,
+      28,
+      62,
+      64,
+      65,
+      70,
+      74,
+      78,
+      83,
+      98
+    ],
+    "assertion_observed": true,
+    "assertion_failure": false,
+    "returncode": 0,
+    "output": "..                                                                       [100%]\n2 passed in 0.07s\n",
+    "collected": 2
+  },
+  "mutants": [
+    {
+      "mutant_id": "T3-no-delete",
+      "status": "assertion_failure",
+      "counts": {
+        "passed": 1,
+        "failed": 1,
+        "skipped": 0,
+        "error": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "strict_pass": false,
+      "assertion_sites_executed": [
+        27,
+        28,
+        62,
+        64,
+        65,
+        70,
+        74,
+        78,
+        98
+      ],
+      "assertion_observed": true,
+      "assertion_failure": true,
+      "returncode": 1,
+      "output": "F.                                                                       [100%]\n=================================== FAILURES ===================================\n_____________________ test_delete_existing_todo_removes_it _____________________\ntest_generated.py:78: in test_delete_existing_todo_removes_it\n    assert resp_after_del.status_code == 404, f\"Expected 404 after deletion, got {resp_after_del.status_code}\"\nE   AssertionError: Expected 404 after deletion, got 200\nE   assert 200 == 404\nE    +  where 200 = <Response [200]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_delete_existing_todo_removes_it - AssertionErr...\n1 failed, 1 passed in 0.10s\n",
+      "collected": 2
+    },
+    {
+      "mutant_id": "T3-wrong-status",
+      "status": "assertion_failure",
+      "counts": {
+        "passed": 1,
+        "failed": 1,
+        "skipped": 0,
+        "error": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "strict_pass": false,
+      "assertion_sites_executed": [
+        27,
+        28,
+        62,
+        64,
+        65,
+        70,
+        74,
+        98
+      ],
+      "assertion_observed": true,
+      "assertion_failure": true,
+      "returncode": 1,
+      "output": "F.                                                                       [100%]\n=================================== FAILURES ===================================\n_____________________ test_delete_existing_todo_removes_it _____________________\ntest_generated.py:74: in test_delete_existing_todo_removes_it\n    assert del_resp.status_code == 204, f\"Expected 204 No Content, got {del_resp.status_code}\"\nE   AssertionError: Expected 204 No Content, got 200\nE   assert 200 == 204\nE    +  where 200 = <Response [200]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_delete_existing_todo_removes_it - AssertionErr...\n1 failed, 1 passed in 0.10s\n",
+      "collected": 2
+    }
+  ],
+  "listed_mutants": 2,
+  "id": "T3-vague-contract-20b-3",
+  "strategy": "contract",
+  "model": "openai/gpt-oss-20b",
+  "wording": "vague",
+  "repeat": 3,
+  "generation_status": "returned",
+  "prompt_sha256": "8a4a95a65e1da80c34524b2b2b4518b521d9ab04ecf92c030ea69619a58d5829",
+  "source_sha256": "b9c3d5addd816bb4b813e9f60fba0c9218a2437ee9cb8d785620e7b262006756"
+}

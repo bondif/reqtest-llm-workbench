@@ -2,9 +2,23 @@
 
 ReqTest is an inference only Python workbench for experiments that turn natural language software requirements into test specifications and executable REST API tests. It provides a command line interface, a local browser interface, saved per requirement artifacts, structural evaluation, and a RESTestBench adapter. Structural metrics are proxies; executable tests must also pass on the unmodified service before their fault detection is scored.
 
-This repository is a prepared software release for a SoftwareX article. The manuscript is maintained separately. A public repository URL and release identifier will be added after publication of this directory. The authors do not claim that the prompt strategies or the requirement to test task are new, or that ReqTest generally outperforms prior systems.
+The software supports research on diagnostic evaluation of generated requirements tests. The manuscript is maintained separately. The workbench records where evidence changes between source structure, reference execution, assertion execution and attributable fault detection. The saved results include both favorable and unfavorable prompt comparisons.
+
+## Diagnostic evaluation
+
+Inspect generated Python and a previously recorded pytest result without inference:
+
+~~~bash
+reqtest diagnose test_api.py --requirement-id F1 --pytest-output pytest.txt --returncode 0
+~~~
+
+The strict gate requires valid Python, a recorded passing test, successful exit, and absence of failures, errors or unexpected successes. Add --strict to the saved candidate selection commands to use it. The historical gate remains available for exact replay of earlier studies.
+
+The [prospective diagnostic study](evaluation/prospective/README.md) freezes two public API tutorial services, eight intents, two wordings, four matched prompt conditions, two Groq models, and three calls per condition. It records execution of assertion sites and fault outcomes on the same artifacts. The [legacy diagnostic audit](results/legacy-diagnostic-audit.json) systematically reclassifies 330 earlier generated suites. These studies make the distinction between structural compliance and execution empirically inspectable.
 
 ## Install and start
+
+The [online documentation](https://bondif.github.io/reqtest-llm-workbench-docs/) includes installation, browser and command line guides, architecture, benchmark protocols, and reproducibility instructions.
 
 Python 3.10 or newer is required. The core package has no mandatory runtime dependencies.
 

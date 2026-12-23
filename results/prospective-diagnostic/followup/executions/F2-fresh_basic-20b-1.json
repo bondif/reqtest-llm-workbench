@@ -1,0 +1,103 @@
+{
+  "case_id": "F2",
+  "service": "fastapi_items",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 1,
+    "assertion_sites": [
+      44,
+      56,
+      59,
+      66,
+      69
+    ],
+    "skip_sites": 0,
+    "trace_id_present": false
+  },
+  "reference": {
+    "status": "reference_pass",
+    "counts": {
+      "passed": 1,
+      "failed": 0,
+      "skipped": 0,
+      "error": 0,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": true,
+    "assertion_sites_executed": [
+      44,
+      56,
+      59,
+      66,
+      69
+    ],
+    "assertion_observed": true,
+    "assertion_failure": false,
+    "returncode": 0,
+    "output": ".                                                                        [100%]\n1 passed in 0.06s\n",
+    "collected": 1
+  },
+  "mutants": [
+    {
+      "mutant_id": "F2-ignore-tags",
+      "status": "assertion_failure",
+      "counts": {
+        "passed": 0,
+        "failed": 1,
+        "skipped": 0,
+        "error": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "strict_pass": false,
+      "assertion_sites_executed": [
+        44,
+        56
+      ],
+      "assertion_observed": true,
+      "assertion_failure": true,
+      "returncode": 1,
+      "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n________________ test_partial_update_tags_preserves_description ________________\ntest_generated.py:56: in test_partial_update_tags_preserves_description\n    assert patched[\"tags\"] == new_tags, \"Tags should be updated to the new list\"\nE   AssertionError: Tags should be updated to the new list\nE   assert [] == ['new-tag-1', 'new-tag-2']\nE     \nE     Right contains 2 more items, first extra item: 'new-tag-1'\nE     Use -v to get more diff\n=========================== short test summary info ============================\nFAILED test_generated.py::test_partial_update_tags_preserves_description - As...\n1 failed in 0.06s\n",
+      "collected": 1
+    },
+    {
+      "mutant_id": "F2-reset-description",
+      "status": "reference_pass",
+      "counts": {
+        "passed": 1,
+        "failed": 0,
+        "skipped": 0,
+        "error": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "strict_pass": true,
+      "assertion_sites_executed": [
+        44,
+        56,
+        59,
+        66,
+        69
+      ],
+      "assertion_observed": true,
+      "assertion_failure": false,
+      "returncode": 0,
+      "output": ".                                                                        [100%]\n1 passed in 0.05s\n",
+      "collected": 1
+    }
+  ],
+  "listed_mutants": 2,
+  "id": "F2-fresh_basic-20b-1",
+  "strategy": "fresh_basic",
+  "model": "openai/gpt-oss-20b",
+  "wording": "vague",
+  "repeat": 1,
+  "generation_status": "returned",
+  "prompt_sha256": "0ea44928264079ccfe0f229b0ad50dd5166652f10e6bd704903b4472b1d2e80c",
+  "source_sha256": "272658a65708af3fcbcda031aaeefef43c728244ae7c764e02436234c8216de7"
+}

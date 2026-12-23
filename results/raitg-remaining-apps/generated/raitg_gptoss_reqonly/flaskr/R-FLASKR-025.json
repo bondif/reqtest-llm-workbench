@@ -1,0 +1,38 @@
+{
+  "arm": "raitg_gptoss_reqonly",
+  "app": "flaskr",
+  "requirement_id": "R-FLASKR-025",
+  "provider": "Groq",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0,
+  "max_completion_tokens": 8000,
+  "status": "complete",
+  "test_count": 3,
+  "verification_initial_ok": false,
+  "verification_initial_violations": [
+    "[structural] missing top-level key: reasoning",
+    "[structural] need >=3 tests, got 0",
+    "[coverage] suite missing a positive case",
+    "[coverage] suite missing a negative case",
+    "[coverage] suite missing a boundary case"
+  ],
+  "repair_attempted": true,
+  "repair_accepted": true,
+  "raw_response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "generated_sha256": "d3a1525d7a7ed61933b233ee541ce57ace2e814fbaca325214679d47f42dfece",
+  "inference_calls": [
+    {
+      "prompt_tokens": 2201,
+      "completion_tokens": 8000,
+      "estimated_cost_usd": 0.002565075,
+      "latency_seconds": 9.53214690007735
+    },
+    {
+      "prompt_tokens": 907,
+      "completion_tokens": 2652,
+      "estimated_cost_usd": 0.000863625,
+      "latency_seconds": 3.5807873000157997
+    }
+  ],
+  "elapsed_seconds": 13.220358800026588
+}

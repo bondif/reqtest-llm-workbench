@@ -4,16 +4,24 @@ The saved reports below can be inspected without an API key. Repeating model gen
 
 The cross study synthesis is in [`results/evidence-analysis.md`](results/evidence-analysis.md), with [machine readable values](results/evidence-matrix.json) and a [rebuild script](evaluation/build_evidence_matrix.py). Run `python evaluation/build_evidence_matrix.py --check` to verify the matrix against saved input hashes without model inference.
 
+## Integrated diagnostic evidence
+
+- [Frozen prospective design and replay guide](evaluation/prospective/README.md), [primary analysis](results/prospective-diagnostic/summary.json), [per-suite scores](results/prospective-diagnostic/scores.csv) and [frozen schedule](results/prospective-diagnostic/frozen-plan.json).
+- [Legacy diagnostic audit](results/legacy-diagnostic-audit.json), covering 330 generated suites plus reference and selection replays. Rebuild with python evaluation/audit_legacy_diagnostics.py --check.
+- The prospective scoring script verifies prompt and source linkage for all 384 planned calls and applies the frozen primary metric. Run python evaluation/prospective/analyze.py --out results/prospective-diagnostic without inference.
+- The results/prospective-diagnostic/review-packet.csv is available for independent assessment. It contains no completed ratings.
+
 | Study | Protocol and analysis | Saved outcomes |
 | --- | --- | --- |
 | RESTestBench FastAPI, 40 requirements | [`evaluation/RESTESTBENCH_FASTAPI_UNSCORED_CENSUS_PROTOCOL.md`](evaluation/RESTESTBENCH_FASTAPI_UNSCORED_CENSUS_PROTOCOL.md) | [`results/restestbench-fastapi-unscored-40-summary.json`](results/restestbench-fastapi-unscored-40-summary.json) and [`results/restestbench-fastapi-unscored-40/`](results/restestbench-fastapi-unscored-40/) |
 | Adapted APITestGenie prompt, three runs on the same 40 cases | [`evaluation/APITESTGENIE_REPLICATE_AMENDMENT.md`](evaluation/APITESTGENIE_REPLICATE_AMENDMENT.md) | [`results/apitestgenie-prompt-fastapi-40-three-run-summary.md`](results/apitestgenie-prompt-fastapi-40-three-run-summary.md) and `results/apitestgenie-prompt-fastapi-40-host-v4`, `v5`, `v6` |
 | RESTestBench three service synthesis | Service protocols under [`evaluation/`](evaluation/) | [`results/restestbench-three-service-synthesis.md`](results/restestbench-three-service-synthesis.md) and per service summaries |
+| RAITG four service comparison, GPT-OSS 20B | [Protocol](evaluation/RAITG_REMAINING_APPS_PROTOCOL.md) | [Results and raw app directories](results/raitg-four-service-comparison/REPORT.md) |
 | RAITG four service comparison, GPT-OSS 120B | [`evaluation/RAITG_120B_FOUR_SERVICE_PROTOCOL.md`](evaluation/RAITG_120B_FOUR_SERVICE_PROTOCOL.md) | [`results/raitg-four-service-120b/REPORT.md`](results/raitg-four-service-120b/REPORT.md) and per requirement files in the same directory |
-| Req2Test structural comparison | [`evaluation/PROTOCOL.md`](evaluation/PROTOCOL.md) | [`results/req2test-expanded-summary.json`](results/req2test-expanded-summary.json) and saved Java/PHP run artifacts |
+| Req2Test structural comparison | [`evaluation/PROTOCOL.md`](evaluation/PROTOCOL.md) | [`results/req2test-expanded-summary.json`](results/req2test-expanded-summary.json) and saved Java/PHP run artifacts for GPT-OSS 20B and 120B |
 
 The FastAPI paper table reports ReqTest traceability at 37/40 tests valid and 90.0% mean requirement level mutant detection, an adapted APITestGenie prompt at 33/40 and 80.0%, and human written reference tests at 39/40 and 97.5%. Independent adapted prompt repeats scored 80.0%, 90.0%, and 85.0%; their exploratory two stage interval for ReqTest minus prompt spans zero. The four service RAITG study found ReqTest below the published source grounded artifacts on its primary score. These results support a reproducible evaluation workflow, not general performance superiority.
 
-The repository omits the full 383 MB Req2Test corpus and local clones of other projects. The protocol files name the public source data and the recorded benchmark revisions. The synthetic UI fixture in `data/cache/` is unrelated to the published benchmark samples.
+The two tutorial service source revisions and their licenses are bundled for the prospective study. The repository omits the full 383 MB Req2Test corpus and local clones of other projects. The protocol files name the public source data and the recorded benchmark revisions. The synthetic UI fixture in `data/cache/` is unrelated to the published benchmark samples.
 
 The adapted APITestGenie prompt adapter loads prompt constants from the authors' [public replication package](https://github.com/Andrepereira2001/ApiTestGenie/tree/9204e88ed3378a441b656b56686bd8c4c003889c). Place that pinned checkout at `integrations/apitestgenie/` before running its two source dependent tests or regenerating that comparison. The package is intentionally absent from this repository. Four RESTestBench executor integration tests likewise require an upstream checkout at `data/cache/RESTestBench/`; the remaining package tests run without either upstream checkout.

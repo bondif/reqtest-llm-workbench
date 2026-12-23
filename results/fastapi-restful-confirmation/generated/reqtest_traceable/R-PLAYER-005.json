@@ -1,0 +1,12 @@
+{
+  "arm": "reqtest_traceable",
+  "requirement_id": "R-PLAYER-005",
+  "status": "complete",
+  "strategy": "traceable",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0,
+  "reported_cost_delta": 0.00098145,
+  "generated_sha256": "9f98ef6f7d1f3b29e1ded202981e6b93a37c1e067c118bbf6ec7e69f792fbd09",
+  "source_chars": 2663,
+  "elapsed_seconds": 3.440039600012824
+}

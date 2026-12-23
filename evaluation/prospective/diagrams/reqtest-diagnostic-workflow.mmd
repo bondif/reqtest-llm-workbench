@@ -1,0 +1,14 @@
+flowchart LR
+    A["Frozen inputs<br/>and generation"] --> B["Source checks<br/>and trace"]
+    B --> C{"Strict<br/>reference gate"}
+    C -->|Pass| D["Assertion trace<br/>and mutant tests"]
+    C -->|Fail| E["Failure category<br/>zero score"]
+    D --> F["Per-suite<br/>evidence"]
+    E --> F
+    F --> G["Paired<br/>analysis"]
+    classDef input fill:#E8EEF6,stroke:#52677E,color:#1B3248;
+    classDef check fill:#EEF4F0,stroke:#59806A,color:#173D28;
+    classDef fail fill:#FAECE8,stroke:#A85B49,color:#722F1F;
+    class A,F,G input;
+    class B,C,D check;
+    class E fail;

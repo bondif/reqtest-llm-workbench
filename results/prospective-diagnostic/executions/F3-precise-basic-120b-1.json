@@ -1,0 +1,119 @@
+{
+  "case_id": "F3",
+  "service": "fastapi_items",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 2,
+    "assertion_sites": [
+      77,
+      78,
+      83,
+      84,
+      88,
+      89,
+      102,
+      104,
+      108,
+      109
+    ],
+    "skip_sites": 0,
+    "trace_id_present": false
+  },
+  "reference": {
+    "status": "reference_pass",
+    "counts": {
+      "passed": 2,
+      "failed": 0,
+      "skipped": 0,
+      "error": 0,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": true,
+    "assertion_sites_executed": [
+      77,
+      78,
+      83,
+      84,
+      88,
+      89,
+      102,
+      104,
+      108,
+      109
+    ],
+    "assertion_observed": true,
+    "assertion_failure": false,
+    "returncode": 0,
+    "output": "..                                                                       [100%]\n2 passed in 0.09s\n",
+    "collected": 2
+  },
+  "mutants": [
+    {
+      "mutant_id": "F3-ignore-null",
+      "status": "assertion_failure",
+      "counts": {
+        "passed": 0,
+        "failed": 2,
+        "skipped": 0,
+        "error": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "strict_pass": false,
+      "assertion_sites_executed": [
+        77,
+        78,
+        83,
+        84,
+        102,
+        104
+      ],
+      "assertion_observed": true,
+      "assertion_failure": true,
+      "returncode": 1,
+      "output": "FF                                                                       [100%]\n=================================== FAILURES ===================================\n________________ test_patch_description_to_null_preserves_name _________________\ntest_generated.py:84: in test_patch_description_to_null_preserves_name\n    assert patched.get(\"description\") is None, \"Description should be null after PATCH\"\nE   AssertionError: Description should be null after PATCH\nE   assert 'The bartenders' is None\nE    +  where 'The bartenders' = <built-in method get of dict object at 0x7d9762b6ba80>('description')\nE    +    where <built-in method get of dict object at 0x7d9762b6ba80> = {'description': 'The bartenders', 'name': 'Bar', 'price': 62.0, 'tags': [], ...}.get\n______________ test_patch_other_fields_do_not_affect_description _______________\ntest_generated.py:104: in test_patch_other_fields_do_not_affect_description\n    assert patched.get(\"description\") is None, \"Description should remain null\"\nE   AssertionError: Description should remain null\nE   assert 'The bartenders' is None\nE    +  where 'The bartenders' = <built-in method get of dict object at 0x7d9761b74d80>('description')\nE    +    where <built-in method get of dict object at 0x7d9761b74d80> = {'description': 'The bartenders', 'name': 'Bar', 'price': 99.99, 'tags': [], ...}.get\n=========================== short test summary info ============================\nFAILED test_generated.py::test_patch_description_to_null_preserves_name - Ass...\nFAILED test_generated.py::test_patch_other_fields_do_not_affect_description\n2 failed in 0.08s\n",
+      "collected": 2
+    },
+    {
+      "mutant_id": "F3-reset-name",
+      "status": "assertion_failure",
+      "counts": {
+        "passed": 1,
+        "failed": 1,
+        "skipped": 0,
+        "error": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "strict_pass": false,
+      "assertion_sites_executed": [
+        77,
+        78,
+        83,
+        102,
+        104,
+        108,
+        109
+      ],
+      "assertion_observed": true,
+      "assertion_failure": true,
+      "returncode": 1,
+      "output": "F.                                                                       [100%]\n=================================== FAILURES ===================================\n________________ test_patch_description_to_null_preserves_name _________________\ntest_generated.py:83: in test_patch_description_to_null_preserves_name\n    assert patched.get(\"name\") == \"Bar\", \"Name must remain unchanged after PATCH\"\nE   AssertionError: Name must remain unchanged after PATCH\nE   assert None == 'Bar'\nE    +  where None = <built-in method get of dict object at 0x78230e71fa80>('name')\nE    +    where <built-in method get of dict object at 0x78230e71fa80> = {'description': None, 'name': None, 'price': 62.0, 'tags': [], ...}.get\n=========================== short test summary info ============================\nFAILED test_generated.py::test_patch_description_to_null_preserves_name - Ass...\n1 failed, 1 passed in 0.10s\n",
+      "collected": 2
+    }
+  ],
+  "listed_mutants": 2,
+  "id": "F3-precise-basic-120b-1",
+  "strategy": "basic",
+  "model": "openai/gpt-oss-120b",
+  "wording": "precise",
+  "repeat": 1,
+  "generation_status": "returned",
+  "prompt_sha256": "31fc8220a37cebe9f5fc3e3fb2627d18767f782fe01f3ee9ca420086b79b735f",
+  "source_sha256": "852159bb866d78703576ea94cafc2d56123f18c9aa37066afe2934e871db0eb6"
+}

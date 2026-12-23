@@ -1,0 +1,106 @@
+{
+  "case_id": "T4",
+  "service": "flaskrestx_todos",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 2,
+    "assertion_sites": [
+      39,
+      43,
+      59,
+      71,
+      83,
+      88,
+      97
+    ],
+    "skip_sites": 0,
+    "trace_id_present": true
+  },
+  "reference": {
+    "status": "reference_pass",
+    "counts": {
+      "passed": 2,
+      "failed": 0,
+      "skipped": 0,
+      "error": 0,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": true,
+    "assertion_sites_executed": [
+      59,
+      71,
+      83,
+      88,
+      97
+    ],
+    "assertion_observed": true,
+    "assertion_failure": false,
+    "returncode": 0,
+    "output": "..                                                                       [100%]\n2 passed in 0.06s\n",
+    "collected": 2
+  },
+  "mutants": [
+    {
+      "mutant_id": "T4-wrong-status",
+      "status": "assertion_failure",
+      "counts": {
+        "passed": 0,
+        "failed": 2,
+        "skipped": 0,
+        "error": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "strict_pass": false,
+      "assertion_sites_executed": [
+        59,
+        83,
+        88
+      ],
+      "assertion_observed": true,
+      "assertion_failure": true,
+      "returncode": 1,
+      "output": "FF                                                                       [100%]\n=================================== FAILURES ===================================\n______________________ test_get_missing_todo_returns_404 _______________________\ntest_generated.py:59: in test_get_missing_todo_returns_404\n    assert resp.status_code == 404, f\"Expected 404 for missing todo, got {resp.status_code}\"\nE   AssertionError: Expected 404 for missing todo, got 400\nE   assert 400 == 404\nE    +  where 400 = <Response [400]>.status_code\n_________________ test_missing_todo_error_message_is_specific __________________\ntest_generated.py:88: in test_missing_todo_error_message_is_specific\n    assert resp.status_code == 404, \"Expected 404 after deleting the todo\"\nE   AssertionError: Expected 404 after deleting the todo\nE   assert 400 == 404\nE    +  where 400 = <Response [400]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_get_missing_todo_returns_404 - AssertionError:...\nFAILED test_generated.py::test_missing_todo_error_message_is_specific - Asser...\n2 failed in 0.08s\n",
+      "collected": 2
+    },
+    {
+      "mutant_id": "T4-no-id",
+      "status": "assertion_failure",
+      "counts": {
+        "passed": 1,
+        "failed": 1,
+        "skipped": 0,
+        "error": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "strict_pass": false,
+      "assertion_sites_executed": [
+        59,
+        71,
+        83,
+        88,
+        97
+      ],
+      "assertion_observed": true,
+      "assertion_failure": true,
+      "returncode": 1,
+      "output": "F.                                                                       [100%]\n=================================== FAILURES ===================================\n______________________ test_get_missing_todo_returns_404 _______________________\ntest_generated.py:71: in test_get_missing_todo_returns_404\n    assert missing_id.lower() in payload_str, (\nE   AssertionError: The missing todo ID 'todo-does-not-exist-12345' was not mentioned in the error payload: {'message': 'Missing item'}\nE   assert 'todo-does-not-exist-12345' in '{\"message\": \"missing item\"}'\nE    +  where 'todo-does-not-exist-12345' = <built-in method lower of str object at 0x74b0ad5cb230>()\nE    +    where <built-in method lower of str object at 0x74b0ad5cb230> = 'todo-does-not-exist-12345'.lower\n=========================== short test summary info ============================\nFAILED test_generated.py::test_get_missing_todo_returns_404 - AssertionError:...\n1 failed, 1 passed in 0.10s\n",
+      "collected": 2
+    }
+  ],
+  "listed_mutants": 2,
+  "id": "T4-vague-traceable-120b-3",
+  "strategy": "traceable",
+  "model": "openai/gpt-oss-120b",
+  "wording": "vague",
+  "repeat": 3,
+  "generation_status": "returned",
+  "prompt_sha256": "fba16fd8c963b0b121dbc0f69ee9a14ef77576a987e80c91658473d73c0057dd",
+  "source_sha256": "2d67d4a8f9125749d7384b3e7cd7571e84a3c645f36138db44fb738122dba1e2"
+}

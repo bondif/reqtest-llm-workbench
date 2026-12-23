@@ -1,0 +1,11 @@
+{
+  "arm": "reqtest_traceable",
+  "requirement_id": "R-TASK-013",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0,
+  "status": "complete",
+  "reported_cost_delta": 0.000671925,
+  "elapsed_seconds": 2.4940678999992087,
+  "generated_sha256": "18315f6231da14614bf93d486c50b419d97e50b68b2295c25fdca2950b2c4bcb",
+  "generated_file": "R-TASK-013.py"
+}

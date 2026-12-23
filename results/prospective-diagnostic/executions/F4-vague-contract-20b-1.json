@@ -1,0 +1,58 @@
+{
+  "case_id": "F4",
+  "service": "fastapi_items",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 2,
+    "assertion_sites": [
+      57,
+      71,
+      72,
+      73,
+      76,
+      77,
+      78,
+      83,
+      104,
+      109,
+      115,
+      120,
+      125,
+      126
+    ],
+    "skip_sites": 0,
+    "trace_id_present": true
+  },
+  "reference": {
+    "status": "assertion_failure",
+    "counts": {
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "error": 1,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": false,
+    "assertion_sites_executed": [
+      104
+    ],
+    "assertion_observed": true,
+    "assertion_failure": true,
+    "returncode": 1,
+    "output": "EF                                                                       [100%]\n==================================== ERRORS ====================================\n__________________ ERROR at setup of test_read_item_defaults ___________________\ntest_generated.py:57: in initial_item\n    assert resp.status_code == 200, f\"GET failed: {resp.text}\"\nE   AssertionError: GET failed: Internal Server Error\nE   assert 500 == 200\nE    +  where 500 = <Response [500]>.status_code\n=================================== FAILURES ===================================\n_______________________ test_update_item_and_persistence _______________________\ntest_generated.py:104: in test_update_item_and_persistence\n    assert patch_resp.status_code == 200, f\"PATCH failed: {patch_resp.text}\"\nE   AssertionError: PATCH failed: Internal Server Error\nE   assert 500 == 200\nE    +  where 500 = <Response [500]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_update_item_and_persistence - AssertionError: ...\nERROR test_generated.py::test_read_item_defaults - AssertionError: GET failed...\n1 failed, 1 error in 0.07s\n",
+    "collected": 2
+  },
+  "mutants": [],
+  "listed_mutants": 2,
+  "id": "F4-vague-contract-20b-1",
+  "strategy": "contract",
+  "model": "openai/gpt-oss-20b",
+  "wording": "vague",
+  "repeat": 1,
+  "generation_status": "returned",
+  "prompt_sha256": "acaedf2aabf1ffccfb42e826bb6cc24bfa4ebc4fe130731a99f975d1aef463e6",
+  "source_sha256": "0ca7e40f0b42c1292b77261a3a4750c3129c584b76eadd404f3dcf883af3bff1"
+}

@@ -133,12 +133,12 @@ def test_unknown_usage_keeps_durable_reservation_and_blocks_reuse(tmp_path, monk
     model = tmp_path / "model.json"
     project = tmp_path / "project.json"
     model.write_text(json.dumps({"model": "openai/gpt-oss-20b", "total_cost_usd": 0.0}))
-    project.write_text(json.dumps({"total_cost_usd": 0.0, "budget_limit_usd": 0.0000105}))
+    project.write_text(json.dumps({"total_cost_usd": 0.0, "budget_limit_usd": 0.0000207}))
     monkeypatch.setenv("REQTEST_BASE_URL", "https://api.groq.com/openai/v1")
     monkeypatch.setenv("GROQ_API_KEY", "test-key")
     monkeypatch.setenv("REQTEST_BUDGET_LEDGER", str(model))
     monkeypatch.setenv("REQTEST_TOTAL_BUDGET_LEDGER", str(project))
-    monkeypatch.setenv("REQTEST_PROJECT_COST_LIMIT_USD", "0.0000105")
+    monkeypatch.setenv("REQTEST_PROJECT_COST_LIMIT_USD", "0.0000207")
     monkeypatch.setattr("reqtest.llm.shutil.which", lambda _: "curl.exe")
     monkeypatch.setattr("reqtest.llm.sys.platform", "win32")
 
@@ -151,12 +151,12 @@ def test_unknown_usage_keeps_durable_reservation_and_blocks_reuse(tmp_path, monk
 
     with pytest.raises(InferenceError, match="no token usage") as error:
         client.generate("x" * 100)
-    assert "$0.0000105000" in str(error.value)
+    assert "$0.0000206000" in str(error.value)
 
     record = json.loads(project.read_text())
     assert len(record["pending_reservations"]) == 1
-    assert record["pending_reservations"][0]["reserved_usd"] == pytest.approx(0.0000105)
-    assert client.project_spent_usd == pytest.approx(0.0000105)
+    assert record["pending_reservations"][0]["reserved_usd"] == pytest.approx(0.0000206)
+    assert client.project_spent_usd == pytest.approx(0.0000206)
 
     # A second process/client cannot treat the unpriced call as free headroom.
     second = ChatCompletions("openai/gpt-oss-20b", max_cost_usd=1, max_completion_tokens=10)
@@ -251,7 +251,7 @@ def test_concurrent_clients_share_serialized_project_budget(tmp_path, monkeypatc
     assert results.count("ok") == 1
     assert sum("Project-wide Groq budget" in result for result in results) == 1
     assert len(calls) == 1
-    assert json.loads(project.read_text())["total_cost_usd"] == pytest.approx(0.0003075)
+    assert json.loads(project.read_text())["total_cost_usd"] == pytest.approx(0.000377)
 
 
 def test_separate_processes_cannot_overrun_project_budget(tmp_path):
@@ -274,7 +274,7 @@ def test_separate_processes_cannot_overrun_project_budget(tmp_path):
         results = [queue.get(timeout=2) for _ in processes]
         assert results.count("ok") == 1
         assert sum("Project-wide Groq budget" in result for result in results) == 1
-        assert json.loads(project.read_text())["total_cost_usd"] == pytest.approx(0.0003075)
+        assert json.loads(project.read_text())["total_cost_usd"] == pytest.approx(0.000377)
     finally:
         for process in processes:
             if process.is_alive():

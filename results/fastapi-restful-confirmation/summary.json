@@ -1,0 +1,1170 @@
+{
+  "arms": {
+    "reqtest_traceable": {
+      "valid_on_original": 5,
+      "invalid_on_original": 35,
+      "valid_requirement_ids": [
+        "R-PLAYER-009",
+        "R-PLAYER-016",
+        "R-PLAYER-036",
+        "R-PLAYER-037",
+        "R-PLAYER-039"
+      ],
+      "invalid_requirement_ids": [
+        "R-PLAYER-001",
+        "R-PLAYER-002",
+        "R-PLAYER-003",
+        "R-PLAYER-004",
+        "R-PLAYER-005",
+        "R-PLAYER-006",
+        "R-PLAYER-007",
+        "R-PLAYER-008",
+        "R-PLAYER-010",
+        "R-PLAYER-011",
+        "R-PLAYER-012",
+        "R-PLAYER-013",
+        "R-PLAYER-014",
+        "R-PLAYER-015",
+        "R-PLAYER-017",
+        "R-PLAYER-018",
+        "R-PLAYER-019",
+        "R-PLAYER-020",
+        "R-PLAYER-021",
+        "R-PLAYER-022",
+        "R-PLAYER-023",
+        "R-PLAYER-024",
+        "R-PLAYER-025",
+        "R-PLAYER-026",
+        "R-PLAYER-027",
+        "R-PLAYER-028",
+        "R-PLAYER-029",
+        "R-PLAYER-030",
+        "R-PLAYER-031",
+        "R-PLAYER-032",
+        "R-PLAYER-033",
+        "R-PLAYER-034",
+        "R-PLAYER-035",
+        "R-PLAYER-038",
+        "R-PLAYER-040"
+      ],
+      "missing_generation_ids": [
+        "R-PLAYER-010",
+        "R-PLAYER-017",
+        "R-PLAYER-026",
+        "R-PLAYER-031",
+        "R-PLAYER-032",
+        "R-PLAYER-034"
+      ],
+      "mutants": 46,
+      "scorable_mutants": 46,
+      "killed_mutants": 1,
+      "survived_mutants": 45,
+      "mutant_scoring_errors": 0,
+      "mutation_score": 0.021739130434782608,
+      "invalid_details": {
+        "R-PLAYER-001": {
+          "returncode": 1,
+          "diagnostic_tail": "tteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nERROR ..\\..\\..\\fastapi-restful-confirmation\\suites\\reqtest_traceable\\test_r-player-001.py::test_get_players_includes_created_players\n1 passed, 1 warning, 1 error in 0.16s\n"
+        },
+        "R-PLAYER-002": {
+          "returncode": 1,
+          "diagnostic_tail": "k.timeout - is this a typo?  You can register custom marks to avoid this warning - for details, see https://docs.pytest.org/en/stable/how-to/mark.html\n    @pytest.mark.timeout(30)\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\reqtest_traceable\\test_r-player-002.py::test_get_player_by_id_returns_correct_object\n1 failed, 2 warnings in 0.13s\n"
+        },
+        "R-PLAYER-003": {
+          "returncode": 1,
+          "diagnostic_tail": "\\testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\reqtest_traceable\\test_r-player-003.py::test_get_player_not_found\n1 failed, 1 warning in 0.14s\n"
+        },
+        "R-PLAYER-004": {
+          "returncode": 1,
+          "diagnostic_tail": "lient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\reqtest_traceable\\test_r-player-004.py::test_get_player_by_squad_number\n1 failed, 1 warning in 0.15s\n"
+        },
+        "R-PLAYER-005": {
+          "returncode": 1,
+          "diagnostic_tail": "timeout - is this a typo?  You can register custom marks to avoid this warning - for details, see https://docs.pytest.org/en/stable/how-to/mark.html\n    @pytest.mark.timeout(TIMEOUT)\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\reqtest_traceable\\test_r-player-005.py::test_get_player_by_squad_number_not_found\n1 failed, 2 warnings in 0.17s\n"
+        },
+        "R-PLAYER-006": {
+          "returncode": 1,
+          "diagnostic_tail": "tteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\reqtest_traceable\\test_r-player-006.py::test_create_player_returns_201_and_valid_response\n1 failed, 1 warning in 0.16s\n"
+        },
+        "R-PLAYER-007": {
+          "returncode": 1,
+          "diagnostic_tail": ": StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nERROR ..\\..\\..\\fastapi-restful-confirmation\\suites\\reqtest_traceable\\test_r-player-007.py::test_post_duplicate_player_returns_conflict\n1 warning, 1 error in 0.21s\n"
+        },
+        "R-PLAYER-008": {
+          "returncode": 1,
+          "diagnostic_tail": ".py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\reqtest_traceable\\test_r-player-008.py::test_duplicate_squad_number_conflict\n1 failed, 1 warning in 0.15s\n"
+        },
+        "R-PLAYER-010": "no generated source",
+        "R-PLAYER-011": {
+          "returncode": 1,
+          "diagnostic_tail": "1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nERROR ..\\..\\..\\fastapi-restful-confirmation\\suites\\reqtest_traceable\\test_r-player-011.py::test_put_squad_number_mismatch_returns_400\n1 warning, 1 error in 0.18s\n"
+        },
+        "R-PLAYER-012": {
+          "returncode": 1,
+          "diagnostic_tail": ":1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\reqtest_traceable\\test_r-player-012.py::test_put_nonexistent_player_returns_404\n1 failed, 1 warning in 0.15s\n"
+        },
+        "R-PLAYER-013": {
+          "returncode": 1,
+          "diagnostic_tail": "ient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nERROR ..\\..\\..\\fastapi-restful-confirmation\\suites\\reqtest_traceable\\test_r-player-013.py::test_update_squad_number_collision\n1 warning, 1 error in 0.14s\n"
+        },
+        "R-PLAYER-014": {
+          "returncode": 1,
+          "diagnostic_tail": "stclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nERROR ..\\..\\..\\fastapi-restful-confirmation\\suites\\reqtest_traceable\\test_r-player-014.py::test_delete_player_returns_204\n1 warning, 1 error in 0.12s\n"
+        },
+        "R-PLAYER-015": {
+          "returncode": 1,
+          "diagnostic_tail": "imeout - is this a typo?  You can register custom marks to avoid this warning - for details, see https://docs.pytest.org/en/stable/how-to/mark.html\n    @pytest.mark.timeout(TIMEOUT)\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\reqtest_traceable\\test_r-player-015.py::test_delete_nonexistent_player_returns_404\n1 failed, 2 warnings in 0.17s\n"
+        },
+        "R-PLAYER-017": "no generated source",
+        "R-PLAYER-018": {
+          "returncode": 1,
+          "diagnostic_tail": "estclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\reqtest_traceable\\test_r-player-018.py::test_docs_serves_swagger_ui\n1 failed, 1 warning in 0.10s\n"
+        },
+        "R-PLAYER-019": {
+          "returncode": 1,
+          "diagnostic_tail": "test.mark.timeout - is this a typo?  You can register custom marks to avoid this warning - for details, see https://docs.pytest.org/en/stable/how-to/mark.html\n    @pytest.mark.timeout(TIMEOUT)\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\reqtest_traceable\\test_r-player-019.py::test_create_and_retrieve_player\n1 failed, 2 warnings in 0.14s\n"
+        },
+        "R-PLAYER-020": {
+          "returncode": 1,
+          "diagnostic_tail": "ient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nERROR ..\\..\\..\\fastapi-restful-confirmation\\suites\\reqtest_traceable\\test_r-player-020.py::test_player_update_reflects_in_get\n1 warning, 1 error in 0.14s\n"
+        },
+        "R-PLAYER-021": {
+          "returncode": 1,
+          "diagnostic_tail": "stclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nERROR ..\\..\\..\\fastapi-restful-confirmation\\suites\\reqtest_traceable\\test_r-player-021.py::test_delete_player_removes_row\n1 warning, 1 error in 0.18s\n"
+        },
+        "R-PLAYER-022": {
+          "returncode": 1,
+          "diagnostic_tail": "eDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\reqtest_traceable\\test_r-player-022.py::test_create_player_with_empty_firstname_returns_422\n1 failed, 1 warning in 0.16s\n"
+        },
+        "R-PLAYER-023": {
+          "returncode": 1,
+          "diagnostic_tail": "qa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\reqtest_traceable\\test_r-player-023.py::test_create_player_with_invalid_squad_number_returns_422[-1]\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\reqtest_traceable\\test_r-player-023.py::test_create_player_with_invalid_squad_number_returns_422[0]\n2 failed, 1 passed, 1 warning in 0.24s\n"
+        },
+        "R-PLAYER-024": {
+          "returncode": 1,
+          "diagnostic_tail": "y:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\reqtest_traceable\\test_r-player-024.py::test_invalid_date_of_birth_returns_422\n1 failed, 1 warning in 0.12s\n"
+        },
+        "R-PLAYER-025": {
+          "returncode": 1,
+          "diagnostic_tail": "stclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\reqtest_traceable\\test_r-player-025.py::test_get_players_empty_table\n1 failed, 1 warning in 0.21s\n"
+        },
+        "R-PLAYER-026": "no generated source",
+        "R-PLAYER-027": {
+          "returncode": 1,
+          "diagnostic_tail": "client.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\reqtest_traceable\\test_r-player-027.py::test_location_header_on_create\n1 failed, 1 warning in 0.14s\n"
+        },
+        "R-PLAYER-028": {
+          "returncode": 1,
+          "diagnostic_tail": "rletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nERROR ..\\..\\..\\fastapi-restful-confirmation\\suites\\reqtest_traceable\\test_r-player-028.py::test_players_table_creation_and_basic_operations\n1 warning, 1 error in 0.15s\n"
+        },
+        "R-PLAYER-029": {
+          "returncode": 1,
+          "diagnostic_tail": "astapi\\testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\reqtest_traceable\\test_r-player-029.py::test_put_idempotent\n1 failed, 1 warning in 0.19s\n"
+        },
+        "R-PLAYER-030": {
+          "returncode": 1,
+          "diagnostic_tail": "ytest.mark.timeout - is this a typo?  You can register custom marks to avoid this warning - for details, see https://docs.pytest.org/en/stable/how-to/mark.html\n    @pytest.mark.timeout(30)\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\reqtest_traceable\\test_r-player-030.py::test_delete_second_time_returns_404\n1 failed, 2 warnings in 0.12s\n"
+        },
+        "R-PLAYER-031": "no generated source",
+        "R-PLAYER-032": "no generated source",
+        "R-PLAYER-033": {
+          "returncode": 1,
+          "diagnostic_tail": "est_r-player-033.py::test_post_response_includes_firstname_lastname\nERROR ..\\..\\..\\fastapi-restful-confirmation\\suites\\reqtest_traceable\\test_r-player-033.py::test_get_by_id_includes_firstname_lastname\nERROR ..\\..\\..\\fastapi-restful-confirmation\\suites\\reqtest_traceable\\test_r-player-033.py::test_get_all_includes_firstname_lastname\nERROR ..\\..\\..\\fastapi-restful-confirmation\\suites\\reqtest_traceable\\test_r-player-033.py::test_get_by_squad_includes_firstname_lastname\n1 warning, 4 errors in 0.20s\n"
+        },
+        "R-PLAYER-034": "no generated source",
+        "R-PLAYER-035": {
+          "returncode": 1,
+          "diagnostic_tail": "ent.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\reqtest_traceable\\test_r-player-035.py::test_post_players_invalid_id_type\n1 failed, 1 warning in 0.15s\n"
+        },
+        "R-PLAYER-038": {
+          "returncode": 1,
+          "diagnostic_tail": "lient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nERROR ..\\..\\..\\fastapi-restful-confirmation\\suites\\reqtest_traceable\\test_r-player-038.py::test_put_without_body_returns_422\n1 warning, 1 error in 0.12s\n"
+        },
+        "R-PLAYER-040": {
+          "returncode": 1,
+          "diagnostic_tail": "ent.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\reqtest_traceable\\test_r-player-040.py::test_post_player_without_nickname\n1 failed, 1 warning in 0.14s\n"
+        }
+      }
+    },
+    "reqtest_contract": {
+      "valid_on_original": 12,
+      "invalid_on_original": 28,
+      "valid_requirement_ids": [
+        "R-PLAYER-001",
+        "R-PLAYER-003",
+        "R-PLAYER-005",
+        "R-PLAYER-009",
+        "R-PLAYER-016",
+        "R-PLAYER-017",
+        "R-PLAYER-018",
+        "R-PLAYER-025",
+        "R-PLAYER-036",
+        "R-PLAYER-037",
+        "R-PLAYER-038",
+        "R-PLAYER-039"
+      ],
+      "invalid_requirement_ids": [
+        "R-PLAYER-002",
+        "R-PLAYER-004",
+        "R-PLAYER-006",
+        "R-PLAYER-007",
+        "R-PLAYER-008",
+        "R-PLAYER-010",
+        "R-PLAYER-011",
+        "R-PLAYER-012",
+        "R-PLAYER-013",
+        "R-PLAYER-014",
+        "R-PLAYER-015",
+        "R-PLAYER-019",
+        "R-PLAYER-020",
+        "R-PLAYER-021",
+        "R-PLAYER-022",
+        "R-PLAYER-023",
+        "R-PLAYER-024",
+        "R-PLAYER-026",
+        "R-PLAYER-027",
+        "R-PLAYER-028",
+        "R-PLAYER-029",
+        "R-PLAYER-030",
+        "R-PLAYER-031",
+        "R-PLAYER-032",
+        "R-PLAYER-033",
+        "R-PLAYER-034",
+        "R-PLAYER-035",
+        "R-PLAYER-040"
+      ],
+      "missing_generation_ids": [
+        "R-PLAYER-010"
+      ],
+      "mutants": 46,
+      "scorable_mutants": 46,
+      "killed_mutants": 10,
+      "survived_mutants": 36,
+      "mutant_scoring_errors": 0,
+      "mutation_score": 0.21739130434782608,
+      "invalid_details": {
+        "R-PLAYER-002": {
+          "returncode": 1,
+          "diagnostic_tail": "StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\reqtest_contract\\test_r-player-002.py::test_get_player_by_id_returns_correct_player\n1 failed, 1 warning in 0.15s\n"
+        },
+        "R-PLAYER-004": {
+          "returncode": 1,
+          "diagnostic_tail": "client.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\reqtest_contract\\test_r-player-004.py::test_get_player_by_squad_number\n1 failed, 1 warning in 0.14s\n"
+        },
+        "R-PLAYER-006": {
+          "returncode": 1,
+          "diagnostic_tail": "etteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\reqtest_contract\\test_r-player-006.py::test_create_player_returns_201_and_valid_response\n1 failed, 1 warning in 0.14s\n"
+        },
+        "R-PLAYER-007": {
+          "returncode": 1,
+          "diagnostic_tail": "etteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\reqtest_contract\\test_r-player-007.py::test_post_players_duplicate_squad_number_conflict\n1 failed, 1 warning in 0.17s\n"
+        },
+        "R-PLAYER-008": {
+          "returncode": 1,
+          "diagnostic_tail": "k.timeout - is this a typo?  You can register custom marks to avoid this warning - for details, see https://docs.pytest.org/en/stable/how-to/mark.html\n    @pytest.mark.timeout(TIMEOUT)\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\reqtest_contract\\test_r-player-008.py::test_create_player_conflict_squad_number\n1 failed, 2 warnings in 0.15s\n"
+        },
+        "R-PLAYER-010": "no generated source",
+        "R-PLAYER-011": {
+          "returncode": 1,
+          "diagnostic_tail": "rk.timeout - is this a typo?  You can register custom marks to avoid this warning - for details, see https://docs.pytest.org/en/stable/how-to/mark.html\n    @pytest.mark.timeout(TIMEOUT)\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\reqtest_contract\\test_r-player-011.py::test_put_player_id_mismatch_returns_400\n1 failed, 2 warnings in 0.14s\n"
+        },
+        "R-PLAYER-012": {
+          "returncode": 1,
+          "diagnostic_tail": "y:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\reqtest_contract\\test_r-player-012.py::test_put_nonexistent_player_returns_404\n1 failed, 1 warning in 0.16s\n"
+        },
+        "R-PLAYER-013": {
+          "returncode": 1,
+          "diagnostic_tail": "out - is this a typo?  You can register custom marks to avoid this warning - for details, see https://docs.pytest.org/en/stable/how-to/mark.html\n    @pytest.mark.timeout(TIMEOUT)\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\reqtest_contract\\test_r-player-013.py::test_update_squad_number_collision_returns_409\n1 failed, 2 warnings in 0.16s\n"
+        },
+        "R-PLAYER-014": {
+          "returncode": 1,
+          "diagnostic_tail": "tclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\reqtest_contract\\test_r-player-014.py::test_delete_player_returns_204\n1 failed, 1 warning in 0.14s\n"
+        },
+        "R-PLAYER-015": {
+          "returncode": 1,
+          "diagnostic_tail": ": StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\reqtest_contract\\test_r-player-015.py::test_delete_nonexistent_player_returns_404\n1 failed, 1 warning in 0.16s\n"
+        },
+        "R-PLAYER-019": {
+          "returncode": 1,
+          "diagnostic_tail": "client.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\reqtest_contract\\test_r-player-019.py::test_create_and_retrieve_player\n1 failed, 1 warning in 0.14s\n"
+        },
+        "R-PLAYER-020": {
+          "returncode": 1,
+          "diagnostic_tail": "tclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\reqtest_contract\\test_r-player-020.py::test_player_update_persistence\n1 failed, 1 warning in 0.15s\n"
+        },
+        "R-PLAYER-021": {
+          "returncode": 1,
+          "diagnostic_tail": "tteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\reqtest_contract\\test_r-player-021.py::test_delete_player_removes_row_and_get_returns_404\n1 failed, 1 warning in 0.16s\n"
+        },
+        "R-PLAYER-022": {
+          "returncode": 1,
+          "diagnostic_tail": "teDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\reqtest_contract\\test_r-player-022.py::test_create_player_with_empty_firstname_returns_422\n1 failed, 1 warning in 0.13s\n"
+        },
+        "R-PLAYER-023": {
+          "returncode": 1,
+          "diagnostic_tail": "estclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\reqtest_contract\\test_r-player-023.py::test_squad_number_validation\n1 failed, 1 warning in 0.12s\n"
+        },
+        "R-PLAYER-024": {
+          "returncode": 1,
+          "diagnostic_tail": "py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\reqtest_contract\\test_r-player-024.py::test_invalid_date_of_birth_returns_422\n1 failed, 1 warning in 0.17s\n"
+        },
+        "R-PLAYER-026": {
+          "returncode": 1,
+          "diagnostic_tail": "rletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\reqtest_contract\\test_r-player-026.py::test_players_endpoints_return_json_content_type\n1 failed, 1 warning in 0.15s\n"
+        },
+        "R-PLAYER-027": {
+          "returncode": 1,
+          "diagnostic_tail": "st.mark.timeout - is this a typo?  You can register custom marks to avoid this warning - for details, see https://docs.pytest.org/en/stable/how-to/mark.html\n    @pytest.mark.timeout(30)\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\reqtest_contract\\test_r-player-027.py::test_create_player_sets_location_header\n1 failed, 2 warnings in 0.16s\n"
+        },
+        "R-PLAYER-028": {
+          "returncode": 1,
+          "diagnostic_tail": ".py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\reqtest_contract\\test_r-player-028.py::test_players_table_created_at_startup\n1 failed, 1 warning in 0.20s\n"
+        },
+        "R-PLAYER-029": {
+          "returncode": 1,
+          "diagnostic_tail": "astapi\\testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\reqtest_contract\\test_r-player-029.py::test_put_idempotency\n1 failed, 1 warning in 0.15s\n"
+        },
+        "R-PLAYER-030": {
+          "returncode": 1,
+          "diagnostic_tail": "tarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\reqtest_contract\\test_r-player-030.py::test_delete_player_returns_404_on_second_call\n1 failed, 1 warning in 0.15s\n"
+        },
+        "R-PLAYER-031": {
+          "returncode": 1,
+          "diagnostic_tail": "estclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\reqtest_contract\\test_r-player-031.py::test_players_insertion_order\n1 failed, 1 warning in 0.16s\n"
+        },
+        "R-PLAYER-032": {
+          "returncode": 1,
+          "diagnostic_tail": "tteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\reqtest_contract\\test_r-player-032.py::test_squad_number_included_in_all_player_responses\n1 failed, 1 warning in 0.14s\n"
+        },
+        "R-PLAYER-033": {
+          "returncode": 1,
+          "diagnostic_tail": " - is this a typo?  You can register custom marks to avoid this warning - for details, see https://docs.pytest.org/en/stable/how-to/mark.html\n    @pytest.mark.timeout(TIMEOUT)\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\reqtest_contract\\test_r-player-033.py::test_player_response_includes_first_and_last_name\n1 failed, 2 warnings in 0.14s\n"
+        },
+        "R-PLAYER-034": {
+          "returncode": 1,
+          "diagnostic_tail": "py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\reqtest_contract\\test_r-player-034.py::test_player_response_includes_position\n1 failed, 1 warning in 0.17s\n"
+        },
+        "R-PLAYER-035": {
+          "returncode": 1,
+          "diagnostic_tail": "etteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\reqtest_contract\\test_r-player-035.py::test_post_players_with_non_integer_id_returns_422\n1 failed, 1 warning in 0.23s\n"
+        },
+        "R-PLAYER-040": {
+          "returncode": 1,
+          "diagnostic_tail": " StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\reqtest_contract\\test_r-player-040.py::test_post_players_without_nickname_optional\n1 failed, 1 warning in 0.14s\n"
+        }
+      }
+    },
+    "raitg_gptoss_reqonly": {
+      "valid_on_original": 0,
+      "invalid_on_original": 40,
+      "valid_requirement_ids": [],
+      "invalid_requirement_ids": [
+        "R-PLAYER-001",
+        "R-PLAYER-002",
+        "R-PLAYER-003",
+        "R-PLAYER-004",
+        "R-PLAYER-005",
+        "R-PLAYER-006",
+        "R-PLAYER-007",
+        "R-PLAYER-008",
+        "R-PLAYER-009",
+        "R-PLAYER-010",
+        "R-PLAYER-011",
+        "R-PLAYER-012",
+        "R-PLAYER-013",
+        "R-PLAYER-014",
+        "R-PLAYER-015",
+        "R-PLAYER-016",
+        "R-PLAYER-017",
+        "R-PLAYER-018",
+        "R-PLAYER-019",
+        "R-PLAYER-020",
+        "R-PLAYER-021",
+        "R-PLAYER-022",
+        "R-PLAYER-023",
+        "R-PLAYER-024",
+        "R-PLAYER-025",
+        "R-PLAYER-026",
+        "R-PLAYER-027",
+        "R-PLAYER-028",
+        "R-PLAYER-029",
+        "R-PLAYER-030",
+        "R-PLAYER-031",
+        "R-PLAYER-032",
+        "R-PLAYER-033",
+        "R-PLAYER-034",
+        "R-PLAYER-035",
+        "R-PLAYER-036",
+        "R-PLAYER-037",
+        "R-PLAYER-038",
+        "R-PLAYER-039",
+        "R-PLAYER-040"
+      ],
+      "missing_generation_ids": [],
+      "mutants": 46,
+      "scorable_mutants": 46,
+      "killed_mutants": 1,
+      "survived_mutants": 45,
+      "mutant_scoring_errors": 0,
+      "mutation_score": 0.021739130434782608,
+      "invalid_details": {
+        "R-PLAYER-001": {
+          "returncode": 2,
+          "diagnostic_tail": "httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nERROR ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_gptoss_reqonly\\test_r-player-001.py\n!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!\n1 warning, 1 error in 0.24s\n"
+        },
+        "R-PLAYER-002": {
+          "returncode": 2,
+          "diagnostic_tail": "httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nERROR ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_gptoss_reqonly\\test_r-player-002.py\n!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!\n1 warning, 1 error in 0.17s\n"
+        },
+        "R-PLAYER-003": {
+          "returncode": 2,
+          "diagnostic_tail": "httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nERROR ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_gptoss_reqonly\\test_r-player-003.py\n!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!\n1 warning, 1 error in 0.24s\n"
+        },
+        "R-PLAYER-004": {
+          "returncode": 2,
+          "diagnostic_tail": "httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nERROR ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_gptoss_reqonly\\test_r-player-004.py\n!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!\n1 warning, 1 error in 0.20s\n"
+        },
+        "R-PLAYER-005": {
+          "returncode": 2,
+          "diagnostic_tail": "httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nERROR ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_gptoss_reqonly\\test_r-player-005.py\n!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!\n1 warning, 1 error in 0.19s\n"
+        },
+        "R-PLAYER-006": {
+          "returncode": 2,
+          "diagnostic_tail": "httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nERROR ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_gptoss_reqonly\\test_r-player-006.py\n!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!\n1 warning, 1 error in 0.17s\n"
+        },
+        "R-PLAYER-007": {
+          "returncode": 2,
+          "diagnostic_tail": "httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nERROR ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_gptoss_reqonly\\test_r-player-007.py\n!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!\n1 warning, 1 error in 0.19s\n"
+        },
+        "R-PLAYER-008": {
+          "returncode": 2,
+          "diagnostic_tail": "httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nERROR ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_gptoss_reqonly\\test_r-player-008.py\n!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!\n1 warning, 1 error in 0.20s\n"
+        },
+        "R-PLAYER-009": {
+          "returncode": 2,
+          "diagnostic_tail": "httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nERROR ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_gptoss_reqonly\\test_r-player-009.py\n!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!\n1 warning, 1 error in 0.16s\n"
+        },
+        "R-PLAYER-010": {
+          "returncode": 2,
+          "diagnostic_tail": "httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nERROR ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_gptoss_reqonly\\test_r-player-010.py\n!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!\n1 warning, 1 error in 0.17s\n"
+        },
+        "R-PLAYER-011": {
+          "returncode": 5,
+          "diagnostic_tail": "================\n..\\..\\..\\..\\data\\cache\\raitg-four-app-venv\\Lib\\site-packages\\fastapi\\testclient.py:1\n  C:\\Users\\Mohamed\\Desktop\\softwarex_st_llm_paper\\data\\cache\\raitg-four-app-venv\\Lib\\site-packages\\fastapi\\testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n1 warning in 0.04s\n"
+        },
+        "R-PLAYER-012": {
+          "returncode": 2,
+          "diagnostic_tail": "httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nERROR ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_gptoss_reqonly\\test_r-player-012.py\n!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!\n1 warning, 1 error in 0.18s\n"
+        },
+        "R-PLAYER-013": {
+          "returncode": 2,
+          "diagnostic_tail": "httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nERROR ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_gptoss_reqonly\\test_r-player-013.py\n!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!\n1 warning, 1 error in 0.22s\n"
+        },
+        "R-PLAYER-014": {
+          "returncode": 2,
+          "diagnostic_tail": "httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nERROR ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_gptoss_reqonly\\test_r-player-014.py\n!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!\n1 warning, 1 error in 0.17s\n"
+        },
+        "R-PLAYER-015": {
+          "returncode": 2,
+          "diagnostic_tail": "httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nERROR ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_gptoss_reqonly\\test_r-player-015.py\n!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!\n1 warning, 1 error in 0.16s\n"
+        },
+        "R-PLAYER-016": {
+          "returncode": 2,
+          "diagnostic_tail": "httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nERROR ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_gptoss_reqonly\\test_r-player-016.py\n!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!\n1 warning, 1 error in 0.22s\n"
+        },
+        "R-PLAYER-017": {
+          "returncode": 5,
+          "diagnostic_tail": "================\n..\\..\\..\\..\\data\\cache\\raitg-four-app-venv\\Lib\\site-packages\\fastapi\\testclient.py:1\n  C:\\Users\\Mohamed\\Desktop\\softwarex_st_llm_paper\\data\\cache\\raitg-four-app-venv\\Lib\\site-packages\\fastapi\\testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n1 warning in 0.13s\n"
+        },
+        "R-PLAYER-018": {
+          "returncode": 2,
+          "diagnostic_tail": "httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nERROR ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_gptoss_reqonly\\test_r-player-018.py\n!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!\n1 warning, 1 error in 0.23s\n"
+        },
+        "R-PLAYER-019": {
+          "returncode": 5,
+          "diagnostic_tail": "================\n..\\..\\..\\..\\data\\cache\\raitg-four-app-venv\\Lib\\site-packages\\fastapi\\testclient.py:1\n  C:\\Users\\Mohamed\\Desktop\\softwarex_st_llm_paper\\data\\cache\\raitg-four-app-venv\\Lib\\site-packages\\fastapi\\testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n1 warning in 0.02s\n"
+        },
+        "R-PLAYER-020": {
+          "returncode": 2,
+          "diagnostic_tail": "httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nERROR ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_gptoss_reqonly\\test_r-player-020.py\n!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!\n1 warning, 1 error in 0.15s\n"
+        },
+        "R-PLAYER-021": {
+          "returncode": 2,
+          "diagnostic_tail": "httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nERROR ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_gptoss_reqonly\\test_r-player-021.py\n!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!\n1 warning, 1 error in 0.17s\n"
+        },
+        "R-PLAYER-022": {
+          "returncode": 2,
+          "diagnostic_tail": "httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nERROR ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_gptoss_reqonly\\test_r-player-022.py\n!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!\n1 warning, 1 error in 0.16s\n"
+        },
+        "R-PLAYER-023": {
+          "returncode": 2,
+          "diagnostic_tail": "httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nERROR ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_gptoss_reqonly\\test_r-player-023.py\n!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!\n1 warning, 1 error in 0.17s\n"
+        },
+        "R-PLAYER-024": {
+          "returncode": 2,
+          "diagnostic_tail": "httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nERROR ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_gptoss_reqonly\\test_r-player-024.py\n!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!\n1 warning, 1 error in 0.16s\n"
+        },
+        "R-PLAYER-025": {
+          "returncode": 2,
+          "diagnostic_tail": "httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nERROR ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_gptoss_reqonly\\test_r-player-025.py\n!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!\n1 warning, 1 error in 0.15s\n"
+        },
+        "R-PLAYER-026": {
+          "returncode": 2,
+          "diagnostic_tail": "httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nERROR ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_gptoss_reqonly\\test_r-player-026.py\n!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!\n1 warning, 1 error in 0.18s\n"
+        },
+        "R-PLAYER-027": {
+          "returncode": 2,
+          "diagnostic_tail": "httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nERROR ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_gptoss_reqonly\\test_r-player-027.py\n!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!\n1 warning, 1 error in 0.18s\n"
+        },
+        "R-PLAYER-028": {
+          "returncode": 2,
+          "diagnostic_tail": "httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nERROR ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_gptoss_reqonly\\test_r-player-028.py\n!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!\n1 warning, 1 error in 0.19s\n"
+        },
+        "R-PLAYER-029": {
+          "returncode": 2,
+          "diagnostic_tail": "httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nERROR ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_gptoss_reqonly\\test_r-player-029.py\n!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!\n1 warning, 1 error in 0.18s\n"
+        },
+        "R-PLAYER-030": {
+          "returncode": 2,
+          "diagnostic_tail": "httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nERROR ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_gptoss_reqonly\\test_r-player-030.py\n!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!\n1 warning, 1 error in 0.17s\n"
+        },
+        "R-PLAYER-031": {
+          "returncode": 2,
+          "diagnostic_tail": "httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nERROR ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_gptoss_reqonly\\test_r-player-031.py\n!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!\n1 warning, 1 error in 0.17s\n"
+        },
+        "R-PLAYER-032": {
+          "returncode": 2,
+          "diagnostic_tail": "httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nERROR ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_gptoss_reqonly\\test_r-player-032.py\n!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!\n1 warning, 1 error in 0.19s\n"
+        },
+        "R-PLAYER-033": {
+          "returncode": 2,
+          "diagnostic_tail": "httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nERROR ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_gptoss_reqonly\\test_r-player-033.py\n!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!\n1 warning, 1 error in 0.18s\n"
+        },
+        "R-PLAYER-034": {
+          "returncode": 2,
+          "diagnostic_tail": "httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nERROR ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_gptoss_reqonly\\test_r-player-034.py\n!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!\n1 warning, 1 error in 0.16s\n"
+        },
+        "R-PLAYER-035": {
+          "returncode": 2,
+          "diagnostic_tail": "httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nERROR ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_gptoss_reqonly\\test_r-player-035.py\n!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!\n1 warning, 1 error in 0.15s\n"
+        },
+        "R-PLAYER-036": {
+          "returncode": 2,
+          "diagnostic_tail": "httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nERROR ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_gptoss_reqonly\\test_r-player-036.py\n!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!\n1 warning, 1 error in 0.16s\n"
+        },
+        "R-PLAYER-037": {
+          "returncode": 2,
+          "diagnostic_tail": "httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nERROR ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_gptoss_reqonly\\test_r-player-037.py\n!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!\n1 warning, 1 error in 0.17s\n"
+        },
+        "R-PLAYER-038": {
+          "returncode": 2,
+          "diagnostic_tail": "httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nERROR ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_gptoss_reqonly\\test_r-player-038.py\n!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!\n1 warning, 1 error in 0.15s\n"
+        },
+        "R-PLAYER-039": {
+          "returncode": 2,
+          "diagnostic_tail": "httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nERROR ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_gptoss_reqonly\\test_r-player-039.py\n!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!\n1 warning, 1 error in 0.19s\n"
+        },
+        "R-PLAYER-040": {
+          "returncode": 2,
+          "diagnostic_tail": "httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nERROR ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_gptoss_reqonly\\test_r-player-040.py\n!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!\n1 warning, 1 error in 0.14s\n"
+        }
+      }
+    },
+    "raitg_gptoss_full": {
+      "valid_on_original": 0,
+      "invalid_on_original": 40,
+      "valid_requirement_ids": [],
+      "invalid_requirement_ids": [
+        "R-PLAYER-001",
+        "R-PLAYER-002",
+        "R-PLAYER-003",
+        "R-PLAYER-004",
+        "R-PLAYER-005",
+        "R-PLAYER-006",
+        "R-PLAYER-007",
+        "R-PLAYER-008",
+        "R-PLAYER-009",
+        "R-PLAYER-010",
+        "R-PLAYER-011",
+        "R-PLAYER-012",
+        "R-PLAYER-013",
+        "R-PLAYER-014",
+        "R-PLAYER-015",
+        "R-PLAYER-016",
+        "R-PLAYER-017",
+        "R-PLAYER-018",
+        "R-PLAYER-019",
+        "R-PLAYER-020",
+        "R-PLAYER-021",
+        "R-PLAYER-022",
+        "R-PLAYER-023",
+        "R-PLAYER-024",
+        "R-PLAYER-025",
+        "R-PLAYER-026",
+        "R-PLAYER-027",
+        "R-PLAYER-028",
+        "R-PLAYER-029",
+        "R-PLAYER-030",
+        "R-PLAYER-031",
+        "R-PLAYER-032",
+        "R-PLAYER-033",
+        "R-PLAYER-034",
+        "R-PLAYER-035",
+        "R-PLAYER-036",
+        "R-PLAYER-037",
+        "R-PLAYER-038",
+        "R-PLAYER-039",
+        "R-PLAYER-040"
+      ],
+      "missing_generation_ids": [],
+      "mutants": 46,
+      "scorable_mutants": 46,
+      "killed_mutants": 1,
+      "survived_mutants": 45,
+      "mutant_scoring_errors": 0,
+      "mutation_score": 0.021739130434782608,
+      "invalid_details": {
+        "R-PLAYER-001": {
+          "returncode": 5,
+          "diagnostic_tail": "================\n..\\..\\..\\..\\data\\cache\\raitg-four-app-venv\\Lib\\site-packages\\fastapi\\testclient.py:1\n  C:\\Users\\Mohamed\\Desktop\\softwarex_st_llm_paper\\data\\cache\\raitg-four-app-venv\\Lib\\site-packages\\fastapi\\testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n1 warning in 0.04s\n"
+        },
+        "R-PLAYER-002": {
+          "returncode": 2,
+          "diagnostic_tail": "g `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nERROR ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_gptoss_full\\test_r-player-002.py\n!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!\n1 warning, 1 error in 0.22s\n"
+        },
+        "R-PLAYER-003": {
+          "returncode": 2,
+          "diagnostic_tail": "g `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nERROR ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_gptoss_full\\test_r-player-003.py\n!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!\n1 warning, 1 error in 0.23s\n"
+        },
+        "R-PLAYER-004": {
+          "returncode": 5,
+          "diagnostic_tail": "================\n..\\..\\..\\..\\data\\cache\\raitg-four-app-venv\\Lib\\site-packages\\fastapi\\testclient.py:1\n  C:\\Users\\Mohamed\\Desktop\\softwarex_st_llm_paper\\data\\cache\\raitg-four-app-venv\\Lib\\site-packages\\fastapi\\testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n1 warning in 0.03s\n"
+        },
+        "R-PLAYER-005": {
+          "returncode": 2,
+          "diagnostic_tail": "g `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nERROR ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_gptoss_full\\test_r-player-005.py\n!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!\n1 warning, 1 error in 0.21s\n"
+        },
+        "R-PLAYER-006": {
+          "returncode": 2,
+          "diagnostic_tail": "g `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nERROR ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_gptoss_full\\test_r-player-006.py\n!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!\n1 warning, 1 error in 0.15s\n"
+        },
+        "R-PLAYER-007": {
+          "returncode": 2,
+          "diagnostic_tail": "g `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nERROR ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_gptoss_full\\test_r-player-007.py\n!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!\n1 warning, 1 error in 0.16s\n"
+        },
+        "R-PLAYER-008": {
+          "returncode": 5,
+          "diagnostic_tail": "================\n..\\..\\..\\..\\data\\cache\\raitg-four-app-venv\\Lib\\site-packages\\fastapi\\testclient.py:1\n  C:\\Users\\Mohamed\\Desktop\\softwarex_st_llm_paper\\data\\cache\\raitg-four-app-venv\\Lib\\site-packages\\fastapi\\testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n1 warning in 0.02s\n"
+        },
+        "R-PLAYER-009": {
+          "returncode": 2,
+          "diagnostic_tail": "g `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nERROR ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_gptoss_full\\test_r-player-009.py\n!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!\n1 warning, 1 error in 0.15s\n"
+        },
+        "R-PLAYER-010": {
+          "returncode": 2,
+          "diagnostic_tail": "g `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nERROR ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_gptoss_full\\test_r-player-010.py\n!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!\n1 warning, 1 error in 0.18s\n"
+        },
+        "R-PLAYER-011": {
+          "returncode": 2,
+          "diagnostic_tail": "g `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nERROR ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_gptoss_full\\test_r-player-011.py\n!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!\n1 warning, 1 error in 0.18s\n"
+        },
+        "R-PLAYER-012": {
+          "returncode": 2,
+          "diagnostic_tail": "g `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nERROR ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_gptoss_full\\test_r-player-012.py\n!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!\n1 warning, 1 error in 0.18s\n"
+        },
+        "R-PLAYER-013": {
+          "returncode": 2,
+          "diagnostic_tail": "g `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nERROR ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_gptoss_full\\test_r-player-013.py\n!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!\n1 warning, 1 error in 0.23s\n"
+        },
+        "R-PLAYER-014": {
+          "returncode": 2,
+          "diagnostic_tail": "g `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nERROR ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_gptoss_full\\test_r-player-014.py\n!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!\n1 warning, 1 error in 0.17s\n"
+        },
+        "R-PLAYER-015": {
+          "returncode": 2,
+          "diagnostic_tail": "g `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nERROR ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_gptoss_full\\test_r-player-015.py\n!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!\n1 warning, 1 error in 0.23s\n"
+        },
+        "R-PLAYER-016": {
+          "returncode": 2,
+          "diagnostic_tail": "g `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nERROR ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_gptoss_full\\test_r-player-016.py\n!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!\n1 warning, 1 error in 0.16s\n"
+        },
+        "R-PLAYER-017": {
+          "returncode": 2,
+          "diagnostic_tail": "g `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nERROR ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_gptoss_full\\test_r-player-017.py\n!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!\n1 warning, 1 error in 0.18s\n"
+        },
+        "R-PLAYER-018": {
+          "returncode": 2,
+          "diagnostic_tail": "g `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nERROR ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_gptoss_full\\test_r-player-018.py\n!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!\n1 warning, 1 error in 0.19s\n"
+        },
+        "R-PLAYER-019": {
+          "returncode": 2,
+          "diagnostic_tail": "g `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nERROR ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_gptoss_full\\test_r-player-019.py\n!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!\n1 warning, 1 error in 0.17s\n"
+        },
+        "R-PLAYER-020": {
+          "returncode": 5,
+          "diagnostic_tail": "================\n..\\..\\..\\..\\data\\cache\\raitg-four-app-venv\\Lib\\site-packages\\fastapi\\testclient.py:1\n  C:\\Users\\Mohamed\\Desktop\\softwarex_st_llm_paper\\data\\cache\\raitg-four-app-venv\\Lib\\site-packages\\fastapi\\testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n1 warning in 0.03s\n"
+        },
+        "R-PLAYER-021": {
+          "returncode": 2,
+          "diagnostic_tail": "g `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nERROR ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_gptoss_full\\test_r-player-021.py\n!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!\n1 warning, 1 error in 0.15s\n"
+        },
+        "R-PLAYER-022": {
+          "returncode": 2,
+          "diagnostic_tail": "g `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nERROR ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_gptoss_full\\test_r-player-022.py\n!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!\n1 warning, 1 error in 0.17s\n"
+        },
+        "R-PLAYER-023": {
+          "returncode": 2,
+          "diagnostic_tail": "g `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nERROR ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_gptoss_full\\test_r-player-023.py\n!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!\n1 warning, 1 error in 0.16s\n"
+        },
+        "R-PLAYER-024": {
+          "returncode": 2,
+          "diagnostic_tail": "g `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nERROR ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_gptoss_full\\test_r-player-024.py\n!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!\n1 warning, 1 error in 0.16s\n"
+        },
+        "R-PLAYER-025": {
+          "returncode": 2,
+          "diagnostic_tail": "g `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nERROR ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_gptoss_full\\test_r-player-025.py\n!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!\n1 warning, 1 error in 0.37s\n"
+        },
+        "R-PLAYER-026": {
+          "returncode": 5,
+          "diagnostic_tail": "================\n..\\..\\..\\..\\data\\cache\\raitg-four-app-venv\\Lib\\site-packages\\fastapi\\testclient.py:1\n  C:\\Users\\Mohamed\\Desktop\\softwarex_st_llm_paper\\data\\cache\\raitg-four-app-venv\\Lib\\site-packages\\fastapi\\testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n1 warning in 0.02s\n"
+        },
+        "R-PLAYER-027": {
+          "returncode": 2,
+          "diagnostic_tail": "g `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nERROR ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_gptoss_full\\test_r-player-027.py\n!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!\n1 warning, 1 error in 0.18s\n"
+        },
+        "R-PLAYER-028": {
+          "returncode": 2,
+          "diagnostic_tail": "g `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nERROR ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_gptoss_full\\test_r-player-028.py\n!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!\n1 warning, 1 error in 0.17s\n"
+        },
+        "R-PLAYER-029": {
+          "returncode": 2,
+          "diagnostic_tail": "g `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nERROR ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_gptoss_full\\test_r-player-029.py\n!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!\n1 warning, 1 error in 0.16s\n"
+        },
+        "R-PLAYER-030": {
+          "returncode": 2,
+          "diagnostic_tail": "g `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nERROR ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_gptoss_full\\test_r-player-030.py\n!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!\n1 warning, 1 error in 0.14s\n"
+        },
+        "R-PLAYER-031": {
+          "returncode": 2,
+          "diagnostic_tail": "g `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nERROR ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_gptoss_full\\test_r-player-031.py\n!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!\n1 warning, 1 error in 0.18s\n"
+        },
+        "R-PLAYER-032": {
+          "returncode": 2,
+          "diagnostic_tail": "g `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nERROR ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_gptoss_full\\test_r-player-032.py\n!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!\n1 warning, 1 error in 0.17s\n"
+        },
+        "R-PLAYER-033": {
+          "returncode": 2,
+          "diagnostic_tail": "g `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nERROR ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_gptoss_full\\test_r-player-033.py\n!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!\n1 warning, 1 error in 0.18s\n"
+        },
+        "R-PLAYER-034": {
+          "returncode": 2,
+          "diagnostic_tail": "g `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nERROR ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_gptoss_full\\test_r-player-034.py\n!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!\n1 warning, 1 error in 0.26s\n"
+        },
+        "R-PLAYER-035": {
+          "returncode": 2,
+          "diagnostic_tail": "g `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nERROR ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_gptoss_full\\test_r-player-035.py\n!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!\n1 warning, 1 error in 0.18s\n"
+        },
+        "R-PLAYER-036": {
+          "returncode": 2,
+          "diagnostic_tail": "g `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nERROR ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_gptoss_full\\test_r-player-036.py\n!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!\n1 warning, 1 error in 0.19s\n"
+        },
+        "R-PLAYER-037": {
+          "returncode": 2,
+          "diagnostic_tail": "g `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nERROR ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_gptoss_full\\test_r-player-037.py\n!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!\n1 warning, 1 error in 0.19s\n"
+        },
+        "R-PLAYER-038": {
+          "returncode": 2,
+          "diagnostic_tail": "g `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nERROR ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_gptoss_full\\test_r-player-038.py\n!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!\n1 warning, 1 error in 0.24s\n"
+        },
+        "R-PLAYER-039": {
+          "returncode": 2,
+          "diagnostic_tail": "g `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nERROR ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_gptoss_full\\test_r-player-039.py\n!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!\n1 warning, 1 error in 0.20s\n"
+        },
+        "R-PLAYER-040": {
+          "returncode": 2,
+          "diagnostic_tail": "g `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nERROR ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_gptoss_full\\test_r-player-040.py\n!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!\n1 warning, 1 error in 0.17s\n"
+        }
+      }
+    },
+    "raitg_published_reqonly": {
+      "valid_on_original": 5,
+      "invalid_on_original": 35,
+      "valid_requirement_ids": [
+        "R-PLAYER-016",
+        "R-PLAYER-017",
+        "R-PLAYER-018",
+        "R-PLAYER-028",
+        "R-PLAYER-039"
+      ],
+      "invalid_requirement_ids": [
+        "R-PLAYER-001",
+        "R-PLAYER-002",
+        "R-PLAYER-003",
+        "R-PLAYER-004",
+        "R-PLAYER-005",
+        "R-PLAYER-006",
+        "R-PLAYER-007",
+        "R-PLAYER-008",
+        "R-PLAYER-009",
+        "R-PLAYER-010",
+        "R-PLAYER-011",
+        "R-PLAYER-012",
+        "R-PLAYER-013",
+        "R-PLAYER-014",
+        "R-PLAYER-015",
+        "R-PLAYER-019",
+        "R-PLAYER-020",
+        "R-PLAYER-021",
+        "R-PLAYER-022",
+        "R-PLAYER-023",
+        "R-PLAYER-024",
+        "R-PLAYER-025",
+        "R-PLAYER-026",
+        "R-PLAYER-027",
+        "R-PLAYER-029",
+        "R-PLAYER-030",
+        "R-PLAYER-031",
+        "R-PLAYER-032",
+        "R-PLAYER-033",
+        "R-PLAYER-034",
+        "R-PLAYER-035",
+        "R-PLAYER-036",
+        "R-PLAYER-037",
+        "R-PLAYER-038",
+        "R-PLAYER-040"
+      ],
+      "missing_generation_ids": [],
+      "mutants": 46,
+      "scorable_mutants": 46,
+      "killed_mutants": 1,
+      "survived_mutants": 45,
+      "mutant_scoring_errors": 0,
+      "mutation_score": 0.021739130434782608,
+      "invalid_details": {
+        "R-PLAYER-001": {
+          "returncode": 1,
+          "diagnostic_tail": "eprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_reqonly\\test_r-player-001.py::test_post_players_returns_405_not_200\n1 failed, 2 passed, 1 warning in 0.37s\n"
+        },
+        "R-PLAYER-002": {
+          "returncode": 1,
+          "diagnostic_tail": "==========\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_reqonly\\test_r-player-002.py::test_get_player_by_valid_id_returns_200_and_matching_object\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_reqonly\\test_r-player-002.py::test_get_player_by_nonexistent_id_returns_404\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_reqonly\\test_r-player-002.py::test_get_player_response_body_schema_completeness\n3 failed, 3 passed, 1 warning in 0.20s\n"
+        },
+        "R-PLAYER-003": {
+          "returncode": 1,
+          "diagnostic_tail": "t TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_reqonly\\test_r-player-003.py::test_get_existing_player_returns_200\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_reqonly\\test_r-player-003.py::test_get_nonexistent_player_returns_404\n2 failed, 3 passed, 1 warning in 0.17s\n"
+        },
+        "R-PLAYER-004": {
+          "returncode": 1,
+          "diagnostic_tail": "astapi-restful-confirmation\\suites\\raitg_published_reqonly\\test_r-player-004.py::test_get_player_by_valid_squad_number_returns_200_and_correct_player\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_reqonly\\test_r-player-004.py::test_get_player_by_non_numeric_squad_number_returns_4xx\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_reqonly\\test_r-player-004.py::test_get_player_by_squad_number_response_payload_structure\n3 failed, 3 passed, 1 warning in 0.17s\n"
+        },
+        "R-PLAYER-005": {
+          "returncode": 1,
+          "diagnostic_tail": "TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_reqonly\\test_r-player-005.py::test_known_squad_number_returns_200_with_payload\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_reqonly\\test_r-player-005.py::test_valid_squad_number_does_not_return_404\n2 failed, 3 passed, 1 warning in 0.18s\n"
+        },
+        "R-PLAYER-006": {
+          "returncode": 1,
+          "diagnostic_tail": "======\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_reqonly\\test_r-player-006.py::test_create_player_valid_payload_returns_201\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_reqonly\\test_r-player-006.py::test_create_player_single_char_name_boundary_returns_201\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_reqonly\\test_r-player-006.py::test_create_player_location_header_points_to_new_resource\n3 failed, 2 passed, 1 warning in 0.16s\n"
+        },
+        "R-PLAYER-007": {
+          "returncode": 2,
+          "diagnostic_tail": "px` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nERROR ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_reqonly\\test_r-player-007.py\n!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!\n1 warning, 1 error in 0.20s\n"
+        },
+        "R-PLAYER-008": {
+          "returncode": 1,
+          "diagnostic_tail": "tapi-restful-confirmation\\suites\\raitg_published_reqonly\\test_r-player-008.py::test_create_player_duplicate_squad_number_returns_409\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_reqonly\\test_r-player-008.py::test_create_player_same_squad_number_immediately_after_creation_boundary\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_reqonly\\test_r-player-008.py::test_create_player_all_fields_differ_except_squad_number_returns_409\n4 failed, 1 warning in 0.23s\n"
+        },
+        "R-PLAYER-009": {
+          "returncode": 1,
+          "diagnostic_tail": "ationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_reqonly\\test_r-player-009.py::test_post_player_valid_payload_returns_201\n1 failed, 3 passed, 1 warning in 0.16s\n"
+        },
+        "R-PLAYER-010": {
+          "returncode": 2,
+          "diagnostic_tail": "px` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nERROR ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_reqonly\\test_r-player-010.py\n!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!\n1 warning, 1 error in 0.21s\n"
+        },
+        "R-PLAYER-011": {
+          "returncode": 2,
+          "diagnostic_tail": "px` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nERROR ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_reqonly\\test_r-player-011.py\n!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!\n1 warning, 1 error in 0.20s\n"
+        },
+        "R-PLAYER-012": {
+          "returncode": 2,
+          "diagnostic_tail": "px` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nERROR ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_reqonly\\test_r-player-012.py\n!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!\n1 warning, 1 error in 0.20s\n"
+        },
+        "R-PLAYER-013": {
+          "returncode": 1,
+          "diagnostic_tail": "eeds\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_reqonly\\test_r-player-013.py::test_put_player_conflicting_squad_number_returns_409\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_reqonly\\test_r-player-013.py::test_put_player_adjacent_squad_number_does_not_conflict\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_reqonly\\test_r-player-013.py::test_put_player_same_player_keeps_own_squad_number_no_conflict\n4 failed, 1 warning in 0.17s\n"
+        },
+        "R-PLAYER-014": {
+          "returncode": 1,
+          "diagnostic_tail": "xisting_player_returns_204\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_reqonly\\test_r-player-014.py::test_delete_nonexistent_player_returns_404\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_reqonly\\test_r-player-014.py::test_delete_player_with_boundary_id_one\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_reqonly\\test_r-player-014.py::test_delete_player_idempotency_second_delete_returns_404\n4 failed, 1 passed, 1 warning in 0.16s\n"
+        },
+        "R-PLAYER-015": {
+          "returncode": 1,
+          "diagnostic_tail": "py::test_delete_nonexistent_player_returns_404\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_reqonly\\test_r-player-015.py::test_delete_boundary_id_zero_returns_404\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_reqonly\\test_r-player-015.py::test_delete_boundary_id_one_nonexistent_returns_404\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_reqonly\\test_r-player-015.py::test_delete_after_delete_returns_404\n5 failed, 1 warning in 0.18s\n"
+        },
+        "R-PLAYER-019": {
+          "returncode": 2,
+          "diagnostic_tail": "px` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nERROR ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_reqonly\\test_r-player-019.py\n!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!\n1 warning, 1 error in 0.18s\n"
+        },
+        "R-PLAYER-020": {
+          "returncode": 1,
+          "diagnostic_tail": "stent_id_returns_404\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_reqonly\\test_r-player-020.py::test_put_player_boundary_single_field_change_persists\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_reqonly\\test_r-player-020.py::test_put_player_missing_required_field_returns_422\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_reqonly\\test_r-player-020.py::test_put_player_sequential_updates_last_write_wins\n5 failed, 1 warning in 0.15s\n"
+        },
+        "R-PLAYER-021": {
+          "returncode": 1,
+          "diagnostic_tail": "nt_player_returns_404\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_reqonly\\test_r-player-021.py::test_delete_first_created_player_boundary_id\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_reqonly\\test_r-player-021.py::test_double_delete_second_attempt_returns_404\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_reqonly\\test_r-player-021.py::test_delete_player_full_state_transition_created_deleted_absent\n5 failed, 1 warning in 0.16s\n"
+        },
+        "R-PLAYER-022": {
+          "returncode": 1,
+          "diagnostic_tail": "nt import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_reqonly\\test_r-player-022.py::test_valid_firstname_returns_2xx\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_reqonly\\test_r-player-022.py::test_single_char_firstname_accepted\n2 failed, 3 passed, 1 warning in 0.19s\n"
+        },
+        "R-PLAYER-023": {
+          "returncode": 1,
+          "diagnostic_tail": "TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_reqonly\\test_r-player-023.py::test_valid_positive_squad_number_returns_2xx\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_reqonly\\test_r-player-023.py::test_squad_number_one_returns_2xx\n2 failed, 3 passed, 1 warning in 0.17s\n"
+        },
+        "R-PLAYER-024": {
+          "returncode": 1,
+          "diagnostic_tail": "mport TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_reqonly\\test_r-player-024.py::test_valid_iso8601_dob_returns_2xx\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_reqonly\\test_r-player-024.py::test_dob_full_iso8601_returns_not_422\n2 failed, 7 passed, 1 warning in 0.18s\n"
+        },
+        "R-PLAYER-025": {
+          "returncode": 1,
+          "diagnostic_tail": "://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_reqonly\\test_r-player-025.py::test_get_players_empty_table_returns_200_and_empty_array\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_reqonly\\test_r-player-025.py::test_get_players_empty_body_is_exactly_empty_array_not_null_or_object\n2 failed, 1 passed, 1 warning in 0.18s\n"
+        },
+        "R-PLAYER-026": {
+          "returncode": 1,
+          "diagnostic_tail": "g: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_reqonly\\test_r-player-026.py::test_nonexistent_player_404_body_has_application_json\n1 failed, 2 passed, 1 warning in 0.16s\n"
+        },
+        "R-PLAYER-027": {
+          "returncode": 1,
+          "diagnostic_tail": "..\\fastapi-restful-confirmation\\suites\\raitg_published_reqonly\\test_r-player-027.py::test_create_player_single_char_name_boundary_location_header\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_reqonly\\test_r-player-027.py::test_create_player_location_header_path_prefix_is_slash_players\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_reqonly\\test_r-player-027.py::test_create_two_players_have_distinct_location_headers\n4 failed, 2 passed, 1 warning in 0.20s\n"
+        },
+        "R-PLAYER-029": {
+          "returncode": 1,
+          "diagnostic_tail": "put_invalid_player_id_returns_4xx\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_reqonly\\test_r-player-029.py::test_put_idempotent_boundary_player_id_single_char\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_reqonly\\test_r-player-029.py::test_put_idempotent_three_times_state_unchanged\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_reqonly\\test_r-player-029.py::test_put_missing_required_field_returns_422\n5 failed, 1 warning in 0.18s\n"
+        },
+        "R-PLAYER-030": {
+          "returncode": 1,
+          "diagnostic_tail": "player-030.py::test_delete_idempotent_first_200_second_404\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_reqonly\\test_r-player-030.py::test_delete_nonexistent_player_returns_404\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_reqonly\\test_r-player-030.py::test_delete_third_call_still_404\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_reqonly\\test_r-player-030.py::test_delete_different_players_independent\n4 failed, 1 warning in 0.14s\n"
+        },
+        "R-PLAYER-031": {
+          "returncode": 1,
+          "diagnostic_tail": "_multiple_players\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_reqonly\\test_r-player-031.py::test_get_players_empty_collection_returns_empty_list\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_reqonly\\test_r-player-031.py::test_get_players_single_player_boundary\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_reqonly\\test_r-player-031.py::test_get_players_order_independent_of_name_alphabetical\n4 failed, 1 passed, 1 warning in 0.17s\n"
+        },
+        "R-PLAYER-032": {
+          "returncode": 1,
+          "diagnostic_tail": " noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_reqonly\\test_r-player-032.py::test_nonexistent_player_returns_404_no_squad_number\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_reqonly\\test_r-player-032.py::test_player_id_boundary_minimum_includes_squad_number\n2 failed, 3 passed, 1 warning in 0.15s\n"
+        },
+        "R-PLAYER-033": {
+          "returncode": 1,
+          "diagnostic_tail": "FAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_reqonly\\test_r-player-033.py::test_player_response_includes_firstName_and_lastName_valid_id\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_reqonly\\test_r-player-033.py::test_player_response_nonexistent_id_returns_4xx\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_reqonly\\test_r-player-033.py::test_player_response_boundary_id_1_includes_firstName_and_lastName\n3 failed, 1 warning in 0.15s\n"
+        },
+        "R-PLAYER-034": {
+          "returncode": 1,
+          "diagnostic_tail": "================\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_reqonly\\test_r-player-034.py::test_valid_player_response_includes_position_field\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_reqonly\\test_r-player-034.py::test_nonexistent_player_returns_404_not_position\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_reqonly\\test_r-player-034.py::test_boundary_player_id_1_has_position_and_id_0_is_rejected\n3 failed, 1 warning in 0.23s\n"
+        },
+        "R-PLAYER-035": {
+          "returncode": 1,
+          "diagnostic_tail": "Warning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_reqonly\\test_r-player-035.py::test_create_player_valid_integer_id_returns_2xx\n1 failed, 5 passed, 1 warning in 0.15s\n"
+        },
+        "R-PLAYER-036": {
+          "returncode": 5,
+          "diagnostic_tail": "================\n..\\..\\..\\..\\data\\cache\\raitg-four-app-venv\\Lib\\site-packages\\fastapi\\testclient.py:1\n  C:\\Users\\Mohamed\\Desktop\\softwarex_st_llm_paper\\data\\cache\\raitg-four-app-venv\\Lib\\site-packages\\fastapi\\testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n1 warning in 0.12s\n"
+        },
+        "R-PLAYER-037": {
+          "returncode": 1,
+          "diagnostic_tail": "ixed_alphanumeric_squad_number_returns_422\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_reqonly\\test_r-player-037.py::test_float_string_squad_number_returns_422\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_reqonly\\test_r-player-037.py::test_special_character_squad_number_returns_422\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_reqonly\\test_r-player-037.py::test_zero_squad_number_returns_2xx_not_422\n6 failed, 1 warning in 0.14s\n"
+        },
+        "R-PLAYER-038": {
+          "returncode": 1,
+          "diagnostic_tail": ":test_put_player_with_valid_body_returns_2xx\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_reqonly\\test_r-player-038.py::test_put_player_without_body_returns_422\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_reqonly\\test_r-player-038.py::test_put_player_with_empty_json_object_boundary\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_reqonly\\test_r-player-038.py::test_put_player_with_null_body_returns_422\n4 failed, 1 warning in 0.14s\n"
+        },
+        "R-PLAYER-040": {
+          "returncode": 2,
+          "diagnostic_tail": "px` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nERROR ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_reqonly\\test_r-player-040.py\n!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!\n1 warning, 1 error in 0.20s\n"
+        }
+      }
+    },
+    "raitg_published_full": {
+      "valid_on_original": 9,
+      "invalid_on_original": 31,
+      "valid_requirement_ids": [
+        "R-PLAYER-012",
+        "R-PLAYER-016",
+        "R-PLAYER-017",
+        "R-PLAYER-018",
+        "R-PLAYER-034",
+        "R-PLAYER-036",
+        "R-PLAYER-037",
+        "R-PLAYER-038",
+        "R-PLAYER-039"
+      ],
+      "invalid_requirement_ids": [
+        "R-PLAYER-001",
+        "R-PLAYER-002",
+        "R-PLAYER-003",
+        "R-PLAYER-004",
+        "R-PLAYER-005",
+        "R-PLAYER-006",
+        "R-PLAYER-007",
+        "R-PLAYER-008",
+        "R-PLAYER-009",
+        "R-PLAYER-010",
+        "R-PLAYER-011",
+        "R-PLAYER-013",
+        "R-PLAYER-014",
+        "R-PLAYER-015",
+        "R-PLAYER-019",
+        "R-PLAYER-020",
+        "R-PLAYER-021",
+        "R-PLAYER-022",
+        "R-PLAYER-023",
+        "R-PLAYER-024",
+        "R-PLAYER-025",
+        "R-PLAYER-026",
+        "R-PLAYER-027",
+        "R-PLAYER-028",
+        "R-PLAYER-029",
+        "R-PLAYER-030",
+        "R-PLAYER-031",
+        "R-PLAYER-032",
+        "R-PLAYER-033",
+        "R-PLAYER-035",
+        "R-PLAYER-040"
+      ],
+      "missing_generation_ids": [],
+      "mutants": 46,
+      "scorable_mutants": 46,
+      "killed_mutants": 11,
+      "survived_mutants": 35,
+      "mutant_scoring_errors": 0,
+      "mutation_score": 0.2391304347826087,
+      "invalid_details": {
+        "R-PLAYER-001": {
+          "returncode": 1,
+          "diagnostic_tail": "player_exact_fields\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_full\\test_r-player-001.py::test_get_all_players_cache_miss_then_hit_headers\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_full\\test_r-player-001.py::test_get_all_players_response_structure_all_optional_fields\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_full\\test_r-player-001.py::test_get_all_players_returns_array_not_object\n6 failed, 1 passed, 2 warnings in 0.26s\n"
+        },
+        "R-PLAYER-002": {
+          "returncode": 1,
+          "diagnostic_tail": "=====\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_full\\test_r-player-002.py::test_get_player_by_id_returns_200_with_matching_player_object\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_full\\test_r-player-002.py::test_get_player_by_id_response_fields_are_exact_and_complete\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_full\\test_r-player-002.py::test_get_player_by_id_after_delete_returns_404\n3 failed, 3 passed, 1 warning in 0.19s\n"
+        },
+        "R-PLAYER-003": {
+          "returncode": 2,
+          "diagnostic_tail": " traceback where the object was allocated.\n  See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nERROR ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_full\\test_r-player-003.py\n!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!\n3 warnings, 1 error in 0.18s\n"
+        },
+        "R-PLAYER-004": {
+          "returncode": 1,
+          "diagnostic_tail": "\\..\\fastapi-restful-confirmation\\suites\\raitg_published_full\\test_r-player-004.py::test_get_player_by_squad_number_boundary_one_returns_200\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_full\\test_r-player-004.py::test_get_player_by_squad_number_response_fields_match_posted_data_exactly\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_full\\test_r-player-004.py::test_get_player_by_squad_number_after_delete_returns_404\n4 failed, 3 passed, 1 warning in 0.24s\n"
+        },
+        "R-PLAYER-005": {
+          "returncode": 2,
+          "diagnostic_tail": "httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nERROR ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_full\\test_r-player-005.py\n!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!\n1 warning, 1 error in 0.18s\n"
+        },
+        "R-PLAYER-006": {
+          "returncode": 1,
+          "diagnostic_tail": "boundary_one_returns_201\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_full\\test_r-player-006.py::test_post_player_duplicate_squad_number_returns_409\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_full\\test_r-player-006.py::test_post_player_optional_fields_omitted_returns_201\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_full\\test_r-player-006.py::test_post_player_location_header_exact_format\n5 failed, 2 passed, 1 warning in 0.23s\n"
+        },
+        "R-PLAYER-007": {
+          "returncode": 1,
+          "diagnostic_tail": "r_1_boundary_returns_409\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_full\\test_r-player-007.py::test_post_different_squad_number_does_not_return_409\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_full\\test_r-player-007.py::test_post_after_delete_same_squad_number_returns_201\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_full\\test_r-player-007.py::test_post_duplicate_response_body_has_no_extra_fields\n6 failed, 2 warnings in 0.26s\n"
+        },
+        "R-PLAYER-008": {
+          "returncode": 1,
+          "diagnostic_tail": "\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_full\\test_r-player-008.py::test_post_player_different_squad_number_same_name_returns_201\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_full\\test_r-player-008.py::test_post_player_duplicate_squad_number_does_not_return_201\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_full\\test_r-player-008.py::test_post_player_boundary_squad_number_1_unique_then_duplicate\n6 failed, 1 warning in 0.24s\n"
+        },
+        "R-PLAYER-009": {
+          "returncode": 1,
+          "diagnostic_tail": "eDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_full\\test_r-player-009.py::test_valid_payload_returns_201_not_422\n1 failed, 9 passed, 1 warning in 0.17s\n"
+        },
+        "R-PLAYER-010": {
+          "returncode": 1,
+          "diagnostic_tail": "====================\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_full\\test_r-player-010.py::test_put_player_found_triggers_update_service_returns_500\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_full\\test_r-player-010.py::test_put_player_boundary_squad_number_one\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_full\\test_r-player-010.py::test_put_player_exact_match_squad_number_not_mismatch\n3 failed, 5 passed, 2 warnings in 0.35s\n"
+        },
+        "R-PLAYER-011": {
+          "returncode": 5,
+          "diagnostic_tail": "================\n..\\..\\..\\..\\data\\cache\\raitg-four-app-venv\\Lib\\site-packages\\fastapi\\testclient.py:1\n  C:\\Users\\Mohamed\\Desktop\\softwarex_st_llm_paper\\data\\cache\\raitg-four-app-venv\\Lib\\site-packages\\fastapi\\testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n1 warning in 0.06s\n"
+        },
+        "R-PLAYER-013": {
+          "returncode": 2,
+          "diagnostic_tail": "httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nERROR ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_full\\test_r-player-013.py\n!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!\n1 warning, 1 error in 0.17s\n"
+        },
+        "R-PLAYER-014": {
+          "returncode": 1,
+          "diagnostic_tail": "_squad_number_1_boundary\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_full\\test_r-player-014.py::test_delete_player_state_transition_exists_then_gone\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_full\\test_r-player-014.py::test_delete_decision_table_found_vs_not_found\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_full\\test_r-player-014.py::test_delete_response_has_no_body_and_correct_status\n5 failed, 1 passed, 1 warning in 0.26s\n"
+        },
+        "R-PLAYER-015": {
+          "returncode": 2,
+          "diagnostic_tail": "httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nERROR ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_full\\test_r-player-015.py\n!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!\n1 warning, 1 error in 0.18s\n"
+        },
+        "R-PLAYER-019": {
+          "returncode": 2,
+          "diagnostic_tail": " traceback where the object was allocated.\n  See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nERROR ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_full\\test_r-player-019.py\n!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!\n3 warnings, 1 error in 0.21s\n"
+        },
+        "R-PLAYER-020": {
+          "returncode": 2,
+          "diagnostic_tail": "httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nERROR ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_full\\test_r-player-020.py\n!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!\n1 warning, 1 error in 0.18s\n"
+        },
+        "R-PLAYER-021": {
+          "returncode": 1,
+          "diagnostic_tail": "_excludes_deleted_player\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_full\\test_r-player-021.py::test_delete_response_has_no_body_and_exact_204_status\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_full\\test_r-player-021.py::test_delete_by_uuid_get_returns_404_confirming_db_row_gone\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_full\\test_r-player-021.py::test_double_delete_second_returns_404\n6 failed, 1 passed, 1 warning in 0.26s\n"
+        },
+        "R-PLAYER-022": {
+          "returncode": 1,
+          "diagnostic_tail": "r_valid_firstname_returns_201\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_full\\test_r-player-022.py::test_post_player_empty_firstname_returns_422\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_full\\test_r-player-022.py::test_post_player_single_char_firstname_returns_201\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_full\\test_r-player-022.py::test_post_player_whitespace_firstname_returns_422\n4 failed, 2 passed, 1 warning in 0.20s\n"
+        },
+        "R-PLAYER-023": {
+          "returncode": 1,
+          "diagnostic_tail": "test_r-player-023.py::test_squad_number_zero_returns_422\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_full\\test_r-player-023.py::test_squad_number_one_returns_201\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_full\\test_r-player-023.py::test_squad_number_minus_one_returns_422\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_full\\test_r-player-023.py::test_large_negative_squad_number_returns_422\n6 failed, 2 passed, 1 warning in 0.22s\n"
+        },
+        "R-PLAYER-024": {
+          "returncode": 1,
+          "diagnostic_tail": "e_as_plain_text_returns_422\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_full\\test_r-player-024.py::test_post_player_omitted_date_of_birth_returns_201\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_full\\test_r-player-024.py::test_post_player_date_with_time_component_returns_422\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_full\\test_r-player-024.py::test_post_player_date_month_out_of_range_returns_422\n7 failed, 1 warning in 0.22s\n"
+        },
+        "R-PLAYER-025": {
+          "returncode": 1,
+          "diagnostic_tail": "empty_array\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_full\\test_r-player-025.py::test_get_players_empty_table_cache_miss_header\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_full\\test_r-player-025.py::test_get_players_empty_table_body_length_is_exactly_zero\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_full\\test_r-player-025.py::test_get_players_empty_table_second_call_returns_cache_hit\n4 failed, 3 passed, 2 warnings in 0.21s\n"
+        },
+        "R-PLAYER-026": {
+          "returncode": 1,
+          "diagnostic_tail": "type_is_application_json\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_full\\test_r-player-026.py::test_put_204_no_body_no_content_type_required\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_full\\test_r-player-026.py::test_delete_204_no_body_no_content_type_required\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_full\\test_r-player-026.py::test_all_body_returning_endpoints_have_application_json\n7 failed, 4 passed, 1 warning in 0.27s\n"
+        },
+        "R-PLAYER-027": {
+          "returncode": 1,
+          "diagnostic_tail": "returns_409_no_location\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_full\\test_r-player-027.py::test_post_player_squad_number_boundary_one\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_full\\test_r-player-027.py::test_post_two_players_location_reflects_each_squad_number\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_full\\test_r-player-027.py::test_post_player_location_header_exact_path_format\n5 failed, 1 passed, 1 warning in 0.21s\n"
+        },
+        "R-PLAYER-028": {
+          "returncode": 1,
+          "diagnostic_tail": "mary info ===========================\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_full\\test_r-player-028.py::test_startup_table_allows_post_and_returns_201\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_full\\test_r-player-028.py::test_startup_players_table_name_is_players\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_full\\test_r-player-028.py::test_startup_get_players_empty_list_exact_body\n3 failed, 3 passed, 2 warnings in 0.23s\n"
+        },
+        "R-PLAYER-029": {
+          "returncode": 1,
+          "diagnostic_tail": "s_400_idempotently\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_full\\test_r-player-029.py::test_put_mismatch_by_one_triggers_400\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_full\\test_r-player-029.py::test_put_idempotent_state_unchanged_after_repeated_calls\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_full\\test_r-player-029.py::test_put_matching_squad_number_exact_path_match_not_mismatch\n5 failed, 1 passed, 2 warnings in 0.32s\n"
+        },
+        "R-PLAYER-030": {
+          "returncode": 1,
+          "diagnostic_tail": "ublished_full\\test_r-player-030.py::test_first_delete_returns_204\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_full\\test_r-player-030.py::test_second_delete_returns_404\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_full\\test_r-player-030.py::test_third_delete_also_returns_404\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_full\\test_r-player-030.py::test_delete_idempotency_full_state_machine\n4 failed, 1 passed, 2 warnings in 0.19s\n"
+        },
+        "R-PLAYER-031": {
+          "returncode": 1,
+          "diagnostic_tail": "turns_200_and_insertion_order\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_full\\test_r-player-031.py::test_get_players_single_player_returns_list_of_one\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_full\\test_r-player-031.py::test_get_players_insertion_order_two_players\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_full\\test_r-player-031.py::test_get_players_response_content_type_and_schema\n4 failed, 2 passed, 1 warning in 0.22s\n"
+        },
+        "R-PLAYER-032": {
+          "returncode": 1,
+          "diagnostic_tail": "positive\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_full\\test_r-player-032.py::test_get_player_by_id_squad_number_boundary_value_one\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_full\\test_r-player-032.py::test_get_player_by_id_squad_number_exact_value_preserved\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_full\\test_r-player-032.py::test_get_player_by_id_squad_number_boundary_large_value\n4 failed, 2 passed, 1 warning in 0.93s\n"
+        },
+        "R-PLAYER-033": {
+          "returncode": 1,
+          "diagnostic_tail": "=====\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_full\\test_r-player-033.py::test_get_player_by_id_returns_firstName_and_lastName\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_full\\test_r-player-033.py::test_get_player_response_uses_camelCase_not_snake_case\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_full\\test_r-player-033.py::test_get_player_firstName_and_lastName_are_non_empty_strings\n3 failed, 2 passed, 2 warnings in 0.18s\n"
+        },
+        "R-PLAYER-035": {
+          "returncode": 1,
+          "diagnostic_tail": "============\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_full\\test_r-player-035.py::test_post_player_valid_integer_squad_number_returns_201\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_full\\test_r-player-035.py::test_post_player_boolean_squad_number_returns_422\nFAILED ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_full\\test_r-player-035.py::test_post_player_numeric_string_squad_number_returns_422\n3 failed, 6 passed, 1 warning in 0.18s\n"
+        },
+        "R-PLAYER-040": {
+          "returncode": 2,
+          "diagnostic_tail": "httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nERROR ..\\..\\..\\fastapi-restful-confirmation\\suites\\raitg_published_full\\test_r-player-040.py\n!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!\n1 warning, 1 error in 0.19s\n"
+        }
+      }
+    }
+  },
+  "sample_size_requirements": 40,
+  "sample_size_mutants": 46
+}

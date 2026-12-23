@@ -1,0 +1,111 @@
+{
+  "case_id": "F4",
+  "service": "fastapi_items",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 1,
+    "assertion_sites": [
+      33,
+      34,
+      41,
+      42,
+      43,
+      47,
+      48,
+      49
+    ],
+    "skip_sites": 0,
+    "trace_id_present": false
+  },
+  "reference": {
+    "status": "reference_pass",
+    "counts": {
+      "passed": 1,
+      "failed": 0,
+      "skipped": 0,
+      "error": 0,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": true,
+    "assertion_sites_executed": [
+      33,
+      34,
+      41,
+      42,
+      43,
+      47,
+      48,
+      49
+    ],
+    "assertion_observed": true,
+    "assertion_failure": false,
+    "returncode": 0,
+    "output": ".                                                                        [100%]\n1 passed in 0.07s\n",
+    "collected": 1
+  },
+  "mutants": [
+    {
+      "mutant_id": "F4-tax",
+      "status": "assertion_failure",
+      "counts": {
+        "passed": 0,
+        "failed": 1,
+        "skipped": 0,
+        "error": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "strict_pass": false,
+      "assertion_sites_executed": [
+        33,
+        34,
+        41,
+        42
+      ],
+      "assertion_observed": true,
+      "assertion_failure": true,
+      "returncode": 1,
+      "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n__________________________ test_get_existing_item_foo __________________________\ntest_generated.py:42: in test_get_existing_item_foo\n    assert data.get(\"tax\") == 10.5, f\"Expected tax 10.5, got {data.get('tax')}\"\nE   AssertionError: Expected tax 10.5, got 0.0\nE   assert 0.0 == 10.5\nE    +  where 0.0 = <built-in method get of dict object at 0x725f34b4afc0>('tax')\nE    +    where <built-in method get of dict object at 0x725f34b4afc0> = {'description': None, 'name': 'Foo', 'price': 50.2, 'tags': [], ...}.get\n=========================== short test summary info ============================\nFAILED test_generated.py::test_get_existing_item_foo - AssertionError: Expect...\n1 failed in 0.07s\n",
+      "collected": 1
+    },
+    {
+      "mutant_id": "F4-tags",
+      "status": "assertion_failure",
+      "counts": {
+        "passed": 0,
+        "failed": 1,
+        "skipped": 0,
+        "error": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "strict_pass": false,
+      "assertion_sites_executed": [
+        33,
+        34,
+        41,
+        42,
+        43
+      ],
+      "assertion_observed": true,
+      "assertion_failure": true,
+      "returncode": 1,
+      "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n__________________________ test_get_existing_item_foo __________________________\ntest_generated.py:43: in test_get_existing_item_foo\n    assert data.get(\"tags\") == [], f\"Expected empty tags list, got {data.get('tags')}\"\nE   AssertionError: Expected empty tags list, got ['default']\nE   assert ['default'] == []\nE     \nE     Left contains one more item: 'default'\nE     Use -v to get more diff\n=========================== short test summary info ============================\nFAILED test_generated.py::test_get_existing_item_foo - AssertionError: Expect...\n1 failed in 0.11s\n",
+      "collected": 1
+    }
+  ],
+  "listed_mutants": 2,
+  "id": "F4-precise-basic-120b-1",
+  "strategy": "basic",
+  "model": "openai/gpt-oss-120b",
+  "wording": "precise",
+  "repeat": 1,
+  "generation_status": "returned",
+  "prompt_sha256": "6ce3a570b3276ed2bca7dcaea986617d8d5d5e00234f096b5824d57fe1c70b24",
+  "source_sha256": "f8f71edf8e9b97c3f0ed32c3099d5bc55c317ca08390f5242908bafdc64cbe07"
+}

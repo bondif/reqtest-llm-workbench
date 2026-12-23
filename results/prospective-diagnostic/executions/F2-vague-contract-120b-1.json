@@ -1,0 +1,55 @@
+{
+  "case_id": "F2",
+  "service": "fastapi_items",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 1,
+    "assertion_sites": [
+      11,
+      22,
+      32,
+      34,
+      36,
+      38,
+      40,
+      73,
+      74,
+      82,
+      83
+    ],
+    "skip_sites": 0,
+    "trace_id_present": true
+  },
+  "reference": {
+    "status": "assertion_failure",
+    "counts": {
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "error": 0,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": false,
+    "assertion_sites_executed": [
+      11
+    ],
+    "assertion_observed": true,
+    "assertion_failure": true,
+    "returncode": 1,
+    "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n________________ test_partial_update_tags_preserves_description ________________\ntest_generated.py:58: in test_partial_update_tags_preserves_description\n    original = get_item(existing_item_id)\ntest_generated.py:11: in get_item\n    assert resp.status_code == 200, f\"GET failed: {resp.status_code}\"\nE   AssertionError: GET failed: 500\nE   assert 500 == 200\nE    +  where 500 = <Response [500]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_partial_update_tags_preserves_description - As...\n1 failed in 0.06s\n",
+    "collected": 1
+  },
+  "mutants": [],
+  "listed_mutants": 2,
+  "id": "F2-vague-contract-120b-1",
+  "strategy": "contract",
+  "model": "openai/gpt-oss-120b",
+  "wording": "vague",
+  "repeat": 1,
+  "generation_status": "returned",
+  "prompt_sha256": "397a64e3b202f5c40a2956d8beb4c4e5a1c361acad484e73b75673819648a961",
+  "source_sha256": "d0ea0779b51cbcdfbca030ea30bffde97ec5c41bd1cb632bb78756a6bda1636e"
+}

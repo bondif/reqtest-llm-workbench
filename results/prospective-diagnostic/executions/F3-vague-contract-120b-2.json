@@ -1,0 +1,57 @@
+{
+  "case_id": "F3",
+  "service": "fastapi_items",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 1,
+    "assertion_sites": [
+      18,
+      29,
+      49,
+      50,
+      54,
+      55,
+      66,
+      67,
+      70,
+      71,
+      75,
+      76,
+      81
+    ],
+    "skip_sites": 0,
+    "trace_id_present": true
+  },
+  "reference": {
+    "status": "assertion_failure",
+    "counts": {
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "error": 0,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": false,
+    "assertion_sites_executed": [
+      29
+    ],
+    "assertion_observed": true,
+    "assertion_failure": true,
+    "returncode": 1,
+    "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n____________ test_partial_update_clears_description_preserves_name _____________\ntest_generated.py:48: in test_partial_update_clears_description_preserves_name\n    patched = patch_item(item_id, init_payload)\ntest_generated.py:29: in patch_item\n    assert resp.status_code == 200, f\"PATCH failed: {resp.text}\"\nE   AssertionError: PATCH failed: Internal Server Error\nE   assert 500 == 200\nE    +  where 500 = <Response [500]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_partial_update_clears_description_preserves_name\n1 failed in 0.07s\n",
+    "collected": 1
+  },
+  "mutants": [],
+  "listed_mutants": 2,
+  "id": "F3-vague-contract-120b-2",
+  "strategy": "contract",
+  "model": "openai/gpt-oss-120b",
+  "wording": "vague",
+  "repeat": 2,
+  "generation_status": "returned",
+  "prompt_sha256": "e202064082b64e0a75894b5746496db7fbd3c18877bfc923236e6692f8ff91bc",
+  "source_sha256": "71cd3895054a35fa3a54eb12cc7840df4f50b489332ed9246f2f6a37c03fa7a2"
+}

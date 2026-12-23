@@ -1,0 +1,11 @@
+{
+  "arm": "reqtest_contract",
+  "requirement_id": "R-TASK-023",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0,
+  "status": "complete",
+  "reported_cost_delta": 0.00060165,
+  "elapsed_seconds": 2.597076600068249,
+  "generated_sha256": "0027bd73259fb05eef4112aa622aed9d1fcbc47dc167429a4df0ff048b3598f1",
+  "generated_file": "R-TASK-023.py"
+}

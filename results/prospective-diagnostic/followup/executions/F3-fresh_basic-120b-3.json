@@ -1,0 +1,60 @@
+{
+  "case_id": "F3",
+  "service": "fastapi_items",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 2,
+    "assertion_sites": [
+      29,
+      33,
+      45,
+      49,
+      50,
+      53,
+      54,
+      55,
+      56,
+      60,
+      62,
+      63,
+      74,
+      78,
+      81,
+      82,
+      83,
+      84
+    ],
+    "skip_sites": 0,
+    "trace_id_present": false
+  },
+  "reference": {
+    "status": "collection_or_setup_error",
+    "counts": {
+      "passed": 0,
+      "failed": 0,
+      "skipped": 0,
+      "error": 2,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": false,
+    "assertion_sites_executed": [],
+    "assertion_observed": false,
+    "assertion_failure": false,
+    "returncode": 1,
+    "output": "EE                                                                       [100%]\n==================================== ERRORS ====================================\n________ ERROR at setup of test_update_description_to_null_clears_field ________\ntest_generated.py:29: in ensure_item_exists\n    assert resp.status_code == 200, f\"Failed to create initial item: {resp.text}\"\nE   AssertionError: Failed to create initial item: Internal Server Error\nE   assert 500 == 200\nE    +  where 500 = <Response [500]>.status_code\n_________ ERROR at setup of test_partial_update_preserves_other_fields _________\ntest_generated.py:29: in ensure_item_exists\n    assert resp.status_code == 200, f\"Failed to create initial item: {resp.text}\"\nE   AssertionError: Failed to create initial item: Internal Server Error\nE   assert 500 == 200\nE    +  where 500 = <Response [500]>.status_code\n=========================== short test summary info ============================\nERROR test_generated.py::test_update_description_to_null_clears_field - Asser...\nERROR test_generated.py::test_partial_update_preserves_other_fields - Asserti...\n2 errors in 0.07s\n",
+    "collected": 2
+  },
+  "mutants": [],
+  "listed_mutants": 2,
+  "id": "F3-fresh_basic-120b-3",
+  "strategy": "fresh_basic",
+  "model": "openai/gpt-oss-120b",
+  "wording": "vague",
+  "repeat": 3,
+  "generation_status": "returned",
+  "prompt_sha256": "9d4115559f684f4b39556f219b4be9cb8d8c9404af71b7a702cd604b5ef80147",
+  "source_sha256": "289117372ee68b5a9d3d48d67631541a2f93ab30791ec263a09fe97a2d015475"
+}

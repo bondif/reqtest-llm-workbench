@@ -1,0 +1,93 @@
+{
+  "case_id": "T4",
+  "service": "flaskrestx_todos",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 1,
+    "assertion_sites": [
+      20,
+      51
+    ],
+    "skip_sites": 0,
+    "trace_id_present": true
+  },
+  "reference": {
+    "status": "reference_pass",
+    "counts": {
+      "passed": 1,
+      "failed": 0,
+      "skipped": 0,
+      "error": 0,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": true,
+    "assertion_sites_executed": [
+      20,
+      51
+    ],
+    "assertion_observed": true,
+    "assertion_failure": false,
+    "returncode": 0,
+    "output": ".                                                                        [100%]\n1 passed in 0.05s\n",
+    "collected": 1
+  },
+  "mutants": [
+    {
+      "mutant_id": "T4-wrong-status",
+      "status": "assertion_failure",
+      "counts": {
+        "passed": 0,
+        "failed": 1,
+        "skipped": 0,
+        "error": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "strict_pass": false,
+      "assertion_sites_executed": [
+        20
+      ],
+      "assertion_observed": true,
+      "assertion_failure": true,
+      "returncode": 1,
+      "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n____________________ test_get_nonexistent_todo_returns_404 _____________________\ntest_generated.py:20: in test_get_nonexistent_todo_returns_404\n    assert response.status_code == 404, f\"Expected 404, got {response.status_code}\"\nE   AssertionError: Expected 404, got 400\nE   assert 400 == 404\nE    +  where 400 = <Response [400]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_get_nonexistent_todo_returns_404 - AssertionEr...\n1 failed in 0.07s\n",
+      "collected": 1
+    },
+    {
+      "mutant_id": "T4-no-id",
+      "status": "assertion_failure",
+      "counts": {
+        "passed": 0,
+        "failed": 1,
+        "skipped": 0,
+        "error": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "strict_pass": false,
+      "assertion_sites_executed": [
+        20,
+        51
+      ],
+      "assertion_observed": true,
+      "assertion_failure": true,
+      "returncode": 1,
+      "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n____________________ test_get_nonexistent_todo_returns_404 _____________________\ntest_generated.py:51: in test_get_nonexistent_todo_returns_404\n    assert identifier_found, (\nE   AssertionError: The JSON error payload does not contain the missing todo identifier 'does-not-exist'. Payload: {'message': 'Missing item'}\nE   assert False\n=========================== short test summary info ============================\nFAILED test_generated.py::test_get_nonexistent_todo_returns_404 - AssertionEr...\n1 failed in 0.06s\n",
+      "collected": 1
+    }
+  ],
+  "listed_mutants": 2,
+  "id": "T4-precise-traceable-120b-1",
+  "strategy": "traceable",
+  "model": "openai/gpt-oss-120b",
+  "wording": "precise",
+  "repeat": 1,
+  "generation_status": "returned",
+  "prompt_sha256": "5cbf6787235e69703af6d1815abf6473668573cdf4ec4a8695d1ba9b3bf0f38a",
+  "source_sha256": "4c08b5bb516add0c06278e81a475705756acee1e8047d0a40e900f4e7469c887"
+}

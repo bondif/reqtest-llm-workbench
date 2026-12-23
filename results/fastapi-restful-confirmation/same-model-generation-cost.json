@@ -1,0 +1,26 @@
+{
+  "arms": [
+    "raitg_gptoss_reqonly",
+    "raitg_gptoss_full"
+  ],
+  "model": "openai/gpt-oss-20b",
+  "provider": "Groq",
+  "temperature": 0,
+  "extension_model_cost_usd": 0.34576095,
+  "initial_2500_attempt_cost_usd": 0.14285130000000001,
+  "replacement_attempt_cost_usd": 0.20290965,
+  "initial_model_ledger_usd": 1.632882525,
+  "model_ledger_before_replacement_usd": 1.775733825,
+  "model_ledger_after_usd": 1.978643475,
+  "model_ledger_delta_since_initial_usd": 0.34576094999999984,
+  "model_extension_cap_usd": 1.0,
+  "model_ledger_before_usd": 1.632882525,
+  "initial_project_ledger_usd": 3.601700625,
+  "project_ledger_before_usd": 3.601700625,
+  "project_ledger_before_replacement_usd": 3.744551925,
+  "project_ledger_after_usd": 3.947461575,
+  "project_cap_usd": 20.0,
+  "max_completion_tokens": 8000,
+  "superseded_attempt": "results/fastapi-restful-confirmation/superseded-incomplete-2500-tokens/",
+  "protocol_amendment": "evaluation/FASTAPI_RESTFUL_PROTOCOL_AMENDMENT_2.md"
+}

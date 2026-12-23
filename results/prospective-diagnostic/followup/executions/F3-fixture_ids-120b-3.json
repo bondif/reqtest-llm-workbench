@@ -1,0 +1,107 @@
+{
+  "case_id": "F3",
+  "service": "fastapi_items",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 1,
+    "assertion_sites": [
+      43,
+      44,
+      47,
+      51,
+      52,
+      57
+    ],
+    "skip_sites": 0,
+    "trace_id_present": false
+  },
+  "reference": {
+    "status": "reference_pass",
+    "counts": {
+      "passed": 3,
+      "failed": 0,
+      "skipped": 0,
+      "error": 0,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": true,
+    "assertion_sites_executed": [
+      43,
+      44,
+      47,
+      51,
+      52,
+      57
+    ],
+    "assertion_observed": true,
+    "assertion_failure": false,
+    "returncode": 0,
+    "output": "...                                                                      [100%]\n3 passed in 0.07s\n",
+    "collected": 3
+  },
+  "mutants": [
+    {
+      "mutant_id": "F3-ignore-null",
+      "status": "assertion_failure",
+      "counts": {
+        "passed": 2,
+        "failed": 1,
+        "skipped": 0,
+        "error": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "strict_pass": false,
+      "assertion_sites_executed": [
+        43,
+        44,
+        47,
+        51,
+        52,
+        57
+      ],
+      "assertion_observed": true,
+      "assertion_failure": true,
+      "returncode": 1,
+      "output": ".F.                                                                      [100%]\n=================================== FAILURES ===================================\n_________________ test_partial_update_clears_description[bar] __________________\ntest_generated.py:44: in test_partial_update_clears_description\n    assert updated[\"description\"] is None, \"Description should be cleared (null)\"\nE   AssertionError: Description should be cleared (null)\nE   assert 'The bartenders' is None\n=========================== short test summary info ============================\nFAILED test_generated.py::test_partial_update_clears_description[bar] - Asser...\n1 failed, 2 passed in 0.08s\n",
+      "collected": 3
+    },
+    {
+      "mutant_id": "F3-reset-name",
+      "status": "assertion_failure",
+      "counts": {
+        "passed": 0,
+        "failed": 3,
+        "skipped": 0,
+        "error": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "strict_pass": false,
+      "assertion_sites_executed": [
+        43,
+        44,
+        47
+      ],
+      "assertion_observed": true,
+      "assertion_failure": true,
+      "returncode": 1,
+      "output": "FFF                                                                      [100%]\n=================================== FAILURES ===================================\n_________________ test_partial_update_clears_description[foo] __________________\ntest_generated.py:47: in test_partial_update_clears_description\n    assert updated.get(\"name\") == original_name, \"Name must be unchanged\"\nE   AssertionError: Name must be unchanged\nE   assert None == 'Foo'\nE    +  where None = <built-in method get of dict object at 0x71a99eb8ab40>('name')\nE    +    where <built-in method get of dict object at 0x71a99eb8ab40> = {'description': None, 'name': None, 'price': 50.2, 'tags': [], ...}.get\n_________________ test_partial_update_clears_description[bar] __________________\ntest_generated.py:47: in test_partial_update_clears_description\n    assert updated.get(\"name\") == original_name, \"Name must be unchanged\"\nE   AssertionError: Name must be unchanged\nE   assert None == 'Bar'\nE    +  where None = <built-in method get of dict object at 0x71a99e9c48c0>('name')\nE    +    where <built-in method get of dict object at 0x71a99e9c48c0> = {'description': None, 'name': None, 'price': 62.0, 'tags': [], ...}.get\n_________________ test_partial_update_clears_description[baz] __________________\ntest_generated.py:47: in test_partial_update_clears_description\n    assert updated.get(\"name\") == original_name, \"Name must be unchanged\"\nE   AssertionError: Name must be unchanged\nE   assert None == 'Baz'\nE    +  where None = <built-in method get of dict object at 0x71a99e99b980>('name')\nE    +    where <built-in method get of dict object at 0x71a99e99b980> = {'description': None, 'name': None, 'price': 50.2, 'tags': [], ...}.get\n=========================== short test summary info ============================\nFAILED test_generated.py::test_partial_update_clears_description[foo] - Asser...\nFAILED test_generated.py::test_partial_update_clears_description[bar] - Asser...\nFAILED test_generated.py::test_partial_update_clears_description[baz] - Asser...\n3 failed in 0.07s\n",
+      "collected": 3
+    }
+  ],
+  "listed_mutants": 2,
+  "id": "F3-fixture_ids-120b-3",
+  "strategy": "fixture_ids",
+  "model": "openai/gpt-oss-120b",
+  "wording": "vague",
+  "repeat": 3,
+  "generation_status": "returned",
+  "prompt_sha256": "e8a5ac4699a939f20220b2927885bc1635b2083345fd5c6e322bd74ce36ac9e7",
+  "source_sha256": "2eb86d63655e8b09081b6bc3fb1186689eae7ca6a7b8163e5f66a2c2c0655997"
+}

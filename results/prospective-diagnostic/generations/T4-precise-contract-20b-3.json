@@ -1,0 +1,39 @@
+{
+  "id": "T4-precise-contract-20b-3",
+  "case_id": "T4",
+  "wording": "precise",
+  "strategy": "contract",
+  "model": "openai/gpt-oss-20b",
+  "repeat": 3,
+  "prompt_sha256": "40fbc530bf5a01edb9d9d420917fde650590f85609b6d25eeb02f49aab1fec62",
+  "prompt": "Write an executable self-contained Python pytest suite using requests for HTTP calls. Return Python code only. Use base URL http://127.0.0.1:8000. Do not skip tests or use external configuration.\nRequirement: GET /todos/does-not-exist on the fresh service must respond with HTTP 404; the JSON error message must identify does-not-exist as the missing todo.\nOpenAPI or Swagger specification:\n{\"basePath\":\"/\",\"consumes\":[\"application/json\"],\"definitions\":{\"ListedTodo\":{\"properties\":{\"id\":{\"description\":\"The todo ID\",\"type\":\"string\"},\"todo\":{\"allOf\":[{\"$ref\":\"#/definitions/Todo\"}],\"description\":\"The Todo\"}},\"required\":[\"id\"],\"type\":\"object\"},\"Todo\":{\"properties\":{\"task\":{\"description\":\"The task details\",\"type\":\"string\"}},\"required\":[\"task\"],\"type\":\"object\"}},\"info\":{\"description\":\"A simple TODO API\",\"title\":\"Todo API\",\"version\":\"1.0\"},\"paths\":{\"/todos/\":{\"get\":{\"operationId\":\"get_todo_list\",\"parameters\":[{\"description\":\"An optional fields mask\",\"format\":\"mask\",\"in\":\"header\",\"name\":\"X-Fields\",\"type\":\"string\"}],\"responses\":{\"200\":{\"description\":\"Success\",\"schema\":{\"items\":{\"$ref\":\"#/definitions/ListedTodo\"},\"type\":\"array\"}}},\"summary\":\"List all todos\",\"tags\":[\"todos\"]},\"post\":{\"consumes\":[\"application/x-www-form-urlencoded\",\"multipart/form-data\"],\"operationId\":\"post_todo_list\",\"parameters\":[{\"description\":\"The task details\",\"in\":\"formData\",\"name\":\"task\",\"required\":true,\"type\":\"string\"},{\"description\":\"An optional fields mask\",\"format\":\"mask\",\"in\":\"header\",\"name\":\"X-Fields\",\"type\":\"string\"}],\"responses\":{\"201\":{\"description\":\"Success\",\"schema\":{\"$ref\":\"#/definitions/Todo\"}}},\"summary\":\"Create a todo\",\"tags\":[\"todos\"]}},\"/todos/{todo_id}\":{\"delete\":{\"operationId\":\"delete_todo\",\"responses\":{\"204\":{\"description\":\"Todo deleted\"},\"404\":{\"description\":\"Todo not found\"}},\"summary\":\"Delete a given resource\",\"tags\":[\"todos\"]},\"get\":{\"description\":\"todo_id should be in todo1, todo2, todo3\",\"operationId\":\"get_todo\",\"parameters\":[{\"description\":\"An optional fields mask\",\"format\":\"mask\",\"in\":\"header\",\"name\":\"X-Fields\",\"type\":\"string\"}],\"responses\":{\"200\":{\"description\":\"Success\",\"schema\":{\"$ref\":\"#/definitions/Todo\"}},\"404\":{\"description\":\"Todo not found\"}},\"summary\":\"Fetch a given resource\",\"tags\":[\"todos\"]},\"parameters\":[{\"description\":\"The Todo ID\",\"in\":\"path\",\"name\":\"todo_id\",\"required\":true,\"type\":\"string\"}],\"put\":{\"consumes\":[\"application/x-www-form-urlencoded\",\"multipart/form-data\"],\"operationId\":\"put_todo\",\"parameters\":[{\"description\":\"The task details\",\"in\":\"formData\",\"name\":\"task\",\"required\":true,\"type\":\"string\"},{\"description\":\"An optional fields mask\",\"format\":\"mask\",\"in\":\"header\",\"name\":\"X-Fields\",\"type\":\"string\"}],\"responses\":{\"200\":{\"description\":\"Success\",\"schema\":{\"$ref\":\"#/definitions/Todo\"}},\"404\":{\"description\":\"Todo not found\"}},\"summary\":\"Update a given resource\",\"tags\":[\"todos\"]}}},\"produces\":[\"application/json\"],\"responses\":{\"MaskError\":{\"description\":\"When any error occurs on mask\"},\"ParseError\":{\"description\":\"When a mask can't be parsed\"}},\"swagger\":\"2.0\",\"tags\":[{\"description\":\"TODO operations\",\"name\":\"todos\"}]}\nInclude the exact source comment '# requirement_id: T4'. Check the requirement with explicit assertions and verify material effects where possible.\nDerive HTTP methods, paths, parameter encoding and response expectations from the supplied contract. Use only documented endpoints, and distinguish schema checks from behavioral assertions. For state changes, verify persistence through subsequent documented reads. For omitted or ambiguous values, avoid inventing a requirement.",
+  "generation_status": "returned",
+  "raw": "```python\n# requirement_id: T4\n\nimport json\nimport pytest\nimport requests\n\nBASE_URL = \"http://127.0.0.1:8000\"\n\n# Helper to build full URL\ndef url(path: str) -> str:\n    return f\"{BASE_URL}{path}\"\n\n\n@pytest.fixture(scope=\"module\")\ndef session():\n    \"\"\"Provide a requests session for the test module.\"\"\"\n    with requests.Session() as s:\n        yield s\n\n\ndef test_get_nonexistent_todo_returns_404(session: requests.Session):\n    \"\"\"\n    Verify that requesting a non‑existent todo returns HTTP 404\n    and that the JSON error message identifies the missing todo.\n    \"\"\"\n    missing_id = \"does-not-exist\"\n    resp = session.get(url(f\"/todos/{missing_id}\"))\n\n    # Assert status code\n    assert resp.status_code == 404, (\n        f\"Expected 404 for missing todo '{missing_id}', \"\n        f\"got {resp.status_code}\"\n    )\n\n    # Assert response is JSON\n    try:\n        data = resp.json()\n    except json.JSONDecodeError:\n        pytest.fail(f\"Response is not valid JSON: {resp.text}\")\n\n    # The contract does not specify an error schema, but the requirement\n    # states that the JSON error message must identify the missing todo.\n    # We therefore check that the missing_id appears somewhere in the\n    # response body.\n    assert missing_id in json.dumps(data), (\n        f\"Missing todo identifier '{missing_id}' not found in error response: {data}\"\n    )\n```",
+  "source": "# requirement_id: T4\n\nimport json\nimport pytest\nimport requests\n\nBASE_URL = \"http://127.0.0.1:8000\"\n\n# Helper to build full URL\ndef url(path: str) -> str:\n    return f\"{BASE_URL}{path}\"\n\n\n@pytest.fixture(scope=\"module\")\ndef session():\n    \"\"\"Provide a requests session for the test module.\"\"\"\n    with requests.Session() as s:\n        yield s\n\n\ndef test_get_nonexistent_todo_returns_404(session: requests.Session):\n    \"\"\"\n    Verify that requesting a non‑existent todo returns HTTP 404\n    and that the JSON error message identifies the missing todo.\n    \"\"\"\n    missing_id = \"does-not-exist\"\n    resp = session.get(url(f\"/todos/{missing_id}\"))\n\n    # Assert status code\n    assert resp.status_code == 404, (\n        f\"Expected 404 for missing todo '{missing_id}', \"\n        f\"got {resp.status_code}\"\n    )\n\n    # Assert response is JSON\n    try:\n        data = resp.json()\n    except json.JSONDecodeError:\n        pytest.fail(f\"Response is not valid JSON: {resp.text}\")\n\n    # The contract does not specify an error schema, but the requirement\n    # states that the JSON error message must identify the missing todo.\n    # We therefore check that the missing_id appears somewhere in the\n    # response body.\n    assert missing_id in json.dumps(data), (\n        f\"Missing todo identifier '{missing_id}' not found in error response: {data}\"\n    )\n",
+  "metadata": {
+    "latency_seconds": 1.3650618999963626,
+    "usage": {
+      "queue_time": 0.123337516,
+      "prompt_tokens": 876,
+      "prompt_time": 0.050891453,
+      "completion_tokens": 349,
+      "completion_time": 0.383643807,
+      "total_tokens": 1225,
+      "total_time": 0.43453526,
+      "completion_tokens_details": {
+        "reasoning_tokens": 18
+      }
+    },
+    "finish_reason": "stop",
+    "message_fields": [
+      "content",
+      "reasoning",
+      "role"
+    ],
+    "reasoning_effort": "low",
+    "json_mode": false,
+    "json_schema": false,
+    "estimated_cost_usd": 0.00027456000000000003
+  },
+  "timestamp_utc": "2026-12-23T19:58:56.504258+00:00"
+}

@@ -1,0 +1,49 @@
+{
+  "case_id": "T2",
+  "service": "flaskrestx_todos",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 1,
+    "assertion_sites": [
+      16,
+      23,
+      33,
+      40,
+      71,
+      75,
+      80
+    ],
+    "skip_sites": 0,
+    "trace_id_present": true
+  },
+  "reference": {
+    "status": "collection_or_setup_error",
+    "counts": {
+      "passed": 0,
+      "failed": 0,
+      "skipped": 0,
+      "error": 1,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": false,
+    "assertion_sites_executed": [],
+    "assertion_observed": false,
+    "assertion_failure": false,
+    "returncode": 1,
+    "output": "E                                                                        [100%]\n==================================== ERRORS ====================================\n___ ERROR at setup of test_update_persists_change_and_maintains_other_todos ____\ntest_generated.py:50: in initial_todos\n    ids.append(todo[\"id\"])\nE   KeyError: 'id'\n=========================== short test summary info ============================\nERROR test_generated.py::test_update_persists_change_and_maintains_other_todos\n1 error in 0.07s\n",
+    "collected": 1
+  },
+  "mutants": [],
+  "listed_mutants": 2,
+  "id": "T2-vague-contract-20b-1",
+  "strategy": "contract",
+  "model": "openai/gpt-oss-20b",
+  "wording": "vague",
+  "repeat": 1,
+  "generation_status": "returned",
+  "prompt_sha256": "619ca71ce3d28365124df90183e2c403954b82afc73c609670daec985b49ff20",
+  "source_sha256": "4543089f4bad951f6e9e3104d5cac6327edeec514aefdd85b7ebbb03687df3de"
+}

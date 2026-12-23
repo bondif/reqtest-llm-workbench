@@ -1,0 +1,107 @@
+{
+  "case_id": "F2",
+  "service": "fastapi_items",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 1,
+    "assertion_sites": [
+      40,
+      45,
+      51,
+      54,
+      60,
+      64
+    ],
+    "skip_sites": 0,
+    "trace_id_present": false
+  },
+  "reference": {
+    "status": "reference_pass",
+    "counts": {
+      "passed": 3,
+      "failed": 0,
+      "skipped": 0,
+      "error": 0,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": true,
+    "assertion_sites_executed": [
+      40,
+      45,
+      51,
+      54,
+      60,
+      64
+    ],
+    "assertion_observed": true,
+    "assertion_failure": false,
+    "returncode": 0,
+    "output": "...                                                                      [100%]\n3 passed in 0.08s\n",
+    "collected": 3
+  },
+  "mutants": [
+    {
+      "mutant_id": "F2-ignore-tags",
+      "status": "assertion_failure",
+      "counts": {
+        "passed": 0,
+        "failed": 3,
+        "skipped": 0,
+        "error": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "strict_pass": false,
+      "assertion_sites_executed": [
+        40,
+        45,
+        51
+      ],
+      "assertion_observed": true,
+      "assertion_failure": true,
+      "returncode": 1,
+      "output": "FFF                                                                      [100%]\n=================================== FAILURES ===================================\n_____________ test_partial_update_tags_preserves_description[foo] ______________\ntest_generated.py:51: in test_partial_update_tags_preserves_description\n    assert updated[\"tags\"] == new_tags, \"tags should be updated to the new list\"\nE   AssertionError: tags should be updated to the new list\nE   assert [] == ['new-tag-1', 'new-tag-2']\nE     \nE     Right contains 2 more items, first extra item: 'new-tag-1'\nE     Use -v to get more diff\n_____________ test_partial_update_tags_preserves_description[bar] ______________\ntest_generated.py:51: in test_partial_update_tags_preserves_description\n    assert updated[\"tags\"] == new_tags, \"tags should be updated to the new list\"\nE   AssertionError: tags should be updated to the new list\nE   assert [] == ['new-tag-1', 'new-tag-2']\nE     \nE     Right contains 2 more items, first extra item: 'new-tag-1'\nE     Use -v to get more diff\n_____________ test_partial_update_tags_preserves_description[baz] ______________\ntest_generated.py:51: in test_partial_update_tags_preserves_description\n    assert updated[\"tags\"] == new_tags, \"tags should be updated to the new list\"\nE   AssertionError: tags should be updated to the new list\nE   assert [] == ['new-tag-1', 'new-tag-2']\nE     \nE     Right contains 2 more items, first extra item: 'new-tag-1'\nE     Use -v to get more diff\n=========================== short test summary info ============================\nFAILED test_generated.py::test_partial_update_tags_preserves_description[foo]\nFAILED test_generated.py::test_partial_update_tags_preserves_description[bar]\nFAILED test_generated.py::test_partial_update_tags_preserves_description[baz]\n3 failed in 0.08s\n",
+      "collected": 3
+    },
+    {
+      "mutant_id": "F2-reset-description",
+      "status": "assertion_failure",
+      "counts": {
+        "passed": 2,
+        "failed": 1,
+        "skipped": 0,
+        "error": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "strict_pass": false,
+      "assertion_sites_executed": [
+        40,
+        45,
+        51,
+        54,
+        60,
+        64
+      ],
+      "assertion_observed": true,
+      "assertion_failure": true,
+      "returncode": 1,
+      "output": ".F.                                                                      [100%]\n=================================== FAILURES ===================================\n_____________ test_partial_update_tags_preserves_description[bar] ______________\ntest_generated.py:54: in test_partial_update_tags_preserves_description\n    assert updated.get(\"description\") == original.get(\"description\"), (\nE   AssertionError: description must remain unchanged after a partial tags update\nE   assert None == 'The bartenders'\nE    +  where None = <built-in method get of dict object at 0x76e13bbc5a40>('description')\nE    +    where <built-in method get of dict object at 0x76e13bbc5a40> = {'description': None, 'name': 'Bar', 'price': 62.0, 'tags': ['new-tag-1', 'new-tag-2'], ...}.get\nE    +  and   'The bartenders' = <built-in method get of dict object at 0x76e13cc41cc0>('description')\nE    +    where <built-in method get of dict object at 0x76e13cc41cc0> = {'description': 'The bartenders', 'name': 'Bar', 'price': 62.0, 'tags': [], ...}.get\n=========================== short test summary info ============================\nFAILED test_generated.py::test_partial_update_tags_preserves_description[bar]\n1 failed, 2 passed in 0.09s\n",
+      "collected": 3
+    }
+  ],
+  "listed_mutants": 2,
+  "id": "F2-fixture_ids-120b-2",
+  "strategy": "fixture_ids",
+  "model": "openai/gpt-oss-120b",
+  "wording": "vague",
+  "repeat": 2,
+  "generation_status": "returned",
+  "prompt_sha256": "37234bd7de29294825b9a3f1da59a9bdee1478b9340b62c1994866e6ede06a79",
+  "source_sha256": "ae96d9eb9af839c61f44aa6fbb03e6f2795c25bf246dc40993cbe38895214e62"
+}

@@ -1,0 +1,57 @@
+{
+  "case_id": "T2",
+  "service": "flaskrestx_todos",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 3,
+    "assertion_sites": [
+      87,
+      88,
+      92,
+      99,
+      106,
+      110,
+      111
+    ],
+    "skip_sites": 0,
+    "trace_id_present": false
+  },
+  "reference": {
+    "status": "assertion_failure",
+    "counts": {
+      "passed": 1,
+      "failed": 2,
+      "skipped": 0,
+      "error": 0,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": false,
+    "assertion_sites_executed": [
+      87,
+      88,
+      92,
+      99,
+      106,
+      110,
+      111
+    ],
+    "assertion_observed": true,
+    "assertion_failure": true,
+    "returncode": 1,
+    "output": ".FF                                                                      [100%]\n=================================== FAILURES ===================================\n___________________________ test_get_todo2_unchanged ___________________________\ntest_generated.py:99: in test_get_todo2_unchanged\n    assert fetched.get(\"task\") == \"Initial task 2\"\nE   AssertionError: assert '?????' == 'Initial task 2'\nE     \nE     - Initial task 2\nE     + ?????\n________________________ test_list_contains_both_todos _________________________\ntest_generated.py:111: in test_list_contains_both_todos\n    assert tasks_by_id[\"todo2\"] == \"Initial task 2\"\nE   AssertionError: assert '?????' == 'Initial task 2'\nE     \nE     - Initial task 2\nE     + ?????\n=========================== short test summary info ============================\nFAILED test_generated.py::test_get_todo2_unchanged - AssertionError: assert '...\nFAILED test_generated.py::test_list_contains_both_todos - AssertionError: ass...\n2 failed, 1 passed in 0.16s\n",
+    "collected": 3
+  },
+  "mutants": [],
+  "listed_mutants": 2,
+  "id": "T2-precise-basic-120b-1",
+  "strategy": "basic",
+  "model": "openai/gpt-oss-120b",
+  "wording": "precise",
+  "repeat": 1,
+  "generation_status": "returned",
+  "prompt_sha256": "f7bd77b53ef78d77111abb9398c6e4b4be89da51d297e792cb1aa59c39cbee37",
+  "source_sha256": "4077a3eb509c7486a4ff1c7e1f2ce0c804333b78a67b888ef3ead21a0ec93029"
+}

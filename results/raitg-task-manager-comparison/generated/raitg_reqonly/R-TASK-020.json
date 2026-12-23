@@ -1,0 +1,20 @@
+{
+  "arm": "raitg_reqonly",
+  "requirement_id": "R-TASK-020",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0,
+  "status": "complete",
+  "verification_initial_ok": false,
+  "verification_initial_violations": [
+    "[structural] need >=3 tests, got 0",
+    "[coverage] suite missing a positive case",
+    "[coverage] suite missing a negative case",
+    "[coverage] suite missing a boundary case"
+  ],
+  "repair_calls": 1,
+  "test_count": 3,
+  "raw_response": "{\n  \"requirement_id\": \"R-TASK-020\",\n  \"reasoning\": \"The test suite covers the /docs endpoint with a positive case verifying correct status, content type, and UI presence; a negative case ensuring method restriction returns 405; and a boundary case checking trailing\u2011slash redirect behavior. This combination applies EP, NEG, and BVA heuristics to detect common mutation faults.\",\n  \"tests\": [\n    {\n      \"name\": \"test_get_docs_positive\",\n      \"kind\": \"positive\",\n      \"heuristic\": \"EP\",\n      \"preconditions\": [\n        \"FastAPI app is running in test mode\"\n      ],\n      \"actions\": [\n        \"Send GET request to /docs\"\n      ],\n      \"expected\": [\n        \"Status code 200\",\n        \"Content-Type includes text/html\",\n        \"Response contains 'Swagger UI'\"\n      ],\n      \"trace\": [\n        \"GET /docs -> 200 OK\"\n      ],\n      \"executable\": \"from fastapi.testclient import TestClient\\\\nfrom app.main import app\\\\nclient = TestClient(app)\\\\nr = client.get(\\\"",
+  "elapsed_seconds": 5.436776999966241,
+  "generated_sha256": "48af12f861eee993ff65f975d16a386c19f2291d672e29b2b41ee77b23c31fa7",
+  "generated_file": "R-TASK-020.py"
+}

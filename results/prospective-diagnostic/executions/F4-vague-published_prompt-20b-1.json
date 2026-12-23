@@ -1,0 +1,55 @@
+{
+  "case_id": "F4",
+  "service": "fastapi_items",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 1,
+    "assertion_sites": [
+      12,
+      15,
+      16,
+      17,
+      18,
+      24,
+      28,
+      30,
+      33,
+      34,
+      35,
+      36,
+      37
+    ],
+    "skip_sites": 0,
+    "trace_id_present": false
+  },
+  "reference": {
+    "status": "collection_or_setup_error",
+    "counts": {
+      "passed": 0,
+      "failed": 0,
+      "skipped": 0,
+      "error": 1,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": false,
+    "assertion_sites_executed": [],
+    "assertion_observed": false,
+    "assertion_failure": false,
+    "returncode": 1,
+    "output": "E                                                                        [100%]\n==================================== ERRORS ====================================\n__________________ ERROR at setup of test_read_item_defaults ___________________\ntest_generated.py:12: in item_id\n    assert resp.status_code == 200, f\"Patch failed: {resp.text}\"\nE   AssertionError: Patch failed: Internal Server Error\nE   assert 500 == 200\nE    +  where 500 = <Response [500]>.status_code\n=========================== short test summary info ============================\nERROR test_generated.py::test_read_item_defaults - AssertionError: Patch fail...\n1 error in 0.09s\n",
+    "collected": 1
+  },
+  "mutants": [],
+  "listed_mutants": 2,
+  "id": "F4-vague-published_prompt-20b-1",
+  "strategy": "published_prompt",
+  "model": "openai/gpt-oss-20b",
+  "wording": "vague",
+  "repeat": 1,
+  "generation_status": "returned",
+  "prompt_sha256": "b879404f439b384aee799c369357e0debaea4e830e6a0243c764bcc3b1648dd6",
+  "source_sha256": "043a6ba3e4b7d4929fd8f3b49254e6f07b3b4f0077d57fe5df6f1a4f9c5551de"
+}

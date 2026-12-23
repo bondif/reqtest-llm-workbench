@@ -1,0 +1,20 @@
+{
+  "arm": "raitg_reqonly",
+  "requirement_id": "R-TASK-017",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0,
+  "status": "complete",
+  "verification_initial_ok": false,
+  "verification_initial_violations": [
+    "[structural] need >=3 tests, got 0",
+    "[coverage] suite missing a positive case",
+    "[coverage] suite missing a negative case",
+    "[coverage] suite missing a boundary case"
+  ],
+  "repair_calls": 1,
+  "test_count": 0,
+  "raw_response": "{\n  \"requirement_id\": \"R-TASK-017\",\n  \"reasoning\": \"Three tests cover the functional requirement that the POST /tasks/ endpoint accepts payloads without a description field. The positive test verifies normal operation, the negative test checks the required field validation, and the boundary test ensures that an empty string for description is treated as a valid value. Each test uses exact assertions to satisfy mutation\u2011resilience guidelines and applies the appropriate test design heuristic.\",\n  \"tests\": [\n    {\n      \"name\": \"test_create_task_without_description\",\n      \"kind\": \"positive\",\n      \"heuristic\": \"EP\",\n      \"preconditions\": [],\n      \"actions\": [\n        \"POST /tasks/ with payload containing only the required title field\"\n      ],\n      \"expected\": [\n        \"HTTP status 201\",\n        \"Response JSON contains the title and an id\",\n        \"No description field in the response\"\n      ],\n      \"trace\": [\n        \"Send POST request\",\n        \"Verify status code\",\n        \"Verify response payload\"\n      ],\n      \"executable\": \"from fastapi.testclient import TestClient\\nfrom app.main import app\\nclient = TestClient(app)\\npayload = {\\\"",
+  "elapsed_seconds": 6.9488733999896795,
+  "generated_sha256": "5f0eb10d828aa23ac975eb5b38e916f90efd791f80aa0113deee614b5c43867c",
+  "generated_file": "R-TASK-017.py"
+}

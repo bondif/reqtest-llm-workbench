@@ -1,0 +1,18 @@
+{
+  "strategy": "contract",
+  "static_linter": "reqtest.api_contract.lint_generated_test",
+  "spec_sha256": "8a1b8e48d9cc4a6643528e500900d95947bb9f41fc5a0f8833511399344f84ba",
+  "retrieval": {
+    "servers": [],
+    "securitySchemes": {},
+    "operations": [],
+    "spec_source": "cached specification",
+    "cached_spec_sha256": "8afdb300d63cef2bd888ea73fc6dc320a8f89fb0d48ad610f264d3a5f7afa56a"
+  },
+  "effective_service_base_url": "http://testserver",
+  "prompt_context_sha256": "578b1f326d57ce55d7cfd2819f2d5bc369505d894558380f0f4df4b017a8634b",
+  "initial_findings": [],
+  "repair_attempts": 0,
+  "remaining_findings": [],
+  "interpretation": "Static triage only; not a semantic correctness or execution guarantee."
+}

@@ -1,0 +1,53 @@
+{
+  "case_id": "F2",
+  "service": "fastapi_items",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 2,
+    "assertion_sites": [
+      20,
+      39,
+      43,
+      46,
+      52,
+      55,
+      56,
+      74,
+      78,
+      81,
+      86
+    ],
+    "skip_sites": 0,
+    "trace_id_present": false
+  },
+  "reference": {
+    "status": "collection_or_setup_error",
+    "counts": {
+      "passed": 0,
+      "failed": 0,
+      "skipped": 0,
+      "error": 2,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": false,
+    "assertion_sites_executed": [],
+    "assertion_observed": false,
+    "assertion_failure": false,
+    "returncode": 1,
+    "output": "EE                                                                       [100%]\n==================================== ERRORS ====================================\n_______ ERROR at setup of test_partial_update_tags_preserves_description _______\ntest_generated.py:20: in original_item\n    assert resp.status_code == 200, f\"Failed to fetch item {item_id}: {resp.text}\"\nE   AssertionError: Failed to fetch item 1: Internal Server Error\nE   assert 500 == 200\nE    +  where 500 = <Response [500]>.status_code\n________ ERROR at setup of test_patch_without_tags_keeps_existing_tags _________\ntest_generated.py:20: in original_item\n    assert resp.status_code == 200, f\"Failed to fetch item {item_id}: {resp.text}\"\nE   AssertionError: Failed to fetch item 1: Internal Server Error\nE   assert 500 == 200\nE    +  where 500 = <Response [500]>.status_code\n=========================== short test summary info ============================\nERROR test_generated.py::test_partial_update_tags_preserves_description - Ass...\nERROR test_generated.py::test_patch_without_tags_keeps_existing_tags - Assert...\n2 errors in 0.09s\n",
+    "collected": 2
+  },
+  "mutants": [],
+  "listed_mutants": 2,
+  "id": "F2-vague-basic-120b-3",
+  "strategy": "basic",
+  "model": "openai/gpt-oss-120b",
+  "wording": "vague",
+  "repeat": 3,
+  "generation_status": "returned",
+  "prompt_sha256": "0ea44928264079ccfe0f229b0ad50dd5166652f10e6bd704903b4472b1d2e80c",
+  "source_sha256": "359b7555f8225a6ceb613691e309a605c7c54ae5def61e5834d202269c0d6b02"
+}

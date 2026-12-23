@@ -1,0 +1,121 @@
+{
+  "case_id": "T2",
+  "service": "flaskrestx_todos",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 1,
+    "assertion_sites": [
+      35,
+      36,
+      55,
+      57,
+      58,
+      62,
+      64,
+      65,
+      69,
+      71,
+      73
+    ],
+    "skip_sites": 0,
+    "trace_id_present": true
+  },
+  "reference": {
+    "status": "reference_pass",
+    "counts": {
+      "passed": 1,
+      "failed": 0,
+      "skipped": 0,
+      "error": 0,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": true,
+    "assertion_sites_executed": [
+      55,
+      57,
+      58,
+      62,
+      64,
+      65,
+      69,
+      71,
+      73
+    ],
+    "assertion_observed": true,
+    "assertion_failure": false,
+    "returncode": 0,
+    "output": ".                                                                        [100%]\n1 passed in 0.07s\n",
+    "collected": 1
+  },
+  "mutants": [
+    {
+      "mutant_id": "T2-no-store",
+      "status": "assertion_failure",
+      "counts": {
+        "passed": 0,
+        "failed": 1,
+        "skipped": 0,
+        "error": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "strict_pass": false,
+      "assertion_sites_executed": [
+        55,
+        57,
+        58,
+        62,
+        64,
+        65
+      ],
+      "assertion_observed": true,
+      "assertion_failure": true,
+      "returncode": 1,
+      "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n__________________________ test_put_updates_todo_task __________________________\ntest_generated.py:65: in test_put_updates_todo_task\n    assert get_json_1.get(\"task\") == \"Review budget\", \"GET todo1 task does not reflect update\"\nE   AssertionError: GET todo1 task does not reflect update\nE   assert 'build an API' == 'Review budget'\nE     \nE     - Review budget\nE     + build an API\n=========================== short test summary info ============================\nFAILED test_generated.py::test_put_updates_todo_task - AssertionError: GET to...\n1 failed in 0.08s\n",
+      "collected": 1
+    },
+    {
+      "mutant_id": "T2-overwrite-other",
+      "status": "assertion_failure",
+      "counts": {
+        "passed": 0,
+        "failed": 1,
+        "skipped": 0,
+        "error": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "strict_pass": false,
+      "assertion_sites_executed": [
+        55,
+        57,
+        58,
+        62,
+        64,
+        65,
+        69,
+        71,
+        73
+      ],
+      "assertion_observed": true,
+      "assertion_failure": true,
+      "returncode": 1,
+      "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n__________________________ test_put_updates_todo_task __________________________\ntest_generated.py:73: in test_put_updates_todo_task\n    assert get_json_2.get(\"task\") == \"Initial task 2\", \"GET todo2 task was unexpectedly modified\"\nE   AssertionError: GET todo2 task was unexpectedly modified\nE   assert 'Review budget' == 'Initial task 2'\nE     \nE     - Initial task 2\nE     + Review budget\n=========================== short test summary info ============================\nFAILED test_generated.py::test_put_updates_todo_task - AssertionError: GET to...\n1 failed in 0.10s\n",
+      "collected": 1
+    }
+  ],
+  "listed_mutants": 2,
+  "id": "T2-precise-contract-120b-3",
+  "strategy": "contract",
+  "model": "openai/gpt-oss-120b",
+  "wording": "precise",
+  "repeat": 3,
+  "generation_status": "returned",
+  "prompt_sha256": "5b3dea4cc122117c0b84b8a22389f4bc1ab272d7bd6c70ccc06aa6be9bfa8894",
+  "source_sha256": "ffbc6708f288c7a12002ea0972ef8f504c8c8998fd9b695e032496a9d5fb8ddd"
+}

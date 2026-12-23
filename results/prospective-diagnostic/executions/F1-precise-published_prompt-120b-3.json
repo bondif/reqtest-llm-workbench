@@ -1,0 +1,123 @@
+{
+  "case_id": "F1",
+  "service": "fastapi_items",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 1,
+    "assertion_sites": [
+      17,
+      21,
+      23,
+      24,
+      25,
+      26,
+      27,
+      33,
+      37,
+      39,
+      40,
+      41,
+      42,
+      43
+    ],
+    "skip_sites": 0,
+    "trace_id_present": false
+  },
+  "reference": {
+    "status": "reference_pass",
+    "counts": {
+      "passed": 1,
+      "failed": 0,
+      "skipped": 0,
+      "error": 0,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": true,
+    "assertion_sites_executed": [
+      17,
+      21,
+      23,
+      24,
+      25,
+      26,
+      27,
+      33,
+      37,
+      39,
+      40,
+      41,
+      42,
+      43
+    ],
+    "assertion_observed": true,
+    "assertion_failure": false,
+    "returncode": 0,
+    "output": ".                                                                        [100%]\n1 passed in 0.05s\n",
+    "collected": 1
+  },
+  "mutants": [
+    {
+      "mutant_id": "F1-ignore-price",
+      "status": "assertion_failure",
+      "counts": {
+        "passed": 0,
+        "failed": 1,
+        "skipped": 0,
+        "error": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "strict_pass": false,
+      "assertion_sites_executed": [
+        17,
+        21,
+        23,
+        24
+      ],
+      "assertion_observed": true,
+      "assertion_failure": true,
+      "returncode": 1,
+      "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_________ test_patch_item_updates_price_without_altering_other_fields __________\ntest_generated.py:24: in test_patch_item_updates_price_without_altering_other_fields\n    assert patch_data[\"price\"] == 12.75, \"Price was not updated correctly\"\nE   AssertionError: Price was not updated correctly\nE   assert 62.0 == 12.75\n=========================== short test summary info ============================\nFAILED test_generated.py::test_patch_item_updates_price_without_altering_other_fields\n1 failed in 0.08s\n",
+      "collected": 1
+    },
+    {
+      "mutant_id": "F1-reset-omitted",
+      "status": "assertion_failure",
+      "counts": {
+        "passed": 0,
+        "failed": 1,
+        "skipped": 0,
+        "error": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "strict_pass": false,
+      "assertion_sites_executed": [
+        17,
+        21,
+        23,
+        24,
+        25
+      ],
+      "assertion_observed": true,
+      "assertion_failure": true,
+      "returncode": 1,
+      "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_________ test_patch_item_updates_price_without_altering_other_fields __________\ntest_generated.py:25: in test_patch_item_updates_price_without_altering_other_fields\n    assert patch_data[\"name\"] == \"Bar\", \"Name was unexpectedly changed\"\nE   AssertionError: Name was unexpectedly changed\nE   assert None == 'Bar'\n=========================== short test summary info ============================\nFAILED test_generated.py::test_patch_item_updates_price_without_altering_other_fields\n1 failed in 0.07s\n",
+      "collected": 1
+    }
+  ],
+  "listed_mutants": 2,
+  "id": "F1-precise-published_prompt-120b-3",
+  "strategy": "published_prompt",
+  "model": "openai/gpt-oss-120b",
+  "wording": "precise",
+  "repeat": 3,
+  "generation_status": "returned",
+  "prompt_sha256": "ed57ee3227e53730615bb32c3a609c525ca75edc297849f3fead156474e7e9f8",
+  "source_sha256": "71156417c75f4ba66a372339a4b87733047987a839a1afc2bb4d7afc31d36f01"
+}

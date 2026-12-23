@@ -1,0 +1,38 @@
+{
+  "arm": "raitg_gptoss_reqonly",
+  "app": "httpbin",
+  "requirement_id": "R-HTTPBIN-019",
+  "provider": "Groq",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0,
+  "max_completion_tokens": 8000,
+  "status": "complete",
+  "test_count": 3,
+  "verification_initial_ok": false,
+  "verification_initial_violations": [
+    "[structural] missing top-level key: reasoning",
+    "[structural] need >=3 tests, got 0",
+    "[coverage] suite missing a positive case",
+    "[coverage] suite missing a negative case",
+    "[coverage] suite missing a boundary case"
+  ],
+  "repair_attempted": true,
+  "repair_accepted": true,
+  "raw_response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "generated_sha256": "bdac0035059e05bc7e8bd948707d4a5872af542e08b0f4b88c834e48c484b253",
+  "inference_calls": [
+    {
+      "prompt_tokens": 2192,
+      "completion_tokens": 8000,
+      "estimated_cost_usd": 0.0025644,
+      "latency_seconds": 8.76068489998579
+    },
+    {
+      "prompt_tokens": 915,
+      "completion_tokens": 3327,
+      "estimated_cost_usd": 0.001066725,
+      "latency_seconds": 4.4807928000809625
+    }
+  ],
+  "elapsed_seconds": 13.331995800021105
+}

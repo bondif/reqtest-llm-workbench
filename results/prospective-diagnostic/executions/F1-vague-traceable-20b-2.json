@@ -1,0 +1,49 @@
+{
+  "case_id": "F1",
+  "service": "fastapi_items",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 1,
+    "assertion_sites": [
+      18,
+      39,
+      43,
+      51,
+      57,
+      60,
+      66
+    ],
+    "skip_sites": 0,
+    "trace_id_present": true
+  },
+  "reference": {
+    "status": "collection_or_setup_error",
+    "counts": {
+      "passed": 0,
+      "failed": 0,
+      "skipped": 0,
+      "error": 1,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": false,
+    "assertion_sites_executed": [],
+    "assertion_observed": false,
+    "assertion_failure": false,
+    "returncode": 1,
+    "output": "E                                                                        [100%]\n==================================== ERRORS ====================================\n______ ERROR at setup of test_partial_update_price_preserves_other_fields ______\ntest_generated.py:18: in existing_item\n    assert resp.status_code == 200, f\"Item {item_id} not found\"\nE   AssertionError: Item item123 not found\nE   assert 500 == 200\nE    +  where 500 = <Response [500]>.status_code\n=========================== short test summary info ============================\nERROR test_generated.py::test_partial_update_price_preserves_other_fields - A...\n1 error in 0.11s\n",
+    "collected": 1
+  },
+  "mutants": [],
+  "listed_mutants": 2,
+  "id": "F1-vague-traceable-20b-2",
+  "strategy": "traceable",
+  "model": "openai/gpt-oss-20b",
+  "wording": "vague",
+  "repeat": 2,
+  "generation_status": "returned",
+  "prompt_sha256": "dc7282faae112ef49149814df3516192e7c08c386898d82afdfac2669f2f73ac",
+  "source_sha256": "8517a9a7693572aa90f4b7c8722f98765a251676b626e2f8852b47bf2e83e4dc"
+}

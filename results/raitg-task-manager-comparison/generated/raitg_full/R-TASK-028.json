@@ -1,0 +1,20 @@
+{
+  "arm": "raitg_full",
+  "requirement_id": "R-TASK-028",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0,
+  "status": "complete",
+  "verification_initial_ok": false,
+  "verification_initial_violations": [
+    "[structural] need >=3 tests, got 0",
+    "[coverage] suite missing a positive case",
+    "[coverage] suite missing a negative case",
+    "[coverage] suite missing a boundary case"
+  ],
+  "repair_calls": 1,
+  "test_count": 0,
+  "raw_response": "{\n  \"requirement_id\": \"R-TASK-028\",\n  \"reasoning\": \"The test suite verifies that DELETE /tasks/{task_id} is idempotent: the first deletion returns 204 and subsequent deletions return 404. It also confirms that a deleted task cannot be retrieved. A negative test ensures that deleting a non\u2011existent task returns 404, and a boundary test checks that deleting task id 0 (outside the valid range) also returns 404.\",\n  \"tests\": [\n    {\n      \"name\": \"test_delete_idempotent_positive\",\n      \"kind\": \"positive\",\n      \"heuristic\": \"STC\",\n      \"preconditions\": [],\n      \"actions\": [\n       ",
+  "elapsed_seconds": 6.399245000095107,
+  "generated_sha256": "5f0eb10d828aa23ac975eb5b38e916f90efd791f80aa0113deee614b5c43867c",
+  "generated_file": "R-TASK-028.py"
+}

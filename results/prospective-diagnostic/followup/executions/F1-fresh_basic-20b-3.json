@@ -1,0 +1,93 @@
+{
+  "case_id": "F1",
+  "service": "fastapi_items",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 1,
+    "assertion_sites": [
+      47,
+      52
+    ],
+    "skip_sites": 0,
+    "trace_id_present": false
+  },
+  "reference": {
+    "status": "reference_pass",
+    "counts": {
+      "passed": 1,
+      "failed": 0,
+      "skipped": 0,
+      "error": 0,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": true,
+    "assertion_sites_executed": [
+      47,
+      52
+    ],
+    "assertion_observed": true,
+    "assertion_failure": false,
+    "returncode": 0,
+    "output": ".                                                                        [100%]\n1 passed in 0.05s\n",
+    "collected": 1
+  },
+  "mutants": [
+    {
+      "mutant_id": "F1-ignore-price",
+      "status": "assertion_failure",
+      "counts": {
+        "passed": 0,
+        "failed": 1,
+        "skipped": 0,
+        "error": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "strict_pass": false,
+      "assertion_sites_executed": [
+        47
+      ],
+      "assertion_observed": true,
+      "assertion_failure": true,
+      "returncode": 1,
+      "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n__________________ test_partial_update_preserves_other_fields __________________\ntest_generated.py:47: in test_partial_update_preserves_other_fields\n    assert updated_item[\"price\"] == new_price, \"Price was not updated correctly\"\nE   AssertionError: Price was not updated correctly\nE   assert 50.2 == 99.99\n=========================== short test summary info ============================\nFAILED test_generated.py::test_partial_update_preserves_other_fields - Assert...\n1 failed in 0.06s\n",
+      "collected": 1
+    },
+    {
+      "mutant_id": "F1-reset-omitted",
+      "status": "assertion_failure",
+      "counts": {
+        "passed": 0,
+        "failed": 1,
+        "skipped": 0,
+        "error": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "strict_pass": false,
+      "assertion_sites_executed": [
+        47,
+        52
+      ],
+      "assertion_observed": true,
+      "assertion_failure": true,
+      "returncode": 1,
+      "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n__________________ test_partial_update_preserves_other_fields __________________\ntest_generated.py:52: in test_partial_update_preserves_other_fields\n    assert updated_item[key] == original_item[key], (\nE   AssertionError: Field 'name' was altered during partial update\nE   assert None == 'Foo'\n=========================== short test summary info ============================\nFAILED test_generated.py::test_partial_update_preserves_other_fields - Assert...\n1 failed in 0.07s\n",
+      "collected": 1
+    }
+  ],
+  "listed_mutants": 2,
+  "id": "F1-fresh_basic-20b-3",
+  "strategy": "fresh_basic",
+  "model": "openai/gpt-oss-20b",
+  "wording": "vague",
+  "repeat": 3,
+  "generation_status": "returned",
+  "prompt_sha256": "29ea82257e1f26f1b27de28eabe7c537f9731919732fcb86b9ac3c5ea4858429",
+  "source_sha256": "84e15a689c1f722b8438d550be9e76356ed3c7281385911e78b43d27f221e4a3"
+}

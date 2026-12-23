@@ -1,0 +1,42 @@
+{
+  "id": "F2-vague-traceable-120b-3",
+  "case_id": "F2",
+  "wording": "vague",
+  "strategy": "traceable",
+  "model": "openai/gpt-oss-120b",
+  "repeat": 3,
+  "prompt_sha256": "abc51f6b5696c217450215ec86e7261becccd6df66d051f0cd39458f7c36d77d",
+  "prompt": "Write an executable self-contained Python pytest suite using requests for HTTP calls. Return Python code only. Use base URL http://127.0.0.1:8000. Do not skip tests or use external configuration.\nRequirement: A partial update of an item's tags should be saved without discarding its existing description.\nOpenAPI or Swagger specification:\n{\"components\":{\"schemas\":{\"HTTPValidationError\":{\"properties\":{\"detail\":{\"items\":{\"$ref\":\"#/components/schemas/ValidationError\"},\"title\":\"Detail\",\"type\":\"array\"}},\"title\":\"HTTPValidationError\",\"type\":\"object\"},\"Item\":{\"properties\":{\"description\":{\"anyOf\":[{\"type\":\"string\"},{\"type\":\"null\"}],\"title\":\"Description\"},\"name\":{\"anyOf\":[{\"type\":\"string\"},{\"type\":\"null\"}],\"title\":\"Name\"},\"price\":{\"anyOf\":[{\"type\":\"number\"},{\"type\":\"null\"}],\"title\":\"Price\"},\"tags\":{\"default\":[],\"items\":{\"type\":\"string\"},\"title\":\"Tags\",\"type\":\"array\"},\"tax\":{\"default\":10.5,\"title\":\"Tax\",\"type\":\"number\"}},\"title\":\"Item\",\"type\":\"object\"},\"ValidationError\":{\"properties\":{\"loc\":{\"items\":{\"anyOf\":[{\"type\":\"string\"},{\"type\":\"integer\"}]},\"title\":\"Location\",\"type\":\"array\"},\"msg\":{\"title\":\"Message\",\"type\":\"string\"},\"type\":{\"title\":\"Error Type\",\"type\":\"string\"}},\"required\":[\"loc\",\"msg\",\"type\"],\"title\":\"ValidationError\",\"type\":\"object\"}}},\"info\":{\"title\":\"FastAPI\",\"version\":\"0.1.0\"},\"openapi\":\"3.1.0\",\"paths\":{\"/items/{item_id}\":{\"get\":{\"operationId\":\"read_item_items__item_id__get\",\"parameters\":[{\"in\":\"path\",\"name\":\"item_id\",\"required\":true,\"schema\":{\"title\":\"Item Id\",\"type\":\"string\"}}],\"responses\":{\"200\":{\"content\":{\"application/json\":{\"schema\":{\"$ref\":\"#/components/schemas/Item\"}}},\"description\":\"Successful Response\"},\"422\":{\"content\":{\"application/json\":{\"schema\":{\"$ref\":\"#/components/schemas/HTTPValidationError\"}}},\"description\":\"Validation Error\"}},\"summary\":\"Read Item\"},\"patch\":{\"operationId\":\"update_item_items__item_id__patch\",\"parameters\":[{\"in\":\"path\",\"name\":\"item_id\",\"required\":true,\"schema\":{\"title\":\"Item Id\",\"type\":\"string\"}}],\"requestBody\":{\"content\":{\"application/json\":{\"schema\":{\"$ref\":\"#/components/schemas/Item\"}}},\"required\":true},\"responses\":{\"200\":{\"content\":{\"application/json\":{\"schema\":{\"$ref\":\"#/components/schemas/Item\"}}},\"description\":\"Successful Response\"},\"422\":{\"content\":{\"application/json\":{\"schema\":{\"$ref\":\"#/components/schemas/HTTPValidationError\"}}},\"description\":\"Validation Error\"}},\"summary\":\"Update Item\"}}}}\nInclude the exact source comment '# requirement_id: F2'. Check the requirement with explicit assertions and verify material effects where possible.",
+  "generation_status": "returned",
+  "raw": "```python\n# requirement_id: F2\nimport pytest\nimport requests\n\nBASE_URL = \"http://127.0.0.1:8000\"\n\n\n@pytest.fixture(scope=\"module\")\ndef item_id():\n    \"\"\"\n    Provide an existing item ID for the tests.\n    Adjust this value to match an item that exists in the test server.\n    \"\"\"\n    return \"test-item\"\n\n\ndef get_item(item_id: str) -> dict:\n    resp = requests.get(f\"{BASE_URL}/items/{item_id}\")\n    resp.raise_for_status()\n    return resp.json()\n\n\ndef patch_item(item_id: str, payload: dict) -> dict:\n    resp = requests.patch(\n        f\"{BASE_URL}/items/{item_id}\",\n        json=payload,\n        headers={\"Content-Type\": \"application/json\"},\n    )\n    resp.raise_for_status()\n    return resp.json()\n\n\ndef test_partial_update_tags_preserves_description(item_id):\n    \"\"\"\n    Verify that updating only the `tags` field does not overwrite the existing `description`.\n    \"\"\"\n    # 1. Retrieve the original item\n    original = get_item(item_id)\n\n    # Ensure the item has a description field (could be None)\n    assert \"description\" in original, \"Item schema missing 'description'\"\n    original_description = original[\"description\"]\n    original_tags = original.get(\"tags\", [])\n\n    # 2. Define new tags (add a unique tag to avoid false positives)\n    new_tag = \"pytest-tag\"\n    updated_tags = original_tags + [new_tag]\n\n    # 3. Send a PATCH request with only the `tags` field\n    patched = patch_item(item_id, {\"tags\": updated_tags})\n\n    # 4. Verify the response contains the updated tags and unchanged description\n    assert patched[\"tags\"] == updated_tags, \"Tags were not updated correctly\"\n    assert (\n        patched.get(\"description\") == original_description\n    ), \"Description was altered by partial update\"\n\n    # 5. Retrieve the item again to confirm persistence\n    after_update = get_item(item_id)\n    assert after_update[\"tags\"] == updated_tags, \"Persisted tags do not match expected value\"\n    assert (\n        after_update.get(\"description\") == original_description\n    ), \"Persisted description was changed after partial update\"\n```",
+  "source": "# requirement_id: F2\nimport pytest\nimport requests\n\nBASE_URL = \"http://127.0.0.1:8000\"\n\n\n@pytest.fixture(scope=\"module\")\ndef item_id():\n    \"\"\"\n    Provide an existing item ID for the tests.\n    Adjust this value to match an item that exists in the test server.\n    \"\"\"\n    return \"test-item\"\n\n\ndef get_item(item_id: str) -> dict:\n    resp = requests.get(f\"{BASE_URL}/items/{item_id}\")\n    resp.raise_for_status()\n    return resp.json()\n\n\ndef patch_item(item_id: str, payload: dict) -> dict:\n    resp = requests.patch(\n        f\"{BASE_URL}/items/{item_id}\",\n        json=payload,\n        headers={\"Content-Type\": \"application/json\"},\n    )\n    resp.raise_for_status()\n    return resp.json()\n\n\ndef test_partial_update_tags_preserves_description(item_id):\n    \"\"\"\n    Verify that updating only the `tags` field does not overwrite the existing `description`.\n    \"\"\"\n    # 1. Retrieve the original item\n    original = get_item(item_id)\n\n    # Ensure the item has a description field (could be None)\n    assert \"description\" in original, \"Item schema missing 'description'\"\n    original_description = original[\"description\"]\n    original_tags = original.get(\"tags\", [])\n\n    # 2. Define new tags (add a unique tag to avoid false positives)\n    new_tag = \"pytest-tag\"\n    updated_tags = original_tags + [new_tag]\n\n    # 3. Send a PATCH request with only the `tags` field\n    patched = patch_item(item_id, {\"tags\": updated_tags})\n\n    # 4. Verify the response contains the updated tags and unchanged description\n    assert patched[\"tags\"] == updated_tags, \"Tags were not updated correctly\"\n    assert (\n        patched.get(\"description\") == original_description\n    ), \"Description was altered by partial update\"\n\n    # 5. Retrieve the item again to confirm persistence\n    after_update = get_item(item_id)\n    assert after_update[\"tags\"] == updated_tags, \"Persisted tags do not match expected value\"\n    assert (\n        after_update.get(\"description\") == original_description\n    ), \"Persisted description was changed after partial update\"\n",
+  "metadata": {
+    "latency_seconds": 1.6070639999816194,
+    "usage": {
+      "queue_time": 0.018249581,
+      "prompt_tokens": 665,
+      "prompt_time": 0.004169651,
+      "completion_tokens": 580,
+      "completion_time": 0.770634172,
+      "total_tokens": 1245,
+      "total_time": 0.774803823,
+      "prompt_tokens_details": {
+        "cached_tokens": 512
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 104
+      }
+    },
+    "finish_reason": "stop",
+    "message_fields": [
+      "content",
+      "reasoning",
+      "role"
+    ],
+    "reasoning_effort": "low",
+    "json_mode": false,
+    "json_schema": false,
+    "estimated_cost_usd": 0.00063125
+  },
+  "timestamp_utc": "2026-12-23T19:58:49.681081+00:00"
+}

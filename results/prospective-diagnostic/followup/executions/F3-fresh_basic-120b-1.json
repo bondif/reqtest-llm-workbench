@@ -1,0 +1,54 @@
+{
+  "case_id": "F3",
+  "service": "fastapi_items",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 2,
+    "assertion_sites": [
+      20,
+      36,
+      38,
+      44,
+      48,
+      49,
+      52,
+      59,
+      72,
+      76,
+      79,
+      84
+    ],
+    "skip_sites": 0,
+    "trace_id_present": false
+  },
+  "reference": {
+    "status": "collection_or_setup_error",
+    "counts": {
+      "passed": 0,
+      "failed": 0,
+      "skipped": 0,
+      "error": 2,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": false,
+    "assertion_sites_executed": [],
+    "assertion_observed": false,
+    "assertion_failure": false,
+    "returncode": 1,
+    "output": "EE                                                                       [100%]\n==================================== ERRORS ====================================\n____________ ERROR at setup of test_update_item_clears_description _____________\ntest_generated.py:20: in original_item\n    assert resp.status_code == 200, f\"Failed to fetch item {item_id}\"\nE   AssertionError: Failed to fetch item 1\nE   assert 500 == 200\nE    +  where 500 = <Response [500]>.status_code\n__________ ERROR at setup of test_update_item_preserves_other_fields ___________\ntest_generated.py:20: in original_item\n    assert resp.status_code == 200, f\"Failed to fetch item {item_id}\"\nE   AssertionError: Failed to fetch item 1\nE   assert 500 == 200\nE    +  where 500 = <Response [500]>.status_code\n=========================== short test summary info ============================\nERROR test_generated.py::test_update_item_clears_description - AssertionError...\nERROR test_generated.py::test_update_item_preserves_other_fields - AssertionE...\n2 errors in 0.07s\n",
+    "collected": 2
+  },
+  "mutants": [],
+  "listed_mutants": 2,
+  "id": "F3-fresh_basic-120b-1",
+  "strategy": "fresh_basic",
+  "model": "openai/gpt-oss-120b",
+  "wording": "vague",
+  "repeat": 1,
+  "generation_status": "returned",
+  "prompt_sha256": "9d4115559f684f4b39556f219b4be9cb8d8c9404af71b7a702cd604b5ef80147",
+  "source_sha256": "ffdabb05af3b5cadb29bd920afd2fdadef282e3bc472f62ba52aaf38d3c4b122"
+}

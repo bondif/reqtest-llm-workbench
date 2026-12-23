@@ -1,0 +1,54 @@
+{
+  "case_id": "F2",
+  "service": "fastapi_items",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 5,
+    "assertion_sites": [
+      42,
+      54,
+      59,
+      64,
+      80,
+      83,
+      101,
+      116,
+      124
+    ],
+    "skip_sites": 0,
+    "trace_id_present": false
+  },
+  "reference": {
+    "status": "assertion_failure",
+    "counts": {
+      "passed": 0,
+      "failed": 5,
+      "skipped": 0,
+      "error": 0,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": false,
+    "assertion_sites_executed": [
+      116,
+      124
+    ],
+    "assertion_observed": true,
+    "assertion_failure": true,
+    "returncode": 1,
+    "output": "FFFFF                                                                    [100%]\n=================================== FAILURES ===================================\n________________ test_partial_update_tags_preserves_description ________________\ntest_generated.py:41: in test_partial_update_tags_preserves_description\n    original = get_item(TEST_ITEM_ID)\ntest_generated.py:12: in get_item\n    resp.raise_for_status()\n/usr/local/lib/python3.11/site-packages/requests/models.py:1024: in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nE   requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: http://127.0.0.1:8000/items/test-item\n_______________ test_patch_with_empty_tags_resets_to_empty_list ________________\ntest_generated.py:72: in test_patch_with_empty_tags_resets_to_empty_list\n    original = get_item(TEST_ITEM_ID)\ntest_generated.py:12: in get_item\n    resp.raise_for_status()\n/usr/local/lib/python3.11/site-packages/requests/models.py:1024: in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nE   requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: http://127.0.0.1:8000/items/test-item\n_________ test_patch_with_null_description_does_not_remove_description _________\ntest_generated.py:93: in test_patch_with_null_description_does_not_remove_description\n    original = get_item(TEST_ITEM_ID)\ntest_generated.py:12: in get_item\n    resp.raise_for_status()\n/usr/local/lib/python3.11/site-packages/requests/models.py:1024: in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nE   requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: http://127.0.0.1:8000/items/test-item\n__________________ test_patch_with_invalid_field_returns_422 ___________________\ntest_generated.py:116: in test_patch_with_invalid_field_returns_422\n    assert resp.status_code == 422, \"Expected 422 Unprocessable Entity for invalid field\"\nE   AssertionError: Expected 422 Unprocessable Entity for invalid field\nE   assert 500 == 422\nE    +  where 500 = <Response [500]>.status_code\n____________________ test_get_nonexistent_item_returns_404 _____________________\ntest_generated.py:124: in test_get_nonexistent_item_returns_404\n    assert resp.status_code == 404, \"Expected 404 Not Found for nonexistent item\"\nE   AssertionError: Expected 404 Not Found for nonexistent item\nE   assert 500 == 404\nE    +  where 500 = <Response [500]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_partial_update_tags_preserves_description - re...\nFAILED test_generated.py::test_patch_with_empty_tags_resets_to_empty_list - r...\nFAILED test_generated.py::test_patch_with_null_description_does_not_remove_description\nFAILED test_generated.py::test_patch_with_invalid_field_returns_422 - Asserti...\nFAILED test_generated.py::test_get_nonexistent_item_returns_404 - AssertionEr...\n5 failed in 0.11s\n",
+    "collected": 5
+  },
+  "mutants": [],
+  "listed_mutants": 2,
+  "id": "F2-fresh_basic-20b-3",
+  "strategy": "fresh_basic",
+  "model": "openai/gpt-oss-20b",
+  "wording": "vague",
+  "repeat": 3,
+  "generation_status": "returned",
+  "prompt_sha256": "0ea44928264079ccfe0f229b0ad50dd5166652f10e6bd704903b4472b1d2e80c",
+  "source_sha256": "7315236f8c6187e58cd6a794232c762d5ba1d2781af2f6d81db35d41c452ec17"
+}

@@ -1,0 +1,50 @@
+{
+  "case_id": "T3",
+  "service": "flaskrestx_todos",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 3,
+    "assertion_sites": [
+      32,
+      35,
+      37,
+      46,
+      55,
+      62,
+      68,
+      71
+    ],
+    "skip_sites": 0,
+    "trace_id_present": true
+  },
+  "reference": {
+    "status": "collection_or_setup_error",
+    "counts": {
+      "passed": 0,
+      "failed": 0,
+      "skipped": 0,
+      "error": 3,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": false,
+    "assertion_sites_executed": [],
+    "assertion_observed": false,
+    "assertion_failure": false,
+    "returncode": 1,
+    "output": "EEE                                                                      [100%]\n==================================== ERRORS ====================================\n________________ ERROR at setup of test_delete_todo_returns_204 ________________\ntest_generated.py:46: in todo1\n    assert todo_id == \"todo1\", f\"Expected todo id 'todo1', got '{todo_id}'\"\nE   AssertionError: Expected todo id 'todo1', got 'todo4'\nE   assert 'todo4' == 'todo1'\nE     \nE     - todo1\nE     ?     ^\nE     + todo4\nE     ?     ^\n_____________ ERROR at setup of test_get_deleted_todo_returns_404 ______________\ntest_generated.py:46: in todo1\n    assert todo_id == \"todo1\", f\"Expected todo id 'todo1', got '{todo_id}'\"\nE   AssertionError: Expected todo id 'todo1', got 'todo4'\nE   assert 'todo4' == 'todo1'\nE     \nE     - todo1\nE     ?     ^\nE     + todo4\nE     ?     ^\n_______________ ERROR at setup of test_deleted_todo_not_in_list ________________\ntest_generated.py:46: in todo1\n    assert todo_id == \"todo1\", f\"Expected todo id 'todo1', got '{todo_id}'\"\nE   AssertionError: Expected todo id 'todo1', got 'todo4'\nE   assert 'todo4' == 'todo1'\nE     \nE     - todo1\nE     ?     ^\nE     + todo4\nE     ?     ^\n=========================== short test summary info ============================\nERROR test_generated.py::test_delete_todo_returns_204 - AssertionError: Expec...\nERROR test_generated.py::test_get_deleted_todo_returns_404 - AssertionError: ...\nERROR test_generated.py::test_deleted_todo_not_in_list - AssertionError: Expe...\n3 errors in 0.11s\n",
+    "collected": 3
+  },
+  "mutants": [],
+  "listed_mutants": 2,
+  "id": "T3-precise-traceable-120b-2",
+  "strategy": "traceable",
+  "model": "openai/gpt-oss-120b",
+  "wording": "precise",
+  "repeat": 2,
+  "generation_status": "returned",
+  "prompt_sha256": "e70dabdbe1bf618eee1b097fc9552e9d19716098d4d7c7b8fe91d7999ea30a96",
+  "source_sha256": "9933d91eba5d0296380aa9723346d46a916e1f9d26ab9ac27a4c9e950b415fa8"
+}
