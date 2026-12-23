@@ -1,0 +1,62 @@
+{
+  "case_id": "W03",
+  "service": "warehouse",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 1,
+    "assertion_sites": [
+      11,
+      13,
+      16,
+      18,
+      27,
+      31,
+      32,
+      38,
+      43,
+      47,
+      48,
+      55,
+      59,
+      60,
+      64,
+      68,
+      69
+    ],
+    "skip_sites": 0,
+    "trace_id_present": false
+  },
+  "reference": {
+    "status": "assertion_failure",
+    "counts": {
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "error": 0,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": false,
+    "assertion_sites_executed": [
+      11,
+      13
+    ],
+    "assertion_observed": true,
+    "assertion_failure": true,
+    "returncode": 1,
+    "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_________________________ test_stock_reservation_flow __________________________\ntest_generated.py:13: in test_stock_reservation_flow\n    assert lamp_data == 8\nE   AssertionError: assert {'available': 8} == 8\n=========================== short test summary info ============================\nFAILED test_generated.py::test_stock_reservation_flow - AssertionError: asser...\n1 failed in 0.09s\n",
+    "collected": 1
+  },
+  "mutants": [],
+  "listed_mutants": 1,
+  "id": "W03-precise-1-published_prompt-27b-1",
+  "strategy": "published_prompt",
+  "model": "qwen/qwen3.8-27b",
+  "wording": "precise",
+  "repeat": 1,
+  "generation_status": "returned",
+  "prompt_sha256": "05c12c373557800181eeb97bde82336e6379ea3df17ec862776a918bbf48e330",
+  "source_sha256": "40e49742bc3b664c1a8a0a715cd6cb0a15312a5deafc0d1b9d7a13dd50f10c0c"
+}

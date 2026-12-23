@@ -1,0 +1,55 @@
+{
+  "id": "L04-precise-1-published_prompt-27b-1",
+  "case_id": "L04",
+  "source_sha256": "6f70ca573b921079353f2bf08da5a3c6dc32e3f467026a8250c6a32856b747d4",
+  "reference": {
+    "status": "captured",
+    "nodes": {
+      "test_generated.py::test_circulation_scenario": {
+        "setup": {
+          "nodeid": "test_generated.py::test_circulation_scenario",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_circulation_scenario",
+          "when": "call",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": true
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_circulation_scenario",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          17,
+          24,
+          31,
+          38,
+          45,
+          52,
+          59
+        ]
+      }
+    },
+    "collected": 1,
+    "returncode": 1,
+    "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n__________________________ test_circulation_scenario ___________________________\ntest_generated.py:59: in test_circulation_scenario\n    assert response.status_code == 200, f\"Expected 200 for status check after return, got {response.status_code}\"\nE   AssertionError: Expected 200 for status check after return, got 404\nE   assert 404 == 200\nE    +  where 404 = <Response [404]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_circulation_scenario - AssertionError: Expecte...\n1 failed in 0.11s\n"
+  },
+  "eligible_nodes": [],
+  "mutants": [],
+  "listed_mutants": 1,
+  "strategy": "published_prompt",
+  "model": "qwen/qwen3.8-27b",
+  "wording": "precise",
+  "service": "library",
+  "repeat": 1,
+  "generation_status": "returned",
+  "prompt_sha256": "860132cb0d1c76c2c88f521770d66384facd2c133c3b98b3fe9fa09265cf0edb"
+}

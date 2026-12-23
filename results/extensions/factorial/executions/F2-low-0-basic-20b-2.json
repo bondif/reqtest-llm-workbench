@@ -1,0 +1,48 @@
+{
+  "case_id": "F2",
+  "service": "fastapi_items",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 1,
+    "assertion_sites": [
+      56,
+      60,
+      63,
+      68,
+      69,
+      70
+    ],
+    "skip_sites": 1,
+    "trace_id_present": false
+  },
+  "reference": {
+    "status": "skipped_only",
+    "counts": {
+      "passed": 0,
+      "failed": 0,
+      "skipped": 1,
+      "error": 0,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": false,
+    "assertion_sites_executed": [],
+    "assertion_observed": false,
+    "assertion_failure": false,
+    "returncode": 0,
+    "output": "s                                                                        [100%]\n1 skipped in 0.05s\n",
+    "collected": 1
+  },
+  "mutants": [],
+  "listed_mutants": 2,
+  "id": "F2-low-0-basic-20b-2",
+  "strategy": "basic",
+  "model": "openai/gpt-oss-20b",
+  "wording": "low",
+  "repeat": 2,
+  "generation_status": "returned",
+  "prompt_sha256": "ee84cff6f1e0249a8efd1cb1cd97a6cb996bea31d637efb3c39e11379b306c9f",
+  "source_sha256": "2d03d0e8eb890d87c2da5493c90a28c1057e0cd18a16c93f4d38e1ea1e1673c8"
+}

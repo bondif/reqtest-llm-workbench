@@ -1,0 +1,583 @@
+{
+  "id": "L15-precise-1-basic-27b-1",
+  "case_id": "L15",
+  "source_sha256": "84dba61b49c7acaca74775d1e3063d7e326b34e1242e8cc9c8e72ab1c5118da6",
+  "reference": {
+    "status": "captured",
+    "nodes": {
+      "test_generated.py::test_initial_state_no_loans": {
+        "setup": {
+          "nodeid": "test_generated.py::test_initial_state_no_loans",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_initial_state_no_loans",
+          "when": "call",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": true
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_initial_state_no_loans",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          30
+        ]
+      },
+      "test_generated.py::test_checkout_book": {
+        "setup": {
+          "nodeid": "test_generated.py::test_checkout_book",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_checkout_book",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_checkout_book",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          42,
+          44
+        ]
+      },
+      "test_generated.py::test_checkout_multiple_books": {
+        "setup": {
+          "nodeid": "test_generated.py::test_checkout_multiple_books",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_checkout_multiple_books",
+          "when": "call",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": true
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_checkout_multiple_books",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          51
+        ]
+      },
+      "test_generated.py::test_renew_book": {
+        "setup": {
+          "nodeid": "test_generated.py::test_renew_book",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_renew_book",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_renew_book",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          58,
+          62,
+          64
+        ]
+      },
+      "test_generated.py::test_return_book": {
+        "setup": {
+          "nodeid": "test_generated.py::test_return_book",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_return_book",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_return_book",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          71,
+          75,
+          77
+        ]
+      },
+      "test_generated.py::test_advance_clock": {
+        "setup": {
+          "nodeid": "test_generated.py::test_advance_clock",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_advance_clock",
+          "when": "call",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": true
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_advance_clock",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          83
+        ]
+      },
+      "test_generated.py::test_late_return_fee": {
+        "setup": {
+          "nodeid": "test_generated.py::test_late_return_fee",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_late_return_fee",
+          "when": "call",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": true
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_late_return_fee",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          92,
+          96
+        ]
+      },
+      "test_generated.py::test_no_late_fee_within_period": {
+        "setup": {
+          "nodeid": "test_generated.py::test_no_late_fee_within_period",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_no_late_fee_within_period",
+          "when": "call",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": true
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_no_late_fee_within_period",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          125,
+          129
+        ]
+      },
+      "test_generated.py::test_different_users": {
+        "setup": {
+          "nodeid": "test_generated.py::test_different_users",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_different_users",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_different_users",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          149,
+          153,
+          157,
+          161
+        ]
+      },
+      "test_generated.py::test_renew_resets_late_period": {
+        "setup": {
+          "nodeid": "test_generated.py::test_renew_resets_late_period",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_renew_resets_late_period",
+          "when": "call",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": true
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_renew_resets_late_period",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          168,
+          172
+        ]
+      }
+    },
+    "collected": 10,
+    "returncode": 1,
+    "output": "F.F..FFF.F                                                               [100%]\n=================================== FAILURES ===================================\n_________________________ test_initial_state_no_loans __________________________\ntest_generated.py:30: in test_initial_state_no_loans\n    assert response.status_code == 200\nE   assert 404 == 200\nE    +  where 404 = <Response [404]>.status_code\n_________________________ test_checkout_multiple_books _________________________\ntest_generated.py:51: in test_checkout_multiple_books\n    assert response.status_code == 201\nE   assert 409 == 201\nE    +  where 409 = <Response [409]>.status_code\n______________________________ test_advance_clock ______________________________\ntest_generated.py:83: in test_advance_clock\n    assert response.status_code == 200\nE   assert 403 == 200\nE    +  where 403 = <Response [403]>.status_code\n_____________________________ test_late_return_fee _____________________________\ntest_generated.py:96: in test_late_return_fee\n    assert response.status_code == 200\nE   assert 403 == 200\nE    +  where 403 = <Response [403]>.status_code\n________________________ test_no_late_fee_within_period ________________________\ntest_generated.py:129: in test_no_late_fee_within_period\n    assert response.status_code == 200\nE   assert 403 == 200\nE    +  where 403 = <Response [403]>.status_code\n________________________ test_renew_resets_late_period _________________________\ntest_generated.py:172: in test_renew_resets_late_period\n    assert response.status_code == 200\nE   assert 403 == 200\nE    +  where 403 = <Response [403]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_initial_state_no_loans - assert 404 == 200\nFAILED test_generated.py::test_checkout_multiple_books - assert 409 == 201\nFAILED test_generated.py::test_advance_clock - assert 403 == 200\nFAILED test_generated.py::test_late_return_fee - assert 403 == 200\nFAILED test_generated.py::test_no_late_fee_within_period - assert 403 == 200\nFAILED test_generated.py::test_renew_resets_late_period - assert 403 == 200\n6 failed, 4 passed in 0.18s\n"
+  },
+  "eligible_nodes": [
+    "test_generated.py::test_checkout_book",
+    "test_generated.py::test_different_users",
+    "test_generated.py::test_renew_book",
+    "test_generated.py::test_return_book"
+  ],
+  "mutants": [
+    {
+      "mutant_id": "L15-fault",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_initial_state_no_loans": {
+            "setup": {
+              "nodeid": "test_generated.py::test_initial_state_no_loans",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_initial_state_no_loans",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_initial_state_no_loans",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              30
+            ]
+          },
+          "test_generated.py::test_checkout_book": {
+            "setup": {
+              "nodeid": "test_generated.py::test_checkout_book",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_checkout_book",
+              "when": "call",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_checkout_book",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              42,
+              44
+            ]
+          },
+          "test_generated.py::test_checkout_multiple_books": {
+            "setup": {
+              "nodeid": "test_generated.py::test_checkout_multiple_books",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_checkout_multiple_books",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_checkout_multiple_books",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              51
+            ]
+          },
+          "test_generated.py::test_renew_book": {
+            "setup": {
+              "nodeid": "test_generated.py::test_renew_book",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_renew_book",
+              "when": "call",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_renew_book",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              58,
+              62,
+              64
+            ]
+          },
+          "test_generated.py::test_return_book": {
+            "setup": {
+              "nodeid": "test_generated.py::test_return_book",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_return_book",
+              "when": "call",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_return_book",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              71,
+              75,
+              77
+            ]
+          },
+          "test_generated.py::test_advance_clock": {
+            "setup": {
+              "nodeid": "test_generated.py::test_advance_clock",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_advance_clock",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_advance_clock",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              83
+            ]
+          },
+          "test_generated.py::test_late_return_fee": {
+            "setup": {
+              "nodeid": "test_generated.py::test_late_return_fee",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_late_return_fee",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_late_return_fee",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              92,
+              96
+            ]
+          },
+          "test_generated.py::test_no_late_fee_within_period": {
+            "setup": {
+              "nodeid": "test_generated.py::test_no_late_fee_within_period",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_no_late_fee_within_period",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_no_late_fee_within_period",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              125,
+              129
+            ]
+          },
+          "test_generated.py::test_different_users": {
+            "setup": {
+              "nodeid": "test_generated.py::test_different_users",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_different_users",
+              "when": "call",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_different_users",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              149,
+              153,
+              157,
+              161
+            ]
+          },
+          "test_generated.py::test_renew_resets_late_period": {
+            "setup": {
+              "nodeid": "test_generated.py::test_renew_resets_late_period",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_renew_resets_late_period",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_renew_resets_late_period",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              168,
+              172
+            ]
+          }
+        },
+        "collected": 10,
+        "returncode": 1,
+        "output": "F.F..FFF.F                                                               [100%]\n=================================== FAILURES ===================================\n_________________________ test_initial_state_no_loans __________________________\ntest_generated.py:30: in test_initial_state_no_loans\n    assert response.status_code == 200\nE   assert 404 == 200\nE    +  where 404 = <Response [404]>.status_code\n_________________________ test_checkout_multiple_books _________________________\ntest_generated.py:51: in test_checkout_multiple_books\n    assert response.status_code == 201\nE   assert 409 == 201\nE    +  where 409 = <Response [409]>.status_code\n______________________________ test_advance_clock ______________________________\ntest_generated.py:83: in test_advance_clock\n    assert response.status_code == 200\nE   assert 403 == 200\nE    +  where 403 = <Response [403]>.status_code\n_____________________________ test_late_return_fee _____________________________\ntest_generated.py:96: in test_late_return_fee\n    assert response.status_code == 200\nE   assert 403 == 200\nE    +  where 403 = <Response [403]>.status_code\n________________________ test_no_late_fee_within_period ________________________\ntest_generated.py:129: in test_no_late_fee_within_period\n    assert response.status_code == 200\nE   assert 403 == 200\nE    +  where 403 = <Response [403]>.status_code\n________________________ test_renew_resets_late_period _________________________\ntest_generated.py:172: in test_renew_resets_late_period\n    assert response.status_code == 200\nE   assert 403 == 200\nE    +  where 403 = <Response [403]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_initial_state_no_loans - assert 404 == 200\nFAILED test_generated.py::test_checkout_multiple_books - assert 409 == 201\nFAILED test_generated.py::test_advance_clock - assert 403 == 200\nFAILED test_generated.py::test_late_return_fee - assert 403 == 200\nFAILED test_generated.py::test_no_late_fee_within_period - assert 403 == 200\nFAILED test_generated.py::test_renew_resets_late_period - assert 403 == 200\n6 failed, 4 passed in 0.19s\n"
+      },
+      "detecting_nodes": []
+    }
+  ],
+  "listed_mutants": 1,
+  "strategy": "basic",
+  "model": "qwen/qwen3.8-27b",
+  "wording": "precise",
+  "service": "library",
+  "repeat": 1,
+  "generation_status": "returned",
+  "prompt_sha256": "5db02d8982e6985bd1c2774f5a3677f0d04f0c612c97a5be8fed4a6252650c71"
+}

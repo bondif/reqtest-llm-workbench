@@ -1,0 +1,66 @@
+{
+  "case_id": "T4",
+  "service": "flaskrestx_todos",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 5,
+    "assertion_sites": [
+      33,
+      34,
+      38,
+      41,
+      43,
+      53,
+      57,
+      69,
+      71,
+      75,
+      76,
+      85,
+      87,
+      89,
+      95,
+      105
+    ],
+    "skip_sites": 0,
+    "trace_id_present": false
+  },
+  "reference": {
+    "status": "assertion_failure",
+    "counts": {
+      "passed": 2,
+      "failed": 3,
+      "skipped": 0,
+      "error": 0,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": false,
+    "assertion_sites_executed": [
+      33,
+      34,
+      38,
+      85,
+      87,
+      89,
+      95,
+      105
+    ],
+    "assertion_observed": true,
+    "assertion_failure": true,
+    "returncode": 1,
+    "output": "FFF..                                                                    [100%]\n=================================== FAILURES ===================================\n___________________________ test_create_and_get_todo ___________________________\ntest_generated.py:38: in test_create_and_get_todo\n    assert todo_id is not None, \"Created todo should have an id\"\nE   AssertionError: Created todo should have an id\nE   assert None is not None\n_______________________________ test_delete_todo _______________________________\ntest_generated.py:49: in test_delete_todo\n    todo_id = created[\"id\"]\nE   KeyError: 'id'\n_______________________________ test_update_todo _______________________________\ntest_generated.py:63: in test_update_todo\n    todo_id = created[\"id\"]\nE   KeyError: 'id'\n=========================== short test summary info ============================\nFAILED test_generated.py::test_create_and_get_todo - AssertionError: Created ...\nFAILED test_generated.py::test_delete_todo - KeyError: 'id'\nFAILED test_generated.py::test_update_todo - KeyError: 'id'\n3 failed, 2 passed in 0.13s\n",
+    "collected": 5
+  },
+  "mutants": [],
+  "listed_mutants": 1,
+  "id": "T4-precise-basic-20b-2",
+  "variant": {
+    "id": "T4-id-outside-message",
+    "old": "api.abort(404, \"Todo {} doesn't exist\".format(todo_id))",
+    "new": "api.abort(404, 'Missing item', request_id=todo_id)"
+  },
+  "source_sha256": "ffe87c928b0646b39e7923a3414dc538a0779c3b8645f4c19bc3da755fa0718f"
+}

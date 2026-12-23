@@ -1,0 +1,65 @@
+{
+  "case_id": "W02",
+  "service": "warehouse",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 1,
+    "assertion_sites": [
+      11,
+      12,
+      15,
+      16,
+      30,
+      34,
+      35,
+      43,
+      50,
+      52,
+      53,
+      66,
+      70,
+      71,
+      78,
+      82,
+      83,
+      90,
+      94,
+      95
+    ],
+    "skip_sites": 0,
+    "trace_id_present": false
+  },
+  "reference": {
+    "status": "assertion_failure",
+    "counts": {
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "error": 0,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": false,
+    "assertion_sites_executed": [
+      11,
+      12
+    ],
+    "assertion_observed": true,
+    "assertion_failure": true,
+    "returncode": 1,
+    "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_______________________ test_stock_reservation_scenario ________________________\ntest_generated.py:12: in test_stock_reservation_scenario\n    assert lamp_stock.json() == 8\nE   AssertionError: assert {'available': 8} == 8\nE    +  where {'available': 8} = json()\nE    +    where json = <Response [200]>.json\n=========================== short test summary info ============================\nFAILED test_generated.py::test_stock_reservation_scenario - AssertionError: a...\n1 failed in 0.08s\n",
+    "collected": 1
+  },
+  "mutants": [],
+  "listed_mutants": 1,
+  "id": "W02-precise-1-published_prompt-27b-1",
+  "strategy": "published_prompt",
+  "model": "qwen/qwen3.8-27b",
+  "wording": "precise",
+  "repeat": 1,
+  "generation_status": "returned",
+  "prompt_sha256": "c33fa1821d265e0e22972a5b6f0300af89accfb8cad3aa01d97f8590d55fd5d6",
+  "source_sha256": "0bbd97af6558394eeae6d745a0e9c616aa64da8a174f682b4fbcd99f8e13321e"
+}

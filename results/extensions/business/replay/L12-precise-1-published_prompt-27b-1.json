@@ -1,0 +1,96 @@
+{
+  "id": "L12-precise-1-published_prompt-27b-1",
+  "case_id": "L12",
+  "source_sha256": "9fca0b7d98b38fbcf47cdbde7bd9209d14893607ebc0e07ff27ae68321ebd055",
+  "reference": {
+    "status": "captured",
+    "nodes": {
+      "test_generated.py::test_renew_overdue_loan_returns_409": {
+        "setup": {
+          "nodeid": "test_generated.py::test_renew_overdue_loan_returns_409",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_renew_overdue_loan_returns_409",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_renew_overdue_loan_returns_409",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          21,
+          28,
+          35
+        ]
+      }
+    },
+    "collected": 1,
+    "returncode": 0,
+    "output": ".                                                                        [100%]\n1 passed in 0.07s\n"
+  },
+  "eligible_nodes": [
+    "test_generated.py::test_renew_overdue_loan_returns_409"
+  ],
+  "mutants": [
+    {
+      "mutant_id": "L12-fault",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_renew_overdue_loan_returns_409": {
+            "setup": {
+              "nodeid": "test_generated.py::test_renew_overdue_loan_returns_409",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_renew_overdue_loan_returns_409",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_renew_overdue_loan_returns_409",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              21,
+              28,
+              35
+            ]
+          }
+        },
+        "collected": 1,
+        "returncode": 1,
+        "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_____________________ test_renew_overdue_loan_returns_409 ______________________\ntest_generated.py:35: in test_renew_overdue_loan_returns_409\n    assert response.status_code == 409, f\"Expected 409 for overdue renewal, got {response.status_code}: {response.text}\"\nE   AssertionError: Expected 409 for overdue renewal, got 200: {\"member\":\"amy\",\"due\":21,\"renewed\":true}\nE   assert 200 == 409\nE    +  where 200 = <Response [200]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_renew_overdue_loan_returns_409 - AssertionErro...\n1 failed in 0.11s\n"
+      },
+      "detecting_nodes": [
+        "test_generated.py::test_renew_overdue_loan_returns_409"
+      ]
+    }
+  ],
+  "listed_mutants": 1,
+  "strategy": "published_prompt",
+  "model": "qwen/qwen3.8-27b",
+  "wording": "precise",
+  "service": "library",
+  "repeat": 1,
+  "generation_status": "returned",
+  "prompt_sha256": "7e6837b952022519446a627f0efd5a925d3a9e3c63c90ef43b49cf8ff69234e0"
+}

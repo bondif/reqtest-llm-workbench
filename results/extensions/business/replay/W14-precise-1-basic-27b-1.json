@@ -1,0 +1,719 @@
+{
+  "id": "W14-precise-1-basic-27b-1",
+  "case_id": "W14",
+  "source_sha256": "c016d7464b4b200d5e95f6fc03b6815380e58589c41ebc553dd2578b6781fec2",
+  "reference": {
+    "status": "captured",
+    "nodes": {
+      "test_generated.py::TestStockReservations::test_initial_stock_levels": {
+        "setup": {
+          "nodeid": "test_generated.py::TestStockReservations::test_initial_stock_levels",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::TestStockReservations::test_initial_stock_levels",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::TestStockReservations::test_initial_stock_levels",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          10,
+          52,
+          53
+        ]
+      },
+      "test_generated.py::TestStockReservations::test_create_order_reserves_stock": {
+        "setup": {
+          "nodeid": "test_generated.py::TestStockReservations::test_create_order_reserves_stock",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::TestStockReservations::test_create_order_reserves_stock",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::TestStockReservations::test_create_order_reserves_stock",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          10,
+          66,
+          70,
+          76
+        ]
+      },
+      "test_generated.py::TestStockReservations::test_order_with_insufficient_stock": {
+        "setup": {
+          "nodeid": "test_generated.py::TestStockReservations::test_order_with_insufficient_stock",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::TestStockReservations::test_order_with_insufficient_stock",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::TestStockReservations::test_order_with_insufficient_stock",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          86
+        ]
+      },
+      "test_generated.py::TestStockReservations::test_cancel_order_releases_stock": {
+        "setup": {
+          "nodeid": "test_generated.py::TestStockReservations::test_cancel_order_releases_stock",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::TestStockReservations::test_cancel_order_releases_stock",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::TestStockReservations::test_cancel_order_releases_stock",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          10,
+          100,
+          104,
+          108,
+          112
+        ]
+      },
+      "test_generated.py::TestStockReservations::test_double_cancel_returns_409": {
+        "setup": {
+          "nodeid": "test_generated.py::TestStockReservations::test_double_cancel_returns_409",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::TestStockReservations::test_double_cancel_returns_409",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::TestStockReservations::test_double_cancel_returns_409",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          124,
+          128,
+          134
+        ]
+      },
+      "test_generated.py::TestStockReservations::test_order_with_different_keys": {
+        "setup": {
+          "nodeid": "test_generated.py::TestStockReservations::test_order_with_different_keys",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::TestStockReservations::test_order_with_different_keys",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::TestStockReservations::test_order_with_different_keys",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          147,
+          153
+        ]
+      },
+      "test_generated.py::TestStockReservations::test_multiple_orders_reduce_stock_cumulatively": {
+        "setup": {
+          "nodeid": "test_generated.py::TestStockReservations::test_multiple_orders_reduce_stock_cumulatively",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::TestStockReservations::test_multiple_orders_reduce_stock_cumulatively",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::TestStockReservations::test_multiple_orders_reduce_stock_cumulatively",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          10,
+          173,
+          176,
+          180,
+          183,
+          191
+        ]
+      },
+      "test_generated.py::TestStockReservations::test_order_validation_missing_fields": {
+        "setup": {
+          "nodeid": "test_generated.py::TestStockReservations::test_order_validation_missing_fields",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::TestStockReservations::test_order_validation_missing_fields",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::TestStockReservations::test_order_validation_missing_fields",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          202,
+          210
+        ]
+      },
+      "test_generated.py::TestStockReservations::test_order_with_zero_units": {
+        "setup": {
+          "nodeid": "test_generated.py::TestStockReservations::test_order_with_zero_units",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::TestStockReservations::test_order_with_zero_units",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::TestStockReservations::test_order_with_zero_units",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          220
+        ]
+      },
+      "test_generated.py::TestStockReservations::test_order_with_negative_units": {
+        "setup": {
+          "nodeid": "test_generated.py::TestStockReservations::test_order_with_negative_units",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::TestStockReservations::test_order_with_negative_units",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::TestStockReservations::test_order_with_negative_units",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          235
+        ]
+      },
+      "test_generated.py::TestStockReservations::test_get_order_returns_order_details": {
+        "setup": {
+          "nodeid": "test_generated.py::TestStockReservations::test_get_order_returns_order_details",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::TestStockReservations::test_get_order_returns_order_details",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::TestStockReservations::test_get_order_returns_order_details",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          244,
+          251,
+          253,
+          254
+        ]
+      },
+      "test_generated.py::TestStockReservations::test_cancel_with_wrong_key": {
+        "setup": {
+          "nodeid": "test_generated.py::TestStockReservations::test_cancel_with_wrong_key",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::TestStockReservations::test_cancel_with_wrong_key",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::TestStockReservations::test_cancel_with_wrong_key",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          266,
+          272
+        ]
+      }
+    },
+    "collected": 12,
+    "returncode": 0,
+    "output": "............                                                             [100%]\n12 passed in 0.12s\n"
+  },
+  "eligible_nodes": [
+    "test_generated.py::TestStockReservations::test_cancel_order_releases_stock",
+    "test_generated.py::TestStockReservations::test_cancel_with_wrong_key",
+    "test_generated.py::TestStockReservations::test_create_order_reserves_stock",
+    "test_generated.py::TestStockReservations::test_double_cancel_returns_409",
+    "test_generated.py::TestStockReservations::test_get_order_returns_order_details",
+    "test_generated.py::TestStockReservations::test_initial_stock_levels",
+    "test_generated.py::TestStockReservations::test_multiple_orders_reduce_stock_cumulatively",
+    "test_generated.py::TestStockReservations::test_order_validation_missing_fields",
+    "test_generated.py::TestStockReservations::test_order_with_different_keys",
+    "test_generated.py::TestStockReservations::test_order_with_insufficient_stock",
+    "test_generated.py::TestStockReservations::test_order_with_negative_units",
+    "test_generated.py::TestStockReservations::test_order_with_zero_units"
+  ],
+  "mutants": [
+    {
+      "mutant_id": "W14-fault",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::TestStockReservations::test_initial_stock_levels": {
+            "setup": {
+              "nodeid": "test_generated.py::TestStockReservations::test_initial_stock_levels",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::TestStockReservations::test_initial_stock_levels",
+              "when": "call",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::TestStockReservations::test_initial_stock_levels",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              10,
+              52,
+              53
+            ]
+          },
+          "test_generated.py::TestStockReservations::test_create_order_reserves_stock": {
+            "setup": {
+              "nodeid": "test_generated.py::TestStockReservations::test_create_order_reserves_stock",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::TestStockReservations::test_create_order_reserves_stock",
+              "when": "call",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::TestStockReservations::test_create_order_reserves_stock",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              10,
+              66,
+              70,
+              76
+            ]
+          },
+          "test_generated.py::TestStockReservations::test_order_with_insufficient_stock": {
+            "setup": {
+              "nodeid": "test_generated.py::TestStockReservations::test_order_with_insufficient_stock",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::TestStockReservations::test_order_with_insufficient_stock",
+              "when": "call",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::TestStockReservations::test_order_with_insufficient_stock",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              86
+            ]
+          },
+          "test_generated.py::TestStockReservations::test_cancel_order_releases_stock": {
+            "setup": {
+              "nodeid": "test_generated.py::TestStockReservations::test_cancel_order_releases_stock",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::TestStockReservations::test_cancel_order_releases_stock",
+              "when": "call",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::TestStockReservations::test_cancel_order_releases_stock",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              10,
+              100,
+              104,
+              108,
+              112
+            ]
+          },
+          "test_generated.py::TestStockReservations::test_double_cancel_returns_409": {
+            "setup": {
+              "nodeid": "test_generated.py::TestStockReservations::test_double_cancel_returns_409",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::TestStockReservations::test_double_cancel_returns_409",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::TestStockReservations::test_double_cancel_returns_409",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              124,
+              128,
+              134
+            ]
+          },
+          "test_generated.py::TestStockReservations::test_order_with_different_keys": {
+            "setup": {
+              "nodeid": "test_generated.py::TestStockReservations::test_order_with_different_keys",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::TestStockReservations::test_order_with_different_keys",
+              "when": "call",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::TestStockReservations::test_order_with_different_keys",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              147,
+              153
+            ]
+          },
+          "test_generated.py::TestStockReservations::test_multiple_orders_reduce_stock_cumulatively": {
+            "setup": {
+              "nodeid": "test_generated.py::TestStockReservations::test_multiple_orders_reduce_stock_cumulatively",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::TestStockReservations::test_multiple_orders_reduce_stock_cumulatively",
+              "when": "call",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::TestStockReservations::test_multiple_orders_reduce_stock_cumulatively",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              10,
+              173,
+              176,
+              180,
+              183,
+              191
+            ]
+          },
+          "test_generated.py::TestStockReservations::test_order_validation_missing_fields": {
+            "setup": {
+              "nodeid": "test_generated.py::TestStockReservations::test_order_validation_missing_fields",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::TestStockReservations::test_order_validation_missing_fields",
+              "when": "call",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::TestStockReservations::test_order_validation_missing_fields",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              202,
+              210
+            ]
+          },
+          "test_generated.py::TestStockReservations::test_order_with_zero_units": {
+            "setup": {
+              "nodeid": "test_generated.py::TestStockReservations::test_order_with_zero_units",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::TestStockReservations::test_order_with_zero_units",
+              "when": "call",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::TestStockReservations::test_order_with_zero_units",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              220
+            ]
+          },
+          "test_generated.py::TestStockReservations::test_order_with_negative_units": {
+            "setup": {
+              "nodeid": "test_generated.py::TestStockReservations::test_order_with_negative_units",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::TestStockReservations::test_order_with_negative_units",
+              "when": "call",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::TestStockReservations::test_order_with_negative_units",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              235
+            ]
+          },
+          "test_generated.py::TestStockReservations::test_get_order_returns_order_details": {
+            "setup": {
+              "nodeid": "test_generated.py::TestStockReservations::test_get_order_returns_order_details",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::TestStockReservations::test_get_order_returns_order_details",
+              "when": "call",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::TestStockReservations::test_get_order_returns_order_details",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              244,
+              251,
+              253,
+              254
+            ]
+          },
+          "test_generated.py::TestStockReservations::test_cancel_with_wrong_key": {
+            "setup": {
+              "nodeid": "test_generated.py::TestStockReservations::test_cancel_with_wrong_key",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::TestStockReservations::test_cancel_with_wrong_key",
+              "when": "call",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::TestStockReservations::test_cancel_with_wrong_key",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              266,
+              272
+            ]
+          }
+        },
+        "collected": 12,
+        "returncode": 1,
+        "output": "....F.......                                                             [100%]\n=================================== FAILURES ===================================\n_____________ TestStockReservations.test_double_cancel_returns_409 _____________\ntest_generated.py:134: in test_double_cancel_returns_409\n    assert cancel_resp2.status_code == 409, (\nE   AssertionError: Expected 409 for second cancel, got 200\nE   assert 200 == 409\nE    +  where 200 = <Response [200]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::TestStockReservations::test_double_cancel_returns_409\n1 failed, 11 passed in 0.14s\n"
+      },
+      "detecting_nodes": [
+        "test_generated.py::TestStockReservations::test_double_cancel_returns_409"
+      ]
+    }
+  ],
+  "listed_mutants": 1,
+  "strategy": "basic",
+  "model": "qwen/qwen3.8-27b",
+  "wording": "precise",
+  "service": "warehouse",
+  "repeat": 1,
+  "generation_status": "returned",
+  "prompt_sha256": "b649a14ced8a215fa5fad08996a5710b15c9fa5b0522866eaaed339e714493cd"
+}

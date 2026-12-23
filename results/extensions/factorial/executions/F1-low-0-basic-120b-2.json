@@ -1,0 +1,49 @@
+{
+  "case_id": "F1",
+  "service": "fastapi_items",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 1,
+    "assertion_sites": [
+      17,
+      37,
+      41,
+      45,
+      51,
+      55,
+      57
+    ],
+    "skip_sites": 0,
+    "trace_id_present": false
+  },
+  "reference": {
+    "status": "collection_or_setup_error",
+    "counts": {
+      "passed": 0,
+      "failed": 0,
+      "skipped": 0,
+      "error": 1,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": false,
+    "assertion_sites_executed": [],
+    "assertion_observed": false,
+    "assertion_failure": false,
+    "returncode": 1,
+    "output": "E                                                                        [100%]\n==================================== ERRORS ====================================\n___ ERROR at setup of test_update_price_persists_and_preserves_other_fields ____\ntest_generated.py:17: in original_item\n    assert resp.status_code == 200, f\"Failed to fetch item {item_id}: {resp.text}\"\nE   AssertionError: Failed to fetch item 1: Internal Server Error\nE   assert 500 == 200\nE    +  where 500 = <Response [500]>.status_code\n=========================== short test summary info ============================\nERROR test_generated.py::test_update_price_persists_and_preserves_other_fields\n1 error in 0.06s\n",
+    "collected": 1
+  },
+  "mutants": [],
+  "listed_mutants": 2,
+  "id": "F1-low-0-basic-120b-2",
+  "strategy": "basic",
+  "model": "openai/gpt-oss-120b",
+  "wording": "low",
+  "repeat": 2,
+  "generation_status": "returned",
+  "prompt_sha256": "fe910ae355a8d115d44c2165d1850fda111678646bd712e1aa9d8e5b20c76dbf",
+  "source_sha256": "29ed488efa5744d0a2bd89fb5498330b52fa602f5cb6f4ea788da0f073a0e79e"
+}

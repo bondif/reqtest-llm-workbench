@@ -1,0 +1,49 @@
+{
+  "case_id": "F4",
+  "service": "fastapi_items",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 1,
+    "assertion_sites": [
+      29,
+      39,
+      40,
+      42,
+      43
+    ],
+    "skip_sites": 0,
+    "trace_id_present": false
+  },
+  "reference": {
+    "status": "assertion_failure",
+    "counts": {
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "error": 0,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": false,
+    "assertion_sites_executed": [
+      29
+    ],
+    "assertion_observed": true,
+    "assertion_failure": true,
+    "returncode": 1,
+    "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n__________________ test_get_item_created_without_tax_or_tags ___________________\ntest_generated.py:29: in test_get_item_created_without_tax_or_tags\n    assert response.status_code == 200, f\"Unexpected status code: {response.status_code}\"\nE   AssertionError: Unexpected status code: 500\nE   assert 500 == 200\nE    +  where 500 = <Response [500]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_get_item_created_without_tax_or_tags - Asserti...\n1 failed in 0.07s\n",
+    "collected": 1
+  },
+  "mutants": [],
+  "listed_mutants": 2,
+  "id": "F4-high-0-basic-120b-1",
+  "strategy": "basic",
+  "model": "openai/gpt-oss-120b",
+  "wording": "high",
+  "repeat": 1,
+  "generation_status": "returned",
+  "prompt_sha256": "66eaa886ac5bb00fe7ab4cdacc91c7d2f50222a52f913b4813f1498972c93be9",
+  "source_sha256": "6a293972f203cf27c165f09fae5334b1483195d8a57848094bc4c35260240e04"
+}

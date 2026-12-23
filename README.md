@@ -4,6 +4,10 @@ ReqTest is an inference-only Python workbench for experiments that turn natural 
 
 The software supports research on diagnostic evaluation of generated requirements tests. The manuscript is maintained separately. The workbench records where evidence changes between source structure, reference execution, assertion execution and attributable fault detection. The saved results include both favorable and unfavorable prompt comparisons.
 
+## Comparison by scoring rule
+
+The [extended evidence](results/extensions/README.md) shows how accepting a complete suite or crediting passing tests within it changes prompt comparisons. It includes a controlled fixture experiment, 32 additional requirements on two stateful services with Qwen, an extra message field fault and a file level RAITG audit. Use the [reproduction map](REPRODUCIBILITY.md) for offline analysis.
+
 ## Diagnostic evaluation
 
 Inspect generated Python and a previously recorded pytest result without inference:

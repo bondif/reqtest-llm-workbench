@@ -1,0 +1,99 @@
+{
+  "case_id": "F2",
+  "service": "fastapi_items",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 1,
+    "assertion_sites": [
+      39,
+      42,
+      47,
+      48,
+      49
+    ],
+    "skip_sites": 0,
+    "trace_id_present": false
+  },
+  "reference": {
+    "status": "reference_pass",
+    "counts": {
+      "passed": 1,
+      "failed": 0,
+      "skipped": 0,
+      "error": 0,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": true,
+    "assertion_sites_executed": [
+      39,
+      42,
+      47,
+      48,
+      49
+    ],
+    "assertion_observed": true,
+    "assertion_failure": false,
+    "returncode": 0,
+    "output": ".                                                                        [100%]\n1 passed in 0.06s\n",
+    "collected": 1
+  },
+  "mutants": [
+    {
+      "mutant_id": "F2-ignore-tags",
+      "status": "assertion_failure",
+      "counts": {
+        "passed": 0,
+        "failed": 1,
+        "skipped": 0,
+        "error": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "strict_pass": false,
+      "assertion_sites_executed": [
+        39
+      ],
+      "assertion_observed": true,
+      "assertion_failure": true,
+      "returncode": 1,
+      "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_________________ test_update_item_tags_preserves_description __________________\ntest_generated.py:39: in test_update_item_tags_preserves_description\n    assert updated_item[\"tags\"] == payload[\"tags\"], \"Tags were not updated correctly.\"\nE   AssertionError: Tags were not updated correctly.\nE   assert [] == ['new_tag1', 'new_tag2']\nE     \nE     Right contains 2 more items, first extra item: 'new_tag1'\nE     Use -v to get more diff\n=========================== short test summary info ============================\nFAILED test_generated.py::test_update_item_tags_preserves_description - Asser...\n1 failed in 0.08s\n",
+      "collected": 1
+    },
+    {
+      "mutant_id": "F2-reset-description",
+      "status": "assertion_failure",
+      "counts": {
+        "passed": 0,
+        "failed": 1,
+        "skipped": 0,
+        "error": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "strict_pass": false,
+      "assertion_sites_executed": [
+        39,
+        42
+      ],
+      "assertion_observed": true,
+      "assertion_failure": true,
+      "returncode": 1,
+      "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_________________ test_update_item_tags_preserves_description __________________\ntest_generated.py:42: in test_update_item_tags_preserves_description\n    assert (\nE   AssertionError: Description was altered during tag update.\nE   assert None == 'The bartenders'\n=========================== short test summary info ============================\nFAILED test_generated.py::test_update_item_tags_preserves_description - Asser...\n1 failed in 0.07s\n",
+      "collected": 1
+    }
+  ],
+  "listed_mutants": 2,
+  "id": "F2-low-1-basic-20b-1",
+  "strategy": "basic",
+  "model": "openai/gpt-oss-20b",
+  "wording": "low",
+  "repeat": 1,
+  "generation_status": "returned",
+  "prompt_sha256": "2fcbd1194590d823f862a2a354d3f074bfd56d4584992f6ab281049c31728f28",
+  "source_sha256": "764f4a90a7c45cfb8534a6091d578d68de287fa070b4661b0297da6686e1c2f4"
+}

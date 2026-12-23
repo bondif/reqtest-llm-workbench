@@ -1,0 +1,729 @@
+{
+  "id": "L05-precise-1-basic-27b-1",
+  "case_id": "L05",
+  "source_sha256": "8653e78f5ddab25e09c94802f7cb0dc97e623f1cb0595c795715c23de21e3e35",
+  "reference": {
+    "status": "captured",
+    "nodes": {
+      "test_generated.py::test_initial_no_loans": {
+        "setup": {
+          "nodeid": "test_generated.py::test_initial_no_loans",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_initial_no_loans",
+          "when": "call",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": true
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_initial_no_loans",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          15
+        ]
+      },
+      "test_generated.py::test_day_zero_books_exist": {
+        "setup": {
+          "nodeid": "test_generated.py::test_day_zero_books_exist",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_day_zero_books_exist",
+          "when": "call",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": true
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_day_zero_books_exist",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          25
+        ]
+      },
+      "test_generated.py::test_checkout_book": {
+        "setup": {
+          "nodeid": "test_generated.py::test_checkout_book",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_checkout_book",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_checkout_book",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          31
+        ]
+      },
+      "test_generated.py::test_checkout_then_status": {
+        "setup": {
+          "nodeid": "test_generated.py::test_checkout_then_status",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_checkout_then_status",
+          "when": "call",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": true
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_checkout_then_status",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          38,
+          40
+        ]
+      },
+      "test_generated.py::test_renew_book": {
+        "setup": {
+          "nodeid": "test_generated.py::test_renew_book",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_renew_book",
+          "when": "call",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": true
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_renew_book",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          47
+        ]
+      },
+      "test_generated.py::test_return_book": {
+        "setup": {
+          "nodeid": "test_generated.py::test_return_book",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_return_book",
+          "when": "call",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": true
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_return_book",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          54,
+          57
+        ]
+      },
+      "test_generated.py::test_reading_before_checkout_returns_404": {
+        "setup": {
+          "nodeid": "test_generated.py::test_reading_before_checkout_returns_404",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_reading_before_checkout_returns_404",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_reading_before_checkout_returns_404",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": []
+      },
+      "test_generated.py::test_renew_before_checkout_returns_404": {
+        "setup": {
+          "nodeid": "test_generated.py::test_renew_before_checkout_returns_404",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_renew_before_checkout_returns_404",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_renew_before_checkout_returns_404",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          84
+        ]
+      },
+      "test_generated.py::test_return_before_checkout_returns_404": {
+        "setup": {
+          "nodeid": "test_generated.py::test_return_before_checkout_returns_404",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_return_before_checkout_returns_404",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_return_before_checkout_returns_404",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          92
+        ]
+      },
+      "test_generated.py::test_advance_clock": {
+        "setup": {
+          "nodeid": "test_generated.py::test_advance_clock",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_advance_clock",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_advance_clock",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          98
+        ]
+      },
+      "test_generated.py::test_advance_clock_with_amy_key": {
+        "setup": {
+          "nodeid": "test_generated.py::test_advance_clock_with_amy_key",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_advance_clock_with_amy_key",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_advance_clock_with_amy_key",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          106
+        ]
+      },
+      "test_generated.py::test_full_lifecycle": {
+        "setup": {
+          "nodeid": "test_generated.py::test_full_lifecycle",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_full_lifecycle",
+          "when": "call",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": true
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_full_lifecycle",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          113,
+          117,
+          121,
+          125
+        ]
+      },
+      "test_generated.py::test_multiple_users": {
+        "setup": {
+          "nodeid": "test_generated.py::test_multiple_users",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_multiple_users",
+          "when": "call",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": true
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_multiple_users",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          134,
+          138
+        ]
+      }
+    },
+    "collected": 13,
+    "returncode": 1,
+    "output": "FF.FFF.....FF                                                            [100%]\n=================================== FAILURES ===================================\n____________________________ test_initial_no_loans _____________________________\ntest_generated.py:15: in test_initial_no_loans\n    assert resp.status_code == 200\nE   assert 404 == 200\nE    +  where 404 = <Response [404]>.status_code\n__________________________ test_day_zero_books_exist ___________________________\ntest_generated.py:25: in test_day_zero_books_exist\n    assert resp.status_code == 200\nE   assert 404 == 200\nE    +  where 404 = <Response [404]>.status_code\n__________________________ test_checkout_then_status ___________________________\ntest_generated.py:40: in test_checkout_then_status\n    assert data.get(\"loan\") is not None or data.get(\"status\") == \"checked_out\"\nE   AssertionError: assert (None is not None or None == 'checked_out')\nE    +  where None = <built-in method get of dict object at 0x732e3e4e5d00>('loan')\nE    +    where <built-in method get of dict object at 0x732e3e4e5d00> = {'due': 14, 'member': 'amy', 'renewed': False}.get\nE    +  and   None = <built-in method get of dict object at 0x732e3e4e5d00>('status')\nE    +    where <built-in method get of dict object at 0x732e3e4e5d00> = {'due': 14, 'member': 'amy', 'renewed': False}.get\n_______________________________ test_renew_book ________________________________\ntest_generated.py:47: in test_renew_book\n    assert resp.status_code == 200\nE   assert 404 == 200\nE    +  where 404 = <Response [404]>.status_code\n_______________________________ test_return_book _______________________________\ntest_generated.py:57: in test_return_book\n    assert resp2.status_code == 200\nE   assert 404 == 200\nE    +  where 404 = <Response [404]>.status_code\n_____________________________ test_full_lifecycle ______________________________\ntest_generated.py:125: in test_full_lifecycle\n    assert resp.status_code == 200\nE   assert 404 == 200\nE    +  where 404 = <Response [404]>.status_code\n_____________________________ test_multiple_users ______________________________\ntest_generated.py:138: in test_multiple_users\n    assert resp.status_code == 200\nE   assert 403 == 200\nE    +  where 403 = <Response [403]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_initial_no_loans - assert 404 == 200\nFAILED test_generated.py::test_day_zero_books_exist - assert 404 == 200\nFAILED test_generated.py::test_checkout_then_status - AssertionError: assert ...\nFAILED test_generated.py::test_renew_book - assert 404 == 200\nFAILED test_generated.py::test_return_book - assert 404 == 200\nFAILED test_generated.py::test_full_lifecycle - assert 404 == 200\nFAILED test_generated.py::test_multiple_users - assert 403 == 200\n7 failed, 6 passed in 0.13s\n"
+  },
+  "eligible_nodes": [
+    "test_generated.py::test_advance_clock",
+    "test_generated.py::test_advance_clock_with_amy_key",
+    "test_generated.py::test_checkout_book",
+    "test_generated.py::test_renew_before_checkout_returns_404",
+    "test_generated.py::test_return_before_checkout_returns_404"
+  ],
+  "mutants": [
+    {
+      "mutant_id": "L05-fault",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_initial_no_loans": {
+            "setup": {
+              "nodeid": "test_generated.py::test_initial_no_loans",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_initial_no_loans",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_initial_no_loans",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              15
+            ]
+          },
+          "test_generated.py::test_day_zero_books_exist": {
+            "setup": {
+              "nodeid": "test_generated.py::test_day_zero_books_exist",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_day_zero_books_exist",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_day_zero_books_exist",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              25
+            ]
+          },
+          "test_generated.py::test_checkout_book": {
+            "setup": {
+              "nodeid": "test_generated.py::test_checkout_book",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_checkout_book",
+              "when": "call",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_checkout_book",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              31
+            ]
+          },
+          "test_generated.py::test_checkout_then_status": {
+            "setup": {
+              "nodeid": "test_generated.py::test_checkout_then_status",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_checkout_then_status",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_checkout_then_status",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              38,
+              40
+            ]
+          },
+          "test_generated.py::test_renew_book": {
+            "setup": {
+              "nodeid": "test_generated.py::test_renew_book",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_renew_book",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_renew_book",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              47
+            ]
+          },
+          "test_generated.py::test_return_book": {
+            "setup": {
+              "nodeid": "test_generated.py::test_return_book",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_return_book",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_return_book",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              54,
+              57
+            ]
+          },
+          "test_generated.py::test_reading_before_checkout_returns_404": {
+            "setup": {
+              "nodeid": "test_generated.py::test_reading_before_checkout_returns_404",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_reading_before_checkout_returns_404",
+              "when": "call",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_reading_before_checkout_returns_404",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": []
+          },
+          "test_generated.py::test_renew_before_checkout_returns_404": {
+            "setup": {
+              "nodeid": "test_generated.py::test_renew_before_checkout_returns_404",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_renew_before_checkout_returns_404",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_renew_before_checkout_returns_404",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              84
+            ]
+          },
+          "test_generated.py::test_return_before_checkout_returns_404": {
+            "setup": {
+              "nodeid": "test_generated.py::test_return_before_checkout_returns_404",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_return_before_checkout_returns_404",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_return_before_checkout_returns_404",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              92
+            ]
+          },
+          "test_generated.py::test_advance_clock": {
+            "setup": {
+              "nodeid": "test_generated.py::test_advance_clock",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_advance_clock",
+              "when": "call",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_advance_clock",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              98
+            ]
+          },
+          "test_generated.py::test_advance_clock_with_amy_key": {
+            "setup": {
+              "nodeid": "test_generated.py::test_advance_clock_with_amy_key",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_advance_clock_with_amy_key",
+              "when": "call",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_advance_clock_with_amy_key",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              106
+            ]
+          },
+          "test_generated.py::test_full_lifecycle": {
+            "setup": {
+              "nodeid": "test_generated.py::test_full_lifecycle",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_full_lifecycle",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_full_lifecycle",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              113,
+              117,
+              121,
+              125
+            ]
+          },
+          "test_generated.py::test_multiple_users": {
+            "setup": {
+              "nodeid": "test_generated.py::test_multiple_users",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_multiple_users",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_multiple_users",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              134,
+              138
+            ]
+          }
+        },
+        "collected": 13,
+        "returncode": 1,
+        "output": "FF.FFF.FF..FF                                                            [100%]\n=================================== FAILURES ===================================\n____________________________ test_initial_no_loans _____________________________\ntest_generated.py:15: in test_initial_no_loans\n    assert resp.status_code == 200\nE   assert 409 == 200\nE    +  where 409 = <Response [409]>.status_code\n__________________________ test_day_zero_books_exist ___________________________\ntest_generated.py:25: in test_day_zero_books_exist\n    assert resp.status_code == 200\nE   assert 409 == 200\nE    +  where 409 = <Response [409]>.status_code\n__________________________ test_checkout_then_status ___________________________\ntest_generated.py:40: in test_checkout_then_status\n    assert data.get(\"loan\") is not None or data.get(\"status\") == \"checked_out\"\nE   AssertionError: assert (None is not None or None == 'checked_out')\nE    +  where None = <built-in method get of dict object at 0x733b8360a1c0>('loan')\nE    +    where <built-in method get of dict object at 0x733b8360a1c0> = {'due': 14, 'member': 'amy', 'renewed': False}.get\nE    +  and   None = <built-in method get of dict object at 0x733b8360a1c0>('status')\nE    +    where <built-in method get of dict object at 0x733b8360a1c0> = {'due': 14, 'member': 'amy', 'renewed': False}.get\n_______________________________ test_renew_book ________________________________\ntest_generated.py:47: in test_renew_book\n    assert resp.status_code == 200\nE   assert 409 == 200\nE    +  where 409 = <Response [409]>.status_code\n_______________________________ test_return_book _______________________________\ntest_generated.py:57: in test_return_book\n    assert resp2.status_code == 200\nE   assert 409 == 200\nE    +  where 409 = <Response [409]>.status_code\n____________________ test_renew_before_checkout_returns_404 ____________________\ntest_generated.py:84: in test_renew_before_checkout_returns_404\n    assert resp.status_code == 404\nE   assert 409 == 404\nE    +  where 409 = <Response [409]>.status_code\n___________________ test_return_before_checkout_returns_404 ____________________\ntest_generated.py:92: in test_return_before_checkout_returns_404\n    assert resp.status_code == 404\nE   assert 409 == 404\nE    +  where 409 = <Response [409]>.status_code\n_____________________________ test_full_lifecycle ______________________________\ntest_generated.py:125: in test_full_lifecycle\n    assert resp.status_code == 200\nE   assert 409 == 200\nE    +  where 409 = <Response [409]>.status_code\n_____________________________ test_multiple_users ______________________________\ntest_generated.py:138: in test_multiple_users\n    assert resp.status_code == 200\nE   assert 403 == 200\nE    +  where 403 = <Response [403]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_initial_no_loans - assert 409 == 200\nFAILED test_generated.py::test_day_zero_books_exist - assert 409 == 200\nFAILED test_generated.py::test_checkout_then_status - AssertionError: assert ...\nFAILED test_generated.py::test_renew_book - assert 409 == 200\nFAILED test_generated.py::test_return_book - assert 409 == 200\nFAILED test_generated.py::test_renew_before_checkout_returns_404 - assert 409...\nFAILED test_generated.py::test_return_before_checkout_returns_404 - assert 40...\nFAILED test_generated.py::test_full_lifecycle - assert 409 == 200\nFAILED test_generated.py::test_multiple_users - assert 403 == 200\n9 failed, 4 passed in 0.13s\n"
+      },
+      "detecting_nodes": [
+        "test_generated.py::test_renew_before_checkout_returns_404",
+        "test_generated.py::test_return_before_checkout_returns_404"
+      ]
+    }
+  ],
+  "listed_mutants": 1,
+  "strategy": "basic",
+  "model": "qwen/qwen3.8-27b",
+  "wording": "precise",
+  "service": "library",
+  "repeat": 1,
+  "generation_status": "returned",
+  "prompt_sha256": "76050df3f4bd8f53184b947af0cb0c0bb0cda4361d7a4a565ab931297b6fc70b"
+}

@@ -1,0 +1,421 @@
+{
+  "base_url": "http://127.0.0.1:8000",
+  "cases": [
+    {
+      "id": "W01",
+      "service": "warehouse",
+      "precise": "Initially there are no orders, eight lamp units and two desk units. Use X-Key alice or bob for orders. POST /orders/{ref} reserves stock using a new reference and JSON sku and units. GET /stock/{sku} returns available. DELETE cancels. A reservation without a key must return 401.",
+      "reference": "r = lambda method,path,key='',**kw: requests.request(method,BASE+path,headers={'X-Key':key},timeout=3,**kw); o = lambda ref='a',n=2,s='lamp',k='alice': r('POST','/orders/'+ref,k,json=dict(sku=s,units=n)); b = lambda book='atlas',k='amy': r('POST','/loans/'+book,k); t = lambda n: r('POST','/clock/'+str(n),'desk'); a = lambda method: r(method,'/loans/atlas','amy'); assert o(k='').status_code==401",
+      "mutants": [
+        {
+          "id": "W01-fault",
+          "old": "if key not in",
+          "new": "if key and key not in"
+        }
+      ]
+    },
+    {
+      "id": "W02",
+      "service": "warehouse",
+      "precise": "Initially there are no orders, eight lamp units and two desk units. Use X-Key alice or bob for orders. POST /orders/{ref} reserves stock using a new reference and JSON sku and units. GET /stock/{sku} returns available. DELETE cancels. Bob must receive 403 when reading Alice's reservation.",
+      "reference": "r = lambda method,path,key='',**kw: requests.request(method,BASE+path,headers={'X-Key':key},timeout=3,**kw); o = lambda ref='a',n=2,s='lamp',k='alice': r('POST','/orders/'+ref,k,json=dict(sku=s,units=n)); b = lambda book='atlas',k='amy': r('POST','/loans/'+book,k); t = lambda n: r('POST','/clock/'+str(n),'desk'); a = lambda method: r(method,'/loans/atlas','amy'); o(); assert r('GET','/orders/a','bob').status_code==403",
+      "mutants": [
+        {
+          "id": "W02-fault",
+          "old": "if orders[ref][\"owner\"] != user:",
+          "new": "if False:"
+        }
+      ]
+    },
+    {
+      "id": "W03",
+      "service": "warehouse",
+      "precise": "Initially there are no orders, eight lamp units and two desk units. Use X-Key alice or bob for orders. POST /orders/{ref} reserves stock using a new reference and JSON sku and units. GET /stock/{sku} returns available. DELETE cancels. Reading an unknown reservation with a valid key must return 404.",
+      "reference": "r = lambda method,path,key='',**kw: requests.request(method,BASE+path,headers={'X-Key':key},timeout=3,**kw); o = lambda ref='a',n=2,s='lamp',k='alice': r('POST','/orders/'+ref,k,json=dict(sku=s,units=n)); b = lambda book='atlas',k='amy': r('POST','/loans/'+book,k); t = lambda n: r('POST','/clock/'+str(n),'desk'); a = lambda method: r(method,'/loans/atlas','amy'); assert r('GET','/orders/a','alice').status_code==404",
+      "mutants": [
+        {
+          "id": "W03-fault",
+          "old": "if ref not in orders:",
+          "new": "if False:"
+        }
+      ]
+    },
+    {
+      "id": "W04",
+      "service": "warehouse",
+      "precise": "Initially there are no orders, eight lamp units and two desk units. Use X-Key alice or bob for orders. POST /orders/{ref} reserves stock using a new reference and JSON sku and units. GET /stock/{sku} returns available. DELETE cancels. GET stock for an unknown SKU must return 404.",
+      "reference": "r = lambda method,path,key='',**kw: requests.request(method,BASE+path,headers={'X-Key':key},timeout=3,**kw); o = lambda ref='a',n=2,s='lamp',k='alice': r('POST','/orders/'+ref,k,json=dict(sku=s,units=n)); b = lambda book='atlas',k='amy': r('POST','/loans/'+book,k); t = lambda n: r('POST','/clock/'+str(n),'desk'); a = lambda method: r(method,'/loans/atlas','amy'); assert r('GET','/stock/ink').status_code==404",
+      "mutants": [
+        {
+          "id": "W04-fault",
+          "old": "if sku not in stock:",
+          "new": "if False:"
+        }
+      ]
+    },
+    {
+      "id": "W05",
+      "service": "warehouse",
+      "precise": "Initially there are no orders, eight lamp units and two desk units. Use X-Key alice or bob for orders. POST /orders/{ref} reserves stock using a new reference and JSON sku and units. GET /stock/{sku} returns available. DELETE cancels. An existing order reference cannot be reused. A duplicate POST returns 409.",
+      "reference": "r = lambda method,path,key='',**kw: requests.request(method,BASE+path,headers={'X-Key':key},timeout=3,**kw); o = lambda ref='a',n=2,s='lamp',k='alice': r('POST','/orders/'+ref,k,json=dict(sku=s,units=n)); b = lambda book='atlas',k='amy': r('POST','/loans/'+book,k); t = lambda n: r('POST','/clock/'+str(n),'desk'); a = lambda method: r(method,'/loans/atlas','amy'); o(); assert o().status_code==409",
+      "mutants": [
+        {
+          "id": "W05-fault",
+          "old": "if ref in orders:",
+          "new": "if False:"
+        }
+      ]
+    },
+    {
+      "id": "W06",
+      "service": "warehouse",
+      "precise": "Initially there are no orders, eight lamp units and two desk units. Use X-Key alice or bob for orders. POST /orders/{ref} reserves stock using a new reference and JSON sku and units. GET /stock/{sku} returns available. DELETE cancels. Reserving a SKU absent from the catalog returns 404.",
+      "reference": "r = lambda method,path,key='',**kw: requests.request(method,BASE+path,headers={'X-Key':key},timeout=3,**kw); o = lambda ref='a',n=2,s='lamp',k='alice': r('POST','/orders/'+ref,k,json=dict(sku=s,units=n)); b = lambda book='atlas',k='amy': r('POST','/loans/'+book,k); t = lambda n: r('POST','/clock/'+str(n),'desk'); a = lambda method: r(method,'/loans/atlas','amy'); assert o(s='ink').status_code==404",
+      "mutants": [
+        {
+          "id": "W06-fault",
+          "old": "404, \"Unknown SKU\"",
+          "new": "409, \"Unknown SKU\""
+        }
+      ]
+    },
+    {
+      "id": "W07",
+      "service": "warehouse",
+      "precise": "Initially there are no orders, eight lamp units and two desk units. Use X-Key alice or bob for orders. POST /orders/{ref} reserves stock using a new reference and JSON sku and units. GET /stock/{sku} returns available. DELETE cancels. Reject a zero quantity reservation with 422.",
+      "reference": "r = lambda method,path,key='',**kw: requests.request(method,BASE+path,headers={'X-Key':key},timeout=3,**kw); o = lambda ref='a',n=2,s='lamp',k='alice': r('POST','/orders/'+ref,k,json=dict(sku=s,units=n)); b = lambda book='atlas',k='amy': r('POST','/loans/'+book,k); t = lambda n: r('POST','/clock/'+str(n),'desk'); a = lambda method: r(method,'/loans/atlas','amy'); assert o(n=0).status_code==422",
+      "mutants": [
+        {
+          "id": "W07-fault",
+          "old": "order.units < 1",
+          "new": "order.units < 0"
+        }
+      ]
+    },
+    {
+      "id": "W08",
+      "service": "warehouse",
+      "precise": "Initially there are no orders, eight lamp units and two desk units. Use X-Key alice or bob for orders. POST /orders/{ref} reserves stock using a new reference and JSON sku and units. GET /stock/{sku} returns available. DELETE cancels. Reserving three desk units exceeds availability and returns 409.",
+      "reference": "r = lambda method,path,key='',**kw: requests.request(method,BASE+path,headers={'X-Key':key},timeout=3,**kw); o = lambda ref='a',n=2,s='lamp',k='alice': r('POST','/orders/'+ref,k,json=dict(sku=s,units=n)); b = lambda book='atlas',k='amy': r('POST','/loans/'+book,k); t = lambda n: r('POST','/clock/'+str(n),'desk'); a = lambda method: r(method,'/loans/atlas','amy'); assert o(n=3,s='desk').status_code==409",
+      "mutants": [
+        {
+          "id": "W08-fault",
+          "old": "order.units > stock[order.sku]",
+          "new": "order.units > stock[order.sku]+1"
+        }
+      ]
+    },
+    {
+      "id": "W09",
+      "service": "warehouse",
+      "precise": "Initially there are no orders, eight lamp units and two desk units. Use X-Key alice or bob for orders. POST /orders/{ref} reserves stock using a new reference and JSON sku and units. GET /stock/{sku} returns available. DELETE cancels. A lamp reservation for three units reduces available lamp stock to five.",
+      "reference": "r = lambda method,path,key='',**kw: requests.request(method,BASE+path,headers={'X-Key':key},timeout=3,**kw); o = lambda ref='a',n=2,s='lamp',k='alice': r('POST','/orders/'+ref,k,json=dict(sku=s,units=n)); b = lambda book='atlas',k='amy': r('POST','/loans/'+book,k); t = lambda n: r('POST','/clock/'+str(n),'desk'); a = lambda method: r(method,'/loans/atlas','amy'); o(n=3); assert r('GET','/stock/lamp').json()['available']==5",
+      "mutants": [
+        {
+          "id": "W09-fault",
+          "old": " -= order.units",
+          "new": " -= 1"
+        }
+      ]
+    },
+    {
+      "id": "W10",
+      "service": "warehouse",
+      "precise": "Initially there are no orders, eight lamp units and two desk units. Use X-Key alice or bob for orders. POST /orders/{ref} reserves stock using a new reference and JSON sku and units. GET /stock/{sku} returns available. DELETE cancels. A new reservation must be retrievable by its owner with state held.",
+      "reference": "r = lambda method,path,key='',**kw: requests.request(method,BASE+path,headers={'X-Key':key},timeout=3,**kw); o = lambda ref='a',n=2,s='lamp',k='alice': r('POST','/orders/'+ref,k,json=dict(sku=s,units=n)); b = lambda book='atlas',k='amy': r('POST','/loans/'+book,k); t = lambda n: r('POST','/clock/'+str(n),'desk'); a = lambda method: r(method,'/loans/atlas','amy'); o(); assert r('GET','/orders/a','alice').json()['state']=='held'",
+      "mutants": [
+        {
+          "id": "W10-fault",
+          "old": "state=\"held\"",
+          "new": "state=\"pending\""
+        }
+      ]
+    },
+    {
+      "id": "W11",
+      "service": "warehouse",
+      "precise": "Initially there are no orders, eight lamp units and two desk units. Use X-Key alice or bob for orders. POST /orders/{ref} reserves stock using a new reference and JSON sku and units. GET /stock/{sku} returns available. DELETE cancels. Shipping a held order by POST must persist state shipped on GET.",
+      "reference": "r = lambda method,path,key='',**kw: requests.request(method,BASE+path,headers={'X-Key':key},timeout=3,**kw); o = lambda ref='a',n=2,s='lamp',k='alice': r('POST','/orders/'+ref,k,json=dict(sku=s,units=n)); b = lambda book='atlas',k='amy': r('POST','/loans/'+book,k); t = lambda n: r('POST','/clock/'+str(n),'desk'); a = lambda method: r(method,'/loans/atlas','amy'); o(); r('POST','/orders/a/ship','alice'); assert r('GET','/orders/a','alice').json()['state']=='shipped'",
+      "mutants": [
+        {
+          "id": "W11-fault",
+          "old": "order[\"state\"] = \"shipped\"",
+          "new": "order[\"state\"] = \"held\""
+        }
+      ]
+    },
+    {
+      "id": "W12",
+      "service": "warehouse",
+      "precise": "Initially there are no orders, eight lamp units and two desk units. Use X-Key alice or bob for orders. POST /orders/{ref} reserves stock using a new reference and JSON sku and units. GET /stock/{sku} returns available. DELETE cancels. A second shipment attempt on the same reservation returns 409.",
+      "reference": "r = lambda method,path,key='',**kw: requests.request(method,BASE+path,headers={'X-Key':key},timeout=3,**kw); o = lambda ref='a',n=2,s='lamp',k='alice': r('POST','/orders/'+ref,k,json=dict(sku=s,units=n)); b = lambda book='atlas',k='amy': r('POST','/loans/'+book,k); t = lambda n: r('POST','/clock/'+str(n),'desk'); a = lambda method: r(method,'/loans/atlas','amy'); o(); r('POST','/orders/a/ship','alice'); assert r('POST','/orders/a/ship','alice').status_code==409",
+      "mutants": [
+        {
+          "id": "W12-fault",
+          "old": "order[\"state\"] != \"held\"",
+          "new": "order[\"state\"] == \"cancelled\""
+        }
+      ]
+    },
+    {
+      "id": "W13",
+      "service": "warehouse",
+      "precise": "Initially there are no orders, eight lamp units and two desk units. Use X-Key alice or bob for orders. POST /orders/{ref} reserves stock using a new reference and JSON sku and units. GET /stock/{sku} returns available. DELETE cancels. A shipped reservation cannot be cancelled. DELETE must return 409.",
+      "reference": "r = lambda method,path,key='',**kw: requests.request(method,BASE+path,headers={'X-Key':key},timeout=3,**kw); o = lambda ref='a',n=2,s='lamp',k='alice': r('POST','/orders/'+ref,k,json=dict(sku=s,units=n)); b = lambda book='atlas',k='amy': r('POST','/loans/'+book,k); t = lambda n: r('POST','/clock/'+str(n),'desk'); a = lambda method: r(method,'/loans/atlas','amy'); o(); r('POST','/orders/a/ship','alice'); assert r('DELETE','/orders/a','alice').status_code==409",
+      "mutants": [
+        {
+          "id": "W13-fault",
+          "old": "if order[\"state\"] == \"shipped\":",
+          "new": "if False:"
+        }
+      ]
+    },
+    {
+      "id": "W14",
+      "service": "warehouse",
+      "precise": "Initially there are no orders, eight lamp units and two desk units. Use X-Key alice or bob for orders. POST /orders/{ref} reserves stock using a new reference and JSON sku and units. GET /stock/{sku} returns available. DELETE cancels. A second cancellation on the same order must return 409.",
+      "reference": "r = lambda method,path,key='',**kw: requests.request(method,BASE+path,headers={'X-Key':key},timeout=3,**kw); o = lambda ref='a',n=2,s='lamp',k='alice': r('POST','/orders/'+ref,k,json=dict(sku=s,units=n)); b = lambda book='atlas',k='amy': r('POST','/loans/'+book,k); t = lambda n: r('POST','/clock/'+str(n),'desk'); a = lambda method: r(method,'/loans/atlas','amy'); o(); r('DELETE','/orders/a','alice'); assert r('DELETE','/orders/a','alice').status_code==409",
+      "mutants": [
+        {
+          "id": "W14-fault",
+          "old": "if order[\"state\"] == \"cancelled\":",
+          "new": "if False:"
+        }
+      ]
+    },
+    {
+      "id": "W15",
+      "service": "warehouse",
+      "precise": "Initially there are no orders, eight lamp units and two desk units. Use X-Key alice or bob for orders. POST /orders/{ref} reserves stock using a new reference and JSON sku and units. GET /stock/{sku} returns available. DELETE cancels. Cancelling a reservation restores the entire reserved quantity to stock.",
+      "reference": "r = lambda method,path,key='',**kw: requests.request(method,BASE+path,headers={'X-Key':key},timeout=3,**kw); o = lambda ref='a',n=2,s='lamp',k='alice': r('POST','/orders/'+ref,k,json=dict(sku=s,units=n)); b = lambda book='atlas',k='amy': r('POST','/loans/'+book,k); t = lambda n: r('POST','/clock/'+str(n),'desk'); a = lambda method: r(method,'/loans/atlas','amy'); o(); r('DELETE','/orders/a','alice'); assert r('GET','/stock/lamp').json()['available']==8",
+      "mutants": [
+        {
+          "id": "W15-fault",
+          "old": "+= order[\"units\"]",
+          "new": "+= 0"
+        }
+      ]
+    },
+    {
+      "id": "W16",
+      "service": "warehouse",
+      "precise": "Initially there are no orders, eight lamp units and two desk units. Use X-Key alice or bob for orders. POST /orders/{ref} reserves stock using a new reference and JSON sku and units. GET /stock/{sku} returns available. DELETE cancels. After cancellation the owner can still read the order with state cancelled.",
+      "reference": "r = lambda method,path,key='',**kw: requests.request(method,BASE+path,headers={'X-Key':key},timeout=3,**kw); o = lambda ref='a',n=2,s='lamp',k='alice': r('POST','/orders/'+ref,k,json=dict(sku=s,units=n)); b = lambda book='atlas',k='amy': r('POST','/loans/'+book,k); t = lambda n: r('POST','/clock/'+str(n),'desk'); a = lambda method: r(method,'/loans/atlas','amy'); o(); r('DELETE','/orders/a','alice'); assert r('GET','/orders/a','alice').json()['state']=='cancelled'",
+      "mutants": [
+        {
+          "id": "W16-fault",
+          "old": "order[\"state\"] = \"cancelled\"",
+          "new": "order[\"state\"] = \"held\""
+        }
+      ]
+    },
+    {
+      "id": "L01",
+      "service": "library",
+      "precise": "Initially no loans, day zero, books atlas, dune and emma. Use header X-Key amy or sam. POST /loans/{book} borrows, PATCH renews and DELETE returns. POST /clock/{days} with X-Key desk advances time. A borrower must receive 403 when advancing the clock.",
+      "reference": "r = lambda method,path,key='',**kw: requests.request(method,BASE+path,headers={'X-Key':key},timeout=3,**kw); o = lambda ref='a',n=2,s='lamp',k='alice': r('POST','/orders/'+ref,k,json=dict(sku=s,units=n)); b = lambda book='atlas',k='amy': r('POST','/loans/'+book,k); t = lambda n: r('POST','/clock/'+str(n),'desk'); a = lambda method: r(method,'/loans/atlas','amy'); assert r('POST','/clock/2','amy').status_code==403",
+      "mutants": [
+        {
+          "id": "L01-fault",
+          "old": "if x_key != \"desk\":",
+          "new": "if False:"
+        }
+      ]
+    },
+    {
+      "id": "L02",
+      "service": "library",
+      "precise": "Initially no loans, day zero, books atlas, dune and emma. Use header X-Key amy or sam. POST /loans/{book} borrows, PATCH renews and DELETE returns. POST /clock/{days} with X-Key desk advances time. The desk must receive 422 when advancing by zero days.",
+      "reference": "r = lambda method,path,key='',**kw: requests.request(method,BASE+path,headers={'X-Key':key},timeout=3,**kw); o = lambda ref='a',n=2,s='lamp',k='alice': r('POST','/orders/'+ref,k,json=dict(sku=s,units=n)); b = lambda book='atlas',k='amy': r('POST','/loans/'+book,k); t = lambda n: r('POST','/clock/'+str(n),'desk'); a = lambda method: r(method,'/loans/atlas','amy'); assert t(0).status_code==422",
+      "mutants": [
+        {
+          "id": "L02-fault",
+          "old": "days < 1",
+          "new": "days < 0"
+        }
+      ]
+    },
+    {
+      "id": "L03",
+      "service": "library",
+      "precise": "Initially no loans, day zero, books atlas, dune and emma. Use header X-Key amy or sam. POST /loans/{book} borrows, PATCH renews and DELETE returns. POST /clock/{days} with X-Key desk advances time. Advances by two then three days must give day five in the second response.",
+      "reference": "r = lambda method,path,key='',**kw: requests.request(method,BASE+path,headers={'X-Key':key},timeout=3,**kw); o = lambda ref='a',n=2,s='lamp',k='alice': r('POST','/orders/'+ref,k,json=dict(sku=s,units=n)); b = lambda book='atlas',k='amy': r('POST','/loans/'+book,k); t = lambda n: r('POST','/clock/'+str(n),'desk'); a = lambda method: r(method,'/loans/atlas','amy'); t(2); assert t(3).json()['day']==5",
+      "mutants": [
+        {
+          "id": "L03-fault",
+          "old": "day += days",
+          "new": "day = days"
+        }
+      ]
+    },
+    {
+      "id": "L04",
+      "service": "library",
+      "precise": "Initially no loans, day zero, books atlas, dune and emma. Use header X-Key amy or sam. POST /loans/{book} borrows, PATCH renews and DELETE returns. POST /clock/{days} with X-Key desk advances time. A checkout with an invalid member key must return 401.",
+      "reference": "r = lambda method,path,key='',**kw: requests.request(method,BASE+path,headers={'X-Key':key},timeout=3,**kw); o = lambda ref='a',n=2,s='lamp',k='alice': r('POST','/orders/'+ref,k,json=dict(sku=s,units=n)); b = lambda book='atlas',k='amy': r('POST','/loans/'+book,k); t = lambda n: r('POST','/clock/'+str(n),'desk'); a = lambda method: r(method,'/loans/atlas','amy'); assert b(k='unknown').status_code==401",
+      "mutants": [
+        {
+          "id": "L04-fault",
+          "old": "if key not in",
+          "new": "if False and key not in"
+        }
+      ]
+    },
+    {
+      "id": "L05",
+      "service": "library",
+      "precise": "Initially no loans, day zero, books atlas, dune and emma. Use header X-Key amy or sam. POST /loans/{book} borrows, PATCH renews and DELETE returns. POST /clock/{days} with X-Key desk advances time. Reading a book loan before checkout must return 404.",
+      "reference": "r = lambda method,path,key='',**kw: requests.request(method,BASE+path,headers={'X-Key':key},timeout=3,**kw); o = lambda ref='a',n=2,s='lamp',k='alice': r('POST','/orders/'+ref,k,json=dict(sku=s,units=n)); b = lambda book='atlas',k='amy': r('POST','/loans/'+book,k); t = lambda n: r('POST','/clock/'+str(n),'desk'); a = lambda method: r(method,'/loans/atlas','amy'); assert a('GET').status_code==404",
+      "mutants": [
+        {
+          "id": "L05-fault",
+          "old": "404, \"No loan\"",
+          "new": "409, \"No loan\""
+        }
+      ]
+    },
+    {
+      "id": "L06",
+      "service": "library",
+      "precise": "Initially no loans, day zero, books atlas, dune and emma. Use header X-Key amy or sam. POST /loans/{book} borrows, PATCH renews and DELETE returns. POST /clock/{days} with X-Key desk advances time. Sam must receive 403 if attempting to return Amy's loan.",
+      "reference": "r = lambda method,path,key='',**kw: requests.request(method,BASE+path,headers={'X-Key':key},timeout=3,**kw); o = lambda ref='a',n=2,s='lamp',k='alice': r('POST','/orders/'+ref,k,json=dict(sku=s,units=n)); b = lambda book='atlas',k='amy': r('POST','/loans/'+book,k); t = lambda n: r('POST','/clock/'+str(n),'desk'); a = lambda method: r(method,'/loans/atlas','amy'); b(); assert r('DELETE','/loans/atlas','sam').status_code==403",
+      "mutants": [
+        {
+          "id": "L06-fault",
+          "old": "if loans[book][\"member\"] != member:",
+          "new": "if False:"
+        }
+      ]
+    },
+    {
+      "id": "L07",
+      "service": "library",
+      "precise": "Initially no loans, day zero, books atlas, dune and emma. Use header X-Key amy or sam. POST /loans/{book} borrows, PATCH renews and DELETE returns. POST /clock/{days} with X-Key desk advances time. Checkout of a book outside the catalog must return 404.",
+      "reference": "r = lambda method,path,key='',**kw: requests.request(method,BASE+path,headers={'X-Key':key},timeout=3,**kw); o = lambda ref='a',n=2,s='lamp',k='alice': r('POST','/orders/'+ref,k,json=dict(sku=s,units=n)); b = lambda book='atlas',k='amy': r('POST','/loans/'+book,k); t = lambda n: r('POST','/clock/'+str(n),'desk'); a = lambda method: r(method,'/loans/atlas','amy'); assert b('hamlet').status_code==404",
+      "mutants": [
+        {
+          "id": "L07-fault",
+          "old": "404, \"Unknown book\"",
+          "new": "422, \"Unknown book\""
+        }
+      ]
+    },
+    {
+      "id": "L08",
+      "service": "library",
+      "precise": "Initially no loans, day zero, books atlas, dune and emma. Use header X-Key amy or sam. POST /loans/{book} borrows, PATCH renews and DELETE returns. POST /clock/{days} with X-Key desk advances time. If Amy has borrowed atlas, Sam cannot borrow it concurrently and receives 409.",
+      "reference": "r = lambda method,path,key='',**kw: requests.request(method,BASE+path,headers={'X-Key':key},timeout=3,**kw); o = lambda ref='a',n=2,s='lamp',k='alice': r('POST','/orders/'+ref,k,json=dict(sku=s,units=n)); b = lambda book='atlas',k='amy': r('POST','/loans/'+book,k); t = lambda n: r('POST','/clock/'+str(n),'desk'); a = lambda method: r(method,'/loans/atlas','amy'); b(); assert b(k='sam').status_code==409",
+      "mutants": [
+        {
+          "id": "L08-fault",
+          "old": "if book in loans:",
+          "new": "if False:"
+        }
+      ]
+    },
+    {
+      "id": "L09",
+      "service": "library",
+      "precise": "Initially no loans, day zero, books atlas, dune and emma. Use header X-Key amy or sam. POST /loans/{book} borrows, PATCH renews and DELETE returns. POST /clock/{days} with X-Key desk advances time. A member can borrow two distinct books but a third concurrent checkout returns 409.",
+      "reference": "r = lambda method,path,key='',**kw: requests.request(method,BASE+path,headers={'X-Key':key},timeout=3,**kw); o = lambda ref='a',n=2,s='lamp',k='alice': r('POST','/orders/'+ref,k,json=dict(sku=s,units=n)); b = lambda book='atlas',k='amy': r('POST','/loans/'+book,k); t = lambda n: r('POST','/clock/'+str(n),'desk'); a = lambda method: r(method,'/loans/atlas','amy'); b(); b('dune'); assert b('emma').status_code==409",
+      "mutants": [
+        {
+          "id": "L09-fault",
+          "old": ">= 2:",
+          "new": "> 2:"
+        }
+      ]
+    },
+    {
+      "id": "L10",
+      "service": "library",
+      "precise": "Initially no loans, day zero, books atlas, dune and emma. Use header X-Key amy or sam. POST /loans/{book} borrows, PATCH renews and DELETE returns. POST /clock/{days} with X-Key desk advances time. Checkout on day three sets the due field to day seventeen.",
+      "reference": "r = lambda method,path,key='',**kw: requests.request(method,BASE+path,headers={'X-Key':key},timeout=3,**kw); o = lambda ref='a',n=2,s='lamp',k='alice': r('POST','/orders/'+ref,k,json=dict(sku=s,units=n)); b = lambda book='atlas',k='amy': r('POST','/loans/'+book,k); t = lambda n: r('POST','/clock/'+str(n),'desk'); a = lambda method: r(method,'/loans/atlas','amy'); t(3); assert b().json()['due']==17",
+      "mutants": [
+        {
+          "id": "L10-fault",
+          "old": "due=day + 14",
+          "new": "due=14"
+        }
+      ]
+    },
+    {
+      "id": "L11",
+      "service": "library",
+      "precise": "Initially no loans, day zero, books atlas, dune and emma. Use header X-Key amy or sam. POST /loans/{book} borrows, PATCH renews and DELETE returns. POST /clock/{days} with X-Key desk advances time. Only one renewal per loan is allowed. A second renewal returns 409.",
+      "reference": "r = lambda method,path,key='',**kw: requests.request(method,BASE+path,headers={'X-Key':key},timeout=3,**kw); o = lambda ref='a',n=2,s='lamp',k='alice': r('POST','/orders/'+ref,k,json=dict(sku=s,units=n)); b = lambda book='atlas',k='amy': r('POST','/loans/'+book,k); t = lambda n: r('POST','/clock/'+str(n),'desk'); a = lambda method: r(method,'/loans/atlas','amy'); b(); a('PATCH'); assert a('PATCH').status_code==409",
+      "mutants": [
+        {
+          "id": "L11-fault",
+          "old": "if loan[\"renewed\"]:",
+          "new": "if False:"
+        }
+      ]
+    },
+    {
+      "id": "L12",
+      "service": "library",
+      "precise": "Initially no loans, day zero, books atlas, dune and emma. Use header X-Key amy or sam. POST /loans/{book} borrows, PATCH renews and DELETE returns. POST /clock/{days} with X-Key desk advances time. Renewing a loan on day fifteen after checkout on day zero is overdue and returns 409.",
+      "reference": "r = lambda method,path,key='',**kw: requests.request(method,BASE+path,headers={'X-Key':key},timeout=3,**kw); o = lambda ref='a',n=2,s='lamp',k='alice': r('POST','/orders/'+ref,k,json=dict(sku=s,units=n)); b = lambda book='atlas',k='amy': r('POST','/loans/'+book,k); t = lambda n: r('POST','/clock/'+str(n),'desk'); a = lambda method: r(method,'/loans/atlas','amy'); b(); t(15); assert a('PATCH').status_code==409",
+      "mutants": [
+        {
+          "id": "L12-fault",
+          "old": "day > loan[\"due\"]",
+          "new": "day > loan[\"due\"]+1"
+        }
+      ]
+    },
+    {
+      "id": "L13",
+      "service": "library",
+      "precise": "Initially no loans, day zero, books atlas, dune and emma. Use header X-Key amy or sam. POST /loans/{book} borrows, PATCH renews and DELETE returns. POST /clock/{days} with X-Key desk advances time. Renewing a new loan extends its due field by seven days, visible on GET.",
+      "reference": "r = lambda method,path,key='',**kw: requests.request(method,BASE+path,headers={'X-Key':key},timeout=3,**kw); o = lambda ref='a',n=2,s='lamp',k='alice': r('POST','/orders/'+ref,k,json=dict(sku=s,units=n)); b = lambda book='atlas',k='amy': r('POST','/loans/'+book,k); t = lambda n: r('POST','/clock/'+str(n),'desk'); a = lambda method: r(method,'/loans/atlas','amy'); d=b().json()['due']; a('PATCH'); assert a('GET').json()['due']==d+7",
+      "mutants": [
+        {
+          "id": "L13-fault",
+          "old": "loan[\"due\"] += 7",
+          "new": "loan[\"due\"] += 1"
+        }
+      ]
+    },
+    {
+      "id": "L14",
+      "service": "library",
+      "precise": "Initially no loans, day zero, books atlas, dune and emma. Use header X-Key amy or sam. POST /loans/{book} borrows, PATCH renews and DELETE returns. POST /clock/{days} with X-Key desk advances time. After Amy returns a book, Sam can immediately borrow it with status 201.",
+      "reference": "r = lambda method,path,key='',**kw: requests.request(method,BASE+path,headers={'X-Key':key},timeout=3,**kw); o = lambda ref='a',n=2,s='lamp',k='alice': r('POST','/orders/'+ref,k,json=dict(sku=s,units=n)); b = lambda book='atlas',k='amy': r('POST','/loans/'+book,k); t = lambda n: r('POST','/clock/'+str(n),'desk'); a = lambda method: r(method,'/loans/atlas','amy'); b(); a('DELETE'); assert b(k='sam').status_code==201",
+      "mutants": [
+        {
+          "id": "L14-fault",
+          "old": "del loans[book]",
+          "new": "pass"
+        }
+      ]
+    },
+    {
+      "id": "L15",
+      "service": "library",
+      "precise": "Initially no loans, day zero, books atlas, dune and emma. Use header X-Key amy or sam. POST /loans/{book} borrows, PATCH renews and DELETE returns. POST /clock/{days} with X-Key desk advances time. A return on day seventeen for a loan made on day zero has fee six, two units per day after day fourteen.",
+      "reference": "r = lambda method,path,key='',**kw: requests.request(method,BASE+path,headers={'X-Key':key},timeout=3,**kw); o = lambda ref='a',n=2,s='lamp',k='alice': r('POST','/orders/'+ref,k,json=dict(sku=s,units=n)); b = lambda book='atlas',k='amy': r('POST','/loans/'+book,k); t = lambda n: r('POST','/clock/'+str(n),'desk'); a = lambda method: r(method,'/loans/atlas','amy'); b(); t(17); assert a('DELETE').json()['fee']==6",
+      "mutants": [
+        {
+          "id": "L15-fault",
+          "old": " * 2)",
+          "new": " * 1)"
+        }
+      ]
+    },
+    {
+      "id": "L16",
+      "service": "library",
+      "precise": "Initially no loans, day zero, books atlas, dune and emma. Use header X-Key amy or sam. POST /loans/{book} borrows, PATCH renews and DELETE returns. POST /clock/{days} with X-Key desk advances time. The return fee cannot exceed twenty units. A book borrowed on day zero and returned on day forty incurs exactly twenty.",
+      "reference": "r = lambda method,path,key='',**kw: requests.request(method,BASE+path,headers={'X-Key':key},timeout=3,**kw); o = lambda ref='a',n=2,s='lamp',k='alice': r('POST','/orders/'+ref,k,json=dict(sku=s,units=n)); b = lambda book='atlas',k='amy': r('POST','/loans/'+book,k); t = lambda n: r('POST','/clock/'+str(n),'desk'); a = lambda method: r(method,'/loans/atlas','amy'); b(); t(40); assert a('DELETE').json()['fee']==20",
+      "mutants": [
+        {
+          "id": "L16-fault",
+          "old": "min(20,",
+          "new": "min(200,"
+        }
+      ]
+    }
+  ]
+}

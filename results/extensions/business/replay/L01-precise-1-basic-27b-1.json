@@ -1,0 +1,566 @@
+{
+  "id": "L01-precise-1-basic-27b-1",
+  "case_id": "L01",
+  "source_sha256": "cf71c41aa4bdecafa223635f33aa6c75253a33284535ecfbf3b238935771b28c",
+  "reference": {
+    "status": "captured",
+    "nodes": {
+      "test_generated.py::TestCirculation::test_initial_no_loans": {
+        "setup": {
+          "nodeid": "test_generated.py::TestCirculation::test_initial_no_loans",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::TestCirculation::test_initial_no_loans",
+          "when": "call",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": true
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::TestCirculation::test_initial_no_loans",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          16
+        ]
+      },
+      "test_generated.py::TestCirculation::test_checkout_book": {
+        "setup": {
+          "nodeid": "test_generated.py::TestCirculation::test_checkout_book",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::TestCirculation::test_checkout_book",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::TestCirculation::test_checkout_book",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          24
+        ]
+      },
+      "test_generated.py::TestCirculation::test_checkout_another_book": {
+        "setup": {
+          "nodeid": "test_generated.py::TestCirculation::test_checkout_another_book",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::TestCirculation::test_checkout_another_book",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::TestCirculation::test_checkout_another_book",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          29
+        ]
+      },
+      "test_generated.py::TestCirculation::test_renew_book": {
+        "setup": {
+          "nodeid": "test_generated.py::TestCirculation::test_renew_book",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::TestCirculation::test_renew_book",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::TestCirculation::test_renew_book",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          36
+        ]
+      },
+      "test_generated.py::TestCirculation::test_return_book": {
+        "setup": {
+          "nodeid": "test_generated.py::TestCirculation::test_return_book",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::TestCirculation::test_return_book",
+          "when": "call",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": true
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::TestCirculation::test_return_book",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          43
+        ]
+      },
+      "test_generated.py::TestCirculation::test_advance_clock_as_desk": {
+        "setup": {
+          "nodeid": "test_generated.py::TestCirculation::test_advance_clock_as_desk",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::TestCirculation::test_advance_clock_as_desk",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::TestCirculation::test_advance_clock_as_desk",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          48
+        ]
+      },
+      "test_generated.py::TestCirculation::test_borrower_cannot_advance_clock": {
+        "setup": {
+          "nodeid": "test_generated.py::TestCirculation::test_borrower_cannot_advance_clock",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::TestCirculation::test_borrower_cannot_advance_clock",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::TestCirculation::test_borrower_cannot_advance_clock",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          53
+        ]
+      },
+      "test_generated.py::TestCirculation::test_borrower_cannot_advance_clock_sam": {
+        "setup": {
+          "nodeid": "test_generated.py::TestCirculation::test_borrower_cannot_advance_clock_sam",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::TestCirculation::test_borrower_cannot_advance_clock_sam",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::TestCirculation::test_borrower_cannot_advance_clock_sam",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          58
+        ]
+      },
+      "test_generated.py::TestCirculation::test_status_after_checkout": {
+        "setup": {
+          "nodeid": "test_generated.py::TestCirculation::test_status_after_checkout",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::TestCirculation::test_status_after_checkout",
+          "when": "call",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": true
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::TestCirculation::test_status_after_checkout",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          64
+        ]
+      },
+      "test_generated.py::TestCirculation::test_status_after_return": {
+        "setup": {
+          "nodeid": "test_generated.py::TestCirculation::test_status_after_return",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::TestCirculation::test_status_after_return",
+          "when": "call",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": true
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::TestCirculation::test_status_after_return",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          74
+        ]
+      }
+    },
+    "collected": 10,
+    "returncode": 1,
+    "output": "F...F...FF                                                               [100%]\n=================================== FAILURES ===================================\n____________________ TestCirculation.test_initial_no_loans _____________________\ntest_generated.py:16: in test_initial_no_loans\n    assert resp.status_code == 200\nE   assert 404 == 200\nE    +  where 404 = <Response [404]>.status_code\n_______________________ TestCirculation.test_return_book _______________________\ntest_generated.py:43: in test_return_book\n    assert resp.status_code == 200\nE   assert 403 == 200\nE    +  where 403 = <Response [403]>.status_code\n__________________ TestCirculation.test_status_after_checkout __________________\ntest_generated.py:64: in test_status_after_checkout\n    assert resp.status_code == 200\nE   assert 403 == 200\nE    +  where 403 = <Response [403]>.status_code\n___________________ TestCirculation.test_status_after_return ___________________\ntest_generated.py:74: in test_status_after_return\n    assert resp.status_code == 200\nE   assert 403 == 200\nE    +  where 403 = <Response [403]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::TestCirculation::test_initial_no_loans - assert 404...\nFAILED test_generated.py::TestCirculation::test_return_book - assert 403 == 200\nFAILED test_generated.py::TestCirculation::test_status_after_checkout - asser...\nFAILED test_generated.py::TestCirculation::test_status_after_return - assert ...\n4 failed, 6 passed in 0.12s\n"
+  },
+  "eligible_nodes": [
+    "test_generated.py::TestCirculation::test_advance_clock_as_desk",
+    "test_generated.py::TestCirculation::test_borrower_cannot_advance_clock",
+    "test_generated.py::TestCirculation::test_borrower_cannot_advance_clock_sam",
+    "test_generated.py::TestCirculation::test_checkout_another_book",
+    "test_generated.py::TestCirculation::test_checkout_book",
+    "test_generated.py::TestCirculation::test_renew_book"
+  ],
+  "mutants": [
+    {
+      "mutant_id": "L01-fault",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::TestCirculation::test_initial_no_loans": {
+            "setup": {
+              "nodeid": "test_generated.py::TestCirculation::test_initial_no_loans",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::TestCirculation::test_initial_no_loans",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::TestCirculation::test_initial_no_loans",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              16
+            ]
+          },
+          "test_generated.py::TestCirculation::test_checkout_book": {
+            "setup": {
+              "nodeid": "test_generated.py::TestCirculation::test_checkout_book",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::TestCirculation::test_checkout_book",
+              "when": "call",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::TestCirculation::test_checkout_book",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              24
+            ]
+          },
+          "test_generated.py::TestCirculation::test_checkout_another_book": {
+            "setup": {
+              "nodeid": "test_generated.py::TestCirculation::test_checkout_another_book",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::TestCirculation::test_checkout_another_book",
+              "when": "call",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::TestCirculation::test_checkout_another_book",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              29
+            ]
+          },
+          "test_generated.py::TestCirculation::test_renew_book": {
+            "setup": {
+              "nodeid": "test_generated.py::TestCirculation::test_renew_book",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::TestCirculation::test_renew_book",
+              "when": "call",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::TestCirculation::test_renew_book",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              36
+            ]
+          },
+          "test_generated.py::TestCirculation::test_return_book": {
+            "setup": {
+              "nodeid": "test_generated.py::TestCirculation::test_return_book",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::TestCirculation::test_return_book",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::TestCirculation::test_return_book",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              43
+            ]
+          },
+          "test_generated.py::TestCirculation::test_advance_clock_as_desk": {
+            "setup": {
+              "nodeid": "test_generated.py::TestCirculation::test_advance_clock_as_desk",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::TestCirculation::test_advance_clock_as_desk",
+              "when": "call",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::TestCirculation::test_advance_clock_as_desk",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              48
+            ]
+          },
+          "test_generated.py::TestCirculation::test_borrower_cannot_advance_clock": {
+            "setup": {
+              "nodeid": "test_generated.py::TestCirculation::test_borrower_cannot_advance_clock",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::TestCirculation::test_borrower_cannot_advance_clock",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::TestCirculation::test_borrower_cannot_advance_clock",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              53
+            ]
+          },
+          "test_generated.py::TestCirculation::test_borrower_cannot_advance_clock_sam": {
+            "setup": {
+              "nodeid": "test_generated.py::TestCirculation::test_borrower_cannot_advance_clock_sam",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::TestCirculation::test_borrower_cannot_advance_clock_sam",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::TestCirculation::test_borrower_cannot_advance_clock_sam",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              58
+            ]
+          },
+          "test_generated.py::TestCirculation::test_status_after_checkout": {
+            "setup": {
+              "nodeid": "test_generated.py::TestCirculation::test_status_after_checkout",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::TestCirculation::test_status_after_checkout",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::TestCirculation::test_status_after_checkout",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              64
+            ]
+          },
+          "test_generated.py::TestCirculation::test_status_after_return": {
+            "setup": {
+              "nodeid": "test_generated.py::TestCirculation::test_status_after_return",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::TestCirculation::test_status_after_return",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::TestCirculation::test_status_after_return",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              74
+            ]
+          }
+        },
+        "collected": 10,
+        "returncode": 1,
+        "output": "F...F.FFFF                                                               [100%]\n=================================== FAILURES ===================================\n____________________ TestCirculation.test_initial_no_loans _____________________\ntest_generated.py:16: in test_initial_no_loans\n    assert resp.status_code == 200\nE   assert 404 == 200\nE    +  where 404 = <Response [404]>.status_code\n_______________________ TestCirculation.test_return_book _______________________\ntest_generated.py:43: in test_return_book\n    assert resp.status_code == 200\nE   assert 403 == 200\nE    +  where 403 = <Response [403]>.status_code\n______________ TestCirculation.test_borrower_cannot_advance_clock ______________\ntest_generated.py:53: in test_borrower_cannot_advance_clock\n    assert resp.status_code == 403\nE   assert 200 == 403\nE    +  where 200 = <Response [200]>.status_code\n____________ TestCirculation.test_borrower_cannot_advance_clock_sam ____________\ntest_generated.py:58: in test_borrower_cannot_advance_clock_sam\n    assert resp.status_code == 403\nE   assert 200 == 403\nE    +  where 200 = <Response [200]>.status_code\n__________________ TestCirculation.test_status_after_checkout __________________\ntest_generated.py:64: in test_status_after_checkout\n    assert resp.status_code == 200\nE   assert 403 == 200\nE    +  where 403 = <Response [403]>.status_code\n___________________ TestCirculation.test_status_after_return ___________________\ntest_generated.py:74: in test_status_after_return\n    assert resp.status_code == 200\nE   assert 403 == 200\nE    +  where 403 = <Response [403]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::TestCirculation::test_initial_no_loans - assert 404...\nFAILED test_generated.py::TestCirculation::test_return_book - assert 403 == 200\nFAILED test_generated.py::TestCirculation::test_borrower_cannot_advance_clock\nFAILED test_generated.py::TestCirculation::test_borrower_cannot_advance_clock_sam\nFAILED test_generated.py::TestCirculation::test_status_after_checkout - asser...\nFAILED test_generated.py::TestCirculation::test_status_after_return - assert ...\n6 failed, 4 passed in 0.11s\n"
+      },
+      "detecting_nodes": [
+        "test_generated.py::TestCirculation::test_borrower_cannot_advance_clock",
+        "test_generated.py::TestCirculation::test_borrower_cannot_advance_clock_sam"
+      ]
+    }
+  ],
+  "listed_mutants": 1,
+  "strategy": "basic",
+  "model": "qwen/qwen3.8-27b",
+  "wording": "precise",
+  "service": "library",
+  "repeat": 1,
+  "generation_status": "returned",
+  "prompt_sha256": "506ac8bb635db665533eb2891f16744c21a6d8adc25118e4e35fbf7330a69b08"
+}

@@ -1,0 +1,111 @@
+{
+  "case_id": "F3",
+  "service": "fastapi_items",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 2,
+    "assertion_sites": [
+      27,
+      31,
+      32,
+      33,
+      43,
+      47,
+      48
+    ],
+    "skip_sites": 0,
+    "trace_id_present": false
+  },
+  "reference": {
+    "status": "reference_pass",
+    "counts": {
+      "passed": 2,
+      "failed": 0,
+      "skipped": 0,
+      "error": 0,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": true,
+    "assertion_sites_executed": [
+      27,
+      31,
+      32,
+      33,
+      43,
+      47,
+      48
+    ],
+    "assertion_observed": true,
+    "assertion_failure": false,
+    "returncode": 0,
+    "output": "..                                                                       [100%]\n2 passed in 0.08s\n",
+    "collected": 2
+  },
+  "mutants": [
+    {
+      "mutant_id": "F3-ignore-null",
+      "status": "assertion_failure",
+      "counts": {
+        "passed": 0,
+        "failed": 2,
+        "skipped": 0,
+        "error": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "strict_pass": false,
+      "assertion_sites_executed": [
+        27,
+        31,
+        32,
+        33,
+        43,
+        47
+      ],
+      "assertion_observed": true,
+      "assertion_failure": true,
+      "returncode": 1,
+      "output": "FF                                                                       [100%]\n=================================== FAILURES ===================================\n_______________________ test_patch_item_description_null _______________________\ntest_generated.py:33: in test_patch_item_description_null\n    assert data[\"description\"] is None\nE   AssertionError: assert 'The bartenders' is None\n__________________________ test_get_item_after_patch ___________________________\ntest_generated.py:47: in test_get_item_after_patch\n    assert data.get(\"description\") is None\nE   AssertionError: assert 'The bartenders' is None\nE    +  where 'The bartenders' = <built-in method get of dict object at 0x7ddeb2d99980>('description')\nE    +    where <built-in method get of dict object at 0x7ddeb2d99980> = {'description': 'The bartenders', 'name': 'Original Name', 'price': 62.0, 'tags': [], ...}.get\n=========================== short test summary info ============================\nFAILED test_generated.py::test_patch_item_description_null - AssertionError: ...\nFAILED test_generated.py::test_get_item_after_patch - AssertionError: assert ...\n2 failed in 0.12s\n",
+      "collected": 2
+    },
+    {
+      "mutant_id": "F3-reset-name",
+      "status": "assertion_failure",
+      "counts": {
+        "passed": 0,
+        "failed": 2,
+        "skipped": 0,
+        "error": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "strict_pass": false,
+      "assertion_sites_executed": [
+        27,
+        31,
+        43,
+        47,
+        48
+      ],
+      "assertion_observed": true,
+      "assertion_failure": true,
+      "returncode": 1,
+      "output": "FF                                                                       [100%]\n=================================== FAILURES ===================================\n_______________________ test_patch_item_description_null _______________________\ntest_generated.py:31: in test_patch_item_description_null\n    assert data.get(\"name\") == payload[\"name\"]\nE   AssertionError: assert None == 'Original Name'\nE    +  where None = <built-in method get of dict object at 0x7627dd521b40>('name')\nE    +    where <built-in method get of dict object at 0x7627dd521b40> = {'description': None, 'name': None, 'price': 62.0, 'tags': [], ...}.get\n__________________________ test_get_item_after_patch ___________________________\ntest_generated.py:48: in test_get_item_after_patch\n    assert data.get(\"name\") == \"Original Name\"\nE   AssertionError: assert None == 'Original Name'\nE    +  where None = <built-in method get of dict object at 0x7627dd33bb00>('name')\nE    +    where <built-in method get of dict object at 0x7627dd33bb00> = {'description': None, 'name': None, 'price': 62.0, 'tags': [], ...}.get\n=========================== short test summary info ============================\nFAILED test_generated.py::test_patch_item_description_null - AssertionError: ...\nFAILED test_generated.py::test_get_item_after_patch - AssertionError: assert ...\n2 failed in 0.12s\n",
+      "collected": 2
+    }
+  ],
+  "listed_mutants": 2,
+  "id": "F3-high-1-basic-120b-2",
+  "strategy": "basic",
+  "model": "openai/gpt-oss-120b",
+  "wording": "high",
+  "repeat": 2,
+  "generation_status": "returned",
+  "prompt_sha256": "5bd7d550514e9c181301b612bd9626152b800be165a1700b46514d71e6db49ff",
+  "source_sha256": "60f092f85f9eca497b600aafc102c18ef0817cd498fd0a597ac0ba32caa4ebdc"
+}

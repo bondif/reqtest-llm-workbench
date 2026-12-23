@@ -1,0 +1,57 @@
+{
+  "case_id": "F4",
+  "service": "fastapi_items",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 2,
+    "assertion_sites": [
+      48,
+      52,
+      53,
+      56,
+      57,
+      62,
+      83,
+      87,
+      88,
+      91,
+      92,
+      93
+    ],
+    "skip_sites": 0,
+    "trace_id_present": false
+  },
+  "reference": {
+    "status": "assertion_failure",
+    "counts": {
+      "passed": 0,
+      "failed": 2,
+      "skipped": 0,
+      "error": 0,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": false,
+    "assertion_sites_executed": [
+      48,
+      83
+    ],
+    "assertion_observed": true,
+    "assertion_failure": true,
+    "returncode": 1,
+    "output": "FF                                                                       [100%]\n=================================== FAILURES ===================================\n_________________ test_read_item_returns_default_tax_and_tags __________________\ntest_generated.py:48: in test_read_item_returns_default_tax_and_tags\n    assert response.status_code == 200, f\"Unexpected status {response.status_code}: {response.text}\"\nE   AssertionError: Unexpected status 500: Internal Server Error\nE   assert 500 == 200\nE    +  where 500 = <Response [500]>.status_code\n_______________ test_update_item_preserves_defaults_when_omitted _______________\ntest_generated.py:83: in test_update_item_preserves_defaults_when_omitted\n    assert resp_update.status_code == 200, f\"Update failed: {resp_update.text}\"\nE   AssertionError: Update failed: Internal Server Error\nE   assert 500 == 200\nE    +  where 500 = <Response [500]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_read_item_returns_default_tax_and_tags - Asser...\nFAILED test_generated.py::test_update_item_preserves_defaults_when_omitted - ...\n2 failed in 0.08s\n",
+    "collected": 2
+  },
+  "mutants": [],
+  "listed_mutants": 2,
+  "id": "F4-low-0-basic-120b-1",
+  "strategy": "basic",
+  "model": "openai/gpt-oss-120b",
+  "wording": "low",
+  "repeat": 1,
+  "generation_status": "returned",
+  "prompt_sha256": "1a20796ecdab4cbc9dcb729c6ab1816338e49dd25e7517c502ade878101a5472",
+  "source_sha256": "ae0d98f81ecd1cd074709efea07293d2d1d34f7ee5567892e8b19652ee963f44"
+}

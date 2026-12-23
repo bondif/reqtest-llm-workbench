@@ -1,0 +1,68 @@
+{
+  "case_id": "L12",
+  "service": "library",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 10,
+    "assertion_sites": [
+      13,
+      16,
+      24,
+      31,
+      37,
+      43,
+      49,
+      57,
+      65,
+      71,
+      85,
+      89,
+      93
+    ],
+    "skip_sites": 0,
+    "trace_id_present": false
+  },
+  "reference": {
+    "status": "assertion_failure",
+    "counts": {
+      "passed": 7,
+      "failed": 3,
+      "skipped": 0,
+      "error": 0,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": false,
+    "assertion_sites_executed": [
+      13,
+      24,
+      31,
+      37,
+      43,
+      49,
+      57,
+      65,
+      71,
+      85,
+      89,
+      93
+    ],
+    "assertion_observed": true,
+    "assertion_failure": true,
+    "returncode": 1,
+    "output": "FFF.......                                                               [100%]\n=================================== FAILURES ===================================\n____________________________ test_initial_no_loans _____________________________\ntest_generated.py:13: in test_initial_no_loans\n    assert resp.status_code == 200\nE   assert 404 == 200\nE    +  where 404 = <Response [404]>.status_code\n________________________________ test_day_zero _________________________________\ntest_generated.py:24: in test_day_zero\n    assert resp.status_code == 200\nE   assert 404 == 200\nE    +  where 404 = <Response [404]>.status_code\n_______________________________ test_books_exist _______________________________\ntest_generated.py:31: in test_books_exist\n    assert resp.status_code == 200\nE   assert 404 == 200\nE    +  where 404 = <Response [404]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_initial_no_loans - assert 404 == 200\nFAILED test_generated.py::test_day_zero - assert 404 == 200\nFAILED test_generated.py::test_books_exist - assert 404 == 200\n3 failed, 7 passed in 0.12s\n",
+    "collected": 10
+  },
+  "mutants": [],
+  "listed_mutants": 1,
+  "id": "L12-precise-1-basic-27b-1",
+  "strategy": "basic",
+  "model": "qwen/qwen3.8-27b",
+  "wording": "precise",
+  "repeat": 1,
+  "generation_status": "returned",
+  "prompt_sha256": "1aa31bf7897bc2d718513ca1f9c9ce721a773540e05635b2da55389ee4e03488",
+  "source_sha256": "060cc586a18942ea81265f5dd5395c6733b017213a05bb3dc43388f3df7d3846"
+}

@@ -1,0 +1,54 @@
+{
+  "case_id": "F1",
+  "service": "fastapi_items",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 4,
+    "assertion_sites": [
+      60,
+      63,
+      64,
+      65,
+      66,
+      82,
+      83,
+      100,
+      102,
+      117
+    ],
+    "skip_sites": 0,
+    "trace_id_present": false
+  },
+  "reference": {
+    "status": "assertion_failure",
+    "counts": {
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "error": 3,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": false,
+    "assertion_sites_executed": [
+      117
+    ],
+    "assertion_observed": true,
+    "assertion_failure": true,
+    "returncode": 1,
+    "output": "EEEF                                                                     [100%]\n==================================== ERRORS ====================================\n__________ ERROR at setup of test_patch_price_preserves_other_fields ___________\ntest_generated.py:37: in existing_item\n    return get_item(item_id)\ntest_generated.py:12: in get_item\n    resp.raise_for_status()\n/usr/local/lib/python3.11/site-packages/requests/models.py:1024: in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nE   requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: http://127.0.0.1:8000/items/item1\n_________________ ERROR at setup of test_patch_partial_update __________________\ntest_generated.py:37: in existing_item\n    return get_item(item_id)\ntest_generated.py:12: in get_item\n    resp.raise_for_status()\n/usr/local/lib/python3.11/site-packages/requests/models.py:1024: in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nE   requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: http://127.0.0.1:8000/items/item1\n__________________ ERROR at setup of test_patch_invalid_price __________________\ntest_generated.py:37: in existing_item\n    return get_item(item_id)\ntest_generated.py:12: in get_item\n    resp.raise_for_status()\n/usr/local/lib/python3.11/site-packages/requests/models.py:1024: in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nE   requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: http://127.0.0.1:8000/items/item1\n=================================== FAILURES ===================================\n_________________________ test_patch_nonexistent_item __________________________\ntest_generated.py:117: in test_patch_nonexistent_item\n    assert resp.status_code == 404, \"Expected 404 Not Found for non-existent item\"\nE   AssertionError: Expected 404 Not Found for non-existent item\nE   assert 500 == 404\nE    +  where 500 = <Response [500]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_patch_nonexistent_item - AssertionError: Expec...\nERROR test_generated.py::test_patch_price_preserves_other_fields - requests.e...\nERROR test_generated.py::test_patch_partial_update - requests.exceptions.HTTP...\nERROR test_generated.py::test_patch_invalid_price - requests.exceptions.HTTPE...\n1 failed, 3 errors in 0.11s\n",
+    "collected": 4
+  },
+  "mutants": [],
+  "listed_mutants": 2,
+  "id": "F1-low-0-basic-20b-3",
+  "strategy": "basic",
+  "model": "openai/gpt-oss-20b",
+  "wording": "low",
+  "repeat": 3,
+  "generation_status": "returned",
+  "prompt_sha256": "fe910ae355a8d115d44c2165d1850fda111678646bd712e1aa9d8e5b20c76dbf",
+  "source_sha256": "93405ebfa305f9f4ae8f4fd02ff9256931938e1da98dbe8ae90f4a8d446b1647"
+}

@@ -1,0 +1,107 @@
+{
+  "case_id": "F3",
+  "service": "fastapi_items",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 1,
+    "assertion_sites": [
+      40,
+      41,
+      57,
+      58,
+      62,
+      63,
+      67
+    ],
+    "skip_sites": 0,
+    "trace_id_present": false
+  },
+  "reference": {
+    "status": "reference_pass",
+    "counts": {
+      "passed": 1,
+      "failed": 0,
+      "skipped": 0,
+      "error": 0,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": true,
+    "assertion_sites_executed": [
+      40,
+      41,
+      57,
+      58,
+      62,
+      63,
+      67
+    ],
+    "assertion_observed": true,
+    "assertion_failure": false,
+    "returncode": 0,
+    "output": ".                                                                        [100%]\n1 passed in 0.09s\n",
+    "collected": 1
+  },
+  "mutants": [
+    {
+      "mutant_id": "F3-ignore-null",
+      "status": "assertion_failure",
+      "counts": {
+        "passed": 0,
+        "failed": 1,
+        "skipped": 0,
+        "error": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "strict_pass": false,
+      "assertion_sites_executed": [
+        40,
+        41,
+        57
+      ],
+      "assertion_observed": true,
+      "assertion_failure": true,
+      "returncode": 1,
+      "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n____________________ test_clear_description_preserves_name _____________________\ntest_generated.py:57: in test_clear_description_preserves_name\n    assert updated[\"description\"] is None\nE   AssertionError: assert 'The bartenders' is None\n=========================== short test summary info ============================\nFAILED test_generated.py::test_clear_description_preserves_name - AssertionEr...\n1 failed in 0.09s\n",
+      "collected": 1
+    },
+    {
+      "mutant_id": "F3-reset-name",
+      "status": "assertion_failure",
+      "counts": {
+        "passed": 0,
+        "failed": 1,
+        "skipped": 0,
+        "error": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "strict_pass": false,
+      "assertion_sites_executed": [
+        40,
+        41,
+        57,
+        58
+      ],
+      "assertion_observed": true,
+      "assertion_failure": true,
+      "returncode": 1,
+      "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n____________________ test_clear_description_preserves_name _____________________\ntest_generated.py:58: in test_clear_description_preserves_name\n    assert updated[\"name\"] == original[\"name\"]\nE   AssertionError: assert None == 'Bar'\n=========================== short test summary info ============================\nFAILED test_generated.py::test_clear_description_preserves_name - AssertionEr...\n1 failed in 0.09s\n",
+      "collected": 1
+    }
+  ],
+  "listed_mutants": 2,
+  "id": "F3-low-1-basic-120b-1",
+  "strategy": "basic",
+  "model": "openai/gpt-oss-120b",
+  "wording": "low",
+  "repeat": 1,
+  "generation_status": "returned",
+  "prompt_sha256": "74382b4f988c2549b1fb346e55db0dd2ae5b94b5914467434f4991161b135c37",
+  "source_sha256": "ac457cf28698730a8f4793c3509f4c397de190cb4e20f2730b576dc6eea10ebe"
+}

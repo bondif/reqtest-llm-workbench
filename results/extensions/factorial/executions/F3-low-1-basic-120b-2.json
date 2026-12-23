@@ -1,0 +1,104 @@
+{
+  "case_id": "F3",
+  "service": "fastapi_items",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 1,
+    "assertion_sites": [
+      13,
+      34,
+      38,
+      39,
+      43,
+      47,
+      48
+    ],
+    "skip_sites": 0,
+    "trace_id_present": false
+  },
+  "reference": {
+    "status": "reference_pass",
+    "counts": {
+      "passed": 1,
+      "failed": 0,
+      "skipped": 0,
+      "error": 0,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": true,
+    "assertion_sites_executed": [
+      34,
+      38,
+      39,
+      43,
+      47,
+      48
+    ],
+    "assertion_observed": true,
+    "assertion_failure": false,
+    "returncode": 0,
+    "output": ".                                                                        [100%]\n1 passed in 0.09s\n",
+    "collected": 1
+  },
+  "mutants": [
+    {
+      "mutant_id": "F3-ignore-null",
+      "status": "assertion_failure",
+      "counts": {
+        "passed": 0,
+        "failed": 1,
+        "skipped": 0,
+        "error": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "strict_pass": false,
+      "assertion_sites_executed": [
+        34,
+        38,
+        39
+      ],
+      "assertion_observed": true,
+      "assertion_failure": true,
+      "returncode": 1,
+      "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n____________________ test_clear_description_preserves_name _____________________\ntest_generated.py:39: in test_clear_description_preserves_name\n    assert updated_item.get(\"description\") is None, \"Description was not cleared\"\nE   AssertionError: Description was not cleared\nE   assert 'The bartenders' is None\nE    +  where 'The bartenders' = <built-in method get of dict object at 0x7103c7642700>('description')\nE    +    where <built-in method get of dict object at 0x7103c7642700> = {'description': 'The bartenders', 'name': 'Bar', 'price': 62.0, 'tags': [], ...}.get\n=========================== short test summary info ============================\nFAILED test_generated.py::test_clear_description_preserves_name - AssertionEr...\n1 failed in 0.09s\n",
+      "collected": 1
+    },
+    {
+      "mutant_id": "F3-reset-name",
+      "status": "assertion_failure",
+      "counts": {
+        "passed": 0,
+        "failed": 1,
+        "skipped": 0,
+        "error": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "strict_pass": false,
+      "assertion_sites_executed": [
+        34,
+        38
+      ],
+      "assertion_observed": true,
+      "assertion_failure": true,
+      "returncode": 1,
+      "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n____________________ test_clear_description_preserves_name _____________________\ntest_generated.py:38: in test_clear_description_preserves_name\n    assert updated_item.get(\"name\") == original_item.get(\"name\"), \"Name was altered\"\nE   AssertionError: Name was altered\nE   assert None == 'Bar'\nE    +  where None = <built-in method get of dict object at 0x7ac3f5942600>('name')\nE    +    where <built-in method get of dict object at 0x7ac3f5942600> = {'description': None, 'name': None, 'price': 62.0, 'tags': [], ...}.get\nE    +  and   'Bar' = <built-in method get of dict object at 0x7ac3f5794f00>('name')\nE    +    where <built-in method get of dict object at 0x7ac3f5794f00> = {'description': 'The bartenders', 'name': 'Bar', 'price': 62.0, 'tags': [], ...}.get\n=========================== short test summary info ============================\nFAILED test_generated.py::test_clear_description_preserves_name - AssertionEr...\n1 failed in 0.08s\n",
+      "collected": 1
+    }
+  ],
+  "listed_mutants": 2,
+  "id": "F3-low-1-basic-120b-2",
+  "strategy": "basic",
+  "model": "openai/gpt-oss-120b",
+  "wording": "low",
+  "repeat": 2,
+  "generation_status": "returned",
+  "prompt_sha256": "74382b4f988c2549b1fb346e55db0dd2ae5b94b5914467434f4991161b135c37",
+  "source_sha256": "9937601990ce26719e8525564818996b756437623a7920d4cfcd07703a241fe2"
+}

@@ -1,0 +1,53 @@
+{
+  "case_id": "F4",
+  "service": "fastapi_items",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 1,
+    "assertion_sites": [
+      31,
+      35,
+      36,
+      40,
+      44,
+      45,
+      46,
+      47,
+      51
+    ],
+    "skip_sites": 0,
+    "trace_id_present": false
+  },
+  "reference": {
+    "status": "assertion_failure",
+    "counts": {
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "error": 0,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": false,
+    "assertion_sites_executed": [
+      31
+    ],
+    "assertion_observed": true,
+    "assertion_failure": true,
+    "returncode": 1,
+    "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n___________________________ test_read_item_defaults ____________________________\ntest_generated.py:31: in test_read_item_defaults\n    assert patch_resp.status_code == 200, f\"PATCH failed: {patch_resp.text}\"\nE   AssertionError: PATCH failed: Internal Server Error\nE   assert 500 == 200\nE    +  where 500 = <Response [500]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_read_item_defaults - AssertionError: PATCH fai...\n1 failed in 0.08s\n",
+    "collected": 1
+  },
+  "mutants": [],
+  "listed_mutants": 2,
+  "id": "F4-low-0-basic-20b-2",
+  "strategy": "basic",
+  "model": "openai/gpt-oss-20b",
+  "wording": "low",
+  "repeat": 2,
+  "generation_status": "returned",
+  "prompt_sha256": "1a20796ecdab4cbc9dcb729c6ab1816338e49dd25e7517c502ade878101a5472",
+  "source_sha256": "e92ddbf00905267c91aeb194bfc2b844a9b1ca749965a4943baeb33d93364cf2"
+}

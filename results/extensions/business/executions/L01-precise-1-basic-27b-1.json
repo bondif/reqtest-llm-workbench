@@ -1,0 +1,66 @@
+{
+  "case_id": "L01",
+  "service": "library",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 10,
+    "assertion_sites": [
+      16,
+      19,
+      24,
+      29,
+      36,
+      43,
+      48,
+      53,
+      58,
+      64,
+      67,
+      74,
+      76
+    ],
+    "skip_sites": 0,
+    "trace_id_present": false
+  },
+  "reference": {
+    "status": "assertion_failure",
+    "counts": {
+      "passed": 6,
+      "failed": 4,
+      "skipped": 0,
+      "error": 0,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": false,
+    "assertion_sites_executed": [
+      16,
+      24,
+      29,
+      36,
+      43,
+      48,
+      53,
+      58,
+      64,
+      74
+    ],
+    "assertion_observed": true,
+    "assertion_failure": true,
+    "returncode": 1,
+    "output": "F...F...FF                                                               [100%]\n=================================== FAILURES ===================================\n____________________ TestCirculation.test_initial_no_loans _____________________\ntest_generated.py:16: in test_initial_no_loans\n    assert resp.status_code == 200\nE   assert 404 == 200\nE    +  where 404 = <Response [404]>.status_code\n_______________________ TestCirculation.test_return_book _______________________\ntest_generated.py:43: in test_return_book\n    assert resp.status_code == 200\nE   assert 403 == 200\nE    +  where 403 = <Response [403]>.status_code\n__________________ TestCirculation.test_status_after_checkout __________________\ntest_generated.py:64: in test_status_after_checkout\n    assert resp.status_code == 200\nE   assert 403 == 200\nE    +  where 403 = <Response [403]>.status_code\n___________________ TestCirculation.test_status_after_return ___________________\ntest_generated.py:74: in test_status_after_return\n    assert resp.status_code == 200\nE   assert 403 == 200\nE    +  where 403 = <Response [403]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::TestCirculation::test_initial_no_loans - assert 404...\nFAILED test_generated.py::TestCirculation::test_return_book - assert 403 == 200\nFAILED test_generated.py::TestCirculation::test_status_after_checkout - asser...\nFAILED test_generated.py::TestCirculation::test_status_after_return - assert ...\n4 failed, 6 passed in 0.14s\n",
+    "collected": 10
+  },
+  "mutants": [],
+  "listed_mutants": 1,
+  "id": "L01-precise-1-basic-27b-1",
+  "strategy": "basic",
+  "model": "qwen/qwen3.8-27b",
+  "wording": "precise",
+  "repeat": 1,
+  "generation_status": "returned",
+  "prompt_sha256": "506ac8bb635db665533eb2891f16744c21a6d8adc25118e4e35fbf7330a69b08",
+  "source_sha256": "cf71c41aa4bdecafa223635f33aa6c75253a33284535ecfbf3b238935771b28c"
+}

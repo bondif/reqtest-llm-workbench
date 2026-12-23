@@ -1,0 +1,103 @@
+{
+  "id": "L07-precise-1-published_prompt-27b-1",
+  "case_id": "L07",
+  "source_sha256": "71b212458896f7b4639282723a4fbb65edd3ffd38573a142f2439f8049312929",
+  "reference": {
+    "status": "captured",
+    "nodes": {
+      "test_generated.py::test_circulation_scenario": {
+        "setup": {
+          "nodeid": "test_generated.py::test_circulation_scenario",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_circulation_scenario",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_circulation_scenario",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          17,
+          24,
+          31,
+          38,
+          45,
+          52,
+          59,
+          66,
+          73,
+          80,
+          87,
+          94
+        ]
+      }
+    },
+    "collected": 1,
+    "returncode": 0,
+    "output": ".                                                                        [100%]\n1 passed in 0.10s\n"
+  },
+  "eligible_nodes": [
+    "test_generated.py::test_circulation_scenario"
+  ],
+  "mutants": [
+    {
+      "mutant_id": "L07-fault",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_circulation_scenario": {
+            "setup": {
+              "nodeid": "test_generated.py::test_circulation_scenario",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_circulation_scenario",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_circulation_scenario",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              17
+            ]
+          }
+        },
+        "collected": 1,
+        "returncode": 1,
+        "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n__________________________ test_circulation_scenario ___________________________\ntest_generated.py:17: in test_circulation_scenario\n    assert response.status_code == 404, f\"Expected 404 for non-existent book, got {response.status_code}\"\nE   AssertionError: Expected 404 for non-existent book, got 422\nE   assert 422 == 404\nE    +  where 422 = <Response [422]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_circulation_scenario - AssertionError: Expecte...\n1 failed in 0.08s\n"
+      },
+      "detecting_nodes": [
+        "test_generated.py::test_circulation_scenario"
+      ]
+    }
+  ],
+  "listed_mutants": 1,
+  "strategy": "published_prompt",
+  "model": "qwen/qwen3.8-27b",
+  "wording": "precise",
+  "service": "library",
+  "repeat": 1,
+  "generation_status": "returned",
+  "prompt_sha256": "5f8d00cc56e42e810cb839f449ae36a5292d9fea91b030065e61c5f9701b0e0b"
+}

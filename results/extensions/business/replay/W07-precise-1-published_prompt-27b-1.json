@@ -1,0 +1,118 @@
+{
+  "id": "W07-precise-1-published_prompt-27b-1",
+  "case_id": "W07",
+  "source_sha256": "0c1f7248b9db0bdace7cfe7b2998620575d2e854256b988c26e2338e362838c7",
+  "reference": {
+    "status": "captured",
+    "nodes": {
+      "test_generated.py::test_stock_reservation_flow": {
+        "setup": {
+          "nodeid": "test_generated.py::test_stock_reservation_flow",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_stock_reservation_flow",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_stock_reservation_flow",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          13,
+          15,
+          19,
+          21,
+          30,
+          34,
+          36,
+          45,
+          49,
+          51,
+          60,
+          67,
+          71,
+          73,
+          80,
+          84,
+          86
+        ]
+      }
+    },
+    "collected": 1,
+    "returncode": 0,
+    "output": ".                                                                        [100%]\n1 passed in 0.09s\n"
+  },
+  "eligible_nodes": [
+    "test_generated.py::test_stock_reservation_flow"
+  ],
+  "mutants": [
+    {
+      "mutant_id": "W07-fault",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_stock_reservation_flow": {
+            "setup": {
+              "nodeid": "test_generated.py::test_stock_reservation_flow",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_stock_reservation_flow",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_stock_reservation_flow",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              13,
+              15,
+              19,
+              21,
+              30,
+              34,
+              36,
+              45,
+              49,
+              51,
+              60
+            ]
+          }
+        },
+        "collected": 1,
+        "returncode": 1,
+        "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_________________________ test_stock_reservation_flow __________________________\ntest_generated.py:60: in test_stock_reservation_flow\n    assert response.status_code == 422\nE   assert 201 == 422\nE    +  where 201 = <Response [201]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_stock_reservation_flow - assert 201 == 422\n1 failed in 0.12s\n"
+      },
+      "detecting_nodes": [
+        "test_generated.py::test_stock_reservation_flow"
+      ]
+    }
+  ],
+  "listed_mutants": 1,
+  "strategy": "published_prompt",
+  "model": "qwen/qwen3.8-27b",
+  "wording": "precise",
+  "service": "warehouse",
+  "repeat": 1,
+  "generation_status": "returned",
+  "prompt_sha256": "cae8f7a0c072878b6f223cb6837623cb3429ccd0d6f47cd34fca1877a500ac3b"
+}

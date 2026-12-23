@@ -1,0 +1,119 @@
+{
+  "id": "W15-precise-1-published_prompt-27b-1",
+  "case_id": "W15",
+  "source_sha256": "d3b69fadd4ed6c1439683c66a9fca53bde1d31f050a6c03a1d2437b4c86c3a5d",
+  "reference": {
+    "status": "captured",
+    "nodes": {
+      "test_generated.py::test_stock_reservation_flow": {
+        "setup": {
+          "nodeid": "test_generated.py::test_stock_reservation_flow",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_stock_reservation_flow",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_stock_reservation_flow",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          18,
+          23,
+          29,
+          32,
+          42,
+          46,
+          49,
+          59,
+          63,
+          66,
+          72,
+          76,
+          79,
+          85,
+          89,
+          92
+        ]
+      }
+    },
+    "collected": 1,
+    "returncode": 0,
+    "output": ".                                                                        [100%]\n1 passed in 0.08s\n"
+  },
+  "eligible_nodes": [
+    "test_generated.py::test_stock_reservation_flow"
+  ],
+  "mutants": [
+    {
+      "mutant_id": "W15-fault",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_stock_reservation_flow": {
+            "setup": {
+              "nodeid": "test_generated.py::test_stock_reservation_flow",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_stock_reservation_flow",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_stock_reservation_flow",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              18,
+              23,
+              29,
+              32,
+              42,
+              46,
+              49,
+              59,
+              63,
+              66,
+              72,
+              76,
+              79
+            ]
+          }
+        },
+        "collected": 1,
+        "returncode": 1,
+        "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_________________________ test_stock_reservation_flow __________________________\ntest_generated.py:79: in test_stock_reservation_flow\n    assert lamp_stock_restored.get(\"available\", lamp_stock_restored.get(\"stock\", lamp_stock_restored.get(\"units\"))) == 8\nE   AssertionError: assert 5 == 8\nE    +  where 5 = <built-in method get of dict object at 0x799de9665140>('available', None)\nE    +    where <built-in method get of dict object at 0x799de9665140> = {'available': 5}.get\nE    +    and   None = <built-in method get of dict object at 0x799de9665140>('stock', None)\nE    +      where <built-in method get of dict object at 0x799de9665140> = {'available': 5}.get\nE    +      and   None = <built-in method get of dict object at 0x799de9665140>('units')\nE    +        where <built-in method get of dict object at 0x799de9665140> = {'available': 5}.get\n=========================== short test summary info ============================\nFAILED test_generated.py::test_stock_reservation_flow - AssertionError: asser...\n1 failed in 0.16s\n"
+      },
+      "detecting_nodes": [
+        "test_generated.py::test_stock_reservation_flow"
+      ]
+    }
+  ],
+  "listed_mutants": 1,
+  "strategy": "published_prompt",
+  "model": "qwen/qwen3.8-27b",
+  "wording": "precise",
+  "service": "warehouse",
+  "repeat": 1,
+  "generation_status": "returned",
+  "prompt_sha256": "f1e7007bf0430d3caa9f4093ab48c176fe7473b7a11d5ea2655ae6d37bc205df"
+}

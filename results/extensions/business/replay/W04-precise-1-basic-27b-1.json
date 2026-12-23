@@ -1,0 +1,584 @@
+{
+  "id": "W04-precise-1-basic-27b-1",
+  "case_id": "W04",
+  "source_sha256": "0e952bd9f5a2f81636807111f1cc6051354dc2c170b286129610b3f201a6e14b",
+  "reference": {
+    "status": "captured",
+    "nodes": {
+      "test_generated.py::test_initial_stock_lamp": {
+        "setup": {
+          "nodeid": "test_generated.py::test_initial_stock_lamp",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_initial_stock_lamp",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_initial_stock_lamp",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          9,
+          11
+        ]
+      },
+      "test_generated.py::test_initial_stock_desk": {
+        "setup": {
+          "nodeid": "test_generated.py::test_initial_stock_desk",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_initial_stock_desk",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_initial_stock_desk",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          16,
+          18
+        ]
+      },
+      "test_generated.py::test_unknown_sku_returns_404": {
+        "setup": {
+          "nodeid": "test_generated.py::test_unknown_sku_returns_404",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_unknown_sku_returns_404",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_unknown_sku_returns_404",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          23
+        ]
+      },
+      "test_generated.py::test_reserve_lamp_with_alice": {
+        "setup": {
+          "nodeid": "test_generated.py::test_reserve_lamp_with_alice",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_reserve_lamp_with_alice",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_reserve_lamp_with_alice",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          31,
+          35,
+          36
+        ]
+      },
+      "test_generated.py::test_reserve_desk_with_bob": {
+        "setup": {
+          "nodeid": "test_generated.py::test_reserve_desk_with_bob",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_reserve_desk_with_bob",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_reserve_desk_with_bob",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          44,
+          48,
+          49
+        ]
+      },
+      "test_generated.py::test_cancel_order_with_alice": {
+        "setup": {
+          "nodeid": "test_generated.py::test_cancel_order_with_alice",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_cancel_order_with_alice",
+          "when": "call",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": true
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_cancel_order_with_alice",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          59,
+          63
+        ]
+      },
+      "test_generated.py::test_cancel_order_with_bob": {
+        "setup": {
+          "nodeid": "test_generated.py::test_cancel_order_with_bob",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_cancel_order_with_bob",
+          "when": "call",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": true
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_cancel_order_with_bob",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          81,
+          85
+        ]
+      },
+      "test_generated.py::test_reserve_insufficient_stock": {
+        "setup": {
+          "nodeid": "test_generated.py::test_reserve_insufficient_stock",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_reserve_insufficient_stock",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_reserve_insufficient_stock",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          102
+        ]
+      },
+      "test_generated.py::test_get_order_with_alice": {
+        "setup": {
+          "nodeid": "test_generated.py::test_get_order_with_alice",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_get_order_with_alice",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_get_order_with_alice",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          112,
+          116
+        ]
+      },
+      "test_generated.py::test_get_order_with_bob": {
+        "setup": {
+          "nodeid": "test_generated.py::test_get_order_with_bob",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_get_order_with_bob",
+          "when": "call",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": true
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_get_order_with_bob",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          126
+        ]
+      }
+    },
+    "collected": 10,
+    "returncode": 1,
+    "output": ".....FF..F                                                               [100%]\n=================================== FAILURES ===================================\n_________________________ test_cancel_order_with_alice _________________________\ntest_generated.py:63: in test_cancel_order_with_alice\n    assert resp_stock.json()[\"available\"] == 6\nE   assert 3 == 6\n__________________________ test_cancel_order_with_bob __________________________\ntest_generated.py:85: in test_cancel_order_with_bob\n    assert resp_stock.json()[\"available\"] == 1\nE   assert 0 == 1\n___________________________ test_get_order_with_bob ____________________________\ntest_generated.py:126: in test_get_order_with_bob\n    assert resp_post.status_code == 201\nE   assert 409 == 201\nE    +  where 409 = <Response [409]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_cancel_order_with_alice - assert 3 == 6\nFAILED test_generated.py::test_cancel_order_with_bob - assert 0 == 1\nFAILED test_generated.py::test_get_order_with_bob - assert 409 == 201\n3 failed, 7 passed in 0.12s\n"
+  },
+  "eligible_nodes": [
+    "test_generated.py::test_get_order_with_alice",
+    "test_generated.py::test_initial_stock_desk",
+    "test_generated.py::test_initial_stock_lamp",
+    "test_generated.py::test_reserve_desk_with_bob",
+    "test_generated.py::test_reserve_insufficient_stock",
+    "test_generated.py::test_reserve_lamp_with_alice",
+    "test_generated.py::test_unknown_sku_returns_404"
+  ],
+  "mutants": [
+    {
+      "mutant_id": "W04-fault",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_initial_stock_lamp": {
+            "setup": {
+              "nodeid": "test_generated.py::test_initial_stock_lamp",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_initial_stock_lamp",
+              "when": "call",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_initial_stock_lamp",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              9,
+              11
+            ]
+          },
+          "test_generated.py::test_initial_stock_desk": {
+            "setup": {
+              "nodeid": "test_generated.py::test_initial_stock_desk",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_initial_stock_desk",
+              "when": "call",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_initial_stock_desk",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              16,
+              18
+            ]
+          },
+          "test_generated.py::test_unknown_sku_returns_404": {
+            "setup": {
+              "nodeid": "test_generated.py::test_unknown_sku_returns_404",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_unknown_sku_returns_404",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_unknown_sku_returns_404",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              23
+            ]
+          },
+          "test_generated.py::test_reserve_lamp_with_alice": {
+            "setup": {
+              "nodeid": "test_generated.py::test_reserve_lamp_with_alice",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_reserve_lamp_with_alice",
+              "when": "call",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_reserve_lamp_with_alice",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              31,
+              35,
+              36
+            ]
+          },
+          "test_generated.py::test_reserve_desk_with_bob": {
+            "setup": {
+              "nodeid": "test_generated.py::test_reserve_desk_with_bob",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_reserve_desk_with_bob",
+              "when": "call",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_reserve_desk_with_bob",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              44,
+              48,
+              49
+            ]
+          },
+          "test_generated.py::test_cancel_order_with_alice": {
+            "setup": {
+              "nodeid": "test_generated.py::test_cancel_order_with_alice",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_cancel_order_with_alice",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_cancel_order_with_alice",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              59,
+              63
+            ]
+          },
+          "test_generated.py::test_cancel_order_with_bob": {
+            "setup": {
+              "nodeid": "test_generated.py::test_cancel_order_with_bob",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_cancel_order_with_bob",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_cancel_order_with_bob",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              81,
+              85
+            ]
+          },
+          "test_generated.py::test_reserve_insufficient_stock": {
+            "setup": {
+              "nodeid": "test_generated.py::test_reserve_insufficient_stock",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_reserve_insufficient_stock",
+              "when": "call",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_reserve_insufficient_stock",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              102
+            ]
+          },
+          "test_generated.py::test_get_order_with_alice": {
+            "setup": {
+              "nodeid": "test_generated.py::test_get_order_with_alice",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_get_order_with_alice",
+              "when": "call",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_get_order_with_alice",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              112,
+              116
+            ]
+          },
+          "test_generated.py::test_get_order_with_bob": {
+            "setup": {
+              "nodeid": "test_generated.py::test_get_order_with_bob",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_get_order_with_bob",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_get_order_with_bob",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              126
+            ]
+          }
+        },
+        "collected": 10,
+        "returncode": 1,
+        "output": "..F..FF..F                                                               [100%]\n=================================== FAILURES ===================================\n_________________________ test_unknown_sku_returns_404 _________________________\ntest_generated.py:23: in test_unknown_sku_returns_404\n    assert resp.status_code == 404\nE   assert 500 == 404\nE    +  where 500 = <Response [500]>.status_code\n_________________________ test_cancel_order_with_alice _________________________\ntest_generated.py:63: in test_cancel_order_with_alice\n    assert resp_stock.json()[\"available\"] == 6\nE   assert 3 == 6\n__________________________ test_cancel_order_with_bob __________________________\ntest_generated.py:85: in test_cancel_order_with_bob\n    assert resp_stock.json()[\"available\"] == 1\nE   assert 0 == 1\n___________________________ test_get_order_with_bob ____________________________\ntest_generated.py:126: in test_get_order_with_bob\n    assert resp_post.status_code == 201\nE   assert 409 == 201\nE    +  where 409 = <Response [409]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_unknown_sku_returns_404 - assert 500 == 404\nFAILED test_generated.py::test_cancel_order_with_alice - assert 3 == 6\nFAILED test_generated.py::test_cancel_order_with_bob - assert 0 == 1\nFAILED test_generated.py::test_get_order_with_bob - assert 409 == 201\n4 failed, 6 passed in 0.12s\n"
+      },
+      "detecting_nodes": [
+        "test_generated.py::test_unknown_sku_returns_404"
+      ]
+    }
+  ],
+  "listed_mutants": 1,
+  "strategy": "basic",
+  "model": "qwen/qwen3.8-27b",
+  "wording": "precise",
+  "service": "warehouse",
+  "repeat": 1,
+  "generation_status": "returned",
+  "prompt_sha256": "7562982bbbcc882f9cc98442a8634b1da4bb7f00b1150ce16edb9f7ee1578a9d"
+}

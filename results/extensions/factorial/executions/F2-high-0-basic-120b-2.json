@@ -1,0 +1,52 @@
+{
+  "case_id": "F2",
+  "service": "fastapi_items",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 2,
+    "assertion_sites": [
+      16,
+      19,
+      38,
+      42,
+      43,
+      53,
+      57,
+      60
+    ],
+    "skip_sites": 0,
+    "trace_id_present": false
+  },
+  "reference": {
+    "status": "assertion_failure",
+    "counts": {
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "error": 1,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": false,
+    "assertion_sites_executed": [
+      53
+    ],
+    "assertion_observed": true,
+    "assertion_failure": true,
+    "returncode": 1,
+    "output": "EF                                                                       [100%]\n==================================== ERRORS ====================================\n________________ ERROR at setup of test_patch_item_updates_tags ________________\ntest_generated.py:16: in original_item\n    assert resp.status_code == 200, f\"Item {ITEM_ID} must exist before tests run\"\nE   AssertionError: Item 1 must exist before tests run\nE   assert 500 == 200\nE    +  where 500 = <Response [500]>.status_code\n=================================== FAILURES ===================================\n_____________________ test_get_item_reflects_updated_tags ______________________\ntest_generated.py:53: in test_get_item_reflects_updated_tags\n    assert resp.status_code == 200, f\"GET after PATCH failed: {resp.status_code}\"\nE   AssertionError: GET after PATCH failed: 500\nE   assert 500 == 200\nE    +  where 500 = <Response [500]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_get_item_reflects_updated_tags - AssertionErro...\nERROR test_generated.py::test_patch_item_updates_tags - AssertionError: Item ...\n1 failed, 1 error in 0.08s\n",
+    "collected": 2
+  },
+  "mutants": [],
+  "listed_mutants": 2,
+  "id": "F2-high-0-basic-120b-2",
+  "strategy": "basic",
+  "model": "openai/gpt-oss-120b",
+  "wording": "high",
+  "repeat": 2,
+  "generation_status": "returned",
+  "prompt_sha256": "56ba003de64710aa1977ee0d7fe56f4ca8650fd134d15c423549ad4b4ab91b4f",
+  "source_sha256": "f9bc0bbc5dc4d5eabcc159079bfa6677ceba384691752ead1f532b3c1edb4e54"
+}

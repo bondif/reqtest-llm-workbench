@@ -1,0 +1,104 @@
+{
+  "id": "L02-precise-1-published_prompt-27b-1",
+  "case_id": "L02",
+  "source_sha256": "339e2d3dd19cf77f69aa3d1cfce16e5fab07688cb34f8b6b60fdd61616b5fb9d",
+  "reference": {
+    "status": "captured",
+    "nodes": {
+      "test_generated.py::test_circulation_scenario": {
+        "setup": {
+          "nodeid": "test_generated.py::test_circulation_scenario",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_circulation_scenario",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_circulation_scenario",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          14,
+          18,
+          22,
+          26,
+          31,
+          35,
+          39,
+          43,
+          46
+        ]
+      }
+    },
+    "collected": 1,
+    "returncode": 0,
+    "output": ".                                                                        [100%]\n1 passed in 0.12s\n"
+  },
+  "eligible_nodes": [
+    "test_generated.py::test_circulation_scenario"
+  ],
+  "mutants": [
+    {
+      "mutant_id": "L02-fault",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_circulation_scenario": {
+            "setup": {
+              "nodeid": "test_generated.py::test_circulation_scenario",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_circulation_scenario",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_circulation_scenario",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              14,
+              18,
+              22,
+              26,
+              31
+            ]
+          }
+        },
+        "collected": 1,
+        "returncode": 1,
+        "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n__________________________ test_circulation_scenario ___________________________\ntest_generated.py:31: in test_circulation_scenario\n    assert response.status_code == 422, f\"Expected 422 for advancing by zero days, got {response.status_code}\"\nE   AssertionError: Expected 422 for advancing by zero days, got 200\nE   assert 200 == 422\nE    +  where 200 = <Response [200]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_circulation_scenario - AssertionError: Expecte...\n1 failed in 0.14s\n"
+      },
+      "detecting_nodes": [
+        "test_generated.py::test_circulation_scenario"
+      ]
+    }
+  ],
+  "listed_mutants": 1,
+  "strategy": "published_prompt",
+  "model": "qwen/qwen3.8-27b",
+  "wording": "precise",
+  "service": "library",
+  "repeat": 1,
+  "generation_status": "returned",
+  "prompt_sha256": "b8b2c2589d6b2e31b95a444359493913f2951e1881efb1420aa9b153df3dd7f0"
+}

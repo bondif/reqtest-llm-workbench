@@ -1,0 +1,64 @@
+{
+  "case_id": "L14",
+  "service": "library",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 6,
+    "assertion_sites": [
+      12,
+      16,
+      27,
+      35,
+      39,
+      47,
+      51,
+      57,
+      68,
+      72,
+      76
+    ],
+    "skip_sites": 0,
+    "trace_id_present": false
+  },
+  "reference": {
+    "status": "assertion_failure",
+    "counts": {
+      "passed": 5,
+      "failed": 1,
+      "skipped": 0,
+      "error": 0,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": false,
+    "assertion_sites_executed": [
+      12,
+      27,
+      35,
+      39,
+      47,
+      51,
+      57,
+      68,
+      72,
+      76
+    ],
+    "assertion_observed": true,
+    "assertion_failure": true,
+    "returncode": 1,
+    "output": "F.....                                                                   [100%]\n=================================== FAILURES ===================================\n_________________________ test_initial_state_no_loans __________________________\ntest_generated.py:12: in test_initial_state_no_loans\n    assert resp.status_code == 200\nE   assert 404 == 200\nE    +  where 404 = <Response [404]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_initial_state_no_loans - assert 404 == 200\n1 failed, 5 passed in 0.14s\n",
+    "collected": 6
+  },
+  "mutants": [],
+  "listed_mutants": 1,
+  "id": "L14-precise-1-basic-27b-1",
+  "strategy": "basic",
+  "model": "qwen/qwen3.8-27b",
+  "wording": "precise",
+  "repeat": 1,
+  "generation_status": "returned",
+  "prompt_sha256": "945fbe73d255fd58db910d93ef3943be3ca7c3b2793745267490dce1e716c121",
+  "source_sha256": "4a001b48759100402db9ad586227c6e0fb3d4812fed2c795cae455f93f50b519"
+}

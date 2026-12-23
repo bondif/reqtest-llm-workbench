@@ -1,0 +1,83 @@
+{
+  "case_id": "L03",
+  "service": "library",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 1,
+    "assertion_sites": [
+      27,
+      34,
+      55,
+      57,
+      60,
+      63,
+      72,
+      79,
+      86
+    ],
+    "skip_sites": 0,
+    "trace_id_present": false
+  },
+  "reference": {
+    "status": "reference_pass",
+    "counts": {
+      "passed": 1,
+      "failed": 0,
+      "skipped": 0,
+      "error": 0,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": true,
+    "assertion_sites_executed": [
+      27,
+      34,
+      55,
+      72,
+      79,
+      86
+    ],
+    "assertion_observed": true,
+    "assertion_failure": false,
+    "returncode": 0,
+    "output": ".                                                                        [100%]\n1 passed in 0.09s\n",
+    "collected": 1
+  },
+  "mutants": [
+    {
+      "mutant_id": "L03-fault",
+      "status": "assertion_failure",
+      "counts": {
+        "passed": 0,
+        "failed": 1,
+        "skipped": 0,
+        "error": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "strict_pass": false,
+      "assertion_sites_executed": [
+        27,
+        34,
+        55
+      ],
+      "assertion_observed": true,
+      "assertion_failure": true,
+      "returncode": 1,
+      "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_________________________ test_loan_and_clock_scenario _________________________\ntest_generated.py:55: in test_loan_and_clock_scenario\n    assert day_found, f\"Expected day 5 in response, got: {data2}\"\nE   AssertionError: Expected day 5 in response, got: {'day': 3}\nE   assert False\n=========================== short test summary info ============================\nFAILED test_generated.py::test_loan_and_clock_scenario - AssertionError: Expe...\n1 failed in 0.10s\n",
+      "collected": 1
+    }
+  ],
+  "listed_mutants": 1,
+  "id": "L03-precise-1-published_prompt-27b-1",
+  "strategy": "published_prompt",
+  "model": "qwen/qwen3.8-27b",
+  "wording": "precise",
+  "repeat": 1,
+  "generation_status": "returned",
+  "prompt_sha256": "3323556611987cf7e2a944a871ef82345a2e3e5e4fb2844037797bbb6db781e7",
+  "source_sha256": "1639b77cd4ae9e3e704e866bfe19b00b54e17194d2787c6f02dd8d308600fc93"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "F2-high-0-basic-120b-3",
+  "case_id": "F2",
+  "service": "fastapi_items",
+  "wording": "high",
+  "fixture": 0,
+  "strategy": "basic",
+  "model": "openai/gpt-oss-120b",
+  "repeat": 3,
+  "prompt": "Write an executable self-contained Python pytest suite using requests for HTTP calls. Return Python code only. Use base URL http://127.0.0.1:8000. Do not skip tests or use external configuration.\nRequirement: PATCH an existing item with tags ['sale', 'new']. A later GET must return 200, exactly those tags in order and the original nonempty description.\nOpenAPI or Swagger specification:\n{\"components\":{\"schemas\":{\"HTTPValidationError\":{\"properties\":{\"detail\":{\"items\":{\"$ref\":\"#/components/schemas/ValidationError\"},\"title\":\"Detail\",\"type\":\"array\"}},\"title\":\"HTTPValidationError\",\"type\":\"object\"},\"Item\":{\"properties\":{\"description\":{\"anyOf\":[{\"type\":\"string\"},{\"type\":\"null\"}],\"title\":\"Description\"},\"name\":{\"anyOf\":[{\"type\":\"string\"},{\"type\":\"null\"}],\"title\":\"Name\"},\"price\":{\"anyOf\":[{\"type\":\"number\"},{\"type\":\"null\"}],\"title\":\"Price\"},\"tags\":{\"default\":[],\"items\":{\"type\":\"string\"},\"title\":\"Tags\",\"type\":\"array\"},\"tax\":{\"default\":10.5,\"title\":\"Tax\",\"type\":\"number\"}},\"title\":\"Item\",\"type\":\"object\"},\"ValidationError\":{\"properties\":{\"loc\":{\"items\":{\"anyOf\":[{\"type\":\"string\"},{\"type\":\"integer\"}]},\"title\":\"Location\",\"type\":\"array\"},\"msg\":{\"title\":\"Message\",\"type\":\"string\"},\"type\":{\"title\":\"Error Type\",\"type\":\"string\"}},\"required\":[\"loc\",\"msg\",\"type\"],\"title\":\"ValidationError\",\"type\":\"object\"}}},\"info\":{\"title\":\"FastAPI\",\"version\":\"0.1.0\"},\"openapi\":\"3.1.0\",\"paths\":{\"/items/{item_id}\":{\"get\":{\"operationId\":\"read_item_items__item_id__get\",\"parameters\":[{\"in\":\"path\",\"name\":\"item_id\",\"required\":true,\"schema\":{\"title\":\"Item Id\",\"type\":\"string\"}}],\"responses\":{\"200\":{\"content\":{\"application/json\":{\"schema\":{\"$ref\":\"#/components/schemas/Item\"}}},\"description\":\"Successful Response\"},\"422\":{\"content\":{\"application/json\":{\"schema\":{\"$ref\":\"#/components/schemas/HTTPValidationError\"}}},\"description\":\"Validation Error\"}},\"summary\":\"Read Item\"},\"patch\":{\"operationId\":\"update_item_items__item_id__patch\",\"parameters\":[{\"in\":\"path\",\"name\":\"item_id\",\"required\":true,\"schema\":{\"title\":\"Item Id\",\"type\":\"string\"}}],\"requestBody\":{\"content\":{\"application/json\":{\"schema\":{\"$ref\":\"#/components/schemas/Item\"}}},\"required\":true},\"responses\":{\"200\":{\"content\":{\"application/json\":{\"schema\":{\"$ref\":\"#/components/schemas/Item\"}}},\"description\":\"Successful Response\"},\"422\":{\"content\":{\"application/json\":{\"schema\":{\"$ref\":\"#/components/schemas/HTTPValidationError\"}}},\"description\":\"Validation Error\"}},\"summary\":\"Update Item\"}}}}",
+  "prompt_sha256": "56ba003de64710aa1977ee0d7fe56f4ca8650fd134d15c423549ad4b4ab91b4f",
+  "raw": "```python\nimport pytest\nimport requests\n\nBASE_URL = \"http://127.0.0.1:8000\"\nITEM_ID = \"test-item\"  # adjust to an ID that is known to exist in the test server\n\n\ndef test_patch_item_updates_tags():\n    \"\"\"\n    PATCH the item with a new list of tags.\n    The response should contain the updated item.\n    \"\"\"\n    url = f\"{BASE_URL}/items/{ITEM_ID}\"\n    payload = {\n        \"tags\": [\"sale\", \"new\"]\n    }\n\n    response = requests.patch(url, json=payload, timeout=5)\n    assert response.status_code == 200, f\"Unexpected status {response.status_code}: {response.text}\"\n\n    data = response.json()\n    # The API returns the full item; ensure tags are exactly as sent\n    assert data.get(\"tags\") == [\"sale\", \"new\"], \"Tags were not updated correctly\"\n\n\ndef test_get_item_returns_updated_tags_and_description():\n    \"\"\"\n    After the PATCH, a GET request must return:\n      * status 200\n      * the same tags in the same order\n      * a non‑empty description (original description should be preserved)\n    \"\"\"\n    url = f\"{BASE_URL}/items/{ITEM_ID}\"\n    response = requests.get(url, timeout=5)\n    assert response.status_code == 200, f\"Unexpected status {response.status_code}: {response.text}\"\n\n    data = response.json()\n    # Verify tags\n    assert data.get(\"tags\") == [\"sale\", \"new\"], \"GET returned unexpected tags\"\n\n    # Verify description is present and non‑empty\n    description = data.get(\"description\")\n    assert isinstance(description, str) and description.strip(), \"Description is missing or empty\"\n```",
+  "metadata": {
+    "latency_seconds": 1.4564995999680832,
+    "usage": {
+      "queue_time": 0.125370116,
+      "prompt_tokens": 655,
+      "prompt_time": 0.020046594,
+      "completion_tokens": 452,
+      "completion_time": 0.618427666,
+      "total_tokens": 1107,
+      "total_time": 0.63847426,
+      "completion_tokens_details": {
+        "reasoning_tokens": 84
+      }
+    },
+    "finish_reason": "stop",
+    "message_fields": [
+      "content",
+      "reasoning",
+      "role"
+    ],
+    "reasoning_effort": "low",
+    "json_mode": false,
+    "json_schema": false,
+    "estimated_cost_usd": 0.00053707
+  },
+  "source": "import pytest\nimport requests\n\nBASE_URL = \"http://127.0.0.1:8000\"\nITEM_ID = \"test-item\"  # adjust to an ID that is known to exist in the test server\n\n\ndef test_patch_item_updates_tags():\n    \"\"\"\n    PATCH the item with a new list of tags.\n    The response should contain the updated item.\n    \"\"\"\n    url = f\"{BASE_URL}/items/{ITEM_ID}\"\n    payload = {\n        \"tags\": [\"sale\", \"new\"]\n    }\n\n    response = requests.patch(url, json=payload, timeout=5)\n    assert response.status_code == 200, f\"Unexpected status {response.status_code}: {response.text}\"\n\n    data = response.json()\n    # The API returns the full item; ensure tags are exactly as sent\n    assert data.get(\"tags\") == [\"sale\", \"new\"], \"Tags were not updated correctly\"\n\n\ndef test_get_item_returns_updated_tags_and_description():\n    \"\"\"\n    After the PATCH, a GET request must return:\n      * status 200\n      * the same tags in the same order\n      * a non‑empty description (original description should be preserved)\n    \"\"\"\n    url = f\"{BASE_URL}/items/{ITEM_ID}\"\n    response = requests.get(url, timeout=5)\n    assert response.status_code == 200, f\"Unexpected status {response.status_code}: {response.text}\"\n\n    data = response.json()\n    # Verify tags\n    assert data.get(\"tags\") == [\"sale\", \"new\"], \"GET returned unexpected tags\"\n\n    # Verify description is present and non‑empty\n    description = data.get(\"description\")\n    assert isinstance(description, str) and description.strip(), \"Description is missing or empty\"\n",
+  "timestamp_utc": "2026-12-23T22:53:05.708414+00:00",
+  "generation_status": "returned"
+}

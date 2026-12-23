@@ -1,0 +1,57 @@
+{
+  "case_id": "L06",
+  "service": "library",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 1,
+    "assertion_sites": [
+      22,
+      26,
+      30,
+      34,
+      38,
+      42,
+      46
+    ],
+    "skip_sites": 0,
+    "trace_id_present": false
+  },
+  "reference": {
+    "status": "assertion_failure",
+    "counts": {
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "error": 0,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": false,
+    "assertion_sites_executed": [
+      22,
+      26,
+      30,
+      34,
+      38,
+      42,
+      46
+    ],
+    "assertion_observed": true,
+    "assertion_failure": true,
+    "returncode": 1,
+    "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n____________________ test_loan_lifecycle_and_access_control ____________________\ntest_generated.py:46: in test_loan_lifecycle_and_access_control\n    assert response.status_code == 200, f\"Expected 200 for status check after return, got {response.status_code}: {response.text}\"\nE   AssertionError: Expected 200 for status check after return, got 404: {\"detail\":\"No loan\"}\nE   assert 404 == 200\nE    +  where 404 = <Response [404]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_loan_lifecycle_and_access_control - AssertionE...\n1 failed in 0.08s\n",
+    "collected": 1
+  },
+  "mutants": [],
+  "listed_mutants": 1,
+  "id": "L06-precise-1-published_prompt-27b-1",
+  "strategy": "published_prompt",
+  "model": "qwen/qwen3.8-27b",
+  "wording": "precise",
+  "repeat": 1,
+  "generation_status": "returned",
+  "prompt_sha256": "daa2d69e51ca87ca7020c8b910e4092cba40ee168ac4a262a13fa7246e5b8069",
+  "source_sha256": "1483635c69622c4db19dd72c087cf41ec398c4955e3a65e450757be039843352"
+}

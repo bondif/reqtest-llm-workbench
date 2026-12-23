@@ -1,0 +1,49 @@
+{
+  "id": "L09-precise-1-published_prompt-27b-1",
+  "case_id": "L09",
+  "source_sha256": "8480177818ec386fe93d55409d0586f0d741760727afadf95addcd40f4a87a32",
+  "reference": {
+    "status": "captured",
+    "nodes": {
+      "test_generated.py::test_loan_lifecycle_and_concurrent_checkout_limit": {
+        "setup": {
+          "nodeid": "test_generated.py::test_loan_lifecycle_and_concurrent_checkout_limit",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_loan_lifecycle_and_concurrent_checkout_limit",
+          "when": "call",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": true
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_loan_lifecycle_and_concurrent_checkout_limit",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          19
+        ]
+      }
+    },
+    "collected": 1,
+    "returncode": 1,
+    "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n______________ test_loan_lifecycle_and_concurrent_checkout_limit _______________\ntest_generated.py:19: in test_loan_lifecycle_and_concurrent_checkout_limit\n    assert response.status_code == 200\nE   assert 404 == 200\nE    +  where 404 = <Response [404]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_loan_lifecycle_and_concurrent_checkout_limit\n1 failed in 0.09s\n"
+  },
+  "eligible_nodes": [],
+  "mutants": [],
+  "listed_mutants": 1,
+  "strategy": "published_prompt",
+  "model": "qwen/qwen3.8-27b",
+  "wording": "precise",
+  "service": "library",
+  "repeat": 1,
+  "generation_status": "returned",
+  "prompt_sha256": "5fd419ee8e0736e4c3e521e25390616da7487b2261dc562a27d5fc054362e80c"
+}

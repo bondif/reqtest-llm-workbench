@@ -1,0 +1,527 @@
+{
+  "id": "L04-precise-1-basic-27b-1",
+  "case_id": "L04",
+  "source_sha256": "2cf1d2440a2f5e06ab5c1818fc00ddd1750636abefea463893f07e25f1d97919",
+  "reference": {
+    "status": "captured",
+    "nodes": {
+      "test_generated.py::test_initial_state_no_loans": {
+        "setup": {
+          "nodeid": "test_generated.py::test_initial_state_no_loans",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_initial_state_no_loans",
+          "when": "call",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": true
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_initial_state_no_loans",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          12
+        ]
+      },
+      "test_generated.py::test_checkout_with_valid_key": {
+        "setup": {
+          "nodeid": "test_generated.py::test_checkout_with_valid_key",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_checkout_with_valid_key",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_checkout_with_valid_key",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          22,
+          24
+        ]
+      },
+      "test_generated.py::test_checkout_with_invalid_key_returns_401": {
+        "setup": {
+          "nodeid": "test_generated.py::test_checkout_with_invalid_key_returns_401",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_checkout_with_invalid_key_returns_401",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_checkout_with_invalid_key_returns_401",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          30
+        ]
+      },
+      "test_generated.py::test_checkout_with_no_key_returns_401": {
+        "setup": {
+          "nodeid": "test_generated.py::test_checkout_with_no_key_returns_401",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_checkout_with_no_key_returns_401",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_checkout_with_no_key_returns_401",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          36
+        ]
+      },
+      "test_generated.py::test_renew_loan": {
+        "setup": {
+          "nodeid": "test_generated.py::test_renew_loan",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_renew_loan",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_renew_loan",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          43,
+          47,
+          49
+        ]
+      },
+      "test_generated.py::test_return_loan": {
+        "setup": {
+          "nodeid": "test_generated.py::test_return_loan",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_return_loan",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_return_loan",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          56,
+          60,
+          62
+        ]
+      },
+      "test_generated.py::test_advance_clock": {
+        "setup": {
+          "nodeid": "test_generated.py::test_advance_clock",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_advance_clock",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_advance_clock",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          68,
+          70
+        ]
+      },
+      "test_generated.py::test_advance_clock_with_invalid_key": {
+        "setup": {
+          "nodeid": "test_generated.py::test_advance_clock_with_invalid_key",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_advance_clock_with_invalid_key",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_advance_clock_with_invalid_key",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          78
+        ]
+      },
+      "test_generated.py::test_full_lifecycle": {
+        "setup": {
+          "nodeid": "test_generated.py::test_full_lifecycle",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_full_lifecycle",
+          "when": "call",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": true
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_full_lifecycle",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          85
+        ]
+      }
+    },
+    "collected": 9,
+    "returncode": 1,
+    "output": "F.......F                                                                [100%]\n=================================== FAILURES ===================================\n_________________________ test_initial_state_no_loans __________________________\ntest_generated.py:12: in test_initial_state_no_loans\n    assert resp.status_code == 200\nE   assert 404 == 200\nE    +  where 404 = <Response [404]>.status_code\n_____________________________ test_full_lifecycle ______________________________\ntest_generated.py:85: in test_full_lifecycle\n    assert resp.status_code == 201\nE   assert 409 == 201\nE    +  where 409 = <Response [409]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_initial_state_no_loans - assert 404 == 200\nFAILED test_generated.py::test_full_lifecycle - assert 409 == 201\n2 failed, 7 passed in 0.14s\n"
+  },
+  "eligible_nodes": [
+    "test_generated.py::test_advance_clock",
+    "test_generated.py::test_advance_clock_with_invalid_key",
+    "test_generated.py::test_checkout_with_invalid_key_returns_401",
+    "test_generated.py::test_checkout_with_no_key_returns_401",
+    "test_generated.py::test_checkout_with_valid_key",
+    "test_generated.py::test_renew_loan",
+    "test_generated.py::test_return_loan"
+  ],
+  "mutants": [
+    {
+      "mutant_id": "L04-fault",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_initial_state_no_loans": {
+            "setup": {
+              "nodeid": "test_generated.py::test_initial_state_no_loans",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_initial_state_no_loans",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_initial_state_no_loans",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              12
+            ]
+          },
+          "test_generated.py::test_checkout_with_valid_key": {
+            "setup": {
+              "nodeid": "test_generated.py::test_checkout_with_valid_key",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_checkout_with_valid_key",
+              "when": "call",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_checkout_with_valid_key",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              22,
+              24
+            ]
+          },
+          "test_generated.py::test_checkout_with_invalid_key_returns_401": {
+            "setup": {
+              "nodeid": "test_generated.py::test_checkout_with_invalid_key_returns_401",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_checkout_with_invalid_key_returns_401",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_checkout_with_invalid_key_returns_401",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              30
+            ]
+          },
+          "test_generated.py::test_checkout_with_no_key_returns_401": {
+            "setup": {
+              "nodeid": "test_generated.py::test_checkout_with_no_key_returns_401",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_checkout_with_no_key_returns_401",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_checkout_with_no_key_returns_401",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              36
+            ]
+          },
+          "test_generated.py::test_renew_loan": {
+            "setup": {
+              "nodeid": "test_generated.py::test_renew_loan",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_renew_loan",
+              "when": "call",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_renew_loan",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              43,
+              47,
+              49
+            ]
+          },
+          "test_generated.py::test_return_loan": {
+            "setup": {
+              "nodeid": "test_generated.py::test_return_loan",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_return_loan",
+              "when": "call",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_return_loan",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              56,
+              60,
+              62
+            ]
+          },
+          "test_generated.py::test_advance_clock": {
+            "setup": {
+              "nodeid": "test_generated.py::test_advance_clock",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_advance_clock",
+              "when": "call",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_advance_clock",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              68,
+              70
+            ]
+          },
+          "test_generated.py::test_advance_clock_with_invalid_key": {
+            "setup": {
+              "nodeid": "test_generated.py::test_advance_clock_with_invalid_key",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_advance_clock_with_invalid_key",
+              "when": "call",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_advance_clock_with_invalid_key",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              78
+            ]
+          },
+          "test_generated.py::test_full_lifecycle": {
+            "setup": {
+              "nodeid": "test_generated.py::test_full_lifecycle",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_full_lifecycle",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_full_lifecycle",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              85
+            ]
+          }
+        },
+        "collected": 9,
+        "returncode": 1,
+        "output": "F.FF....F                                                                [100%]\n=================================== FAILURES ===================================\n_________________________ test_initial_state_no_loans __________________________\ntest_generated.py:12: in test_initial_state_no_loans\n    assert resp.status_code == 200\nE   assert 404 == 200\nE    +  where 404 = <Response [404]>.status_code\n__________________ test_checkout_with_invalid_key_returns_401 __________________\ntest_generated.py:30: in test_checkout_with_invalid_key_returns_401\n    assert resp.status_code == 401\nE   assert 409 == 401\nE    +  where 409 = <Response [409]>.status_code\n____________________ test_checkout_with_no_key_returns_401 _____________________\ntest_generated.py:36: in test_checkout_with_no_key_returns_401\n    assert resp.status_code == 401\nE   assert 409 == 401\nE    +  where 409 = <Response [409]>.status_code\n_____________________________ test_full_lifecycle ______________________________\ntest_generated.py:85: in test_full_lifecycle\n    assert resp.status_code == 201\nE   assert 409 == 201\nE    +  where 409 = <Response [409]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_initial_state_no_loans - assert 404 == 200\nFAILED test_generated.py::test_checkout_with_invalid_key_returns_401 - assert...\nFAILED test_generated.py::test_checkout_with_no_key_returns_401 - assert 409 ...\nFAILED test_generated.py::test_full_lifecycle - assert 409 == 201\n4 failed, 5 passed in 0.13s\n"
+      },
+      "detecting_nodes": [
+        "test_generated.py::test_checkout_with_invalid_key_returns_401",
+        "test_generated.py::test_checkout_with_no_key_returns_401"
+      ]
+    }
+  ],
+  "listed_mutants": 1,
+  "strategy": "basic",
+  "model": "qwen/qwen3.8-27b",
+  "wording": "precise",
+  "service": "library",
+  "repeat": 1,
+  "generation_status": "returned",
+  "prompt_sha256": "b628c7b1521b08a4714d7b6f09a5caea50101cae91cb2a4e372da62a1fb50b5a"
+}

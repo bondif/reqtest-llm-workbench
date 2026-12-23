@@ -1,0 +1,108 @@
+{
+  "case_id": "F2",
+  "service": "fastapi_items",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 2,
+    "assertion_sites": [
+      20,
+      24,
+      28,
+      37,
+      41,
+      45
+    ],
+    "skip_sites": 0,
+    "trace_id_present": false
+  },
+  "reference": {
+    "status": "reference_pass",
+    "counts": {
+      "passed": 2,
+      "failed": 0,
+      "skipped": 0,
+      "error": 0,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": true,
+    "assertion_sites_executed": [
+      20,
+      24,
+      28,
+      37,
+      41,
+      45
+    ],
+    "assertion_observed": true,
+    "assertion_failure": false,
+    "returncode": 0,
+    "output": "..                                                                       [100%]\n2 passed in 0.05s\n",
+    "collected": 2
+  },
+  "mutants": [
+    {
+      "mutant_id": "F2-ignore-tags",
+      "status": "assertion_failure",
+      "counts": {
+        "passed": 0,
+        "failed": 2,
+        "skipped": 0,
+        "error": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "strict_pass": false,
+      "assertion_sites_executed": [
+        20,
+        24,
+        37,
+        41
+      ],
+      "assertion_observed": true,
+      "assertion_failure": true,
+      "returncode": 1,
+      "output": "FF                                                                       [100%]\n=================================== FAILURES ===================================\n_____________________________ test_patch_item_tags _____________________________\ntest_generated.py:24: in test_patch_item_tags\n    assert patch_data.get(\"tags\") == [\"sale\", \"new\"], \"Tags not updated correctly\"\nE   AssertionError: Tags not updated correctly\nE   assert [] == ['sale', 'new']\nE     \nE     Right contains 2 more items, first extra item: 'sale'\nE     Use -v to get more diff\n__________________________ test_get_item_after_patch ___________________________\ntest_generated.py:41: in test_get_item_after_patch\n    assert get_data.get(\"tags\") == [\"sale\", \"new\"], \"Tags order mismatch after PATCH\"\nE   AssertionError: Tags order mismatch after PATCH\nE   assert [] == ['sale', 'new']\nE     \nE     Right contains 2 more items, first extra item: 'sale'\nE     Use -v to get more diff\n=========================== short test summary info ============================\nFAILED test_generated.py::test_patch_item_tags - AssertionError: Tags not upd...\nFAILED test_generated.py::test_get_item_after_patch - AssertionError: Tags or...\n2 failed in 0.07s\n",
+      "collected": 2
+    },
+    {
+      "mutant_id": "F2-reset-description",
+      "status": "assertion_failure",
+      "counts": {
+        "passed": 0,
+        "failed": 2,
+        "skipped": 0,
+        "error": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "strict_pass": false,
+      "assertion_sites_executed": [
+        20,
+        24,
+        28,
+        37,
+        41,
+        45
+      ],
+      "assertion_observed": true,
+      "assertion_failure": true,
+      "returncode": 1,
+      "output": "FF                                                                       [100%]\n=================================== FAILURES ===================================\n_____________________________ test_patch_item_tags _____________________________\ntest_generated.py:28: in test_patch_item_tags\n    assert description is not None and description != \"\", \"Description was altered or empty\"\nE   AssertionError: Description was altered or empty\nE   assert (None is not None)\n__________________________ test_get_item_after_patch ___________________________\ntest_generated.py:45: in test_get_item_after_patch\n    assert description is not None and description != \"\", \"Description is missing or empty after PATCH\"\nE   AssertionError: Description is missing or empty after PATCH\nE   assert (None is not None)\n=========================== short test summary info ============================\nFAILED test_generated.py::test_patch_item_tags - AssertionError: Description ...\nFAILED test_generated.py::test_get_item_after_patch - AssertionError: Descrip...\n2 failed in 0.10s\n",
+      "collected": 2
+    }
+  ],
+  "listed_mutants": 2,
+  "id": "F2-high-1-basic-20b-3",
+  "strategy": "basic",
+  "model": "openai/gpt-oss-20b",
+  "wording": "high",
+  "repeat": 3,
+  "generation_status": "returned",
+  "prompt_sha256": "f0cb2013ac0dcf2bc6eed8f83c0db2ae731a58f1dd992eab9f7ef334af746cc0",
+  "source_sha256": "f3ac3bf04e6448fef2ce3b459f980dc6b1155608c413012d855cb850433300c5"
+}

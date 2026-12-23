@@ -1,0 +1,49 @@
+{
+  "id": "L14-precise-1-published_prompt-27b-1",
+  "case_id": "L14",
+  "source_sha256": "24a9d5249eb010319d065c3f5ba33f62ad02116974bfc9c9ba2d9292c58ce452",
+  "reference": {
+    "status": "captured",
+    "nodes": {
+      "test_generated.py::test_loan_lifecycle_amy_returns_sam_borrows": {
+        "setup": {
+          "nodeid": "test_generated.py::test_loan_lifecycle_amy_returns_sam_borrows",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_loan_lifecycle_amy_returns_sam_borrows",
+          "when": "call",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": true
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_loan_lifecycle_amy_returns_sam_borrows",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          19
+        ]
+      }
+    },
+    "collected": 1,
+    "returncode": 1,
+    "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_________________ test_loan_lifecycle_amy_returns_sam_borrows __________________\ntest_generated.py:19: in test_loan_lifecycle_amy_returns_sam_borrows\n    assert response.status_code == 200, f\"Expected 200 for GET /loans/{book}, got {response.status_code}\"\nE   AssertionError: Expected 200 for GET /loans/atlas, got 404\nE   assert 404 == 200\nE    +  where 404 = <Response [404]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_loan_lifecycle_amy_returns_sam_borrows - Asser...\n1 failed in 0.10s\n"
+  },
+  "eligible_nodes": [],
+  "mutants": [],
+  "listed_mutants": 1,
+  "strategy": "published_prompt",
+  "model": "qwen/qwen3.8-27b",
+  "wording": "precise",
+  "service": "library",
+  "repeat": 1,
+  "generation_status": "returned",
+  "prompt_sha256": "b490b3e828fb553f5e25ac95882a7822c62f7fd43c6b98830bbbabafa34c1c43"
+}

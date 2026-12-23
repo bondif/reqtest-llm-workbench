@@ -1,0 +1,756 @@
+{
+  "id": "W05-precise-1-basic-27b-1",
+  "case_id": "W05",
+  "source_sha256": "d0a1c8bec892b27138284c889546dcc0735b8b051fd2cc04297ef6d19ea14054",
+  "reference": {
+    "status": "captured",
+    "nodes": {
+      "test_generated.py::test_initial_stock": {
+        "setup": {
+          "nodeid": "test_generated.py::test_initial_stock",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_initial_stock",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_initial_stock",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          11,
+          16,
+          22,
+          25
+        ]
+      },
+      "test_generated.py::test_create_order_and_reserve_stock": {
+        "setup": {
+          "nodeid": "test_generated.py::test_create_order_and_reserve_stock",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_create_order_and_reserve_stock",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_create_order_and_reserve_stock",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          37,
+          41,
+          44
+        ]
+      },
+      "test_generated.py::test_duplicate_order_reference_returns_409": {
+        "setup": {
+          "nodeid": "test_generated.py::test_duplicate_order_reference_returns_409",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_duplicate_order_reference_returns_409",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_duplicate_order_reference_returns_409",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          57,
+          61
+        ]
+      },
+      "test_generated.py::test_cancel_order_releases_stock": {
+        "setup": {
+          "nodeid": "test_generated.py::test_cancel_order_releases_stock",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_cancel_order_releases_stock",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_cancel_order_releases_stock",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          72,
+          76,
+          85,
+          89,
+          96
+        ]
+      },
+      "test_generated.py::test_order_with_insufficient_stock": {
+        "setup": {
+          "nodeid": "test_generated.py::test_order_with_insufficient_stock",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_order_with_insufficient_stock",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_order_with_insufficient_stock",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          107
+        ]
+      },
+      "test_generated.py::test_order_with_invalid_sku": {
+        "setup": {
+          "nodeid": "test_generated.py::test_order_with_invalid_sku",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_order_with_invalid_sku",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_order_with_invalid_sku",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          117
+        ]
+      },
+      "test_generated.py::test_order_with_zero_units": {
+        "setup": {
+          "nodeid": "test_generated.py::test_order_with_zero_units",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_order_with_zero_units",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_order_with_zero_units",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          127
+        ]
+      },
+      "test_generated.py::test_order_with_negative_units": {
+        "setup": {
+          "nodeid": "test_generated.py::test_order_with_negative_units",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_order_with_negative_units",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_order_with_negative_units",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          137
+        ]
+      },
+      "test_generated.py::test_get_order": {
+        "setup": {
+          "nodeid": "test_generated.py::test_get_order",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_get_order",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_get_order",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          148,
+          152,
+          154,
+          155
+        ]
+      },
+      "test_generated.py::test_get_nonexistent_order": {
+        "setup": {
+          "nodeid": "test_generated.py::test_get_nonexistent_order",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_get_nonexistent_order",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_get_nonexistent_order",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          164
+        ]
+      },
+      "test_generated.py::test_delete_nonexistent_order": {
+        "setup": {
+          "nodeid": "test_generated.py::test_delete_nonexistent_order",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_delete_nonexistent_order",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_delete_nonexistent_order",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          173
+        ]
+      },
+      "test_generated.py::test_different_users_can_create_orders": {
+        "setup": {
+          "nodeid": "test_generated.py::test_different_users_can_create_orders",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_different_users_can_create_orders",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_different_users_can_create_orders",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          186,
+          189
+        ]
+      },
+      "test_generated.py::test_stock_after_multiple_operations": {
+        "setup": {
+          "nodeid": "test_generated.py::test_stock_after_multiple_operations",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_stock_after_multiple_operations",
+          "when": "call",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": true
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_stock_after_multiple_operations",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          210
+        ]
+      }
+    },
+    "collected": 13,
+    "returncode": 1,
+    "output": "............F                                                            [100%]\n=================================== FAILURES ===================================\n_____________________ test_stock_after_multiple_operations _____________________\ntest_generated.py:210: in test_stock_after_multiple_operations\n    assert resp1.status_code == 201\nE   assert 409 == 201\nE    +  where 409 = <Response [409]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_stock_after_multiple_operations - assert 409 =...\n1 failed, 12 passed in 0.13s\n"
+  },
+  "eligible_nodes": [
+    "test_generated.py::test_cancel_order_releases_stock",
+    "test_generated.py::test_create_order_and_reserve_stock",
+    "test_generated.py::test_delete_nonexistent_order",
+    "test_generated.py::test_different_users_can_create_orders",
+    "test_generated.py::test_duplicate_order_reference_returns_409",
+    "test_generated.py::test_get_nonexistent_order",
+    "test_generated.py::test_get_order",
+    "test_generated.py::test_initial_stock",
+    "test_generated.py::test_order_with_insufficient_stock",
+    "test_generated.py::test_order_with_invalid_sku",
+    "test_generated.py::test_order_with_negative_units",
+    "test_generated.py::test_order_with_zero_units"
+  ],
+  "mutants": [
+    {
+      "mutant_id": "W05-fault",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_initial_stock": {
+            "setup": {
+              "nodeid": "test_generated.py::test_initial_stock",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_initial_stock",
+              "when": "call",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_initial_stock",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              11,
+              16,
+              22,
+              25
+            ]
+          },
+          "test_generated.py::test_create_order_and_reserve_stock": {
+            "setup": {
+              "nodeid": "test_generated.py::test_create_order_and_reserve_stock",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_create_order_and_reserve_stock",
+              "when": "call",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_create_order_and_reserve_stock",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              37,
+              41,
+              44
+            ]
+          },
+          "test_generated.py::test_duplicate_order_reference_returns_409": {
+            "setup": {
+              "nodeid": "test_generated.py::test_duplicate_order_reference_returns_409",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_duplicate_order_reference_returns_409",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_duplicate_order_reference_returns_409",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              57,
+              61
+            ]
+          },
+          "test_generated.py::test_cancel_order_releases_stock": {
+            "setup": {
+              "nodeid": "test_generated.py::test_cancel_order_releases_stock",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_cancel_order_releases_stock",
+              "when": "call",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_cancel_order_releases_stock",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              72,
+              76,
+              85,
+              89,
+              96
+            ]
+          },
+          "test_generated.py::test_order_with_insufficient_stock": {
+            "setup": {
+              "nodeid": "test_generated.py::test_order_with_insufficient_stock",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_order_with_insufficient_stock",
+              "when": "call",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_order_with_insufficient_stock",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              107
+            ]
+          },
+          "test_generated.py::test_order_with_invalid_sku": {
+            "setup": {
+              "nodeid": "test_generated.py::test_order_with_invalid_sku",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_order_with_invalid_sku",
+              "when": "call",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_order_with_invalid_sku",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              117
+            ]
+          },
+          "test_generated.py::test_order_with_zero_units": {
+            "setup": {
+              "nodeid": "test_generated.py::test_order_with_zero_units",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_order_with_zero_units",
+              "when": "call",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_order_with_zero_units",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              127
+            ]
+          },
+          "test_generated.py::test_order_with_negative_units": {
+            "setup": {
+              "nodeid": "test_generated.py::test_order_with_negative_units",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_order_with_negative_units",
+              "when": "call",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_order_with_negative_units",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              137
+            ]
+          },
+          "test_generated.py::test_get_order": {
+            "setup": {
+              "nodeid": "test_generated.py::test_get_order",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_get_order",
+              "when": "call",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_get_order",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              148,
+              152,
+              154,
+              155
+            ]
+          },
+          "test_generated.py::test_get_nonexistent_order": {
+            "setup": {
+              "nodeid": "test_generated.py::test_get_nonexistent_order",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_get_nonexistent_order",
+              "when": "call",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_get_nonexistent_order",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              164
+            ]
+          },
+          "test_generated.py::test_delete_nonexistent_order": {
+            "setup": {
+              "nodeid": "test_generated.py::test_delete_nonexistent_order",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_delete_nonexistent_order",
+              "when": "call",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_delete_nonexistent_order",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              173
+            ]
+          },
+          "test_generated.py::test_different_users_can_create_orders": {
+            "setup": {
+              "nodeid": "test_generated.py::test_different_users_can_create_orders",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_different_users_can_create_orders",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_different_users_can_create_orders",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              186,
+              189
+            ]
+          },
+          "test_generated.py::test_stock_after_multiple_operations": {
+            "setup": {
+              "nodeid": "test_generated.py::test_stock_after_multiple_operations",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_stock_after_multiple_operations",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_stock_after_multiple_operations",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              210
+            ]
+          }
+        },
+        "collected": 13,
+        "returncode": 1,
+        "output": "..F........FF                                                            [100%]\n=================================== FAILURES ===================================\n__________________ test_duplicate_order_reference_returns_409 __________________\ntest_generated.py:61: in test_duplicate_order_reference_returns_409\n    assert resp2.status_code == 409\nE   assert 201 == 409\nE    +  where 201 = <Response [201]>.status_code\n____________________ test_different_users_can_create_orders ____________________\ntest_generated.py:189: in test_different_users_can_create_orders\n    assert resp_bob.status_code == 201\nE   assert 409 == 201\nE    +  where 409 = <Response [409]>.status_code\n_____________________ test_stock_after_multiple_operations _____________________\ntest_generated.py:210: in test_stock_after_multiple_operations\n    assert resp1.status_code == 201\nE   assert 409 == 201\nE    +  where 409 = <Response [409]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_duplicate_order_reference_returns_409 - assert...\nFAILED test_generated.py::test_different_users_can_create_orders - assert 409...\nFAILED test_generated.py::test_stock_after_multiple_operations - assert 409 =...\n3 failed, 10 passed in 0.14s\n"
+      },
+      "detecting_nodes": [
+        "test_generated.py::test_different_users_can_create_orders",
+        "test_generated.py::test_duplicate_order_reference_returns_409"
+      ]
+    }
+  ],
+  "listed_mutants": 1,
+  "strategy": "basic",
+  "model": "qwen/qwen3.8-27b",
+  "wording": "precise",
+  "service": "warehouse",
+  "repeat": 1,
+  "generation_status": "returned",
+  "prompt_sha256": "49519f143c9a699679ffec2177b425c33b2830bd4aa9f718a3cf7e297d0f060e"
+}

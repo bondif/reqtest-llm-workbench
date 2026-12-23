@@ -1,0 +1,41 @@
+{
+  "id": "F4-high-0-basic-20b-2",
+  "case_id": "F4",
+  "service": "fastapi_items",
+  "wording": "high",
+  "fixture": 0,
+  "strategy": "basic",
+  "model": "openai/gpt-oss-20b",
+  "repeat": 2,
+  "prompt": "Write an executable self-contained Python pytest suite using requests for HTTP calls. Return Python code only. Use base URL http://127.0.0.1:8000. Do not skip tests or use external configuration.\nRequirement: GET an item created without tax or tags. The response must be HTTP 200 with tax 10.5 and tags equal to the empty list.\nOpenAPI or Swagger specification:\n{\"components\":{\"schemas\":{\"HTTPValidationError\":{\"properties\":{\"detail\":{\"items\":{\"$ref\":\"#/components/schemas/ValidationError\"},\"title\":\"Detail\",\"type\":\"array\"}},\"title\":\"HTTPValidationError\",\"type\":\"object\"},\"Item\":{\"properties\":{\"description\":{\"anyOf\":[{\"type\":\"string\"},{\"type\":\"null\"}],\"title\":\"Description\"},\"name\":{\"anyOf\":[{\"type\":\"string\"},{\"type\":\"null\"}],\"title\":\"Name\"},\"price\":{\"anyOf\":[{\"type\":\"number\"},{\"type\":\"null\"}],\"title\":\"Price\"},\"tags\":{\"default\":[],\"items\":{\"type\":\"string\"},\"title\":\"Tags\",\"type\":\"array\"},\"tax\":{\"default\":10.5,\"title\":\"Tax\",\"type\":\"number\"}},\"title\":\"Item\",\"type\":\"object\"},\"ValidationError\":{\"properties\":{\"loc\":{\"items\":{\"anyOf\":[{\"type\":\"string\"},{\"type\":\"integer\"}]},\"title\":\"Location\",\"type\":\"array\"},\"msg\":{\"title\":\"Message\",\"type\":\"string\"},\"type\":{\"title\":\"Error Type\",\"type\":\"string\"}},\"required\":[\"loc\",\"msg\",\"type\"],\"title\":\"ValidationError\",\"type\":\"object\"}}},\"info\":{\"title\":\"FastAPI\",\"version\":\"0.1.0\"},\"openapi\":\"3.1.0\",\"paths\":{\"/items/{item_id}\":{\"get\":{\"operationId\":\"read_item_items__item_id__get\",\"parameters\":[{\"in\":\"path\",\"name\":\"item_id\",\"required\":true,\"schema\":{\"title\":\"Item Id\",\"type\":\"string\"}}],\"responses\":{\"200\":{\"content\":{\"application/json\":{\"schema\":{\"$ref\":\"#/components/schemas/Item\"}}},\"description\":\"Successful Response\"},\"422\":{\"content\":{\"application/json\":{\"schema\":{\"$ref\":\"#/components/schemas/HTTPValidationError\"}}},\"description\":\"Validation Error\"}},\"summary\":\"Read Item\"},\"patch\":{\"operationId\":\"update_item_items__item_id__patch\",\"parameters\":[{\"in\":\"path\",\"name\":\"item_id\",\"required\":true,\"schema\":{\"title\":\"Item Id\",\"type\":\"string\"}}],\"requestBody\":{\"content\":{\"application/json\":{\"schema\":{\"$ref\":\"#/components/schemas/Item\"}}},\"required\":true},\"responses\":{\"200\":{\"content\":{\"application/json\":{\"schema\":{\"$ref\":\"#/components/schemas/Item\"}}},\"description\":\"Successful Response\"},\"422\":{\"content\":{\"application/json\":{\"schema\":{\"$ref\":\"#/components/schemas/HTTPValidationError\"}}},\"description\":\"Validation Error\"}},\"summary\":\"Update Item\"}}}}",
+  "prompt_sha256": "66eaa886ac5bb00fe7ab4cdacc91c7d2f50222a52f913b4813f1498972c93be9",
+  "raw": "```python\n# test_items.py\nimport pytest\nimport requests\n\nBASE_URL = \"http://127.0.0.1:8000\"\n\n@pytest.fixture(scope=\"module\")\ndef item_id():\n    \"\"\"\n    Return an item id that is expected to exist on the test server.\n    The test server must have an item with this id pre‑populated.\n    \"\"\"\n    return \"1\"\n\ndef test_get_item_without_tax_or_tags(item_id):\n    \"\"\"\n    GET an item that was created without tax or tags.\n    The response must be HTTP 200 with tax 10.5 and tags equal to the empty list.\n    \"\"\"\n    url = f\"{BASE_URL}/items/{item_id}\"\n    response = requests.get(url)\n\n    # Assert status code\n    assert response.status_code == 200, f\"Expected 200, got {response.status_code}\"\n\n    # Parse JSON\n    data = response.json()\n\n    # Assert required fields exist\n    assert \"tax\" in data, \"Response JSON missing 'tax' field\"\n    assert \"tags\" in data, \"Response JSON missing 'tags' field\"\n\n    # Assert tax value\n    assert data[\"tax\"] == 10.5, f\"Expected tax 10.5, got {data['tax']}\"\n\n    # Assert tags list is empty\n    assert isinstance(data[\"tags\"], list), \"'tags' should be a list\"\n    assert data[\"tags\"] == [], f\"Expected empty tags list, got {data['tags']}\"\n```",
+  "metadata": {
+    "latency_seconds": 1.1382134999148548,
+    "usage": {
+      "queue_time": 0.122402817,
+      "prompt_tokens": 653,
+      "prompt_time": 0.036325103,
+      "completion_tokens": 367,
+      "completion_time": 0.37633233,
+      "total_tokens": 1020,
+      "total_time": 0.412657433,
+      "completion_tokens_details": {
+        "reasoning_tokens": 47
+      }
+    },
+    "finish_reason": "stop",
+    "message_fields": [
+      "content",
+      "reasoning",
+      "role"
+    ],
+    "reasoning_effort": "low",
+    "json_mode": false,
+    "json_schema": false,
+    "estimated_cost_usd": 0.00024312999999999998
+  },
+  "source": "# test_items.py\nimport pytest\nimport requests\n\nBASE_URL = \"http://127.0.0.1:8000\"\n\n@pytest.fixture(scope=\"module\")\ndef item_id():\n    \"\"\"\n    Return an item id that is expected to exist on the test server.\n    The test server must have an item with this id pre‑populated.\n    \"\"\"\n    return \"1\"\n\ndef test_get_item_without_tax_or_tags(item_id):\n    \"\"\"\n    GET an item that was created without tax or tags.\n    The response must be HTTP 200 with tax 10.5 and tags equal to the empty list.\n    \"\"\"\n    url = f\"{BASE_URL}/items/{item_id}\"\n    response = requests.get(url)\n\n    # Assert status code\n    assert response.status_code == 200, f\"Expected 200, got {response.status_code}\"\n\n    # Parse JSON\n    data = response.json()\n\n    # Assert required fields exist\n    assert \"tax\" in data, \"Response JSON missing 'tax' field\"\n    assert \"tags\" in data, \"Response JSON missing 'tags' field\"\n\n    # Assert tax value\n    assert data[\"tax\"] == 10.5, f\"Expected tax 10.5, got {data['tax']}\"\n\n    # Assert tags list is empty\n    assert isinstance(data[\"tags\"], list), \"'tags' should be a list\"\n    assert data[\"tags\"] == [], f\"Expected empty tags list, got {data['tags']}\"\n",
+  "timestamp_utc": "2026-12-23T22:54:02.272491+00:00",
+  "generation_status": "returned"
+}

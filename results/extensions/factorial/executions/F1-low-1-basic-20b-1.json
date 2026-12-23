@@ -1,0 +1,115 @@
+{
+  "case_id": "F1",
+  "service": "fastapi_items",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 2,
+    "assertion_sites": [
+      14,
+      16,
+      24,
+      36,
+      40,
+      45,
+      49,
+      51,
+      54
+    ],
+    "skip_sites": 0,
+    "trace_id_present": false
+  },
+  "reference": {
+    "status": "reference_pass",
+    "counts": {
+      "passed": 2,
+      "failed": 0,
+      "skipped": 0,
+      "error": 0,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": true,
+    "assertion_sites_executed": [
+      14,
+      16,
+      24,
+      36,
+      40,
+      45,
+      49,
+      51,
+      54
+    ],
+    "assertion_observed": true,
+    "assertion_failure": false,
+    "returncode": 0,
+    "output": "..                                                                       [100%]\n=============================== warnings summary ===============================\ntest_generated.py::test_get_item\n  /usr/local/lib/python3.11/site-packages/_pytest/python.py:163: PytestReturnNotNoneWarning: Expected None, but test_generated.py::test_get_item returned {'name': 'Bar', 'description': 'The bartenders', 'price': 62.0, 'tax': 20.2, 'tags': []}, which will be an error in a future version of pytest.  Did you mean to use `assert` instead of `return`?\n    warnings.warn(\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n2 passed, 1 warning in 0.07s\n",
+    "collected": 2
+  },
+  "mutants": [
+    {
+      "mutant_id": "F1-ignore-price",
+      "status": "assertion_failure",
+      "counts": {
+        "passed": 1,
+        "failed": 1,
+        "skipped": 0,
+        "error": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "strict_pass": false,
+      "assertion_sites_executed": [
+        14,
+        16,
+        24,
+        36,
+        40
+      ],
+      "assertion_observed": true,
+      "assertion_failure": true,
+      "returncode": 1,
+      "output": ".F                                                                       [100%]\n=================================== FAILURES ===================================\n____________________________ test_update_item_price ____________________________\ntest_generated.py:40: in test_update_item_price\n    assert updated.get(\"price\") == new_price, \"Price did not update\"\nE   AssertionError: Price did not update\nE   assert 62.0 == 63.23\nE    +  where 62.0 = <built-in method get of dict object at 0x7ac6801adec0>('price')\nE    +    where <built-in method get of dict object at 0x7ac6801adec0> = {'description': 'The bartenders', 'name': 'Bar', 'price': 62.0, 'tags': [], ...}.get\n=============================== warnings summary ===============================\ntest_generated.py::test_get_item\n  /usr/local/lib/python3.11/site-packages/_pytest/python.py:163: PytestReturnNotNoneWarning: Expected None, but test_generated.py::test_get_item returned {'name': 'Bar', 'description': 'The bartenders', 'price': 62.0, 'tax': 20.2, 'tags': []}, which will be an error in a future version of pytest.  Did you mean to use `assert` instead of `return`?\n    warnings.warn(\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ============================\nFAILED test_generated.py::test_update_item_price - AssertionError: Price did ...\n1 failed, 1 passed, 1 warning in 0.11s\n",
+      "collected": 2
+    },
+    {
+      "mutant_id": "F1-reset-omitted",
+      "status": "assertion_failure",
+      "counts": {
+        "passed": 1,
+        "failed": 1,
+        "skipped": 0,
+        "error": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "strict_pass": false,
+      "assertion_sites_executed": [
+        14,
+        16,
+        24,
+        36,
+        40,
+        45
+      ],
+      "assertion_observed": true,
+      "assertion_failure": true,
+      "returncode": 1,
+      "output": ".F                                                                       [100%]\n=================================== FAILURES ===================================\n____________________________ test_update_item_price ____________________________\ntest_generated.py:45: in test_update_item_price\n    assert updated.get(key) == original.get(key), f\"Field '{key}' changed\"\nE   AssertionError: Field 'name' changed\nE   assert None == 'Bar'\nE    +  where None = <built-in method get of dict object at 0x7c535f96e240>('name')\nE    +    where <built-in method get of dict object at 0x7c535f96e240> = {'description': None, 'name': None, 'price': 63.23, 'tags': [], ...}.get\nE    +  and   'Bar' = <built-in method get of dict object at 0x7c535f96dc40>('name')\nE    +    where <built-in method get of dict object at 0x7c535f96dc40> = {'description': 'The bartenders', 'name': 'Bar', 'price': 62.0, 'tags': [], ...}.get\n=============================== warnings summary ===============================\ntest_generated.py::test_get_item\n  /usr/local/lib/python3.11/site-packages/_pytest/python.py:163: PytestReturnNotNoneWarning: Expected None, but test_generated.py::test_get_item returned {'name': 'Bar', 'description': 'The bartenders', 'price': 62.0, 'tax': 20.2, 'tags': []}, which will be an error in a future version of pytest.  Did you mean to use `assert` instead of `return`?\n    warnings.warn(\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ============================\nFAILED test_generated.py::test_update_item_price - AssertionError: Field 'nam...\n1 failed, 1 passed, 1 warning in 0.08s\n",
+      "collected": 2
+    }
+  ],
+  "listed_mutants": 2,
+  "id": "F1-low-1-basic-20b-1",
+  "strategy": "basic",
+  "model": "openai/gpt-oss-20b",
+  "wording": "low",
+  "repeat": 1,
+  "generation_status": "returned",
+  "prompt_sha256": "df97fca45662febdc70de0aa7d4d97f4fe7f3fbfb7e5ee0539052f74912e7cfb",
+  "source_sha256": "1a813ebca1be2a83bf0448ff3655f1d40ad3a215ebfe60d8d3120c554aae1c63"
+}

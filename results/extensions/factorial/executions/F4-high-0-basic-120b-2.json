@@ -1,0 +1,54 @@
+{
+  "case_id": "F4",
+  "service": "fastapi_items",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 2,
+    "assertion_sites": [
+      29,
+      33,
+      34,
+      44,
+      48,
+      49,
+      52,
+      53,
+      54
+    ],
+    "skip_sites": 0,
+    "trace_id_present": false
+  },
+  "reference": {
+    "status": "assertion_failure",
+    "counts": {
+      "passed": 0,
+      "failed": 2,
+      "skipped": 0,
+      "error": 0,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": false,
+    "assertion_sites_executed": [
+      29,
+      44
+    ],
+    "assertion_observed": true,
+    "assertion_failure": true,
+    "returncode": 1,
+    "output": "FF                                                                       [100%]\n=================================== FAILURES ===================================\n____________________ test_create_item_without_tax_and_tags _____________________\ntest_generated.py:29: in test_create_item_without_tax_and_tags\n    assert response.status_code == 200, f\"Unexpected status {response.status_code}: {response.text}\"\nE   AssertionError: Unexpected status 500: Internal Server Error\nE   assert 500 == 200\nE    +  where 500 = <Response [500]>.status_code\n______________________ test_get_item_and_verify_defaults _______________________\ntest_generated.py:44: in test_get_item_and_verify_defaults\n    assert response.status_code == 200, f\"GET failed with status {response.status_code}: {response.text}\"\nE   AssertionError: GET failed with status 500: Internal Server Error\nE   assert 500 == 200\nE    +  where 500 = <Response [500]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_create_item_without_tax_and_tags - AssertionEr...\nFAILED test_generated.py::test_get_item_and_verify_defaults - AssertionError:...\n2 failed in 0.09s\n",
+    "collected": 2
+  },
+  "mutants": [],
+  "listed_mutants": 2,
+  "id": "F4-high-0-basic-120b-2",
+  "strategy": "basic",
+  "model": "openai/gpt-oss-120b",
+  "wording": "high",
+  "repeat": 2,
+  "generation_status": "returned",
+  "prompt_sha256": "66eaa886ac5bb00fe7ab4cdacc91c7d2f50222a52f913b4813f1498972c93be9",
+  "source_sha256": "f4a6c2ea2f132377ca282bd2e3fd50f834d5061e70f1fea33383787c35512844"
+}

@@ -1,0 +1,110 @@
+{
+  "case_id": "T4",
+  "service": "flaskrestx_todos",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 5,
+    "assertion_sites": [
+      13,
+      29,
+      44,
+      46,
+      47,
+      58,
+      59,
+      63,
+      64,
+      71,
+      75,
+      82,
+      86,
+      94,
+      96,
+      99
+    ],
+    "skip_sites": 0,
+    "trace_id_present": false
+  },
+  "reference": {
+    "status": "reference_pass",
+    "counts": {
+      "passed": 5,
+      "failed": 0,
+      "skipped": 0,
+      "error": 0,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": true,
+    "assertion_sites_executed": [
+      13,
+      44,
+      46,
+      47,
+      58,
+      59,
+      63,
+      64,
+      71,
+      75,
+      82,
+      86,
+      94,
+      96,
+      99
+    ],
+    "assertion_observed": true,
+    "assertion_failure": false,
+    "returncode": 0,
+    "output": ".....                                                                    [100%]\n5 passed in 0.13s\n",
+    "collected": 5
+  },
+  "mutants": [
+    {
+      "mutant_id": "T4-id-outside-message",
+      "status": "reference_pass",
+      "counts": {
+        "passed": 5,
+        "failed": 0,
+        "skipped": 0,
+        "error": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "strict_pass": true,
+      "assertion_sites_executed": [
+        13,
+        44,
+        46,
+        47,
+        58,
+        59,
+        63,
+        64,
+        71,
+        75,
+        82,
+        86,
+        94,
+        96,
+        99
+      ],
+      "assertion_observed": true,
+      "assertion_failure": false,
+      "returncode": 0,
+      "output": ".....                                                                    [100%]\n5 passed in 0.08s\n",
+      "collected": 5
+    }
+  ],
+  "listed_mutants": 1,
+  "id": "T4-vague-basic-120b-2",
+  "variant": {
+    "id": "T4-id-outside-message",
+    "old": "api.abort(404, \"Todo {} doesn't exist\".format(todo_id))",
+    "new": "api.abort(404, 'Missing item', request_id=todo_id)"
+  },
+  "source_sha256": "7bc8b98458da3e088ff77187559a97aa3149e003a6f19bebda11810dedcc1a9b"
+}

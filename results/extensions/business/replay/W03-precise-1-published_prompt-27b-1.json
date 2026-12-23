@@ -1,0 +1,50 @@
+{
+  "id": "W03-precise-1-published_prompt-27b-1",
+  "case_id": "W03",
+  "source_sha256": "40e49742bc3b664c1a8a0a715cd6cb0a15312a5deafc0d1b9d7a13dd50f10c0c",
+  "reference": {
+    "status": "captured",
+    "nodes": {
+      "test_generated.py::test_stock_reservation_flow": {
+        "setup": {
+          "nodeid": "test_generated.py::test_stock_reservation_flow",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_stock_reservation_flow",
+          "when": "call",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": true
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_stock_reservation_flow",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          11,
+          13
+        ]
+      }
+    },
+    "collected": 1,
+    "returncode": 1,
+    "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_________________________ test_stock_reservation_flow __________________________\ntest_generated.py:13: in test_stock_reservation_flow\n    assert lamp_data == 8\nE   AssertionError: assert {'available': 8} == 8\n=========================== short test summary info ============================\nFAILED test_generated.py::test_stock_reservation_flow - AssertionError: asser...\n1 failed in 0.07s\n"
+  },
+  "eligible_nodes": [],
+  "mutants": [],
+  "listed_mutants": 1,
+  "strategy": "published_prompt",
+  "model": "qwen/qwen3.8-27b",
+  "wording": "precise",
+  "service": "warehouse",
+  "repeat": 1,
+  "generation_status": "returned",
+  "prompt_sha256": "05c12c373557800181eeb97bde82336e6379ea3df17ec862776a918bbf48e330"
+}

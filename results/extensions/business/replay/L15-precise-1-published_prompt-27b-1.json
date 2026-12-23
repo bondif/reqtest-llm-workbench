@@ -1,0 +1,98 @@
+{
+  "id": "L15-precise-1-published_prompt-27b-1",
+  "case_id": "L15",
+  "source_sha256": "215d2cc547d31c292f1e16f47301b427f5196c282cccf9141686dbd9a830fcbe",
+  "reference": {
+    "status": "captured",
+    "nodes": {
+      "test_generated.py::test_loan_fee_calculation": {
+        "setup": {
+          "nodeid": "test_generated.py::test_loan_fee_calculation",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_loan_fee_calculation",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_loan_fee_calculation",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          22,
+          30,
+          38,
+          52
+        ]
+      }
+    },
+    "collected": 1,
+    "returncode": 0,
+    "output": ".                                                                        [100%]\n1 passed in 0.13s\n"
+  },
+  "eligible_nodes": [
+    "test_generated.py::test_loan_fee_calculation"
+  ],
+  "mutants": [
+    {
+      "mutant_id": "L15-fault",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_loan_fee_calculation": {
+            "setup": {
+              "nodeid": "test_generated.py::test_loan_fee_calculation",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_loan_fee_calculation",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_loan_fee_calculation",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              22,
+              30,
+              38,
+              52
+            ]
+          }
+        },
+        "collected": 1,
+        "returncode": 1,
+        "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n__________________________ test_loan_fee_calculation ___________________________\ntest_generated.py:52: in test_loan_fee_calculation\n    assert data[\"fee\"] == 6, f\"Expected fee to be 6, got {data['fee']}\"\nE   AssertionError: Expected fee to be 6, got 3\nE   assert 3 == 6\n=========================== short test summary info ============================\nFAILED test_generated.py::test_loan_fee_calculation - AssertionError: Expecte...\n1 failed in 0.07s\n"
+      },
+      "detecting_nodes": [
+        "test_generated.py::test_loan_fee_calculation"
+      ]
+    }
+  ],
+  "listed_mutants": 1,
+  "strategy": "published_prompt",
+  "model": "qwen/qwen3.8-27b",
+  "wording": "precise",
+  "service": "library",
+  "repeat": 1,
+  "generation_status": "returned",
+  "prompt_sha256": "6cf7d20e4cc8afe89c770c7e64b057a707cc2727282beb3232b1abc3e503207f"
+}

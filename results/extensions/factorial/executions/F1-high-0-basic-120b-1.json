@@ -1,0 +1,51 @@
+{
+  "case_id": "F1",
+  "service": "fastapi_items",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 1,
+    "assertion_sites": [
+      33,
+      48,
+      56,
+      58,
+      62,
+      66,
+      67,
+      68,
+      73
+    ],
+    "skip_sites": 0,
+    "trace_id_present": false
+  },
+  "reference": {
+    "status": "collection_or_setup_error",
+    "counts": {
+      "passed": 0,
+      "failed": 0,
+      "skipped": 0,
+      "error": 1,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": false,
+    "assertion_sites_executed": [],
+    "assertion_observed": false,
+    "assertion_failure": false,
+    "returncode": 1,
+    "output": "E                                                                        [100%]\n==================================== ERRORS ====================================\n________________ ERROR at setup of test_patch_price_and_verify _________________\ntest_generated.py:33: in ensure_item_exists\n    assert resp.status_code == 200, f\"Failed to create test item: {resp.text}\"\nE   AssertionError: Failed to create test item: Internal Server Error\nE   assert 500 == 200\nE    +  where 500 = <Response [500]>.status_code\n=========================== short test summary info ============================\nERROR test_generated.py::test_patch_price_and_verify - AssertionError: Failed...\n1 error in 0.08s\n",
+    "collected": 1
+  },
+  "mutants": [],
+  "listed_mutants": 2,
+  "id": "F1-high-0-basic-120b-1",
+  "strategy": "basic",
+  "model": "openai/gpt-oss-120b",
+  "wording": "high",
+  "repeat": 1,
+  "generation_status": "returned",
+  "prompt_sha256": "6a8a386792ef1894a05f871a2139a8e6da686fe356ec7f337d8769bf8b5c32d3",
+  "source_sha256": "c37417f0297b50d2c64a4da85ff1ee2b355f1c135bd4faada6b6998a87cd6eab"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "F3-high-0-basic-120b-3",
+  "case_id": "F3",
+  "service": "fastapi_items",
+  "wording": "high",
+  "fixture": 0,
+  "strategy": "basic",
+  "model": "openai/gpt-oss-120b",
+  "repeat": 3,
+  "prompt": "Write an executable self-contained Python pytest suite using requests for HTTP calls. Return Python code only. Use base URL http://127.0.0.1:8000. Do not skip tests or use external configuration.\nRequirement: PATCH an item with a nonempty description using JSON null for description. A later GET must return 200 with description null and the original name.\nOpenAPI or Swagger specification:\n{\"components\":{\"schemas\":{\"HTTPValidationError\":{\"properties\":{\"detail\":{\"items\":{\"$ref\":\"#/components/schemas/ValidationError\"},\"title\":\"Detail\",\"type\":\"array\"}},\"title\":\"HTTPValidationError\",\"type\":\"object\"},\"Item\":{\"properties\":{\"description\":{\"anyOf\":[{\"type\":\"string\"},{\"type\":\"null\"}],\"title\":\"Description\"},\"name\":{\"anyOf\":[{\"type\":\"string\"},{\"type\":\"null\"}],\"title\":\"Name\"},\"price\":{\"anyOf\":[{\"type\":\"number\"},{\"type\":\"null\"}],\"title\":\"Price\"},\"tags\":{\"default\":[],\"items\":{\"type\":\"string\"},\"title\":\"Tags\",\"type\":\"array\"},\"tax\":{\"default\":10.5,\"title\":\"Tax\",\"type\":\"number\"}},\"title\":\"Item\",\"type\":\"object\"},\"ValidationError\":{\"properties\":{\"loc\":{\"items\":{\"anyOf\":[{\"type\":\"string\"},{\"type\":\"integer\"}]},\"title\":\"Location\",\"type\":\"array\"},\"msg\":{\"title\":\"Message\",\"type\":\"string\"},\"type\":{\"title\":\"Error Type\",\"type\":\"string\"}},\"required\":[\"loc\",\"msg\",\"type\"],\"title\":\"ValidationError\",\"type\":\"object\"}}},\"info\":{\"title\":\"FastAPI\",\"version\":\"0.1.0\"},\"openapi\":\"3.1.0\",\"paths\":{\"/items/{item_id}\":{\"get\":{\"operationId\":\"read_item_items__item_id__get\",\"parameters\":[{\"in\":\"path\",\"name\":\"item_id\",\"required\":true,\"schema\":{\"title\":\"Item Id\",\"type\":\"string\"}}],\"responses\":{\"200\":{\"content\":{\"application/json\":{\"schema\":{\"$ref\":\"#/components/schemas/Item\"}}},\"description\":\"Successful Response\"},\"422\":{\"content\":{\"application/json\":{\"schema\":{\"$ref\":\"#/components/schemas/HTTPValidationError\"}}},\"description\":\"Validation Error\"}},\"summary\":\"Read Item\"},\"patch\":{\"operationId\":\"update_item_items__item_id__patch\",\"parameters\":[{\"in\":\"path\",\"name\":\"item_id\",\"required\":true,\"schema\":{\"title\":\"Item Id\",\"type\":\"string\"}}],\"requestBody\":{\"content\":{\"application/json\":{\"schema\":{\"$ref\":\"#/components/schemas/Item\"}}},\"required\":true},\"responses\":{\"200\":{\"content\":{\"application/json\":{\"schema\":{\"$ref\":\"#/components/schemas/Item\"}}},\"description\":\"Successful Response\"},\"422\":{\"content\":{\"application/json\":{\"schema\":{\"$ref\":\"#/components/schemas/HTTPValidationError\"}}},\"description\":\"Validation Error\"}},\"summary\":\"Update Item\"}}}}",
+  "prompt_sha256": "169f877072f976cc397367e90f3ba1598b10c14193a8e839f3aa858f8f082f2e",
+  "raw": "```python\nimport json\nimport pytest\nimport requests\n\nBASE_URL = \"http://127.0.0.1:8000\"\nITEM_ID = \"test-item\"\n\n\n@pytest.fixture(scope=\"module\")\ndef original_item():\n    \"\"\"\n    Ensure the item exists before the tests run.\n    If it does not exist, create it with a known payload.\n    Returns the original representation of the item.\n    \"\"\"\n    url = f\"{BASE_URL}/items/{ITEM_ID}\"\n    # Try to fetch the item\n    resp = requests.get(url)\n    if resp.status_code == 200:\n        return resp.json()\n\n    # If not found (or any non‑200), create it via PATCH (FastAPI often allows upsert)\n    payload = {\n        \"name\": \"Original Name\",\n        \"description\": \"Original description\",\n        \"price\": 12.34,\n        \"tax\": 1.5,\n        \"tags\": [\"init\"]\n    }\n    resp = requests.patch(url, json=payload)\n    assert resp.status_code == 200, f\"Failed to create test item: {resp.text}\"\n    return resp.json()\n\n\ndef test_patch_description_to_null(original_item):\n    \"\"\"\n    Patch the item with a non‑empty description field set to JSON null.\n    Verify that the response contains the updated fields.\n    \"\"\"\n    url = f\"{BASE_URL}/items/{ITEM_ID}\"\n    patch_payload = {\n        # keep the original name, set description to null explicitly\n        \"name\": original_item[\"name\"],\n        \"description\": None,\n        # other fields are optional; we omit them to test partial update\n    }\n\n    resp = requests.patch(url, json=patch_payload)\n    assert resp.status_code == 200, f\"PATCH failed: {resp.text}\"\n\n    data = resp.json()\n    # The API should echo back the updated representation\n    assert data[\"name\"] == original_item[\"name\"]\n    assert \"description\" in data\n    assert data[\"description\"] is None\n\n\ndef test_get_item_reflects_null_description(original_item):\n    \"\"\"\n    After the PATCH, a GET must return 200 and contain description null\n    while preserving the original name.\n    \"\"\"\n    url = f\"{BASE_URL}/items/{ITEM_ID}\"\n    resp = requests.get(url)\n    assert resp.status_code == 200, f\"GET failed: {resp.text}\"\n\n    data = resp.json()\n    assert data[\"name\"] == original_item[\"name\"]\n    # The description should now be null (None in Python)\n    assert \"description\" in data\n    assert data[\"description\"] is None\n```",
+  "metadata": {
+    "latency_seconds": 1.5876025999896228,
+    "usage": {
+      "queue_time": 0.017951367,
+      "prompt_tokens": 652,
+      "prompt_time": 0.003474922,
+      "completion_tokens": 636,
+      "completion_time": 0.829605163,
+      "total_tokens": 1288,
+      "total_time": 0.833080085,
+      "prompt_tokens_details": {
+        "cached_tokens": 512
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 90
+      }
+    },
+    "finish_reason": "stop",
+    "message_fields": [
+      "content",
+      "reasoning",
+      "role"
+    ],
+    "reasoning_effort": "low",
+    "json_mode": false,
+    "json_schema": false,
+    "estimated_cost_usd": 0.00066672
+  },
+  "source": "import json\nimport pytest\nimport requests\n\nBASE_URL = \"http://127.0.0.1:8000\"\nITEM_ID = \"test-item\"\n\n\n@pytest.fixture(scope=\"module\")\ndef original_item():\n    \"\"\"\n    Ensure the item exists before the tests run.\n    If it does not exist, create it with a known payload.\n    Returns the original representation of the item.\n    \"\"\"\n    url = f\"{BASE_URL}/items/{ITEM_ID}\"\n    # Try to fetch the item\n    resp = requests.get(url)\n    if resp.status_code == 200:\n        return resp.json()\n\n    # If not found (or any non‑200), create it via PATCH (FastAPI often allows upsert)\n    payload = {\n        \"name\": \"Original Name\",\n        \"description\": \"Original description\",\n        \"price\": 12.34,\n        \"tax\": 1.5,\n        \"tags\": [\"init\"]\n    }\n    resp = requests.patch(url, json=payload)\n    assert resp.status_code == 200, f\"Failed to create test item: {resp.text}\"\n    return resp.json()\n\n\ndef test_patch_description_to_null(original_item):\n    \"\"\"\n    Patch the item with a non‑empty description field set to JSON null.\n    Verify that the response contains the updated fields.\n    \"\"\"\n    url = f\"{BASE_URL}/items/{ITEM_ID}\"\n    patch_payload = {\n        # keep the original name, set description to null explicitly\n        \"name\": original_item[\"name\"],\n        \"description\": None,\n        # other fields are optional; we omit them to test partial update\n    }\n\n    resp = requests.patch(url, json=patch_payload)\n    assert resp.status_code == 200, f\"PATCH failed: {resp.text}\"\n\n    data = resp.json()\n    # The API should echo back the updated representation\n    assert data[\"name\"] == original_item[\"name\"]\n    assert \"description\" in data\n    assert data[\"description\"] is None\n\n\ndef test_get_item_reflects_null_description(original_item):\n    \"\"\"\n    After the PATCH, a GET must return 200 and contain description null\n    while preserving the original name.\n    \"\"\"\n    url = f\"{BASE_URL}/items/{ITEM_ID}\"\n    resp = requests.get(url)\n    assert resp.status_code == 200, f\"GET failed: {resp.text}\"\n\n    data = resp.json()\n    assert data[\"name\"] == original_item[\"name\"]\n    # The description should now be null (None in Python)\n    assert \"description\" in data\n    assert data[\"description\"] is None\n",
+  "timestamp_utc": "2026-12-23T22:54:40.594981+00:00",
+  "generation_status": "returned"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "F1-high-1-basic-20b-3",
+  "case_id": "F1",
+  "service": "fastapi_items",
+  "wording": "high",
+  "fixture": 1,
+  "strategy": "basic",
+  "model": "openai/gpt-oss-20b",
+  "repeat": 3,
+  "prompt": "Write an executable self-contained Python pytest suite using requests for HTTP calls. Return Python code only. Use base URL http://127.0.0.1:8000. Do not skip tests or use external configuration.\nRequirement: PATCH an existing item with price 12.75. A later GET must return 200, price 12.75 and the same name and tax as before.\nFixture: use existing item identifier 'bar'.\nOpenAPI or Swagger specification:\n{\"components\":{\"schemas\":{\"HTTPValidationError\":{\"properties\":{\"detail\":{\"items\":{\"$ref\":\"#/components/schemas/ValidationError\"},\"title\":\"Detail\",\"type\":\"array\"}},\"title\":\"HTTPValidationError\",\"type\":\"object\"},\"Item\":{\"properties\":{\"description\":{\"anyOf\":[{\"type\":\"string\"},{\"type\":\"null\"}],\"title\":\"Description\"},\"name\":{\"anyOf\":[{\"type\":\"string\"},{\"type\":\"null\"}],\"title\":\"Name\"},\"price\":{\"anyOf\":[{\"type\":\"number\"},{\"type\":\"null\"}],\"title\":\"Price\"},\"tags\":{\"default\":[],\"items\":{\"type\":\"string\"},\"title\":\"Tags\",\"type\":\"array\"},\"tax\":{\"default\":10.5,\"title\":\"Tax\",\"type\":\"number\"}},\"title\":\"Item\",\"type\":\"object\"},\"ValidationError\":{\"properties\":{\"loc\":{\"items\":{\"anyOf\":[{\"type\":\"string\"},{\"type\":\"integer\"}]},\"title\":\"Location\",\"type\":\"array\"},\"msg\":{\"title\":\"Message\",\"type\":\"string\"},\"type\":{\"title\":\"Error Type\",\"type\":\"string\"}},\"required\":[\"loc\",\"msg\",\"type\"],\"title\":\"ValidationError\",\"type\":\"object\"}}},\"info\":{\"title\":\"FastAPI\",\"version\":\"0.1.0\"},\"openapi\":\"3.1.0\",\"paths\":{\"/items/{item_id}\":{\"get\":{\"operationId\":\"read_item_items__item_id__get\",\"parameters\":[{\"in\":\"path\",\"name\":\"item_id\",\"required\":true,\"schema\":{\"title\":\"Item Id\",\"type\":\"string\"}}],\"responses\":{\"200\":{\"content\":{\"application/json\":{\"schema\":{\"$ref\":\"#/components/schemas/Item\"}}},\"description\":\"Successful Response\"},\"422\":{\"content\":{\"application/json\":{\"schema\":{\"$ref\":\"#/components/schemas/HTTPValidationError\"}}},\"description\":\"Validation Error\"}},\"summary\":\"Read Item\"},\"patch\":{\"operationId\":\"update_item_items__item_id__patch\",\"parameters\":[{\"in\":\"path\",\"name\":\"item_id\",\"required\":true,\"schema\":{\"title\":\"Item Id\",\"type\":\"string\"}}],\"requestBody\":{\"content\":{\"application/json\":{\"schema\":{\"$ref\":\"#/components/schemas/Item\"}}},\"required\":true},\"responses\":{\"200\":{\"content\":{\"application/json\":{\"schema\":{\"$ref\":\"#/components/schemas/Item\"}}},\"description\":\"Successful Response\"},\"422\":{\"content\":{\"application/json\":{\"schema\":{\"$ref\":\"#/components/schemas/HTTPValidationError\"}}},\"description\":\"Validation Error\"}},\"summary\":\"Update Item\"}}}}",
+  "prompt_sha256": "7395d7c5e2ca7b1de72471d3c5d15673225086c3b36780951dcd25ee195d3e60",
+  "raw": "```python\n# test_items.py\nimport pytest\nimport requests\n\nBASE_URL = \"http://127.0.0.1:8000\"\n\n@pytest.fixture\ndef item_id():\n    \"\"\"Identifier of an existing item.\"\"\"\n    return \"bar\"\n\ndef test_patch_item_price(item_id):\n    \"\"\"\n    PATCH an existing item with price 12.75.\n    A later GET must return 200, price 12.75 and the same name and tax as before.\n    \"\"\"\n    # First, GET the current item to capture its name and tax\n    get_resp = requests.get(f\"{BASE_URL}/items/{item_id}\")\n    assert get_resp.status_code == 200, f\"GET failed: {get_resp.text}\"\n    original_item = get_resp.json()\n    assert \"name\" in original_item, \"Response missing 'name'\"\n    assert \"tax\" in original_item, \"Response missing 'tax'\"\n\n    # PATCH the item with a new price\n    patch_payload = {\n        \"name\": original_item[\"name\"],\n        \"price\": 12.75,\n        \"tax\": original_item[\"tax\"],\n        \"description\": original_item.get(\"description\"),\n        \"tags\": original_item.get(\"tags\", []),\n    }\n    patch_resp = requests.patch(\n        f\"{BASE_URL}/items/{item_id}\",\n        json=patch_payload,\n        headers={\"Content-Type\": \"application/json\"},\n    )\n    assert patch_resp.status_code == 200, f\"PATCH failed: {patch_resp.text}\"\n    patched_item = patch_resp.json()\n\n    # Verify the patched response\n    assert patched_item[\"price\"] == 12.75, \"Price not updated in PATCH response\"\n    assert patched_item[\"name\"] == original_item[\"name\"], \"Name changed after PATCH\"\n    assert patched_item[\"tax\"] == original_item[\"tax\"], \"Tax changed after PATCH\"\n\n    # GET again to confirm persistence\n    get_again_resp = requests.get(f\"{BASE_URL}/items/{item_id}\")\n    assert get_again_resp.status_code == 200, f\"GET after PATCH failed: {get_again_resp.text}\"\n    final_item = get_again_resp.json()\n\n    assert final_item[\"price\"] == 12.75, \"Price not persisted after PATCH\"\n    assert final_item[\"name\"] == original_item[\"name\"], \"Name changed after PATCH\"\n    assert final_item[\"tax\"] == original_item[\"tax\"], \"Tax changed after PATCH\"\n```",
+  "metadata": {
+    "latency_seconds": 1.6148312999866903,
+    "usage": {
+      "queue_time": 0.016459227,
+      "prompt_tokens": 665,
+      "prompt_time": 0.034839514,
+      "completion_tokens": 544,
+      "completion_time": 0.569297754,
+      "total_tokens": 1209,
+      "total_time": 0.604137268,
+      "completion_tokens_details": {
+        "reasoning_tokens": 34
+      }
+    },
+    "finish_reason": "stop",
+    "message_fields": [
+      "content",
+      "reasoning",
+      "role"
+    ],
+    "reasoning_effort": "low",
+    "json_mode": false,
+    "json_schema": false,
+    "estimated_cost_usd": 0.00030889
+  },
+  "source": "# test_items.py\nimport pytest\nimport requests\n\nBASE_URL = \"http://127.0.0.1:8000\"\n\n@pytest.fixture\ndef item_id():\n    \"\"\"Identifier of an existing item.\"\"\"\n    return \"bar\"\n\ndef test_patch_item_price(item_id):\n    \"\"\"\n    PATCH an existing item with price 12.75.\n    A later GET must return 200, price 12.75 and the same name and tax as before.\n    \"\"\"\n    # First, GET the current item to capture its name and tax\n    get_resp = requests.get(f\"{BASE_URL}/items/{item_id}\")\n    assert get_resp.status_code == 200, f\"GET failed: {get_resp.text}\"\n    original_item = get_resp.json()\n    assert \"name\" in original_item, \"Response missing 'name'\"\n    assert \"tax\" in original_item, \"Response missing 'tax'\"\n\n    # PATCH the item with a new price\n    patch_payload = {\n        \"name\": original_item[\"name\"],\n        \"price\": 12.75,\n        \"tax\": original_item[\"tax\"],\n        \"description\": original_item.get(\"description\"),\n        \"tags\": original_item.get(\"tags\", []),\n    }\n    patch_resp = requests.patch(\n        f\"{BASE_URL}/items/{item_id}\",\n        json=patch_payload,\n        headers={\"Content-Type\": \"application/json\"},\n    )\n    assert patch_resp.status_code == 200, f\"PATCH failed: {patch_resp.text}\"\n    patched_item = patch_resp.json()\n\n    # Verify the patched response\n    assert patched_item[\"price\"] == 12.75, \"Price not updated in PATCH response\"\n    assert patched_item[\"name\"] == original_item[\"name\"], \"Name changed after PATCH\"\n    assert patched_item[\"tax\"] == original_item[\"tax\"], \"Tax changed after PATCH\"\n\n    # GET again to confirm persistence\n    get_again_resp = requests.get(f\"{BASE_URL}/items/{item_id}\")\n    assert get_again_resp.status_code == 200, f\"GET after PATCH failed: {get_again_resp.text}\"\n    final_item = get_again_resp.json()\n\n    assert final_item[\"price\"] == 12.75, \"Price not persisted after PATCH\"\n    assert final_item[\"name\"] == original_item[\"name\"], \"Name changed after PATCH\"\n    assert final_item[\"tax\"] == original_item[\"tax\"], \"Tax changed after PATCH\"\n",
+  "timestamp_utc": "2026-12-23T22:55:05.501610+00:00",
+  "generation_status": "returned"
+}

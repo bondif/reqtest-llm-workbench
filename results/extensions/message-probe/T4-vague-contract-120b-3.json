@@ -1,0 +1,121 @@
+{
+  "case_id": "T4",
+  "service": "flaskrestx_todos",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 3,
+    "assertion_sites": [
+      16,
+      22,
+      32,
+      46,
+      52,
+      57,
+      75,
+      77,
+      85,
+      87,
+      94,
+      103,
+      105,
+      109,
+      110,
+      113,
+      115,
+      116,
+      117
+    ],
+    "skip_sites": 0,
+    "trace_id_present": true
+  },
+  "reference": {
+    "status": "reference_pass",
+    "counts": {
+      "passed": 3,
+      "failed": 0,
+      "skipped": 0,
+      "error": 0,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": true,
+    "assertion_sites_executed": [
+      16,
+      22,
+      32,
+      46,
+      52,
+      57,
+      75,
+      77,
+      85,
+      87,
+      94,
+      103,
+      105,
+      109,
+      110,
+      113,
+      115,
+      116,
+      117
+    ],
+    "assertion_observed": true,
+    "assertion_failure": false,
+    "returncode": 0,
+    "output": "...                                                                      [100%]\n3 passed in 0.14s\n",
+    "collected": 3
+  },
+  "mutants": [
+    {
+      "mutant_id": "T4-id-outside-message",
+      "status": "reference_pass",
+      "counts": {
+        "passed": 3,
+        "failed": 0,
+        "skipped": 0,
+        "error": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "strict_pass": true,
+      "assertion_sites_executed": [
+        16,
+        22,
+        32,
+        46,
+        52,
+        57,
+        75,
+        77,
+        85,
+        87,
+        94,
+        103,
+        105,
+        109,
+        110,
+        113,
+        115,
+        116,
+        117
+      ],
+      "assertion_observed": true,
+      "assertion_failure": false,
+      "returncode": 0,
+      "output": "...                                                                      [100%]\n3 passed in 0.10s\n",
+      "collected": 3
+    }
+  ],
+  "listed_mutants": 1,
+  "id": "T4-vague-contract-120b-3",
+  "variant": {
+    "id": "T4-id-outside-message",
+    "old": "api.abort(404, \"Todo {} doesn't exist\".format(todo_id))",
+    "new": "api.abort(404, 'Missing item', request_id=todo_id)"
+  },
+  "source_sha256": "b412989ccc1acba21a20eceb3cb8659e0110837948a3e4ea4a56087b94678793"
+}

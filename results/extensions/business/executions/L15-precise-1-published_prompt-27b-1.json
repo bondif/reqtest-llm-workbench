@@ -1,0 +1,83 @@
+{
+  "case_id": "L15",
+  "service": "library",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 1,
+    "assertion_sites": [
+      22,
+      30,
+      38,
+      52,
+      55,
+      58,
+      61,
+      64,
+      67,
+      77
+    ],
+    "skip_sites": 0,
+    "trace_id_present": false
+  },
+  "reference": {
+    "status": "reference_pass",
+    "counts": {
+      "passed": 1,
+      "failed": 0,
+      "skipped": 0,
+      "error": 0,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": true,
+    "assertion_sites_executed": [
+      22,
+      30,
+      38,
+      52
+    ],
+    "assertion_observed": true,
+    "assertion_failure": false,
+    "returncode": 0,
+    "output": ".                                                                        [100%]\n1 passed in 0.07s\n",
+    "collected": 1
+  },
+  "mutants": [
+    {
+      "mutant_id": "L15-fault",
+      "status": "assertion_failure",
+      "counts": {
+        "passed": 0,
+        "failed": 1,
+        "skipped": 0,
+        "error": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "strict_pass": false,
+      "assertion_sites_executed": [
+        22,
+        30,
+        38,
+        52
+      ],
+      "assertion_observed": true,
+      "assertion_failure": true,
+      "returncode": 1,
+      "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n__________________________ test_loan_fee_calculation ___________________________\ntest_generated.py:52: in test_loan_fee_calculation\n    assert data[\"fee\"] == 6, f\"Expected fee to be 6, got {data['fee']}\"\nE   AssertionError: Expected fee to be 6, got 3\nE   assert 3 == 6\n=========================== short test summary info ============================\nFAILED test_generated.py::test_loan_fee_calculation - AssertionError: Expecte...\n1 failed in 0.08s\n",
+      "collected": 1
+    }
+  ],
+  "listed_mutants": 1,
+  "id": "L15-precise-1-published_prompt-27b-1",
+  "strategy": "published_prompt",
+  "model": "qwen/qwen3.8-27b",
+  "wording": "precise",
+  "repeat": 1,
+  "generation_status": "returned",
+  "prompt_sha256": "6cf7d20e4cc8afe89c770c7e64b057a707cc2727282beb3232b1abc3e503207f",
+  "source_sha256": "215d2cc547d31c292f1e16f47301b427f5196c282cccf9141686dbd9a830fcbe"
+}

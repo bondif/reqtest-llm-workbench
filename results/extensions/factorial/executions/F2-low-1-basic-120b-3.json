@@ -1,0 +1,99 @@
+{
+  "case_id": "F2",
+  "service": "fastapi_items",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 1,
+    "assertion_sites": [
+      56,
+      63,
+      68,
+      73,
+      74
+    ],
+    "skip_sites": 0,
+    "trace_id_present": false
+  },
+  "reference": {
+    "status": "reference_pass",
+    "counts": {
+      "passed": 1,
+      "failed": 0,
+      "skipped": 0,
+      "error": 0,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": true,
+    "assertion_sites_executed": [
+      56,
+      63,
+      68,
+      73,
+      74
+    ],
+    "assertion_observed": true,
+    "assertion_failure": false,
+    "returncode": 0,
+    "output": ".                                                                        [100%]\n1 passed in 0.06s\n",
+    "collected": 1
+  },
+  "mutants": [
+    {
+      "mutant_id": "F2-ignore-tags",
+      "status": "assertion_failure",
+      "counts": {
+        "passed": 0,
+        "failed": 1,
+        "skipped": 0,
+        "error": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "strict_pass": false,
+      "assertion_sites_executed": [
+        56
+      ],
+      "assertion_observed": true,
+      "assertion_failure": true,
+      "returncode": 1,
+      "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n____________________ test_update_tags_preserves_description ____________________\ntest_generated.py:56: in test_update_tags_preserves_description\n    assert patched[\"tags\"] == new_tags, \"PATCH response should return the updated tags\"\nE   AssertionError: PATCH response should return the updated tags\nE   assert [] == ['alpha', 'beta', 'gamma']\nE     \nE     Right contains 3 more items, first extra item: 'alpha'\nE     Use -v to get more diff\n=========================== short test summary info ============================\nFAILED test_generated.py::test_update_tags_preserves_description - AssertionE...\n1 failed in 0.07s\n",
+      "collected": 1
+    },
+    {
+      "mutant_id": "F2-reset-description",
+      "status": "assertion_failure",
+      "counts": {
+        "passed": 0,
+        "failed": 1,
+        "skipped": 0,
+        "error": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "strict_pass": false,
+      "assertion_sites_executed": [
+        56,
+        63
+      ],
+      "assertion_observed": true,
+      "assertion_failure": true,
+      "returncode": 1,
+      "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n____________________ test_update_tags_preserves_description ____________________\ntest_generated.py:63: in test_update_tags_preserves_description\n    assert (\nE   AssertionError: Description should remain unchanged after updating tags\nE   assert None == 'The bartenders'\nE    +  where None = <built-in method get of dict object at 0x7656fef8b6c0>('description')\nE    +    where <built-in method get of dict object at 0x7656fef8b6c0> = {'description': None, 'name': 'Bar', 'price': 62.0, 'tags': ['alpha', 'beta', 'gamma'], ...}.get\n=========================== short test summary info ============================\nFAILED test_generated.py::test_update_tags_preserves_description - AssertionE...\n1 failed in 0.09s\n",
+      "collected": 1
+    }
+  ],
+  "listed_mutants": 2,
+  "id": "F2-low-1-basic-120b-3",
+  "strategy": "basic",
+  "model": "openai/gpt-oss-120b",
+  "wording": "low",
+  "repeat": 3,
+  "generation_status": "returned",
+  "prompt_sha256": "2fcbd1194590d823f862a2a354d3f074bfd56d4584992f6ab281049c31728f28",
+  "source_sha256": "caea68c3354493c91762b016c5f447f69e42fcbddd7f10e6520479a64d73a7e9"
+}

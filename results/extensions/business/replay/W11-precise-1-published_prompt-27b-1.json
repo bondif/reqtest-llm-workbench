@@ -1,0 +1,128 @@
+{
+  "id": "W11-precise-1-published_prompt-27b-1",
+  "case_id": "W11",
+  "source_sha256": "c710d0217b562d74af98f1b8e32cd14b0967c2b57bb67740a769100614bd4a8a",
+  "reference": {
+    "status": "captured",
+    "nodes": {
+      "test_generated.py::test_stock_reservation_flow": {
+        "setup": {
+          "nodeid": "test_generated.py::test_stock_reservation_flow",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_stock_reservation_flow",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_stock_reservation_flow",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          11,
+          16,
+          21,
+          24,
+          41,
+          45,
+          48,
+          54,
+          56,
+          57,
+          67,
+          71,
+          74,
+          80,
+          84,
+          87,
+          94,
+          98,
+          100
+        ]
+      }
+    },
+    "collected": 1,
+    "returncode": 0,
+    "output": ".                                                                        [100%]\n1 passed in 0.08s\n"
+  },
+  "eligible_nodes": [
+    "test_generated.py::test_stock_reservation_flow"
+  ],
+  "mutants": [
+    {
+      "mutant_id": "W11-fault",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_stock_reservation_flow": {
+            "setup": {
+              "nodeid": "test_generated.py::test_stock_reservation_flow",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_stock_reservation_flow",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_stock_reservation_flow",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              11,
+              16,
+              21,
+              24,
+              41,
+              45,
+              48,
+              54,
+              56,
+              57,
+              67,
+              71,
+              74,
+              80,
+              84,
+              87,
+              94,
+              98,
+              100
+            ]
+          }
+        },
+        "collected": 1,
+        "returncode": 1,
+        "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_________________________ test_stock_reservation_flow __________________________\ntest_generated.py:100: in test_stock_reservation_flow\n    assert order_data_shipped.get(\"status\") == \"shipped\" or order_data_shipped.get(\"state\") == \"shipped\"\nE   AssertionError: assert (None == 'shipped' or 'held' == 'shipped'\nE    +  where None = <built-in method get of dict object at 0x7b25aef5a6c0>('status')\nE    +    where <built-in method get of dict object at 0x7b25aef5a6c0> = {'owner': 'alice', 'sku': 'lamp', 'state': 'held', 'units': 3}.get\nE     \nE     - shipped\nE     + held)\n=========================== short test summary info ============================\nFAILED test_generated.py::test_stock_reservation_flow - AssertionError: asser...\n1 failed in 0.09s\n"
+      },
+      "detecting_nodes": [
+        "test_generated.py::test_stock_reservation_flow"
+      ]
+    }
+  ],
+  "listed_mutants": 1,
+  "strategy": "published_prompt",
+  "model": "qwen/qwen3.8-27b",
+  "wording": "precise",
+  "service": "warehouse",
+  "repeat": 1,
+  "generation_status": "returned",
+  "prompt_sha256": "29206fdadf48b237ad7e601a62a5f6a30fbf665fbcd99e5a48b385753c85b6e1"
+}

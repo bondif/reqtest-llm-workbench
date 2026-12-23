@@ -1,0 +1,493 @@
+{
+  "id": "W16-precise-1-basic-27b-1",
+  "case_id": "W16",
+  "source_sha256": "55da62960cbcdd77c019c57919588c8265eb8a092fdf20188abae4dd004fc0a6",
+  "reference": {
+    "status": "captured",
+    "nodes": {
+      "test_generated.py::test_initial_stock": {
+        "setup": {
+          "nodeid": "test_generated.py::test_initial_stock",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_initial_stock",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_initial_stock",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          11,
+          16,
+          22,
+          25
+        ]
+      },
+      "test_generated.py::test_no_orders_initially": {
+        "setup": {
+          "nodeid": "test_generated.py::test_no_orders_initially",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_no_orders_initially",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_no_orders_initially",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          35
+        ]
+      },
+      "test_generated.py::test_create_order_and_reserve_stock": {
+        "setup": {
+          "nodeid": "test_generated.py::test_create_order_and_reserve_stock",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_create_order_and_reserve_stock",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_create_order_and_reserve_stock",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          46,
+          50,
+          56
+        ]
+      },
+      "test_generated.py::test_read_order_after_creation": {
+        "setup": {
+          "nodeid": "test_generated.py::test_read_order_after_creation",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_read_order_after_creation",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_read_order_after_creation",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          67,
+          71,
+          73,
+          74
+        ]
+      },
+      "test_generated.py::test_cancel_order_and_read_cancelled": {
+        "setup": {
+          "nodeid": "test_generated.py::test_cancel_order_and_read_cancelled",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_cancel_order_and_read_cancelled",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_cancel_order_and_read_cancelled",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          85,
+          89,
+          93,
+          97
+        ]
+      },
+      "test_generated.py::test_stock_restored_after_cancellation": {
+        "setup": {
+          "nodeid": "test_generated.py::test_stock_restored_after_cancellation",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_stock_restored_after_cancellation",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_stock_restored_after_cancellation",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          116,
+          125,
+          129,
+          138
+        ]
+      },
+      "test_generated.py::test_insufficient_stock": {
+        "setup": {
+          "nodeid": "test_generated.py::test_insufficient_stock",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_insufficient_stock",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_insufficient_stock",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          149
+        ]
+      },
+      "test_generated.py::test_different_users_cannot_read_each_others_orders": {
+        "setup": {
+          "nodeid": "test_generated.py::test_different_users_cannot_read_each_others_orders",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_different_users_cannot_read_each_others_orders",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_different_users_cannot_read_each_others_orders",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          161,
+          166
+        ]
+      }
+    },
+    "collected": 8,
+    "returncode": 0,
+    "output": "........                                                                 [100%]\n8 passed in 0.09s\n"
+  },
+  "eligible_nodes": [
+    "test_generated.py::test_cancel_order_and_read_cancelled",
+    "test_generated.py::test_create_order_and_reserve_stock",
+    "test_generated.py::test_different_users_cannot_read_each_others_orders",
+    "test_generated.py::test_initial_stock",
+    "test_generated.py::test_insufficient_stock",
+    "test_generated.py::test_no_orders_initially",
+    "test_generated.py::test_read_order_after_creation",
+    "test_generated.py::test_stock_restored_after_cancellation"
+  ],
+  "mutants": [
+    {
+      "mutant_id": "W16-fault",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_initial_stock": {
+            "setup": {
+              "nodeid": "test_generated.py::test_initial_stock",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_initial_stock",
+              "when": "call",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_initial_stock",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              11,
+              16,
+              22,
+              25
+            ]
+          },
+          "test_generated.py::test_no_orders_initially": {
+            "setup": {
+              "nodeid": "test_generated.py::test_no_orders_initially",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_no_orders_initially",
+              "when": "call",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_no_orders_initially",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              35
+            ]
+          },
+          "test_generated.py::test_create_order_and_reserve_stock": {
+            "setup": {
+              "nodeid": "test_generated.py::test_create_order_and_reserve_stock",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_create_order_and_reserve_stock",
+              "when": "call",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_create_order_and_reserve_stock",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              46,
+              50,
+              56
+            ]
+          },
+          "test_generated.py::test_read_order_after_creation": {
+            "setup": {
+              "nodeid": "test_generated.py::test_read_order_after_creation",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_read_order_after_creation",
+              "when": "call",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_read_order_after_creation",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              67,
+              71,
+              73,
+              74
+            ]
+          },
+          "test_generated.py::test_cancel_order_and_read_cancelled": {
+            "setup": {
+              "nodeid": "test_generated.py::test_cancel_order_and_read_cancelled",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_cancel_order_and_read_cancelled",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_cancel_order_and_read_cancelled",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              85,
+              89,
+              93,
+              97
+            ]
+          },
+          "test_generated.py::test_stock_restored_after_cancellation": {
+            "setup": {
+              "nodeid": "test_generated.py::test_stock_restored_after_cancellation",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_stock_restored_after_cancellation",
+              "when": "call",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_stock_restored_after_cancellation",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              116,
+              125,
+              129,
+              138
+            ]
+          },
+          "test_generated.py::test_insufficient_stock": {
+            "setup": {
+              "nodeid": "test_generated.py::test_insufficient_stock",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_insufficient_stock",
+              "when": "call",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_insufficient_stock",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              149
+            ]
+          },
+          "test_generated.py::test_different_users_cannot_read_each_others_orders": {
+            "setup": {
+              "nodeid": "test_generated.py::test_different_users_cannot_read_each_others_orders",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_different_users_cannot_read_each_others_orders",
+              "when": "call",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_different_users_cannot_read_each_others_orders",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              161,
+              166
+            ]
+          }
+        },
+        "collected": 8,
+        "returncode": 1,
+        "output": "....F...                                                                 [100%]\n=================================== FAILURES ===================================\n_____________________ test_cancel_order_and_read_cancelled _____________________\ntest_generated.py:97: in test_cancel_order_and_read_cancelled\n    assert state.lower() == \"cancelled\" or state.lower() == \"canceled\"\nE   AssertionError: assert ('held' == 'cancelled'\nE     \nE     - cancelled\nE     + held or 'held' == 'canceled'\nE     \nE     - canceled\nE     + held)\n=========================== short test summary info ============================\nFAILED test_generated.py::test_cancel_order_and_read_cancelled - AssertionErr...\n1 failed, 7 passed in 0.10s\n"
+      },
+      "detecting_nodes": [
+        "test_generated.py::test_cancel_order_and_read_cancelled"
+      ]
+    }
+  ],
+  "listed_mutants": 1,
+  "strategy": "basic",
+  "model": "qwen/qwen3.8-27b",
+  "wording": "precise",
+  "service": "warehouse",
+  "repeat": 1,
+  "generation_status": "returned",
+  "prompt_sha256": "a7b37f48da46f33cf0ef65cc91cc04efd41b317c343c2f6ac7222ac228427cda"
+}

@@ -1,0 +1,71 @@
+{
+  "case_id": "L06",
+  "service": "library",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 13,
+    "assertion_sites": [
+      12,
+      16,
+      22,
+      28,
+      34,
+      40,
+      46,
+      52,
+      59,
+      65,
+      71,
+      77,
+      83,
+      90,
+      93
+    ],
+    "skip_sites": 0,
+    "trace_id_present": false
+  },
+  "reference": {
+    "status": "assertion_failure",
+    "counts": {
+      "passed": 11,
+      "failed": 2,
+      "skipped": 0,
+      "error": 0,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": false,
+    "assertion_sites_executed": [
+      12,
+      22,
+      28,
+      34,
+      40,
+      46,
+      52,
+      59,
+      65,
+      71,
+      77,
+      83,
+      90
+    ],
+    "assertion_observed": true,
+    "assertion_failure": true,
+    "returncode": 1,
+    "output": "F...........F                                                            [100%]\n=================================== FAILURES ===================================\n_________________________ test_initial_state_no_loans __________________________\ntest_generated.py:12: in test_initial_state_no_loans\n    assert resp.status_code == 200\nE   assert 404 == 200\nE    +  where 404 = <Response [404]>.status_code\n___________________________ test_all_loans_returned ____________________________\ntest_generated.py:90: in test_all_loans_returned\n    assert resp.status_code == 200\nE   assert 404 == 200\nE    +  where 404 = <Response [404]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_initial_state_no_loans - assert 404 == 200\nFAILED test_generated.py::test_all_loans_returned - assert 404 == 200\n2 failed, 11 passed in 0.12s\n",
+    "collected": 13
+  },
+  "mutants": [],
+  "listed_mutants": 1,
+  "id": "L06-precise-1-basic-27b-1",
+  "strategy": "basic",
+  "model": "qwen/qwen3.8-27b",
+  "wording": "precise",
+  "repeat": 1,
+  "generation_status": "returned",
+  "prompt_sha256": "c31ae0fbd137032bd1c6cec3e78b38c5801f013afa6b10a0122a9659eb55eb20",
+  "source_sha256": "e4b02cd1e99164dce4c51fed45bb4953109d62f073b751a6470736530f41a122"
+}

@@ -1,0 +1,2522 @@
+{
+  "rows": [
+    {
+      "case_id": "W01",
+      "service": "warehouse",
+      "static": {
+        "nonempty": true,
+        "syntax_valid": true,
+        "test_functions": 1,
+        "assertion_sites": [
+          10
+        ],
+        "skip_sites": 0,
+        "trace_id_present": false
+      },
+      "reference": {
+        "status": "reference_pass",
+        "counts": {
+          "passed": 1,
+          "failed": 0,
+          "skipped": 0,
+          "error": 0,
+          "xfailed": 0,
+          "xpassed": 0,
+          "deselected": 0
+        },
+        "strict_pass": true,
+        "assertion_sites_executed": [
+          10
+        ],
+        "assertion_observed": true,
+        "assertion_failure": false,
+        "returncode": 0,
+        "output": ".                                                                        [100%]\n1 passed in 0.22s\n",
+        "collected": 1
+      },
+      "mutants": [
+        {
+          "mutant_id": "W01-fault",
+          "status": "assertion_failure",
+          "counts": {
+            "passed": 0,
+            "failed": 1,
+            "skipped": 0,
+            "error": 0,
+            "xfailed": 0,
+            "xpassed": 0,
+            "deselected": 0
+          },
+          "strict_pass": false,
+          "assertion_sites_executed": [
+            10
+          ],
+          "assertion_observed": true,
+          "assertion_failure": true,
+          "returncode": 1,
+          "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n________________________________ test_reference ________________________________\ntest_generated.py:10: in test_reference\n    assert o(k='').status_code==401\nE   AssertionError: assert 201 == 401\nE    +  where 201 = <Response [201]>.status_code\nE    +    where <Response [201]> = <function test_reference.<locals>.<lambda> at 0x78d472b15300>(k='')\n=========================== short test summary info ============================\nFAILED test_generated.py::test_reference - AssertionError: assert 201 == 401\n1 failed in 0.08s\n",
+          "collected": 1
+        }
+      ],
+      "listed_mutants": 1
+    },
+    {
+      "case_id": "W02",
+      "service": "warehouse",
+      "static": {
+        "nonempty": true,
+        "syntax_valid": true,
+        "test_functions": 1,
+        "assertion_sites": [
+          11
+        ],
+        "skip_sites": 0,
+        "trace_id_present": false
+      },
+      "reference": {
+        "status": "reference_pass",
+        "counts": {
+          "passed": 1,
+          "failed": 0,
+          "skipped": 0,
+          "error": 0,
+          "xfailed": 0,
+          "xpassed": 0,
+          "deselected": 0
+        },
+        "strict_pass": true,
+        "assertion_sites_executed": [
+          11
+        ],
+        "assertion_observed": true,
+        "assertion_failure": false,
+        "returncode": 0,
+        "output": ".                                                                        [100%]\n1 passed in 0.08s\n",
+        "collected": 1
+      },
+      "mutants": [
+        {
+          "mutant_id": "W02-fault",
+          "status": "assertion_failure",
+          "counts": {
+            "passed": 0,
+            "failed": 1,
+            "skipped": 0,
+            "error": 0,
+            "xfailed": 0,
+            "xpassed": 0,
+            "deselected": 0
+          },
+          "strict_pass": false,
+          "assertion_sites_executed": [
+            11
+          ],
+          "assertion_observed": true,
+          "assertion_failure": true,
+          "returncode": 1,
+          "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n________________________________ test_reference ________________________________\ntest_generated.py:11: in test_reference\n    assert r('GET','/orders/a','bob').status_code==403\nE   AssertionError: assert 200 == 403\nE    +  where 200 = <Response [200]>.status_code\nE    +    where <Response [200]> = <function test_reference.<locals>.<lambda> at 0x761caf19cd60>('GET', '/orders/a', 'bob')\n=========================== short test summary info ============================\nFAILED test_generated.py::test_reference - AssertionError: assert 200 == 403\n1 failed in 0.07s\n",
+          "collected": 1
+        }
+      ],
+      "listed_mutants": 1
+    },
+    {
+      "case_id": "W03",
+      "service": "warehouse",
+      "static": {
+        "nonempty": true,
+        "syntax_valid": true,
+        "test_functions": 1,
+        "assertion_sites": [
+          10
+        ],
+        "skip_sites": 0,
+        "trace_id_present": false
+      },
+      "reference": {
+        "status": "reference_pass",
+        "counts": {
+          "passed": 1,
+          "failed": 0,
+          "skipped": 0,
+          "error": 0,
+          "xfailed": 0,
+          "xpassed": 0,
+          "deselected": 0
+        },
+        "strict_pass": true,
+        "assertion_sites_executed": [
+          10
+        ],
+        "assertion_observed": true,
+        "assertion_failure": false,
+        "returncode": 0,
+        "output": ".                                                                        [100%]\n1 passed in 0.07s\n",
+        "collected": 1
+      },
+      "mutants": [
+        {
+          "mutant_id": "W03-fault",
+          "status": "assertion_failure",
+          "counts": {
+            "passed": 0,
+            "failed": 1,
+            "skipped": 0,
+            "error": 0,
+            "xfailed": 0,
+            "xpassed": 0,
+            "deselected": 0
+          },
+          "strict_pass": false,
+          "assertion_sites_executed": [
+            10
+          ],
+          "assertion_observed": true,
+          "assertion_failure": true,
+          "returncode": 1,
+          "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n________________________________ test_reference ________________________________\ntest_generated.py:10: in test_reference\n    assert r('GET','/orders/a','alice').status_code==404\nE   AssertionError: assert 500 == 404\nE    +  where 500 = <Response [500]>.status_code\nE    +    where <Response [500]> = <function test_reference.<locals>.<lambda> at 0x708453378d60>('GET', '/orders/a', 'alice')\n=========================== short test summary info ============================\nFAILED test_generated.py::test_reference - AssertionError: assert 500 == 404\n1 failed in 0.09s\n",
+          "collected": 1
+        }
+      ],
+      "listed_mutants": 1
+    },
+    {
+      "case_id": "W04",
+      "service": "warehouse",
+      "static": {
+        "nonempty": true,
+        "syntax_valid": true,
+        "test_functions": 1,
+        "assertion_sites": [
+          10
+        ],
+        "skip_sites": 0,
+        "trace_id_present": false
+      },
+      "reference": {
+        "status": "reference_pass",
+        "counts": {
+          "passed": 1,
+          "failed": 0,
+          "skipped": 0,
+          "error": 0,
+          "xfailed": 0,
+          "xpassed": 0,
+          "deselected": 0
+        },
+        "strict_pass": true,
+        "assertion_sites_executed": [
+          10
+        ],
+        "assertion_observed": true,
+        "assertion_failure": false,
+        "returncode": 0,
+        "output": ".                                                                        [100%]\n1 passed in 0.08s\n",
+        "collected": 1
+      },
+      "mutants": [
+        {
+          "mutant_id": "W04-fault",
+          "status": "assertion_failure",
+          "counts": {
+            "passed": 0,
+            "failed": 1,
+            "skipped": 0,
+            "error": 0,
+            "xfailed": 0,
+            "xpassed": 0,
+            "deselected": 0
+          },
+          "strict_pass": false,
+          "assertion_sites_executed": [
+            10
+          ],
+          "assertion_observed": true,
+          "assertion_failure": true,
+          "returncode": 1,
+          "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n________________________________ test_reference ________________________________\ntest_generated.py:10: in test_reference\n    assert r('GET','/stock/ink').status_code==404\nE   AssertionError: assert 500 == 404\nE    +  where 500 = <Response [500]>.status_code\nE    +    where <Response [500]> = <function test_reference.<locals>.<lambda> at 0x714a457a4c20>('GET', '/stock/ink')\n=========================== short test summary info ============================\nFAILED test_generated.py::test_reference - AssertionError: assert 500 == 404\n1 failed in 0.07s\n",
+          "collected": 1
+        }
+      ],
+      "listed_mutants": 1
+    },
+    {
+      "case_id": "W05",
+      "service": "warehouse",
+      "static": {
+        "nonempty": true,
+        "syntax_valid": true,
+        "test_functions": 1,
+        "assertion_sites": [
+          11
+        ],
+        "skip_sites": 0,
+        "trace_id_present": false
+      },
+      "reference": {
+        "status": "reference_pass",
+        "counts": {
+          "passed": 1,
+          "failed": 0,
+          "skipped": 0,
+          "error": 0,
+          "xfailed": 0,
+          "xpassed": 0,
+          "deselected": 0
+        },
+        "strict_pass": true,
+        "assertion_sites_executed": [
+          11
+        ],
+        "assertion_observed": true,
+        "assertion_failure": false,
+        "returncode": 0,
+        "output": ".                                                                        [100%]\n1 passed in 0.05s\n",
+        "collected": 1
+      },
+      "mutants": [
+        {
+          "mutant_id": "W05-fault",
+          "status": "assertion_failure",
+          "counts": {
+            "passed": 0,
+            "failed": 1,
+            "skipped": 0,
+            "error": 0,
+            "xfailed": 0,
+            "xpassed": 0,
+            "deselected": 0
+          },
+          "strict_pass": false,
+          "assertion_sites_executed": [
+            11
+          ],
+          "assertion_observed": true,
+          "assertion_failure": true,
+          "returncode": 1,
+          "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n________________________________ test_reference ________________________________\ntest_generated.py:11: in test_reference\n    assert o().status_code==409\nE   assert 201 == 409\nE    +  where 201 = <Response [201]>.status_code\nE    +    where <Response [201]> = <function test_reference.<locals>.<lambda> at 0x7113b8c1d300>()\n=========================== short test summary info ============================\nFAILED test_generated.py::test_reference - assert 201 == 409\n1 failed in 0.13s\n",
+          "collected": 1
+        }
+      ],
+      "listed_mutants": 1
+    },
+    {
+      "case_id": "W06",
+      "service": "warehouse",
+      "static": {
+        "nonempty": true,
+        "syntax_valid": true,
+        "test_functions": 1,
+        "assertion_sites": [
+          10
+        ],
+        "skip_sites": 0,
+        "trace_id_present": false
+      },
+      "reference": {
+        "status": "reference_pass",
+        "counts": {
+          "passed": 1,
+          "failed": 0,
+          "skipped": 0,
+          "error": 0,
+          "xfailed": 0,
+          "xpassed": 0,
+          "deselected": 0
+        },
+        "strict_pass": true,
+        "assertion_sites_executed": [
+          10
+        ],
+        "assertion_observed": true,
+        "assertion_failure": false,
+        "returncode": 0,
+        "output": ".                                                                        [100%]\n1 passed in 0.05s\n",
+        "collected": 1
+      },
+      "mutants": [
+        {
+          "mutant_id": "W06-fault",
+          "status": "assertion_failure",
+          "counts": {
+            "passed": 0,
+            "failed": 1,
+            "skipped": 0,
+            "error": 0,
+            "xfailed": 0,
+            "xpassed": 0,
+            "deselected": 0
+          },
+          "strict_pass": false,
+          "assertion_sites_executed": [
+            10
+          ],
+          "assertion_observed": true,
+          "assertion_failure": true,
+          "returncode": 1,
+          "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n________________________________ test_reference ________________________________\ntest_generated.py:10: in test_reference\n    assert o(s='ink').status_code==404\nE   AssertionError: assert 409 == 404\nE    +  where 409 = <Response [409]>.status_code\nE    +    where <Response [409]> = <function test_reference.<locals>.<lambda> at 0x7ab5a71bd300>(s='ink')\n=========================== short test summary info ============================\nFAILED test_generated.py::test_reference - AssertionError: assert 409 == 404\n1 failed in 0.06s\n",
+          "collected": 1
+        }
+      ],
+      "listed_mutants": 1
+    },
+    {
+      "case_id": "W07",
+      "service": "warehouse",
+      "static": {
+        "nonempty": true,
+        "syntax_valid": true,
+        "test_functions": 1,
+        "assertion_sites": [
+          10
+        ],
+        "skip_sites": 0,
+        "trace_id_present": false
+      },
+      "reference": {
+        "status": "reference_pass",
+        "counts": {
+          "passed": 1,
+          "failed": 0,
+          "skipped": 0,
+          "error": 0,
+          "xfailed": 0,
+          "xpassed": 0,
+          "deselected": 0
+        },
+        "strict_pass": true,
+        "assertion_sites_executed": [
+          10
+        ],
+        "assertion_observed": true,
+        "assertion_failure": false,
+        "returncode": 0,
+        "output": ".                                                                        [100%]\n1 passed in 0.06s\n",
+        "collected": 1
+      },
+      "mutants": [
+        {
+          "mutant_id": "W07-fault",
+          "status": "assertion_failure",
+          "counts": {
+            "passed": 0,
+            "failed": 1,
+            "skipped": 0,
+            "error": 0,
+            "xfailed": 0,
+            "xpassed": 0,
+            "deselected": 0
+          },
+          "strict_pass": false,
+          "assertion_sites_executed": [
+            10
+          ],
+          "assertion_observed": true,
+          "assertion_failure": true,
+          "returncode": 1,
+          "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n________________________________ test_reference ________________________________\ntest_generated.py:10: in test_reference\n    assert o(n=0).status_code==422\nE   assert 201 == 422\nE    +  where 201 = <Response [201]>.status_code\nE    +    where <Response [201]> = <function test_reference.<locals>.<lambda> at 0x78febe215300>(n=0)\n=========================== short test summary info ============================\nFAILED test_generated.py::test_reference - assert 201 == 422\n1 failed in 0.22s\n",
+          "collected": 1
+        }
+      ],
+      "listed_mutants": 1
+    },
+    {
+      "case_id": "W08",
+      "service": "warehouse",
+      "static": {
+        "nonempty": true,
+        "syntax_valid": true,
+        "test_functions": 1,
+        "assertion_sites": [
+          10
+        ],
+        "skip_sites": 0,
+        "trace_id_present": false
+      },
+      "reference": {
+        "status": "reference_pass",
+        "counts": {
+          "passed": 1,
+          "failed": 0,
+          "skipped": 0,
+          "error": 0,
+          "xfailed": 0,
+          "xpassed": 0,
+          "deselected": 0
+        },
+        "strict_pass": true,
+        "assertion_sites_executed": [
+          10
+        ],
+        "assertion_observed": true,
+        "assertion_failure": false,
+        "returncode": 0,
+        "output": ".                                                                        [100%]\n1 passed in 0.05s\n",
+        "collected": 1
+      },
+      "mutants": [
+        {
+          "mutant_id": "W08-fault",
+          "status": "assertion_failure",
+          "counts": {
+            "passed": 0,
+            "failed": 1,
+            "skipped": 0,
+            "error": 0,
+            "xfailed": 0,
+            "xpassed": 0,
+            "deselected": 0
+          },
+          "strict_pass": false,
+          "assertion_sites_executed": [
+            10
+          ],
+          "assertion_observed": true,
+          "assertion_failure": true,
+          "returncode": 1,
+          "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n________________________________ test_reference ________________________________\ntest_generated.py:10: in test_reference\n    assert o(n=3,s='desk').status_code==409\nE   AssertionError: assert 201 == 409\nE    +  where 201 = <Response [201]>.status_code\nE    +    where <Response [201]> = <function test_reference.<locals>.<lambda> at 0x7d06d7c05300>(n=3, s='desk')\n=========================== short test summary info ============================\nFAILED test_generated.py::test_reference - AssertionError: assert 201 == 409\n1 failed in 0.07s\n",
+          "collected": 1
+        }
+      ],
+      "listed_mutants": 1
+    },
+    {
+      "case_id": "W09",
+      "service": "warehouse",
+      "static": {
+        "nonempty": true,
+        "syntax_valid": true,
+        "test_functions": 1,
+        "assertion_sites": [
+          11
+        ],
+        "skip_sites": 0,
+        "trace_id_present": false
+      },
+      "reference": {
+        "status": "reference_pass",
+        "counts": {
+          "passed": 1,
+          "failed": 0,
+          "skipped": 0,
+          "error": 0,
+          "xfailed": 0,
+          "xpassed": 0,
+          "deselected": 0
+        },
+        "strict_pass": true,
+        "assertion_sites_executed": [
+          11
+        ],
+        "assertion_observed": true,
+        "assertion_failure": false,
+        "returncode": 0,
+        "output": ".                                                                        [100%]\n1 passed in 0.07s\n",
+        "collected": 1
+      },
+      "mutants": [
+        {
+          "mutant_id": "W09-fault",
+          "status": "assertion_failure",
+          "counts": {
+            "passed": 0,
+            "failed": 1,
+            "skipped": 0,
+            "error": 0,
+            "xfailed": 0,
+            "xpassed": 0,
+            "deselected": 0
+          },
+          "strict_pass": false,
+          "assertion_sites_executed": [
+            11
+          ],
+          "assertion_observed": true,
+          "assertion_failure": true,
+          "returncode": 1,
+          "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n________________________________ test_reference ________________________________\ntest_generated.py:11: in test_reference\n    assert r('GET','/stock/lamp').json()['available']==5\nE   assert 7 == 5\n=========================== short test summary info ============================\nFAILED test_generated.py::test_reference - assert 7 == 5\n1 failed in 0.13s\n",
+          "collected": 1
+        }
+      ],
+      "listed_mutants": 1
+    },
+    {
+      "case_id": "W10",
+      "service": "warehouse",
+      "static": {
+        "nonempty": true,
+        "syntax_valid": true,
+        "test_functions": 1,
+        "assertion_sites": [
+          11
+        ],
+        "skip_sites": 0,
+        "trace_id_present": false
+      },
+      "reference": {
+        "status": "reference_pass",
+        "counts": {
+          "passed": 1,
+          "failed": 0,
+          "skipped": 0,
+          "error": 0,
+          "xfailed": 0,
+          "xpassed": 0,
+          "deselected": 0
+        },
+        "strict_pass": true,
+        "assertion_sites_executed": [
+          11
+        ],
+        "assertion_observed": true,
+        "assertion_failure": false,
+        "returncode": 0,
+        "output": ".                                                                        [100%]\n1 passed in 0.07s\n",
+        "collected": 1
+      },
+      "mutants": [
+        {
+          "mutant_id": "W10-fault",
+          "status": "assertion_failure",
+          "counts": {
+            "passed": 0,
+            "failed": 1,
+            "skipped": 0,
+            "error": 0,
+            "xfailed": 0,
+            "xpassed": 0,
+            "deselected": 0
+          },
+          "strict_pass": false,
+          "assertion_sites_executed": [
+            11
+          ],
+          "assertion_observed": true,
+          "assertion_failure": true,
+          "returncode": 1,
+          "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n________________________________ test_reference ________________________________\ntest_generated.py:11: in test_reference\n    assert r('GET','/orders/a','alice').json()['state']=='held'\nE   AssertionError: assert 'pending' == 'held'\nE     \nE     - held\nE     + pending\n=========================== short test summary info ============================\nFAILED test_generated.py::test_reference - AssertionError: assert 'pending' =...\n1 failed in 0.09s\n",
+          "collected": 1
+        }
+      ],
+      "listed_mutants": 1
+    },
+    {
+      "case_id": "W11",
+      "service": "warehouse",
+      "static": {
+        "nonempty": true,
+        "syntax_valid": true,
+        "test_functions": 1,
+        "assertion_sites": [
+          12
+        ],
+        "skip_sites": 0,
+        "trace_id_present": false
+      },
+      "reference": {
+        "status": "reference_pass",
+        "counts": {
+          "passed": 1,
+          "failed": 0,
+          "skipped": 0,
+          "error": 0,
+          "xfailed": 0,
+          "xpassed": 0,
+          "deselected": 0
+        },
+        "strict_pass": true,
+        "assertion_sites_executed": [
+          12
+        ],
+        "assertion_observed": true,
+        "assertion_failure": false,
+        "returncode": 0,
+        "output": ".                                                                        [100%]\n1 passed in 0.06s\n",
+        "collected": 1
+      },
+      "mutants": [
+        {
+          "mutant_id": "W11-fault",
+          "status": "assertion_failure",
+          "counts": {
+            "passed": 0,
+            "failed": 1,
+            "skipped": 0,
+            "error": 0,
+            "xfailed": 0,
+            "xpassed": 0,
+            "deselected": 0
+          },
+          "strict_pass": false,
+          "assertion_sites_executed": [
+            12
+          ],
+          "assertion_observed": true,
+          "assertion_failure": true,
+          "returncode": 1,
+          "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n________________________________ test_reference ________________________________\ntest_generated.py:12: in test_reference\n    assert r('GET','/orders/a','alice').json()['state']=='shipped'\nE   AssertionError: assert 'held' == 'shipped'\nE     \nE     - shipped\nE     + held\n=========================== short test summary info ============================\nFAILED test_generated.py::test_reference - AssertionError: assert 'held' == '...\n1 failed in 0.08s\n",
+          "collected": 1
+        }
+      ],
+      "listed_mutants": 1
+    },
+    {
+      "case_id": "W12",
+      "service": "warehouse",
+      "static": {
+        "nonempty": true,
+        "syntax_valid": true,
+        "test_functions": 1,
+        "assertion_sites": [
+          12
+        ],
+        "skip_sites": 0,
+        "trace_id_present": false
+      },
+      "reference": {
+        "status": "reference_pass",
+        "counts": {
+          "passed": 1,
+          "failed": 0,
+          "skipped": 0,
+          "error": 0,
+          "xfailed": 0,
+          "xpassed": 0,
+          "deselected": 0
+        },
+        "strict_pass": true,
+        "assertion_sites_executed": [
+          12
+        ],
+        "assertion_observed": true,
+        "assertion_failure": false,
+        "returncode": 0,
+        "output": ".                                                                        [100%]\n1 passed in 0.07s\n",
+        "collected": 1
+      },
+      "mutants": [
+        {
+          "mutant_id": "W12-fault",
+          "status": "assertion_failure",
+          "counts": {
+            "passed": 0,
+            "failed": 1,
+            "skipped": 0,
+            "error": 0,
+            "xfailed": 0,
+            "xpassed": 0,
+            "deselected": 0
+          },
+          "strict_pass": false,
+          "assertion_sites_executed": [
+            12
+          ],
+          "assertion_observed": true,
+          "assertion_failure": true,
+          "returncode": 1,
+          "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n________________________________ test_reference ________________________________\ntest_generated.py:12: in test_reference\n    assert r('POST','/orders/a/ship','alice').status_code==409\nE   AssertionError: assert 200 == 409\nE    +  where 200 = <Response [200]>.status_code\nE    +    where <Response [200]> = <function test_reference.<locals>.<lambda> at 0x701c6a0e4d60>('POST', '/orders/a/ship', 'alice')\n=========================== short test summary info ============================\nFAILED test_generated.py::test_reference - AssertionError: assert 200 == 409\n1 failed in 0.08s\n",
+          "collected": 1
+        }
+      ],
+      "listed_mutants": 1
+    },
+    {
+      "case_id": "W13",
+      "service": "warehouse",
+      "static": {
+        "nonempty": true,
+        "syntax_valid": true,
+        "test_functions": 1,
+        "assertion_sites": [
+          12
+        ],
+        "skip_sites": 0,
+        "trace_id_present": false
+      },
+      "reference": {
+        "status": "reference_pass",
+        "counts": {
+          "passed": 1,
+          "failed": 0,
+          "skipped": 0,
+          "error": 0,
+          "xfailed": 0,
+          "xpassed": 0,
+          "deselected": 0
+        },
+        "strict_pass": true,
+        "assertion_sites_executed": [
+          12
+        ],
+        "assertion_observed": true,
+        "assertion_failure": false,
+        "returncode": 0,
+        "output": ".                                                                        [100%]\n1 passed in 0.06s\n",
+        "collected": 1
+      },
+      "mutants": [
+        {
+          "mutant_id": "W13-fault",
+          "status": "assertion_failure",
+          "counts": {
+            "passed": 0,
+            "failed": 1,
+            "skipped": 0,
+            "error": 0,
+            "xfailed": 0,
+            "xpassed": 0,
+            "deselected": 0
+          },
+          "strict_pass": false,
+          "assertion_sites_executed": [
+            12
+          ],
+          "assertion_observed": true,
+          "assertion_failure": true,
+          "returncode": 1,
+          "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n________________________________ test_reference ________________________________\ntest_generated.py:12: in test_reference\n    assert r('DELETE','/orders/a','alice').status_code==409\nE   AssertionError: assert 200 == 409\nE    +  where 200 = <Response [200]>.status_code\nE    +    where <Response [200]> = <function test_reference.<locals>.<lambda> at 0x70805a1a0d60>('DELETE', '/orders/a', 'alice')\n=========================== short test summary info ============================\nFAILED test_generated.py::test_reference - AssertionError: assert 200 == 409\n1 failed in 0.08s\n",
+          "collected": 1
+        }
+      ],
+      "listed_mutants": 1
+    },
+    {
+      "case_id": "W14",
+      "service": "warehouse",
+      "static": {
+        "nonempty": true,
+        "syntax_valid": true,
+        "test_functions": 1,
+        "assertion_sites": [
+          12
+        ],
+        "skip_sites": 0,
+        "trace_id_present": false
+      },
+      "reference": {
+        "status": "reference_pass",
+        "counts": {
+          "passed": 1,
+          "failed": 0,
+          "skipped": 0,
+          "error": 0,
+          "xfailed": 0,
+          "xpassed": 0,
+          "deselected": 0
+        },
+        "strict_pass": true,
+        "assertion_sites_executed": [
+          12
+        ],
+        "assertion_observed": true,
+        "assertion_failure": false,
+        "returncode": 0,
+        "output": ".                                                                        [100%]\n1 passed in 0.07s\n",
+        "collected": 1
+      },
+      "mutants": [
+        {
+          "mutant_id": "W14-fault",
+          "status": "assertion_failure",
+          "counts": {
+            "passed": 0,
+            "failed": 1,
+            "skipped": 0,
+            "error": 0,
+            "xfailed": 0,
+            "xpassed": 0,
+            "deselected": 0
+          },
+          "strict_pass": false,
+          "assertion_sites_executed": [
+            12
+          ],
+          "assertion_observed": true,
+          "assertion_failure": true,
+          "returncode": 1,
+          "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n________________________________ test_reference ________________________________\ntest_generated.py:12: in test_reference\n    assert r('DELETE','/orders/a','alice').status_code==409\nE   AssertionError: assert 200 == 409\nE    +  where 200 = <Response [200]>.status_code\nE    +    where <Response [200]> = <function test_reference.<locals>.<lambda> at 0x7bcfd6e50d60>('DELETE', '/orders/a', 'alice')\n=========================== short test summary info ============================\nFAILED test_generated.py::test_reference - AssertionError: assert 200 == 409\n1 failed in 0.08s\n",
+          "collected": 1
+        }
+      ],
+      "listed_mutants": 1
+    },
+    {
+      "case_id": "W15",
+      "service": "warehouse",
+      "static": {
+        "nonempty": true,
+        "syntax_valid": true,
+        "test_functions": 1,
+        "assertion_sites": [
+          12
+        ],
+        "skip_sites": 0,
+        "trace_id_present": false
+      },
+      "reference": {
+        "status": "reference_pass",
+        "counts": {
+          "passed": 1,
+          "failed": 0,
+          "skipped": 0,
+          "error": 0,
+          "xfailed": 0,
+          "xpassed": 0,
+          "deselected": 0
+        },
+        "strict_pass": true,
+        "assertion_sites_executed": [
+          12
+        ],
+        "assertion_observed": true,
+        "assertion_failure": false,
+        "returncode": 0,
+        "output": ".                                                                        [100%]\n1 passed in 0.07s\n",
+        "collected": 1
+      },
+      "mutants": [
+        {
+          "mutant_id": "W15-fault",
+          "status": "assertion_failure",
+          "counts": {
+            "passed": 0,
+            "failed": 1,
+            "skipped": 0,
+            "error": 0,
+            "xfailed": 0,
+            "xpassed": 0,
+            "deselected": 0
+          },
+          "strict_pass": false,
+          "assertion_sites_executed": [
+            12
+          ],
+          "assertion_observed": true,
+          "assertion_failure": true,
+          "returncode": 1,
+          "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n________________________________ test_reference ________________________________\ntest_generated.py:12: in test_reference\n    assert r('GET','/stock/lamp').json()['available']==8\nE   assert 6 == 8\n=========================== short test summary info ============================\nFAILED test_generated.py::test_reference - assert 6 == 8\n1 failed in 0.09s\n",
+          "collected": 1
+        }
+      ],
+      "listed_mutants": 1
+    },
+    {
+      "case_id": "W16",
+      "service": "warehouse",
+      "static": {
+        "nonempty": true,
+        "syntax_valid": true,
+        "test_functions": 1,
+        "assertion_sites": [
+          12
+        ],
+        "skip_sites": 0,
+        "trace_id_present": false
+      },
+      "reference": {
+        "status": "reference_pass",
+        "counts": {
+          "passed": 1,
+          "failed": 0,
+          "skipped": 0,
+          "error": 0,
+          "xfailed": 0,
+          "xpassed": 0,
+          "deselected": 0
+        },
+        "strict_pass": true,
+        "assertion_sites_executed": [
+          12
+        ],
+        "assertion_observed": true,
+        "assertion_failure": false,
+        "returncode": 0,
+        "output": ".                                                                        [100%]\n1 passed in 0.08s\n",
+        "collected": 1
+      },
+      "mutants": [
+        {
+          "mutant_id": "W16-fault",
+          "status": "assertion_failure",
+          "counts": {
+            "passed": 0,
+            "failed": 1,
+            "skipped": 0,
+            "error": 0,
+            "xfailed": 0,
+            "xpassed": 0,
+            "deselected": 0
+          },
+          "strict_pass": false,
+          "assertion_sites_executed": [
+            12
+          ],
+          "assertion_observed": true,
+          "assertion_failure": true,
+          "returncode": 1,
+          "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n________________________________ test_reference ________________________________\ntest_generated.py:12: in test_reference\n    assert r('GET','/orders/a','alice').json()['state']=='cancelled'\nE   AssertionError: assert 'held' == 'cancelled'\nE     \nE     - cancelled\nE     + held\n=========================== short test summary info ============================\nFAILED test_generated.py::test_reference - AssertionError: assert 'held' == '...\n1 failed in 0.08s\n",
+          "collected": 1
+        }
+      ],
+      "listed_mutants": 1
+    },
+    {
+      "case_id": "L01",
+      "service": "library",
+      "static": {
+        "nonempty": true,
+        "syntax_valid": true,
+        "test_functions": 1,
+        "assertion_sites": [
+          10
+        ],
+        "skip_sites": 0,
+        "trace_id_present": false
+      },
+      "reference": {
+        "status": "reference_pass",
+        "counts": {
+          "passed": 1,
+          "failed": 0,
+          "skipped": 0,
+          "error": 0,
+          "xfailed": 0,
+          "xpassed": 0,
+          "deselected": 0
+        },
+        "strict_pass": true,
+        "assertion_sites_executed": [
+          10
+        ],
+        "assertion_observed": true,
+        "assertion_failure": false,
+        "returncode": 0,
+        "output": ".                                                                        [100%]\n1 passed in 0.07s\n",
+        "collected": 1
+      },
+      "mutants": [
+        {
+          "mutant_id": "L01-fault",
+          "status": "assertion_failure",
+          "counts": {
+            "passed": 0,
+            "failed": 1,
+            "skipped": 0,
+            "error": 0,
+            "xfailed": 0,
+            "xpassed": 0,
+            "deselected": 0
+          },
+          "strict_pass": false,
+          "assertion_sites_executed": [
+            10
+          ],
+          "assertion_observed": true,
+          "assertion_failure": true,
+          "returncode": 1,
+          "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n________________________________ test_reference ________________________________\ntest_generated.py:10: in test_reference\n    assert r('POST','/clock/2','amy').status_code==403\nE   AssertionError: assert 200 == 403\nE    +  where 200 = <Response [200]>.status_code\nE    +    where <Response [200]> = <function test_reference.<locals>.<lambda> at 0x7462235fcd60>('POST', '/clock/2', 'amy')\n=========================== short test summary info ============================\nFAILED test_generated.py::test_reference - AssertionError: assert 200 == 403\n1 failed in 0.07s\n",
+          "collected": 1
+        }
+      ],
+      "listed_mutants": 1
+    },
+    {
+      "case_id": "L02",
+      "service": "library",
+      "static": {
+        "nonempty": true,
+        "syntax_valid": true,
+        "test_functions": 1,
+        "assertion_sites": [
+          10
+        ],
+        "skip_sites": 0,
+        "trace_id_present": false
+      },
+      "reference": {
+        "status": "reference_pass",
+        "counts": {
+          "passed": 1,
+          "failed": 0,
+          "skipped": 0,
+          "error": 0,
+          "xfailed": 0,
+          "xpassed": 0,
+          "deselected": 0
+        },
+        "strict_pass": true,
+        "assertion_sites_executed": [
+          10
+        ],
+        "assertion_observed": true,
+        "assertion_failure": false,
+        "returncode": 0,
+        "output": ".                                                                        [100%]\n1 passed in 0.06s\n",
+        "collected": 1
+      },
+      "mutants": [
+        {
+          "mutant_id": "L02-fault",
+          "status": "assertion_failure",
+          "counts": {
+            "passed": 0,
+            "failed": 1,
+            "skipped": 0,
+            "error": 0,
+            "xfailed": 0,
+            "xpassed": 0,
+            "deselected": 0
+          },
+          "strict_pass": false,
+          "assertion_sites_executed": [
+            10
+          ],
+          "assertion_observed": true,
+          "assertion_failure": true,
+          "returncode": 1,
+          "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n________________________________ test_reference ________________________________\ntest_generated.py:10: in test_reference\n    assert t(0).status_code==422\nE   assert 200 == 422\nE    +  where 200 = <Response [200]>.status_code\nE    +    where <Response [200]> = <function test_reference.<locals>.<lambda> at 0x7d06acc4d440>(0)\n=========================== short test summary info ============================\nFAILED test_generated.py::test_reference - assert 200 == 422\n1 failed in 0.06s\n",
+          "collected": 1
+        }
+      ],
+      "listed_mutants": 1
+    },
+    {
+      "case_id": "L03",
+      "service": "library",
+      "static": {
+        "nonempty": true,
+        "syntax_valid": true,
+        "test_functions": 1,
+        "assertion_sites": [
+          11
+        ],
+        "skip_sites": 0,
+        "trace_id_present": false
+      },
+      "reference": {
+        "status": "reference_pass",
+        "counts": {
+          "passed": 1,
+          "failed": 0,
+          "skipped": 0,
+          "error": 0,
+          "xfailed": 0,
+          "xpassed": 0,
+          "deselected": 0
+        },
+        "strict_pass": true,
+        "assertion_sites_executed": [
+          11
+        ],
+        "assertion_observed": true,
+        "assertion_failure": false,
+        "returncode": 0,
+        "output": ".                                                                        [100%]\n1 passed in 0.08s\n",
+        "collected": 1
+      },
+      "mutants": [
+        {
+          "mutant_id": "L03-fault",
+          "status": "assertion_failure",
+          "counts": {
+            "passed": 0,
+            "failed": 1,
+            "skipped": 0,
+            "error": 0,
+            "xfailed": 0,
+            "xpassed": 0,
+            "deselected": 0
+          },
+          "strict_pass": false,
+          "assertion_sites_executed": [
+            11
+          ],
+          "assertion_observed": true,
+          "assertion_failure": true,
+          "returncode": 1,
+          "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n________________________________ test_reference ________________________________\ntest_generated.py:11: in test_reference\n    assert t(3).json()['day']==5\nE   assert 3 == 5\n=========================== short test summary info ============================\nFAILED test_generated.py::test_reference - assert 3 == 5\n1 failed in 0.10s\n",
+          "collected": 1
+        }
+      ],
+      "listed_mutants": 1
+    },
+    {
+      "case_id": "L04",
+      "service": "library",
+      "static": {
+        "nonempty": true,
+        "syntax_valid": true,
+        "test_functions": 1,
+        "assertion_sites": [
+          10
+        ],
+        "skip_sites": 0,
+        "trace_id_present": false
+      },
+      "reference": {
+        "status": "reference_pass",
+        "counts": {
+          "passed": 1,
+          "failed": 0,
+          "skipped": 0,
+          "error": 0,
+          "xfailed": 0,
+          "xpassed": 0,
+          "deselected": 0
+        },
+        "strict_pass": true,
+        "assertion_sites_executed": [
+          10
+        ],
+        "assertion_observed": true,
+        "assertion_failure": false,
+        "returncode": 0,
+        "output": ".                                                                        [100%]\n1 passed in 0.07s\n",
+        "collected": 1
+      },
+      "mutants": [
+        {
+          "mutant_id": "L04-fault",
+          "status": "assertion_failure",
+          "counts": {
+            "passed": 0,
+            "failed": 1,
+            "skipped": 0,
+            "error": 0,
+            "xfailed": 0,
+            "xpassed": 0,
+            "deselected": 0
+          },
+          "strict_pass": false,
+          "assertion_sites_executed": [
+            10
+          ],
+          "assertion_observed": true,
+          "assertion_failure": true,
+          "returncode": 1,
+          "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n________________________________ test_reference ________________________________\ntest_generated.py:10: in test_reference\n    assert b(k='unknown').status_code==401\nE   AssertionError: assert 201 == 401\nE    +  where 201 = <Response [201]>.status_code\nE    +    where <Response [201]> = <function test_reference.<locals>.<lambda> at 0x707732c993a0>(k='unknown')\n=========================== short test summary info ============================\nFAILED test_generated.py::test_reference - AssertionError: assert 201 == 401\n1 failed in 0.08s\n",
+          "collected": 1
+        }
+      ],
+      "listed_mutants": 1
+    },
+    {
+      "case_id": "L05",
+      "service": "library",
+      "static": {
+        "nonempty": true,
+        "syntax_valid": true,
+        "test_functions": 1,
+        "assertion_sites": [
+          10
+        ],
+        "skip_sites": 0,
+        "trace_id_present": false
+      },
+      "reference": {
+        "status": "reference_pass",
+        "counts": {
+          "passed": 1,
+          "failed": 0,
+          "skipped": 0,
+          "error": 0,
+          "xfailed": 0,
+          "xpassed": 0,
+          "deselected": 0
+        },
+        "strict_pass": true,
+        "assertion_sites_executed": [
+          10
+        ],
+        "assertion_observed": true,
+        "assertion_failure": false,
+        "returncode": 0,
+        "output": ".                                                                        [100%]\n1 passed in 0.09s\n",
+        "collected": 1
+      },
+      "mutants": [
+        {
+          "mutant_id": "L05-fault",
+          "status": "assertion_failure",
+          "counts": {
+            "passed": 0,
+            "failed": 1,
+            "skipped": 0,
+            "error": 0,
+            "xfailed": 0,
+            "xpassed": 0,
+            "deselected": 0
+          },
+          "strict_pass": false,
+          "assertion_sites_executed": [
+            10
+          ],
+          "assertion_observed": true,
+          "assertion_failure": true,
+          "returncode": 1,
+          "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n________________________________ test_reference ________________________________\ntest_generated.py:10: in test_reference\n    assert a('GET').status_code==404\nE   AssertionError: assert 409 == 404\nE    +  where 409 = <Response [409]>.status_code\nE    +    where <Response [409]> = <function test_reference.<locals>.<lambda> at 0x702feec5d4e0>('GET')\n=========================== short test summary info ============================\nFAILED test_generated.py::test_reference - AssertionError: assert 409 == 404\n1 failed in 0.09s\n",
+          "collected": 1
+        }
+      ],
+      "listed_mutants": 1
+    },
+    {
+      "case_id": "L06",
+      "service": "library",
+      "static": {
+        "nonempty": true,
+        "syntax_valid": true,
+        "test_functions": 1,
+        "assertion_sites": [
+          11
+        ],
+        "skip_sites": 0,
+        "trace_id_present": false
+      },
+      "reference": {
+        "status": "reference_pass",
+        "counts": {
+          "passed": 1,
+          "failed": 0,
+          "skipped": 0,
+          "error": 0,
+          "xfailed": 0,
+          "xpassed": 0,
+          "deselected": 0
+        },
+        "strict_pass": true,
+        "assertion_sites_executed": [
+          11
+        ],
+        "assertion_observed": true,
+        "assertion_failure": false,
+        "returncode": 0,
+        "output": ".                                                                        [100%]\n1 passed in 0.07s\n",
+        "collected": 1
+      },
+      "mutants": [
+        {
+          "mutant_id": "L06-fault",
+          "status": "assertion_failure",
+          "counts": {
+            "passed": 0,
+            "failed": 1,
+            "skipped": 0,
+            "error": 0,
+            "xfailed": 0,
+            "xpassed": 0,
+            "deselected": 0
+          },
+          "strict_pass": false,
+          "assertion_sites_executed": [
+            11
+          ],
+          "assertion_observed": true,
+          "assertion_failure": true,
+          "returncode": 1,
+          "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n________________________________ test_reference ________________________________\ntest_generated.py:11: in test_reference\n    assert r('DELETE','/loans/atlas','sam').status_code==403\nE   AssertionError: assert 200 == 403\nE    +  where 200 = <Response [200]>.status_code\nE    +    where <Response [200]> = <function test_reference.<locals>.<lambda> at 0x75ca99da0d60>('DELETE', '/loans/atlas', 'sam')\n=========================== short test summary info ============================\nFAILED test_generated.py::test_reference - AssertionError: assert 200 == 403\n1 failed in 0.11s\n",
+          "collected": 1
+        }
+      ],
+      "listed_mutants": 1
+    },
+    {
+      "case_id": "L07",
+      "service": "library",
+      "static": {
+        "nonempty": true,
+        "syntax_valid": true,
+        "test_functions": 1,
+        "assertion_sites": [
+          10
+        ],
+        "skip_sites": 0,
+        "trace_id_present": false
+      },
+      "reference": {
+        "status": "reference_pass",
+        "counts": {
+          "passed": 1,
+          "failed": 0,
+          "skipped": 0,
+          "error": 0,
+          "xfailed": 0,
+          "xpassed": 0,
+          "deselected": 0
+        },
+        "strict_pass": true,
+        "assertion_sites_executed": [
+          10
+        ],
+        "assertion_observed": true,
+        "assertion_failure": false,
+        "returncode": 0,
+        "output": ".                                                                        [100%]\n1 passed in 0.09s\n",
+        "collected": 1
+      },
+      "mutants": [
+        {
+          "mutant_id": "L07-fault",
+          "status": "assertion_failure",
+          "counts": {
+            "passed": 0,
+            "failed": 1,
+            "skipped": 0,
+            "error": 0,
+            "xfailed": 0,
+            "xpassed": 0,
+            "deselected": 0
+          },
+          "strict_pass": false,
+          "assertion_sites_executed": [
+            10
+          ],
+          "assertion_observed": true,
+          "assertion_failure": true,
+          "returncode": 1,
+          "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n________________________________ test_reference ________________________________\ntest_generated.py:10: in test_reference\n    assert b('hamlet').status_code==404\nE   AssertionError: assert 422 == 404\nE    +  where 422 = <Response [422]>.status_code\nE    +    where <Response [422]> = <function test_reference.<locals>.<lambda> at 0x7c1f872e13a0>('hamlet')\n=========================== short test summary info ============================\nFAILED test_generated.py::test_reference - AssertionError: assert 422 == 404\n1 failed in 0.10s\n",
+          "collected": 1
+        }
+      ],
+      "listed_mutants": 1
+    },
+    {
+      "case_id": "L08",
+      "service": "library",
+      "static": {
+        "nonempty": true,
+        "syntax_valid": true,
+        "test_functions": 1,
+        "assertion_sites": [
+          11
+        ],
+        "skip_sites": 0,
+        "trace_id_present": false
+      },
+      "reference": {
+        "status": "reference_pass",
+        "counts": {
+          "passed": 1,
+          "failed": 0,
+          "skipped": 0,
+          "error": 0,
+          "xfailed": 0,
+          "xpassed": 0,
+          "deselected": 0
+        },
+        "strict_pass": true,
+        "assertion_sites_executed": [
+          11
+        ],
+        "assertion_observed": true,
+        "assertion_failure": false,
+        "returncode": 0,
+        "output": ".                                                                        [100%]\n1 passed in 0.08s\n",
+        "collected": 1
+      },
+      "mutants": [
+        {
+          "mutant_id": "L08-fault",
+          "status": "assertion_failure",
+          "counts": {
+            "passed": 0,
+            "failed": 1,
+            "skipped": 0,
+            "error": 0,
+            "xfailed": 0,
+            "xpassed": 0,
+            "deselected": 0
+          },
+          "strict_pass": false,
+          "assertion_sites_executed": [
+            11
+          ],
+          "assertion_observed": true,
+          "assertion_failure": true,
+          "returncode": 1,
+          "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n________________________________ test_reference ________________________________\ntest_generated.py:11: in test_reference\n    assert b(k='sam').status_code==409\nE   AssertionError: assert 201 == 409\nE    +  where 201 = <Response [201]>.status_code\nE    +    where <Response [201]> = <function test_reference.<locals>.<lambda> at 0x7ac5e47a53a0>(k='sam')\n=========================== short test summary info ============================\nFAILED test_generated.py::test_reference - AssertionError: assert 201 == 409\n1 failed in 0.10s\n",
+          "collected": 1
+        }
+      ],
+      "listed_mutants": 1
+    },
+    {
+      "case_id": "L09",
+      "service": "library",
+      "static": {
+        "nonempty": true,
+        "syntax_valid": true,
+        "test_functions": 1,
+        "assertion_sites": [
+          12
+        ],
+        "skip_sites": 0,
+        "trace_id_present": false
+      },
+      "reference": {
+        "status": "reference_pass",
+        "counts": {
+          "passed": 1,
+          "failed": 0,
+          "skipped": 0,
+          "error": 0,
+          "xfailed": 0,
+          "xpassed": 0,
+          "deselected": 0
+        },
+        "strict_pass": true,
+        "assertion_sites_executed": [
+          12
+        ],
+        "assertion_observed": true,
+        "assertion_failure": false,
+        "returncode": 0,
+        "output": ".                                                                        [100%]\n1 passed in 0.12s\n",
+        "collected": 1
+      },
+      "mutants": [
+        {
+          "mutant_id": "L09-fault",
+          "status": "assertion_failure",
+          "counts": {
+            "passed": 0,
+            "failed": 1,
+            "skipped": 0,
+            "error": 0,
+            "xfailed": 0,
+            "xpassed": 0,
+            "deselected": 0
+          },
+          "strict_pass": false,
+          "assertion_sites_executed": [
+            12
+          ],
+          "assertion_observed": true,
+          "assertion_failure": true,
+          "returncode": 1,
+          "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n________________________________ test_reference ________________________________\ntest_generated.py:12: in test_reference\n    assert b('emma').status_code==409\nE   AssertionError: assert 201 == 409\nE    +  where 201 = <Response [201]>.status_code\nE    +    where <Response [201]> = <function test_reference.<locals>.<lambda> at 0x772d9599d3a0>('emma')\n=========================== short test summary info ============================\nFAILED test_generated.py::test_reference - AssertionError: assert 201 == 409\n1 failed in 0.09s\n",
+          "collected": 1
+        }
+      ],
+      "listed_mutants": 1
+    },
+    {
+      "case_id": "L10",
+      "service": "library",
+      "static": {
+        "nonempty": true,
+        "syntax_valid": true,
+        "test_functions": 1,
+        "assertion_sites": [
+          11
+        ],
+        "skip_sites": 0,
+        "trace_id_present": false
+      },
+      "reference": {
+        "status": "reference_pass",
+        "counts": {
+          "passed": 1,
+          "failed": 0,
+          "skipped": 0,
+          "error": 0,
+          "xfailed": 0,
+          "xpassed": 0,
+          "deselected": 0
+        },
+        "strict_pass": true,
+        "assertion_sites_executed": [
+          11
+        ],
+        "assertion_observed": true,
+        "assertion_failure": false,
+        "returncode": 0,
+        "output": ".                                                                        [100%]\n1 passed in 0.09s\n",
+        "collected": 1
+      },
+      "mutants": [
+        {
+          "mutant_id": "L10-fault",
+          "status": "assertion_failure",
+          "counts": {
+            "passed": 0,
+            "failed": 1,
+            "skipped": 0,
+            "error": 0,
+            "xfailed": 0,
+            "xpassed": 0,
+            "deselected": 0
+          },
+          "strict_pass": false,
+          "assertion_sites_executed": [
+            11
+          ],
+          "assertion_observed": true,
+          "assertion_failure": true,
+          "returncode": 1,
+          "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n________________________________ test_reference ________________________________\ntest_generated.py:11: in test_reference\n    assert b().json()['due']==17\nE   assert 14 == 17\n=========================== short test summary info ============================\nFAILED test_generated.py::test_reference - assert 14 == 17\n1 failed in 0.08s\n",
+          "collected": 1
+        }
+      ],
+      "listed_mutants": 1
+    },
+    {
+      "case_id": "L11",
+      "service": "library",
+      "static": {
+        "nonempty": true,
+        "syntax_valid": true,
+        "test_functions": 1,
+        "assertion_sites": [
+          12
+        ],
+        "skip_sites": 0,
+        "trace_id_present": false
+      },
+      "reference": {
+        "status": "reference_pass",
+        "counts": {
+          "passed": 1,
+          "failed": 0,
+          "skipped": 0,
+          "error": 0,
+          "xfailed": 0,
+          "xpassed": 0,
+          "deselected": 0
+        },
+        "strict_pass": true,
+        "assertion_sites_executed": [
+          12
+        ],
+        "assertion_observed": true,
+        "assertion_failure": false,
+        "returncode": 0,
+        "output": ".                                                                        [100%]\n1 passed in 0.07s\n",
+        "collected": 1
+      },
+      "mutants": [
+        {
+          "mutant_id": "L11-fault",
+          "status": "assertion_failure",
+          "counts": {
+            "passed": 0,
+            "failed": 1,
+            "skipped": 0,
+            "error": 0,
+            "xfailed": 0,
+            "xpassed": 0,
+            "deselected": 0
+          },
+          "strict_pass": false,
+          "assertion_sites_executed": [
+            12
+          ],
+          "assertion_observed": true,
+          "assertion_failure": true,
+          "returncode": 1,
+          "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n________________________________ test_reference ________________________________\ntest_generated.py:12: in test_reference\n    assert a('PATCH').status_code==409\nE   AssertionError: assert 200 == 409\nE    +  where 200 = <Response [200]>.status_code\nE    +    where <Response [200]> = <function test_reference.<locals>.<lambda> at 0x7fe48d6814e0>('PATCH')\n=========================== short test summary info ============================\nFAILED test_generated.py::test_reference - AssertionError: assert 200 == 409\n1 failed in 0.09s\n",
+          "collected": 1
+        }
+      ],
+      "listed_mutants": 1
+    },
+    {
+      "case_id": "L12",
+      "service": "library",
+      "static": {
+        "nonempty": true,
+        "syntax_valid": true,
+        "test_functions": 1,
+        "assertion_sites": [
+          12
+        ],
+        "skip_sites": 0,
+        "trace_id_present": false
+      },
+      "reference": {
+        "status": "reference_pass",
+        "counts": {
+          "passed": 1,
+          "failed": 0,
+          "skipped": 0,
+          "error": 0,
+          "xfailed": 0,
+          "xpassed": 0,
+          "deselected": 0
+        },
+        "strict_pass": true,
+        "assertion_sites_executed": [
+          12
+        ],
+        "assertion_observed": true,
+        "assertion_failure": false,
+        "returncode": 0,
+        "output": ".                                                                        [100%]\n1 passed in 0.13s\n",
+        "collected": 1
+      },
+      "mutants": [
+        {
+          "mutant_id": "L12-fault",
+          "status": "assertion_failure",
+          "counts": {
+            "passed": 0,
+            "failed": 1,
+            "skipped": 0,
+            "error": 0,
+            "xfailed": 0,
+            "xpassed": 0,
+            "deselected": 0
+          },
+          "strict_pass": false,
+          "assertion_sites_executed": [
+            12
+          ],
+          "assertion_observed": true,
+          "assertion_failure": true,
+          "returncode": 1,
+          "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n________________________________ test_reference ________________________________\ntest_generated.py:12: in test_reference\n    assert a('PATCH').status_code==409\nE   AssertionError: assert 200 == 409\nE    +  where 200 = <Response [200]>.status_code\nE    +    where <Response [200]> = <function test_reference.<locals>.<lambda> at 0x7c8e201994e0>('PATCH')\n=========================== short test summary info ============================\nFAILED test_generated.py::test_reference - AssertionError: assert 200 == 409\n1 failed in 0.08s\n",
+          "collected": 1
+        }
+      ],
+      "listed_mutants": 1
+    },
+    {
+      "case_id": "L13",
+      "service": "library",
+      "static": {
+        "nonempty": true,
+        "syntax_valid": true,
+        "test_functions": 1,
+        "assertion_sites": [
+          12
+        ],
+        "skip_sites": 0,
+        "trace_id_present": false
+      },
+      "reference": {
+        "status": "reference_pass",
+        "counts": {
+          "passed": 1,
+          "failed": 0,
+          "skipped": 0,
+          "error": 0,
+          "xfailed": 0,
+          "xpassed": 0,
+          "deselected": 0
+        },
+        "strict_pass": true,
+        "assertion_sites_executed": [
+          12
+        ],
+        "assertion_observed": true,
+        "assertion_failure": false,
+        "returncode": 0,
+        "output": ".                                                                        [100%]\n1 passed in 0.08s\n",
+        "collected": 1
+      },
+      "mutants": [
+        {
+          "mutant_id": "L13-fault",
+          "status": "assertion_failure",
+          "counts": {
+            "passed": 0,
+            "failed": 1,
+            "skipped": 0,
+            "error": 0,
+            "xfailed": 0,
+            "xpassed": 0,
+            "deselected": 0
+          },
+          "strict_pass": false,
+          "assertion_sites_executed": [
+            12
+          ],
+          "assertion_observed": true,
+          "assertion_failure": true,
+          "returncode": 1,
+          "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n________________________________ test_reference ________________________________\ntest_generated.py:12: in test_reference\n    assert a('GET').json()['due']==d+7\nE   assert 15 == (14 + 7)\n=========================== short test summary info ============================\nFAILED test_generated.py::test_reference - assert 15 == (14 + 7)\n1 failed in 0.11s\n",
+          "collected": 1
+        }
+      ],
+      "listed_mutants": 1
+    },
+    {
+      "case_id": "L14",
+      "service": "library",
+      "static": {
+        "nonempty": true,
+        "syntax_valid": true,
+        "test_functions": 1,
+        "assertion_sites": [
+          12
+        ],
+        "skip_sites": 0,
+        "trace_id_present": false
+      },
+      "reference": {
+        "status": "reference_pass",
+        "counts": {
+          "passed": 1,
+          "failed": 0,
+          "skipped": 0,
+          "error": 0,
+          "xfailed": 0,
+          "xpassed": 0,
+          "deselected": 0
+        },
+        "strict_pass": true,
+        "assertion_sites_executed": [
+          12
+        ],
+        "assertion_observed": true,
+        "assertion_failure": false,
+        "returncode": 0,
+        "output": ".                                                                        [100%]\n1 passed in 0.07s\n",
+        "collected": 1
+      },
+      "mutants": [
+        {
+          "mutant_id": "L14-fault",
+          "status": "assertion_failure",
+          "counts": {
+            "passed": 0,
+            "failed": 1,
+            "skipped": 0,
+            "error": 0,
+            "xfailed": 0,
+            "xpassed": 0,
+            "deselected": 0
+          },
+          "strict_pass": false,
+          "assertion_sites_executed": [
+            12
+          ],
+          "assertion_observed": true,
+          "assertion_failure": true,
+          "returncode": 1,
+          "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n________________________________ test_reference ________________________________\ntest_generated.py:12: in test_reference\n    assert b(k='sam').status_code==201\nE   AssertionError: assert 409 == 201\nE    +  where 409 = <Response [409]>.status_code\nE    +    where <Response [409]> = <function test_reference.<locals>.<lambda> at 0x7cb4769bd3a0>(k='sam')\n=========================== short test summary info ============================\nFAILED test_generated.py::test_reference - AssertionError: assert 409 == 201\n1 failed in 0.08s\n",
+          "collected": 1
+        }
+      ],
+      "listed_mutants": 1
+    },
+    {
+      "case_id": "L15",
+      "service": "library",
+      "static": {
+        "nonempty": true,
+        "syntax_valid": true,
+        "test_functions": 1,
+        "assertion_sites": [
+          12
+        ],
+        "skip_sites": 0,
+        "trace_id_present": false
+      },
+      "reference": {
+        "status": "reference_pass",
+        "counts": {
+          "passed": 1,
+          "failed": 0,
+          "skipped": 0,
+          "error": 0,
+          "xfailed": 0,
+          "xpassed": 0,
+          "deselected": 0
+        },
+        "strict_pass": true,
+        "assertion_sites_executed": [
+          12
+        ],
+        "assertion_observed": true,
+        "assertion_failure": false,
+        "returncode": 0,
+        "output": ".                                                                        [100%]\n1 passed in 0.07s\n",
+        "collected": 1
+      },
+      "mutants": [
+        {
+          "mutant_id": "L15-fault",
+          "status": "assertion_failure",
+          "counts": {
+            "passed": 0,
+            "failed": 1,
+            "skipped": 0,
+            "error": 0,
+            "xfailed": 0,
+            "xpassed": 0,
+            "deselected": 0
+          },
+          "strict_pass": false,
+          "assertion_sites_executed": [
+            12
+          ],
+          "assertion_observed": true,
+          "assertion_failure": true,
+          "returncode": 1,
+          "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n________________________________ test_reference ________________________________\ntest_generated.py:12: in test_reference\n    assert a('DELETE').json()['fee']==6\nE   assert 3 == 6\n=========================== short test summary info ============================\nFAILED test_generated.py::test_reference - assert 3 == 6\n1 failed in 0.08s\n",
+          "collected": 1
+        }
+      ],
+      "listed_mutants": 1
+    },
+    {
+      "case_id": "L16",
+      "service": "library",
+      "static": {
+        "nonempty": true,
+        "syntax_valid": true,
+        "test_functions": 1,
+        "assertion_sites": [
+          12
+        ],
+        "skip_sites": 0,
+        "trace_id_present": false
+      },
+      "reference": {
+        "status": "reference_pass",
+        "counts": {
+          "passed": 1,
+          "failed": 0,
+          "skipped": 0,
+          "error": 0,
+          "xfailed": 0,
+          "xpassed": 0,
+          "deselected": 0
+        },
+        "strict_pass": true,
+        "assertion_sites_executed": [
+          12
+        ],
+        "assertion_observed": true,
+        "assertion_failure": false,
+        "returncode": 0,
+        "output": ".                                                                        [100%]\n1 passed in 0.08s\n",
+        "collected": 1
+      },
+      "mutants": [
+        {
+          "mutant_id": "L16-fault",
+          "status": "assertion_failure",
+          "counts": {
+            "passed": 0,
+            "failed": 1,
+            "skipped": 0,
+            "error": 0,
+            "xfailed": 0,
+            "xpassed": 0,
+            "deselected": 0
+          },
+          "strict_pass": false,
+          "assertion_sites_executed": [
+            12
+          ],
+          "assertion_observed": true,
+          "assertion_failure": true,
+          "returncode": 1,
+          "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n________________________________ test_reference ________________________________\ntest_generated.py:12: in test_reference\n    assert a('DELETE').json()['fee']==20\nE   assert 52 == 20\n=========================== short test summary info ============================\nFAILED test_generated.py::test_reference - assert 52 == 20\n1 failed in 0.09s\n",
+          "collected": 1
+        }
+      ],
+      "listed_mutants": 1
+    }
+  ],
+  "schemas": {
+    "warehouse": {
+      "openapi": "3.1.0",
+      "info": {
+        "title": "Stock reservations",
+        "version": "0.1.0"
+      },
+      "paths": {
+        "/stock/{sku}": {
+          "get": {
+            "summary": "Balance",
+            "operationId": "balance_stock__sku__get",
+            "parameters": [
+              {
+                "name": "sku",
+                "in": "path",
+                "required": true,
+                "schema": {
+                  "type": "string",
+                  "title": "Sku"
+                }
+              }
+            ],
+            "responses": {
+              "200": {
+                "description": "Successful Response",
+                "content": {
+                  "application/json": {
+                    "schema": {}
+                  }
+                }
+              },
+              "422": {
+                "description": "Validation Error",
+                "content": {
+                  "application/json": {
+                    "schema": {
+                      "$ref": "#/components/schemas/HTTPValidationError"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "/orders/{ref}": {
+          "post": {
+            "summary": "Reserve",
+            "operationId": "reserve_orders__ref__post",
+            "parameters": [
+              {
+                "name": "ref",
+                "in": "path",
+                "required": true,
+                "schema": {
+                  "type": "string",
+                  "title": "Ref"
+                }
+              },
+              {
+                "name": "x-key",
+                "in": "header",
+                "required": false,
+                "schema": {
+                  "type": "string",
+                  "default": "",
+                  "title": "X-Key"
+                }
+              }
+            ],
+            "requestBody": {
+              "required": true,
+              "content": {
+                "application/json": {
+                  "schema": {
+                    "$ref": "#/components/schemas/Order"
+                  }
+                }
+              }
+            },
+            "responses": {
+              "201": {
+                "description": "Successful Response",
+                "content": {
+                  "application/json": {
+                    "schema": {}
+                  }
+                }
+              },
+              "422": {
+                "description": "Validation Error",
+                "content": {
+                  "application/json": {
+                    "schema": {
+                      "$ref": "#/components/schemas/HTTPValidationError"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "get": {
+            "summary": "Read",
+            "operationId": "read_orders__ref__get",
+            "parameters": [
+              {
+                "name": "ref",
+                "in": "path",
+                "required": true,
+                "schema": {
+                  "type": "string",
+                  "title": "Ref"
+                }
+              },
+              {
+                "name": "x-key",
+                "in": "header",
+                "required": false,
+                "schema": {
+                  "type": "string",
+                  "default": "",
+                  "title": "X-Key"
+                }
+              }
+            ],
+            "responses": {
+              "200": {
+                "description": "Successful Response",
+                "content": {
+                  "application/json": {
+                    "schema": {}
+                  }
+                }
+              },
+              "422": {
+                "description": "Validation Error",
+                "content": {
+                  "application/json": {
+                    "schema": {
+                      "$ref": "#/components/schemas/HTTPValidationError"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "delete": {
+            "summary": "Release",
+            "operationId": "release_orders__ref__delete",
+            "parameters": [
+              {
+                "name": "ref",
+                "in": "path",
+                "required": true,
+                "schema": {
+                  "type": "string",
+                  "title": "Ref"
+                }
+              },
+              {
+                "name": "x-key",
+                "in": "header",
+                "required": false,
+                "schema": {
+                  "type": "string",
+                  "default": "",
+                  "title": "X-Key"
+                }
+              }
+            ],
+            "responses": {
+              "200": {
+                "description": "Successful Response",
+                "content": {
+                  "application/json": {
+                    "schema": {}
+                  }
+                }
+              },
+              "422": {
+                "description": "Validation Error",
+                "content": {
+                  "application/json": {
+                    "schema": {
+                      "$ref": "#/components/schemas/HTTPValidationError"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "/orders/{ref}/ship": {
+          "post": {
+            "summary": "Ship",
+            "operationId": "ship_orders__ref__ship_post",
+            "parameters": [
+              {
+                "name": "ref",
+                "in": "path",
+                "required": true,
+                "schema": {
+                  "type": "string",
+                  "title": "Ref"
+                }
+              },
+              {
+                "name": "x-key",
+                "in": "header",
+                "required": false,
+                "schema": {
+                  "type": "string",
+                  "default": "",
+                  "title": "X-Key"
+                }
+              }
+            ],
+            "responses": {
+              "200": {
+                "description": "Successful Response",
+                "content": {
+                  "application/json": {
+                    "schema": {}
+                  }
+                }
+              },
+              "422": {
+                "description": "Validation Error",
+                "content": {
+                  "application/json": {
+                    "schema": {
+                      "$ref": "#/components/schemas/HTTPValidationError"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "components": {
+        "schemas": {
+          "HTTPValidationError": {
+            "properties": {
+              "detail": {
+                "items": {
+                  "$ref": "#/components/schemas/ValidationError"
+                },
+                "type": "array",
+                "title": "Detail"
+              }
+            },
+            "type": "object",
+            "title": "HTTPValidationError"
+          },
+          "Order": {
+            "properties": {
+              "sku": {
+                "type": "string",
+                "title": "Sku"
+              },
+              "units": {
+                "type": "integer",
+                "title": "Units"
+              }
+            },
+            "type": "object",
+            "required": [
+              "sku",
+              "units"
+            ],
+            "title": "Order"
+          },
+          "ValidationError": {
+            "properties": {
+              "loc": {
+                "items": {
+                  "anyOf": [
+                    {
+                      "type": "string"
+                    },
+                    {
+                      "type": "integer"
+                    }
+                  ]
+                },
+                "type": "array",
+                "title": "Location"
+              },
+              "msg": {
+                "type": "string",
+                "title": "Message"
+              },
+              "type": {
+                "type": "string",
+                "title": "Error Type"
+              }
+            },
+            "type": "object",
+            "required": [
+              "loc",
+              "msg",
+              "type"
+            ],
+            "title": "ValidationError"
+          }
+        }
+      }
+    },
+    "library": {
+      "openapi": "3.1.0",
+      "info": {
+        "title": "Circulation",
+        "version": "0.1.0"
+      },
+      "paths": {
+        "/clock/{days}": {
+          "post": {
+            "summary": "Advance",
+            "operationId": "advance_clock__days__post",
+            "parameters": [
+              {
+                "name": "days",
+                "in": "path",
+                "required": true,
+                "schema": {
+                  "type": "integer",
+                  "title": "Days"
+                }
+              },
+              {
+                "name": "x-key",
+                "in": "header",
+                "required": false,
+                "schema": {
+                  "type": "string",
+                  "default": "",
+                  "title": "X-Key"
+                }
+              }
+            ],
+            "responses": {
+              "200": {
+                "description": "Successful Response",
+                "content": {
+                  "application/json": {
+                    "schema": {}
+                  }
+                }
+              },
+              "422": {
+                "description": "Validation Error",
+                "content": {
+                  "application/json": {
+                    "schema": {
+                      "$ref": "#/components/schemas/HTTPValidationError"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "/loans/{book}": {
+          "post": {
+            "summary": "Checkout",
+            "operationId": "checkout_loans__book__post",
+            "parameters": [
+              {
+                "name": "book",
+                "in": "path",
+                "required": true,
+                "schema": {
+                  "type": "string",
+                  "title": "Book"
+                }
+              },
+              {
+                "name": "x-key",
+                "in": "header",
+                "required": false,
+                "schema": {
+                  "type": "string",
+                  "default": "",
+                  "title": "X-Key"
+                }
+              }
+            ],
+            "responses": {
+              "201": {
+                "description": "Successful Response",
+                "content": {
+                  "application/json": {
+                    "schema": {}
+                  }
+                }
+              },
+              "422": {
+                "description": "Validation Error",
+                "content": {
+                  "application/json": {
+                    "schema": {
+                      "$ref": "#/components/schemas/HTTPValidationError"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "get": {
+            "summary": "Status",
+            "operationId": "status_loans__book__get",
+            "parameters": [
+              {
+                "name": "book",
+                "in": "path",
+                "required": true,
+                "schema": {
+                  "type": "string",
+                  "title": "Book"
+                }
+              },
+              {
+                "name": "x-key",
+                "in": "header",
+                "required": false,
+                "schema": {
+                  "type": "string",
+                  "default": "",
+                  "title": "X-Key"
+                }
+              }
+            ],
+            "responses": {
+              "200": {
+                "description": "Successful Response",
+                "content": {
+                  "application/json": {
+                    "schema": {}
+                  }
+                }
+              },
+              "422": {
+                "description": "Validation Error",
+                "content": {
+                  "application/json": {
+                    "schema": {
+                      "$ref": "#/components/schemas/HTTPValidationError"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "patch": {
+            "summary": "Renew",
+            "operationId": "renew_loans__book__patch",
+            "parameters": [
+              {
+                "name": "book",
+                "in": "path",
+                "required": true,
+                "schema": {
+                  "type": "string",
+                  "title": "Book"
+                }
+              },
+              {
+                "name": "x-key",
+                "in": "header",
+                "required": false,
+                "schema": {
+                  "type": "string",
+                  "default": "",
+                  "title": "X-Key"
+                }
+              }
+            ],
+            "responses": {
+              "200": {
+                "description": "Successful Response",
+                "content": {
+                  "application/json": {
+                    "schema": {}
+                  }
+                }
+              },
+              "422": {
+                "description": "Validation Error",
+                "content": {
+                  "application/json": {
+                    "schema": {
+                      "$ref": "#/components/schemas/HTTPValidationError"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "delete": {
+            "summary": "Checkin",
+            "operationId": "checkin_loans__book__delete",
+            "parameters": [
+              {
+                "name": "book",
+                "in": "path",
+                "required": true,
+                "schema": {
+                  "type": "string",
+                  "title": "Book"
+                }
+              },
+              {
+                "name": "x-key",
+                "in": "header",
+                "required": false,
+                "schema": {
+                  "type": "string",
+                  "default": "",
+                  "title": "X-Key"
+                }
+              }
+            ],
+            "responses": {
+              "200": {
+                "description": "Successful Response",
+                "content": {
+                  "application/json": {
+                    "schema": {}
+                  }
+                }
+              },
+              "422": {
+                "description": "Validation Error",
+                "content": {
+                  "application/json": {
+                    "schema": {
+                      "$ref": "#/components/schemas/HTTPValidationError"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "components": {
+        "schemas": {
+          "HTTPValidationError": {
+            "properties": {
+              "detail": {
+                "items": {
+                  "$ref": "#/components/schemas/ValidationError"
+                },
+                "type": "array",
+                "title": "Detail"
+              }
+            },
+            "type": "object",
+            "title": "HTTPValidationError"
+          },
+          "ValidationError": {
+            "properties": {
+              "loc": {
+                "items": {
+                  "anyOf": [
+                    {
+                      "type": "string"
+                    },
+                    {
+                      "type": "integer"
+                    }
+                  ]
+                },
+                "type": "array",
+                "title": "Location"
+              },
+              "msg": {
+                "type": "string",
+                "title": "Message"
+              },
+              "type": {
+                "type": "string",
+                "title": "Error Type"
+              }
+            },
+            "type": "object",
+            "required": [
+              "loc",
+              "msg",
+              "type"
+            ],
+            "title": "ValidationError"
+          }
+        }
+      }
+    }
+  }
+}

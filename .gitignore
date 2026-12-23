@@ -31,3 +31,6 @@ results/prospective-diagnostic/**/*.tmp
 # Supplementary evidence transient ledger locks
 results/supplementary-evidence/**/*.lock
 results/supplementary-evidence/**/*.tmp
+
+results/extensions/**/*.lock
+results/extensions/**/*.tmp

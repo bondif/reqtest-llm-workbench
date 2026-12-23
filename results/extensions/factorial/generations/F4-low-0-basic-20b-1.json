@@ -1,0 +1,44 @@
+{
+  "id": "F4-low-0-basic-20b-1",
+  "case_id": "F4",
+  "service": "fastapi_items",
+  "wording": "low",
+  "fixture": 0,
+  "strategy": "basic",
+  "model": "openai/gpt-oss-20b",
+  "repeat": 1,
+  "prompt": "Write an executable self-contained Python pytest suite using requests for HTTP calls. Return Python code only. Use base URL http://127.0.0.1:8000. Do not skip tests or use external configuration.\nRequirement: Reading an item with omitted tax and tags should return their defaults.\nOpenAPI or Swagger specification:\n{\"components\":{\"schemas\":{\"HTTPValidationError\":{\"properties\":{\"detail\":{\"items\":{\"$ref\":\"#/components/schemas/ValidationError\"},\"title\":\"Detail\",\"type\":\"array\"}},\"title\":\"HTTPValidationError\",\"type\":\"object\"},\"Item\":{\"properties\":{\"description\":{\"anyOf\":[{\"type\":\"string\"},{\"type\":\"null\"}],\"title\":\"Description\"},\"name\":{\"anyOf\":[{\"type\":\"string\"},{\"type\":\"null\"}],\"title\":\"Name\"},\"price\":{\"anyOf\":[{\"type\":\"number\"},{\"type\":\"null\"}],\"title\":\"Price\"},\"tags\":{\"default\":[],\"items\":{\"type\":\"string\"},\"title\":\"Tags\",\"type\":\"array\"},\"tax\":{\"default\":10.5,\"title\":\"Tax\",\"type\":\"number\"}},\"title\":\"Item\",\"type\":\"object\"},\"ValidationError\":{\"properties\":{\"loc\":{\"items\":{\"anyOf\":[{\"type\":\"string\"},{\"type\":\"integer\"}]},\"title\":\"Location\",\"type\":\"array\"},\"msg\":{\"title\":\"Message\",\"type\":\"string\"},\"type\":{\"title\":\"Error Type\",\"type\":\"string\"}},\"required\":[\"loc\",\"msg\",\"type\"],\"title\":\"ValidationError\",\"type\":\"object\"}}},\"info\":{\"title\":\"FastAPI\",\"version\":\"0.1.0\"},\"openapi\":\"3.1.0\",\"paths\":{\"/items/{item_id}\":{\"get\":{\"operationId\":\"read_item_items__item_id__get\",\"parameters\":[{\"in\":\"path\",\"name\":\"item_id\",\"required\":true,\"schema\":{\"title\":\"Item Id\",\"type\":\"string\"}}],\"responses\":{\"200\":{\"content\":{\"application/json\":{\"schema\":{\"$ref\":\"#/components/schemas/Item\"}}},\"description\":\"Successful Response\"},\"422\":{\"content\":{\"application/json\":{\"schema\":{\"$ref\":\"#/components/schemas/HTTPValidationError\"}}},\"description\":\"Validation Error\"}},\"summary\":\"Read Item\"},\"patch\":{\"operationId\":\"update_item_items__item_id__patch\",\"parameters\":[{\"in\":\"path\",\"name\":\"item_id\",\"required\":true,\"schema\":{\"title\":\"Item Id\",\"type\":\"string\"}}],\"requestBody\":{\"content\":{\"application/json\":{\"schema\":{\"$ref\":\"#/components/schemas/Item\"}}},\"required\":true},\"responses\":{\"200\":{\"content\":{\"application/json\":{\"schema\":{\"$ref\":\"#/components/schemas/Item\"}}},\"description\":\"Successful Response\"},\"422\":{\"content\":{\"application/json\":{\"schema\":{\"$ref\":\"#/components/schemas/HTTPValidationError\"}}},\"description\":\"Validation Error\"}},\"summary\":\"Update Item\"}}}}",
+  "prompt_sha256": "1a20796ecdab4cbc9dcb729c6ab1816338e49dd25e7517c502ade878101a5472",
+  "raw": "```python\n# test_items.py\nimport json\nimport pytest\nimport requests\n\nBASE_URL = \"http://127.0.0.1:8000\"\n\n@pytest.fixture(scope=\"module\")\ndef session():\n    \"\"\"Reusable requests session.\"\"\"\n    with requests.Session() as s:\n        yield s\n\ndef test_read_item_defaults(session):\n    \"\"\"\n    Verify that reading an item with omitted `tax` and `tags`\n    returns the default values defined in the OpenAPI schema.\n    \"\"\"\n    # Create an item first (PATCH) with only name and price\n    item_id = \"test-item-123\"\n    payload = {\n        \"name\": \"Test Item\",\n        \"price\": 99.99\n        # tax and tags are omitted intentionally\n    }\n    patch_resp = session.patch(\n        f\"{BASE_URL}/items/{item_id}\",\n        json=payload,\n        headers={\"Content-Type\": \"application/json\"},\n    )\n    assert patch_resp.status_code == 200, f\"PATCH failed: {patch_resp.text}\"\n    patched_item = patch_resp.json()\n\n    # The patched item should contain the defaults\n    assert patched_item[\"tax\"] == 10.5, \"Default tax not applied\"\n    assert patched_item[\"tags\"] == [], \"Default tags not applied\"\n\n    # Now read the item back\n    get_resp = session.get(f\"{BASE_URL}/items/{item_id}\")\n    assert get_resp.status_code == 200, f\"GET failed: {get_resp.text}\"\n    item = get_resp.json()\n\n    # Verify the defaults are present in the GET response\n    assert item[\"tax\"] == 10.5, \"Default tax missing in GET response\"\n    assert item[\"tags\"] == [], \"Default tags missing in GET response\"\n\n    # Ensure other fields are preserved\n    assert item[\"name\"] == payload[\"name\"], \"Name mismatch\"\n    assert item[\"price\"] == payload[\"price\"], \"Price mismatch\"\n\n    # Optional: clean up by deleting the item if the API supports it\n    # (not required by the spec, but good practice for isolated tests)\n    # delete_resp = session.delete(f\"{BASE_URL}/items/{item_id}\")\n    # assert delete_resp.status_code == 200, f\"DELETE failed: {delete_resp.text}\"\n```",
+  "metadata": {
+    "latency_seconds": 1.3532470000209287,
+    "usage": {
+      "queue_time": 0.016770672,
+      "prompt_tokens": 636,
+      "prompt_time": 0.01124853,
+      "completion_tokens": 543,
+      "completion_time": 0.557772897,
+      "total_tokens": 1179,
+      "total_time": 0.569021427,
+      "prompt_tokens_details": {
+        "cached_tokens": 512
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 63
+      }
+    },
+    "finish_reason": "stop",
+    "message_fields": [
+      "content",
+      "reasoning",
+      "role"
+    ],
+    "reasoning_effort": "low",
+    "json_mode": false,
+    "json_schema": false,
+    "estimated_cost_usd": 0.0003036
+  },
+  "source": "# test_items.py\nimport json\nimport pytest\nimport requests\n\nBASE_URL = \"http://127.0.0.1:8000\"\n\n@pytest.fixture(scope=\"module\")\ndef session():\n    \"\"\"Reusable requests session.\"\"\"\n    with requests.Session() as s:\n        yield s\n\ndef test_read_item_defaults(session):\n    \"\"\"\n    Verify that reading an item with omitted `tax` and `tags`\n    returns the default values defined in the OpenAPI schema.\n    \"\"\"\n    # Create an item first (PATCH) with only name and price\n    item_id = \"test-item-123\"\n    payload = {\n        \"name\": \"Test Item\",\n        \"price\": 99.99\n        # tax and tags are omitted intentionally\n    }\n    patch_resp = session.patch(\n        f\"{BASE_URL}/items/{item_id}\",\n        json=payload,\n        headers={\"Content-Type\": \"application/json\"},\n    )\n    assert patch_resp.status_code == 200, f\"PATCH failed: {patch_resp.text}\"\n    patched_item = patch_resp.json()\n\n    # The patched item should contain the defaults\n    assert patched_item[\"tax\"] == 10.5, \"Default tax not applied\"\n    assert patched_item[\"tags\"] == [], \"Default tags not applied\"\n\n    # Now read the item back\n    get_resp = session.get(f\"{BASE_URL}/items/{item_id}\")\n    assert get_resp.status_code == 200, f\"GET failed: {get_resp.text}\"\n    item = get_resp.json()\n\n    # Verify the defaults are present in the GET response\n    assert item[\"tax\"] == 10.5, \"Default tax missing in GET response\"\n    assert item[\"tags\"] == [], \"Default tags missing in GET response\"\n\n    # Ensure other fields are preserved\n    assert item[\"name\"] == payload[\"name\"], \"Name mismatch\"\n    assert item[\"price\"] == payload[\"price\"], \"Price mismatch\"\n\n    # Optional: clean up by deleting the item if the API supports it\n    # (not required by the spec, but good practice for isolated tests)\n    # delete_resp = session.delete(f\"{BASE_URL}/items/{item_id}\")\n    # assert delete_resp.status_code == 200, f\"DELETE failed: {delete_resp.text}\"\n",
+  "timestamp_utc": "2026-12-23T22:55:13.558261+00:00",
+  "generation_status": "returned"
+}

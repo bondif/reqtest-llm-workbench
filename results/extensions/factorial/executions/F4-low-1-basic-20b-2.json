@@ -1,0 +1,55 @@
+{
+  "case_id": "F4",
+  "service": "fastapi_items",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 1,
+    "assertion_sites": [
+      23,
+      28,
+      32,
+      35,
+      36,
+      40
+    ],
+    "skip_sites": 0,
+    "trace_id_present": false
+  },
+  "reference": {
+    "status": "assertion_failure",
+    "counts": {
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "error": 0,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": false,
+    "assertion_sites_executed": [
+      23,
+      28,
+      32,
+      35,
+      36,
+      40
+    ],
+    "assertion_observed": true,
+    "assertion_failure": true,
+    "returncode": 1,
+    "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n___________________________ test_read_item_defaults ____________________________\ntest_generated.py:40: in test_read_item_defaults\n    assert data[field] is not None, f\"Field '{field}' should not be None\"\nE   AssertionError: Field 'description' should not be None\nE   assert None is not None\n=========================== short test summary info ============================\nFAILED test_generated.py::test_read_item_defaults - AssertionError: Field 'de...\n1 failed in 0.08s\n",
+    "collected": 1
+  },
+  "mutants": [],
+  "listed_mutants": 2,
+  "id": "F4-low-1-basic-20b-2",
+  "strategy": "basic",
+  "model": "openai/gpt-oss-20b",
+  "wording": "low",
+  "repeat": 2,
+  "generation_status": "returned",
+  "prompt_sha256": "2f82fc50e579abb38b3cb4cd715141a9dd309c07fdd9c0b82cc5b782250e2305",
+  "source_sha256": "206ecad3648771ccc698b65c82c71afb64bf918226b032c9e847b9bb1f69d90b"
+}

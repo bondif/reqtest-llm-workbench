@@ -1,0 +1,108 @@
+{
+  "case_id": "F3",
+  "service": "fastapi_items",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 2,
+    "assertion_sites": [
+      31,
+      35,
+      36,
+      45,
+      49,
+      51
+    ],
+    "skip_sites": 0,
+    "trace_id_present": false
+  },
+  "reference": {
+    "status": "reference_pass",
+    "counts": {
+      "passed": 2,
+      "failed": 0,
+      "skipped": 0,
+      "error": 0,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": true,
+    "assertion_sites_executed": [
+      31,
+      35,
+      36,
+      45,
+      49,
+      51
+    ],
+    "assertion_observed": true,
+    "assertion_failure": false,
+    "returncode": 0,
+    "output": "..                                                                       [100%]\n2 passed in 0.08s\n",
+    "collected": 2
+  },
+  "mutants": [
+    {
+      "mutant_id": "F3-ignore-null",
+      "status": "reference_pass",
+      "counts": {
+        "passed": 2,
+        "failed": 0,
+        "skipped": 0,
+        "error": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "strict_pass": true,
+      "assertion_sites_executed": [
+        31,
+        35,
+        36,
+        45,
+        49,
+        51
+      ],
+      "assertion_observed": true,
+      "assertion_failure": false,
+      "returncode": 0,
+      "output": "..                                                                       [100%]\n2 passed in 0.07s\n",
+      "collected": 2
+    },
+    {
+      "mutant_id": "F3-reset-name",
+      "status": "assertion_failure",
+      "counts": {
+        "passed": 0,
+        "failed": 2,
+        "skipped": 0,
+        "error": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "strict_pass": false,
+      "assertion_sites_executed": [
+        31,
+        35,
+        45,
+        49
+      ],
+      "assertion_observed": true,
+      "assertion_failure": true,
+      "returncode": 1,
+      "output": "FF                                                                       [100%]\n=================================== FAILURES ===================================\n_______________________ test_patch_item_description_null _______________________\ntest_generated.py:35: in test_patch_item_description_null\n    assert patch_data.get(\"name\") == payload[\"name\"], \"Name mismatch after PATCH\"\nE   AssertionError: Name mismatch after PATCH\nE   assert None == 'Test Item'\nE    +  where None = <built-in method get of dict object at 0x72c8765f1c00>('name')\nE    +    where <built-in method get of dict object at 0x72c8765f1c00> = {'description': None, 'name': None, 'price': 9.99, 'tags': ['test'], ...}.get\n__________________________ test_get_item_after_patch ___________________________\ntest_generated.py:49: in test_get_item_after_patch\n    assert get_data.get(\"name\") == \"Test Item\", \"Name mismatch after GET\"\nE   AssertionError: Name mismatch after GET\nE   assert None == 'Test Item'\nE    +  where None = <built-in method get of dict object at 0x72c8774069c0>('name')\nE    +    where <built-in method get of dict object at 0x72c8774069c0> = {'description': None, 'name': None, 'price': 9.99, 'tags': ['test'], ...}.get\n=========================== short test summary info ============================\nFAILED test_generated.py::test_patch_item_description_null - AssertionError: ...\nFAILED test_generated.py::test_get_item_after_patch - AssertionError: Name mi...\n2 failed in 0.11s\n",
+      "collected": 2
+    }
+  ],
+  "listed_mutants": 2,
+  "id": "F3-high-0-basic-20b-1",
+  "strategy": "basic",
+  "model": "openai/gpt-oss-20b",
+  "wording": "high",
+  "repeat": 1,
+  "generation_status": "returned",
+  "prompt_sha256": "169f877072f976cc397367e90f3ba1598b10c14193a8e839f3aa858f8f082f2e",
+  "source_sha256": "42b71c8a04adbaa1bfb7ff51ad51868473ff023feb2a9da6f711e38a056516be"
+}

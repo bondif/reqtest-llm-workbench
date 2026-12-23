@@ -1,0 +1,51 @@
+{
+  "case_id": "F1",
+  "service": "fastapi_items",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 2,
+    "assertion_sites": [
+      24,
+      47,
+      51,
+      52,
+      53,
+      62,
+      65,
+      66,
+      67
+    ],
+    "skip_sites": 0,
+    "trace_id_present": false
+  },
+  "reference": {
+    "status": "collection_or_setup_error",
+    "counts": {
+      "passed": 0,
+      "failed": 0,
+      "skipped": 0,
+      "error": 2,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": false,
+    "assertion_sites_executed": [],
+    "assertion_observed": false,
+    "assertion_failure": false,
+    "returncode": 1,
+    "output": "EE                                                                       [100%]\n==================================== ERRORS ====================================\n______________________ ERROR at setup of test_patch_price ______________________\ntest_generated.py:24: in original_item\n    assert resp.status_code == 200, f\"Pre‑condition failed – item {item_id} not found\"\nE   AssertionError: Pre‑condition failed – item test-item-1 not found\nE   assert 500 == 200\nE    +  where 500 = <Response [500]>.status_code\n____________________ ERROR at setup of test_get_after_patch ____________________\ntest_generated.py:24: in original_item\n    assert resp.status_code == 200, f\"Pre‑condition failed – item {item_id} not found\"\nE   AssertionError: Pre‑condition failed – item test-item-1 not found\nE   assert 500 == 200\nE    +  where 500 = <Response [500]>.status_code\n=========================== short test summary info ============================\nERROR test_generated.py::test_patch_price - AssertionError: Pre‑condition fai...\nERROR test_generated.py::test_get_after_patch - AssertionError: Pre‑condition...\n2 errors in 0.07s\n",
+    "collected": 2
+  },
+  "mutants": [],
+  "listed_mutants": 2,
+  "id": "F1-high-0-basic-120b-3",
+  "strategy": "basic",
+  "model": "openai/gpt-oss-120b",
+  "wording": "high",
+  "repeat": 3,
+  "generation_status": "returned",
+  "prompt_sha256": "6a8a386792ef1894a05f871a2139a8e6da686fe356ec7f337d8769bf8b5c32d3",
+  "source_sha256": "68355d1e37d9b3bb0955b37910fbb44e2ec9f507a64ac7a052e1d854f9063a87"
+}

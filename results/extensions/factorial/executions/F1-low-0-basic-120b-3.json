@@ -1,0 +1,49 @@
+{
+  "case_id": "F1",
+  "service": "fastapi_items",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 1,
+    "assertion_sites": [
+      24,
+      38,
+      49,
+      53,
+      57,
+      61,
+      63
+    ],
+    "skip_sites": 0,
+    "trace_id_present": false
+  },
+  "reference": {
+    "status": "collection_or_setup_error",
+    "counts": {
+      "passed": 0,
+      "failed": 0,
+      "skipped": 0,
+      "error": 1,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": false,
+    "assertion_sites_executed": [],
+    "assertion_observed": false,
+    "assertion_failure": false,
+    "returncode": 1,
+    "output": "E                                                                        [100%]\n==================================== ERRORS ====================================\n__________ ERROR at setup of test_update_price_preserves_other_fields __________\ntest_generated.py:24: in existing_item\n    assert resp.status_code == 200, f\"Failed to initialise test item: {resp.text}\"\nE   AssertionError: Failed to initialise test item: Internal Server Error\nE   assert 500 == 200\nE    +  where 500 = <Response [500]>.status_code\n=========================== short test summary info ============================\nERROR test_generated.py::test_update_price_preserves_other_fields - Assertion...\n1 error in 0.07s\n",
+    "collected": 1
+  },
+  "mutants": [],
+  "listed_mutants": 2,
+  "id": "F1-low-0-basic-120b-3",
+  "strategy": "basic",
+  "model": "openai/gpt-oss-120b",
+  "wording": "low",
+  "repeat": 3,
+  "generation_status": "returned",
+  "prompt_sha256": "fe910ae355a8d115d44c2165d1850fda111678646bd712e1aa9d8e5b20c76dbf",
+  "source_sha256": "e9a0261cdfbf2cf157b3454230654bccda336d2ccf302e3de77ccc4fc68b07f6"
+}

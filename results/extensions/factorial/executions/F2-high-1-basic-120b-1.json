@@ -1,0 +1,108 @@
+{
+  "case_id": "F2",
+  "service": "fastapi_items",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 2,
+    "assertion_sites": [
+      25,
+      29,
+      32,
+      43,
+      47,
+      50
+    ],
+    "skip_sites": 0,
+    "trace_id_present": false
+  },
+  "reference": {
+    "status": "reference_pass",
+    "counts": {
+      "passed": 2,
+      "failed": 0,
+      "skipped": 0,
+      "error": 0,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": true,
+    "assertion_sites_executed": [
+      25,
+      29,
+      32,
+      43,
+      47,
+      50
+    ],
+    "assertion_observed": true,
+    "assertion_failure": false,
+    "returncode": 0,
+    "output": "..                                                                       [100%]\n2 passed in 0.07s\n",
+    "collected": 2
+  },
+  "mutants": [
+    {
+      "mutant_id": "F2-ignore-tags",
+      "status": "assertion_failure",
+      "counts": {
+        "passed": 0,
+        "failed": 2,
+        "skipped": 0,
+        "error": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "strict_pass": false,
+      "assertion_sites_executed": [
+        25,
+        29,
+        43,
+        47
+      ],
+      "assertion_observed": true,
+      "assertion_failure": true,
+      "returncode": 1,
+      "output": "FF                                                                       [100%]\n=================================== FAILURES ===================================\n_________________________ test_patch_item_updates_tags _________________________\ntest_generated.py:29: in test_patch_item_updates_tags\n    assert data.get(\"tags\") == [\"sale\", \"new\"], \"Tags not updated correctly\"\nE   AssertionError: Tags not updated correctly\nE   assert [] == ['sale', 'new']\nE     \nE     Right contains 2 more items, first extra item: 'sale'\nE     Use -v to get more diff\n_____________________ test_get_item_reflects_updated_tags ______________________\ntest_generated.py:47: in test_get_item_reflects_updated_tags\n    assert data.get(\"tags\") == [\"sale\", \"new\"], \"GET returned incorrect tags\"\nE   AssertionError: GET returned incorrect tags\nE   assert [] == ['sale', 'new']\nE     \nE     Right contains 2 more items, first extra item: 'sale'\nE     Use -v to get more diff\n=========================== short test summary info ============================\nFAILED test_generated.py::test_patch_item_updates_tags - AssertionError: Tags...\nFAILED test_generated.py::test_get_item_reflects_updated_tags - AssertionErro...\n2 failed in 0.08s\n",
+      "collected": 2
+    },
+    {
+      "mutant_id": "F2-reset-description",
+      "status": "assertion_failure",
+      "counts": {
+        "passed": 0,
+        "failed": 2,
+        "skipped": 0,
+        "error": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "strict_pass": false,
+      "assertion_sites_executed": [
+        25,
+        29,
+        32,
+        43,
+        47,
+        50
+      ],
+      "assertion_observed": true,
+      "assertion_failure": true,
+      "returncode": 1,
+      "output": "FF                                                                       [100%]\n=================================== FAILURES ===================================\n_________________________ test_patch_item_updates_tags _________________________\ntest_generated.py:32: in test_patch_item_updates_tags\n    assert isinstance(description, str) and description.strip(), \"Description is empty or missing\"\nE   AssertionError: Description is empty or missing\nE   assert (False)\nE    +  where False = isinstance(None, str)\n_____________________ test_get_item_reflects_updated_tags ______________________\ntest_generated.py:50: in test_get_item_reflects_updated_tags\n    assert isinstance(description, str) and description.strip(), \"Description is empty or missing\"\nE   AssertionError: Description is empty or missing\nE   assert (False)\nE    +  where False = isinstance(None, str)\n=========================== short test summary info ============================\nFAILED test_generated.py::test_patch_item_updates_tags - AssertionError: Desc...\nFAILED test_generated.py::test_get_item_reflects_updated_tags - AssertionErro...\n2 failed in 0.07s\n",
+      "collected": 2
+    }
+  ],
+  "listed_mutants": 2,
+  "id": "F2-high-1-basic-120b-1",
+  "strategy": "basic",
+  "model": "openai/gpt-oss-120b",
+  "wording": "high",
+  "repeat": 1,
+  "generation_status": "returned",
+  "prompt_sha256": "f0cb2013ac0dcf2bc6eed8f83c0db2ae731a58f1dd992eab9f7ef334af746cc0",
+  "source_sha256": "db49542fb4bc6b16af8334b963a05c38694e6fa64c02a3708f3fb65502e9811e"
+}

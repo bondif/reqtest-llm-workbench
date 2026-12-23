@@ -1,0 +1,81 @@
+{
+  "case_id": "T4",
+  "service": "flaskrestx_todos",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 2,
+    "assertion_sites": [
+      39,
+      43,
+      59,
+      71,
+      83,
+      88,
+      97
+    ],
+    "skip_sites": 0,
+    "trace_id_present": true
+  },
+  "reference": {
+    "status": "reference_pass",
+    "counts": {
+      "passed": 2,
+      "failed": 0,
+      "skipped": 0,
+      "error": 0,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": true,
+    "assertion_sites_executed": [
+      59,
+      71,
+      83,
+      88,
+      97
+    ],
+    "assertion_observed": true,
+    "assertion_failure": false,
+    "returncode": 0,
+    "output": "..                                                                       [100%]\n2 passed in 0.05s\n",
+    "collected": 2
+  },
+  "mutants": [
+    {
+      "mutant_id": "T4-id-outside-message",
+      "status": "reference_pass",
+      "counts": {
+        "passed": 2,
+        "failed": 0,
+        "skipped": 0,
+        "error": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "strict_pass": true,
+      "assertion_sites_executed": [
+        59,
+        71,
+        83,
+        88,
+        97
+      ],
+      "assertion_observed": true,
+      "assertion_failure": false,
+      "returncode": 0,
+      "output": "..                                                                       [100%]\n2 passed in 0.06s\n",
+      "collected": 2
+    }
+  ],
+  "listed_mutants": 1,
+  "id": "T4-vague-traceable-120b-3",
+  "variant": {
+    "id": "T4-id-outside-message",
+    "old": "api.abort(404, \"Todo {} doesn't exist\".format(todo_id))",
+    "new": "api.abort(404, 'Missing item', request_id=todo_id)"
+  },
+  "source_sha256": "2d67d4a8f9125749d7384b3e7cd7571e84a3c645f36138db44fb738122dba1e2"
+}

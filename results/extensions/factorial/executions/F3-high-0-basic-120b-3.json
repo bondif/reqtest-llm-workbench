@@ -1,0 +1,51 @@
+{
+  "case_id": "F3",
+  "service": "fastapi_items",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 2,
+    "assertion_sites": [
+      31,
+      49,
+      53,
+      54,
+      55,
+      65,
+      68,
+      70,
+      71
+    ],
+    "skip_sites": 0,
+    "trace_id_present": false
+  },
+  "reference": {
+    "status": "collection_or_setup_error",
+    "counts": {
+      "passed": 0,
+      "failed": 0,
+      "skipped": 0,
+      "error": 2,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": false,
+    "assertion_sites_executed": [],
+    "assertion_observed": false,
+    "assertion_failure": false,
+    "returncode": 1,
+    "output": "EE                                                                       [100%]\n==================================== ERRORS ====================================\n_______________ ERROR at setup of test_patch_description_to_null _______________\ntest_generated.py:31: in original_item\n    assert resp.status_code == 200, f\"Failed to create test item: {resp.text}\"\nE   AssertionError: Failed to create test item: Internal Server Error\nE   assert 500 == 200\nE    +  where 500 = <Response [500]>.status_code\n__________ ERROR at setup of test_get_item_reflects_null_description ___________\ntest_generated.py:31: in original_item\n    assert resp.status_code == 200, f\"Failed to create test item: {resp.text}\"\nE   AssertionError: Failed to create test item: Internal Server Error\nE   assert 500 == 200\nE    +  where 500 = <Response [500]>.status_code\n=========================== short test summary info ============================\nERROR test_generated.py::test_patch_description_to_null - AssertionError: Fai...\nERROR test_generated.py::test_get_item_reflects_null_description - AssertionE...\n2 errors in 0.09s\n",
+    "collected": 2
+  },
+  "mutants": [],
+  "listed_mutants": 2,
+  "id": "F3-high-0-basic-120b-3",
+  "strategy": "basic",
+  "model": "openai/gpt-oss-120b",
+  "wording": "high",
+  "repeat": 3,
+  "generation_status": "returned",
+  "prompt_sha256": "169f877072f976cc397367e90f3ba1598b10c14193a8e839f3aa858f8f082f2e",
+  "source_sha256": "d30144db73aec44cb51082a881528153a85eac5fe85ae944ef323020b023fef1"
+}

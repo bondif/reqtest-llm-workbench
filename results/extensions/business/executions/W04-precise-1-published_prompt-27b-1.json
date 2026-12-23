@@ -1,0 +1,69 @@
+{
+  "case_id": "W04",
+  "service": "warehouse",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 1,
+    "assertion_sites": [
+      11,
+      13,
+      17,
+      19,
+      23,
+      30,
+      34,
+      36,
+      43,
+      47,
+      49,
+      53,
+      57,
+      59,
+      63,
+      67,
+      69,
+      77,
+      81,
+      83,
+      84,
+      88,
+      92,
+      94
+    ],
+    "skip_sites": 0,
+    "trace_id_present": false
+  },
+  "reference": {
+    "status": "assertion_failure",
+    "counts": {
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "error": 0,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": false,
+    "assertion_sites_executed": [
+      11,
+      13
+    ],
+    "assertion_observed": true,
+    "assertion_failure": true,
+    "returncode": 1,
+    "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_________________________ test_stock_reservation_flow __________________________\ntest_generated.py:13: in test_stock_reservation_flow\n    assert data == 8\nE   AssertionError: assert {'available': 8} == 8\n=========================== short test summary info ============================\nFAILED test_generated.py::test_stock_reservation_flow - AssertionError: asser...\n1 failed in 0.08s\n",
+    "collected": 1
+  },
+  "mutants": [],
+  "listed_mutants": 1,
+  "id": "W04-precise-1-published_prompt-27b-1",
+  "strategy": "published_prompt",
+  "model": "qwen/qwen3.8-27b",
+  "wording": "precise",
+  "repeat": 1,
+  "generation_status": "returned",
+  "prompt_sha256": "10bbfccffe1a860d33168062bc560f518c3d8ba22fcab5db0c83dd6c5cb8addf",
+  "source_sha256": "580ccc656fea85b5ca8909271066bbffcaeea1884017dd96bd1c1e4c60e787ee"
+}

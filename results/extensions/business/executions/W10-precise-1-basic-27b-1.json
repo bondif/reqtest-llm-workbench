@@ -1,0 +1,107 @@
+{
+  "case_id": "W10",
+  "service": "warehouse",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 6,
+    "assertion_sites": [
+      10,
+      12,
+      15,
+      17,
+      28,
+      32,
+      34,
+      50,
+      57,
+      73,
+      77,
+      84,
+      96,
+      117
+    ],
+    "skip_sites": 0,
+    "trace_id_present": false
+  },
+  "reference": {
+    "status": "reference_pass",
+    "counts": {
+      "passed": 6,
+      "failed": 0,
+      "skipped": 0,
+      "error": 0,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": true,
+    "assertion_sites_executed": [
+      10,
+      12,
+      15,
+      17,
+      28,
+      32,
+      34,
+      50,
+      57,
+      73,
+      77,
+      84,
+      96,
+      117
+    ],
+    "assertion_observed": true,
+    "assertion_failure": false,
+    "returncode": 0,
+    "output": "......                                                                   [100%]\n6 passed in 0.13s\n",
+    "collected": 6
+  },
+  "mutants": [
+    {
+      "mutant_id": "W10-fault",
+      "status": "assertion_failure",
+      "counts": {
+        "passed": 5,
+        "failed": 1,
+        "skipped": 0,
+        "error": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "strict_pass": false,
+      "assertion_sites_executed": [
+        10,
+        12,
+        15,
+        17,
+        28,
+        32,
+        34,
+        50,
+        57,
+        73,
+        77,
+        84,
+        96,
+        117
+      ],
+      "assertion_observed": true,
+      "assertion_failure": true,
+      "returncode": 1,
+      "output": ".F....                                                                   [100%]\n=================================== FAILURES ===================================\n_______________________ test_reserve_and_retrieve_order ________________________\ntest_generated.py:34: in test_reserve_and_retrieve_order\n    assert order_data.get(\"state\") == \"held\" or order_data.get(\"status\") == \"held\"\nE   AssertionError: assert ('pending' == 'held'\nE     \nE     - held\nE     + pending or None == 'held')\nE    +  where None = <built-in method get of dict object at 0x754005a3e400>('status')\nE    +    where <built-in method get of dict object at 0x754005a3e400> = {'owner': 'alice', 'sku': 'lamp', 'state': 'pending', 'units': 2}.get\n=========================== short test summary info ============================\nFAILED test_generated.py::test_reserve_and_retrieve_order - AssertionError: a...\n1 failed, 5 passed in 0.11s\n",
+      "collected": 6
+    }
+  ],
+  "listed_mutants": 1,
+  "id": "W10-precise-1-basic-27b-1",
+  "strategy": "basic",
+  "model": "qwen/qwen3.8-27b",
+  "wording": "precise",
+  "repeat": 1,
+  "generation_status": "returned",
+  "prompt_sha256": "3e0d42370017f5282c0b6ea12551c0261f2f4c2faaf4260c13a7d84d05a820bc",
+  "source_sha256": "c05cdfec350d84ba049003ff9745af24b1c8ed5391de2cabd1a8d3d582296dbb"
+}

@@ -1,0 +1,9 @@
+{
+  "model": "openai/gpt-oss-20b",
+  "provider": "Groq",
+  "total_cost_usd": 0.0146331,
+  "input_cost_per_million_usd": 0.17,
+  "output_cost_per_million_usd": 0.36,
+  "input_tokens": 31158,
+  "completion_tokens": 25934
+}

@@ -1,0 +1,102 @@
+{
+  "case_id": "W09",
+  "service": "warehouse",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 1,
+    "assertion_sites": [
+      19,
+      25,
+      27,
+      31,
+      35,
+      37,
+      45,
+      49,
+      53,
+      55,
+      59,
+      63,
+      64,
+      68,
+      72,
+      76,
+      78
+    ],
+    "skip_sites": 0,
+    "trace_id_present": false
+  },
+  "reference": {
+    "status": "reference_pass",
+    "counts": {
+      "passed": 1,
+      "failed": 0,
+      "skipped": 0,
+      "error": 0,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": true,
+    "assertion_sites_executed": [
+      19,
+      25,
+      31,
+      35,
+      45,
+      49,
+      53,
+      59,
+      63,
+      64,
+      68,
+      72,
+      76
+    ],
+    "assertion_observed": true,
+    "assertion_failure": false,
+    "returncode": 0,
+    "output": ".                                                                        [100%]\n1 passed in 0.09s\n",
+    "collected": 1
+  },
+  "mutants": [
+    {
+      "mutant_id": "W09-fault",
+      "status": "assertion_failure",
+      "counts": {
+        "passed": 0,
+        "failed": 1,
+        "skipped": 0,
+        "error": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "strict_pass": false,
+      "assertion_sites_executed": [
+        19,
+        25,
+        31,
+        35,
+        45,
+        49,
+        53
+      ],
+      "assertion_observed": true,
+      "assertion_failure": true,
+      "returncode": 1,
+      "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_____________________ test_lamp_reservation_reduces_stock ______________________\ntest_generated.py:53: in test_lamp_reservation_reduces_stock\n    assert available == 5, f\"Expected lamp stock to be 5 after reserving 3, got {available}\"\nE   AssertionError: Expected lamp stock to be 5 after reserving 3, got 7\nE   assert 7 == 5\n=========================== short test summary info ============================\nFAILED test_generated.py::test_lamp_reservation_reduces_stock - AssertionErro...\n1 failed in 0.08s\n",
+      "collected": 1
+    }
+  ],
+  "listed_mutants": 1,
+  "id": "W09-precise-1-published_prompt-27b-1",
+  "strategy": "published_prompt",
+  "model": "qwen/qwen3.8-27b",
+  "wording": "precise",
+  "repeat": 1,
+  "generation_status": "returned",
+  "prompt_sha256": "59c5367e8ef5654e73d719ee988d56098ee08ae39f08d5a990f64ac7e9d2bf56",
+  "source_sha256": "f1964669a9c1d3c0c6d17fa2ea87978ec52cce693bc95975d5fb53e2d73bd2e8"
+}

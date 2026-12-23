@@ -1,0 +1,20 @@
+{
+  "id": "W08-precise-1-basic-27b-1",
+  "case_id": "W08",
+  "source_sha256": "8c7e87a4394d4c7b248435c09c3649062465138d912cddfab79e7ee6a56a8c13",
+  "reference": {
+    "status": "invalid_source",
+    "nodes": {},
+    "returncode": null
+  },
+  "eligible_nodes": [],
+  "mutants": [],
+  "listed_mutants": 1,
+  "strategy": "basic",
+  "model": "qwen/qwen3.8-27b",
+  "wording": "precise",
+  "service": "warehouse",
+  "repeat": 1,
+  "generation_status": "returned",
+  "prompt_sha256": "53add4cade430863be4d777ba007aebdb5070dbbba21194e656e4b377e291d4a"
+}

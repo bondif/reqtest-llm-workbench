@@ -1,0 +1,54 @@
+{
+  "case_id": "F3",
+  "service": "fastapi_items",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 2,
+    "assertion_sites": [
+      43,
+      44,
+      51,
+      54,
+      58,
+      62,
+      78,
+      81,
+      84,
+      87,
+      88,
+      92
+    ],
+    "skip_sites": 0,
+    "trace_id_present": false
+  },
+  "reference": {
+    "status": "test_failure_other",
+    "counts": {
+      "passed": 0,
+      "failed": 2,
+      "skipped": 0,
+      "error": 0,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": false,
+    "assertion_sites_executed": [],
+    "assertion_observed": false,
+    "assertion_failure": false,
+    "returncode": 1,
+    "output": "FF                                                                       [100%]\n=================================== FAILURES ===================================\n____________ test_clear_description_persists_name_and_other_fields _____________\ntest_generated.py:42: in test_clear_description_persists_name_and_other_fields\n    original = get_item(ITEM_ID)\ntest_generated.py:12: in get_item\n    resp.raise_for_status()\n/usr/local/lib/python3.11/site-packages/requests/models.py:1024: in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nE   requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: http://127.0.0.1:8000/items/test-item-1\n______________ test_patch_with_empty_description_and_other_fields ______________\ntest_generated.py:70: in test_patch_with_empty_description_and_other_fields\n    original = get_item(ITEM_ID)\ntest_generated.py:12: in get_item\n    resp.raise_for_status()\n/usr/local/lib/python3.11/site-packages/requests/models.py:1024: in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nE   requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: http://127.0.0.1:8000/items/test-item-1\n=========================== short test summary info ============================\nFAILED test_generated.py::test_clear_description_persists_name_and_other_fields\nFAILED test_generated.py::test_patch_with_empty_description_and_other_fields\n2 failed in 0.11s\n",
+    "collected": 2
+  },
+  "mutants": [],
+  "listed_mutants": 2,
+  "id": "F3-low-0-basic-20b-1",
+  "strategy": "basic",
+  "model": "openai/gpt-oss-20b",
+  "wording": "low",
+  "repeat": 1,
+  "generation_status": "returned",
+  "prompt_sha256": "88536d48948663e20ac3a6009dd8c019ad118fbbfa6d79bf0d07e70a608057a6",
+  "source_sha256": "d5c8891b0be83d97719b6b3214cefd3a96df2257141da573162c438dce01421d"
+}

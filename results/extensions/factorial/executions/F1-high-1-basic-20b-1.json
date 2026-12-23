@@ -1,0 +1,124 @@
+{
+  "case_id": "F1",
+  "service": "fastapi_items",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 1,
+    "assertion_sites": [
+      19,
+      21,
+      22,
+      37,
+      41,
+      42,
+      43,
+      47,
+      50,
+      51,
+      52
+    ],
+    "skip_sites": 0,
+    "trace_id_present": false
+  },
+  "reference": {
+    "status": "reference_pass",
+    "counts": {
+      "passed": 1,
+      "failed": 0,
+      "skipped": 0,
+      "error": 0,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": true,
+    "assertion_sites_executed": [
+      19,
+      21,
+      22,
+      37,
+      41,
+      42,
+      43,
+      47,
+      50,
+      51,
+      52
+    ],
+    "assertion_observed": true,
+    "assertion_failure": false,
+    "returncode": 0,
+    "output": ".                                                                        [100%]\n1 passed in 0.06s\n",
+    "collected": 1
+  },
+  "mutants": [
+    {
+      "mutant_id": "F1-ignore-price",
+      "status": "assertion_failure",
+      "counts": {
+        "passed": 0,
+        "failed": 1,
+        "skipped": 0,
+        "error": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "strict_pass": false,
+      "assertion_sites_executed": [
+        19,
+        21,
+        22,
+        37,
+        41
+      ],
+      "assertion_observed": true,
+      "assertion_failure": true,
+      "returncode": 1,
+      "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n____________________________ test_patch_item_price _____________________________\ntest_generated.py:41: in test_patch_item_price\n    assert patched_item[\"price\"] == 12.75, \"Price not updated in PATCH response\"\nE   AssertionError: Price not updated in PATCH response\nE   assert 62.0 == 12.75\n=========================== short test summary info ============================\nFAILED test_generated.py::test_patch_item_price - AssertionError: Price not u...\n1 failed in 0.07s\n",
+      "collected": 1
+    },
+    {
+      "mutant_id": "F1-reset-omitted",
+      "status": "reference_pass",
+      "counts": {
+        "passed": 1,
+        "failed": 0,
+        "skipped": 0,
+        "error": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "strict_pass": true,
+      "assertion_sites_executed": [
+        19,
+        21,
+        22,
+        37,
+        41,
+        42,
+        43,
+        47,
+        50,
+        51,
+        52
+      ],
+      "assertion_observed": true,
+      "assertion_failure": false,
+      "returncode": 0,
+      "output": ".                                                                        [100%]\n1 passed in 0.07s\n",
+      "collected": 1
+    }
+  ],
+  "listed_mutants": 2,
+  "id": "F1-high-1-basic-20b-1",
+  "strategy": "basic",
+  "model": "openai/gpt-oss-20b",
+  "wording": "high",
+  "repeat": 1,
+  "generation_status": "returned",
+  "prompt_sha256": "7395d7c5e2ca7b1de72471d3c5d15673225086c3b36780951dcd25ee195d3e60",
+  "source_sha256": "e07cc0d7b859c71fddc16e3d6e38f5730f6be2a721d602a8f9350e21ee4fd2a9"
+}

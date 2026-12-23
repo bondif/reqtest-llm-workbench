@@ -1,0 +1,55 @@
+{
+  "case_id": "F1",
+  "service": "fastapi_items",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 3,
+    "assertion_sites": [
+      32,
+      57,
+      65,
+      68,
+      72,
+      76,
+      77,
+      78,
+      83,
+      94,
+      97,
+      106,
+      108
+    ],
+    "skip_sites": 0,
+    "trace_id_present": false
+  },
+  "reference": {
+    "status": "collection_or_setup_error",
+    "counts": {
+      "passed": 0,
+      "failed": 0,
+      "skipped": 0,
+      "error": 3,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": false,
+    "assertion_sites_executed": [],
+    "assertion_observed": false,
+    "assertion_failure": false,
+    "returncode": 1,
+    "output": "EEE                                                                      [100%]\n==================================== ERRORS ====================================\n______ ERROR at setup of test_patch_price_updates_and_get_reflects_change ______\ntest_generated.py:42: in ensure_item_exists\n    _create_item_if_missing()\ntest_generated.py:32: in _create_item_if_missing\n    assert resp.status_code == 200, f\"Failed to create baseline item: {resp.text}\"\nE   AssertionError: Failed to create baseline item: Internal Server Error\nE   assert 500 == 200\nE    +  where 500 = <Response [500]>.status_code\n___________ ERROR at setup of test_get_nonexistent_item_returns_422 ____________\ntest_generated.py:42: in ensure_item_exists\n    _create_item_if_missing()\ntest_generated.py:32: in _create_item_if_missing\n    assert resp.status_code == 200, f\"Failed to create baseline item: {resp.text}\"\nE   AssertionError: Failed to create baseline item: Internal Server Error\nE   assert 500 == 200\nE    +  where 500 = <Response [500]>.status_code\n___________ ERROR at setup of test_patch_invalid_payload_returns_422 ___________\ntest_generated.py:42: in ensure_item_exists\n    _create_item_if_missing()\ntest_generated.py:32: in _create_item_if_missing\n    assert resp.status_code == 200, f\"Failed to create baseline item: {resp.text}\"\nE   AssertionError: Failed to create baseline item: Internal Server Error\nE   assert 500 == 200\nE    +  where 500 = <Response [500]>.status_code\n=========================== short test summary info ============================\nERROR test_generated.py::test_patch_price_updates_and_get_reflects_change - A...\nERROR test_generated.py::test_get_nonexistent_item_returns_422 - AssertionErr...\nERROR test_generated.py::test_patch_invalid_payload_returns_422 - AssertionEr...\n3 errors in 0.09s\n",
+    "collected": 3
+  },
+  "mutants": [],
+  "listed_mutants": 2,
+  "id": "F1-high-0-basic-120b-2",
+  "strategy": "basic",
+  "model": "openai/gpt-oss-120b",
+  "wording": "high",
+  "repeat": 2,
+  "generation_status": "returned",
+  "prompt_sha256": "6a8a386792ef1894a05f871a2139a8e6da686fe356ec7f337d8769bf8b5c32d3",
+  "source_sha256": "b0ca01b3d299b152e56eae0a4d6b79b9fc884b108b31257ab43a71fceb5186b5"
+}

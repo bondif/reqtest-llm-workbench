@@ -1,0 +1,57 @@
+{
+  "case_id": "F3",
+  "service": "fastapi_items",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 1,
+    "assertion_sites": [
+      27,
+      42,
+      44,
+      45,
+      46,
+      47,
+      48,
+      55,
+      58,
+      62,
+      65,
+      66,
+      68,
+      69,
+      70
+    ],
+    "skip_sites": 0,
+    "trace_id_present": false
+  },
+  "reference": {
+    "status": "collection_or_setup_error",
+    "counts": {
+      "passed": 0,
+      "failed": 0,
+      "skipped": 0,
+      "error": 1,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": false,
+    "assertion_sites_executed": [],
+    "assertion_observed": false,
+    "assertion_failure": false,
+    "returncode": 1,
+    "output": "E                                                                        [100%]\n==================================== ERRORS ====================================\n_______ ERROR at setup of test_update_clears_description_but_keeps_name ________\ntest_generated.py:27: in initial_item\n    assert resp.status_code == 200, f\"Setup failed: {resp.text}\"\nE   AssertionError: Setup failed: Internal Server Error\nE   assert 500 == 200\nE    +  where 500 = <Response [500]>.status_code\n=========================== short test summary info ============================\nERROR test_generated.py::test_update_clears_description_but_keeps_name - Asse...\n1 error in 0.08s\n",
+    "collected": 1
+  },
+  "mutants": [],
+  "listed_mutants": 2,
+  "id": "F3-low-0-basic-120b-1",
+  "strategy": "basic",
+  "model": "openai/gpt-oss-120b",
+  "wording": "low",
+  "repeat": 1,
+  "generation_status": "returned",
+  "prompt_sha256": "88536d48948663e20ac3a6009dd8c019ad118fbbfa6d79bf0d07e70a608057a6",
+  "source_sha256": "02663535cfd149dad1d38a77d65fd725f8c7314d7f3ed23ce3bde9651e56f343"
+}

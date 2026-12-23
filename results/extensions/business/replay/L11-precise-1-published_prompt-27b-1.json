@@ -1,0 +1,49 @@
+{
+  "id": "L11-precise-1-published_prompt-27b-1",
+  "case_id": "L11",
+  "source_sha256": "5ea7879c577595ea79dd4aa5318661d23de4313e5a746353d2193797bce87f43",
+  "reference": {
+    "status": "captured",
+    "nodes": {
+      "test_generated.py::test_loan_lifecycle_with_renewal_limit": {
+        "setup": {
+          "nodeid": "test_generated.py::test_loan_lifecycle_with_renewal_limit",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_loan_lifecycle_with_renewal_limit",
+          "when": "call",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": true
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_loan_lifecycle_with_renewal_limit",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          21
+        ]
+      }
+    },
+    "collected": 1,
+    "returncode": 1,
+    "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n____________________ test_loan_lifecycle_with_renewal_limit ____________________\ntest_generated.py:21: in test_loan_lifecycle_with_renewal_limit\n    assert response.status_code == 200, f\"Expected 200 for GET /loans/{book}, got {response.status_code}\"\nE   AssertionError: Expected 200 for GET /loans/atlas, got 404\nE   assert 404 == 200\nE    +  where 404 = <Response [404]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_loan_lifecycle_with_renewal_limit - AssertionE...\n1 failed in 0.11s\n"
+  },
+  "eligible_nodes": [],
+  "mutants": [],
+  "listed_mutants": 1,
+  "strategy": "published_prompt",
+  "model": "qwen/qwen3.8-27b",
+  "wording": "precise",
+  "service": "library",
+  "repeat": 1,
+  "generation_status": "returned",
+  "prompt_sha256": "3c0c852be5de32cacde2070f0fce45b3243cb910dc539183cb80106379ba4369"
+}

@@ -1,0 +1,52 @@
+{
+  "case_id": "F1",
+  "service": "fastapi_items",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 2,
+    "assertion_sites": [
+      14,
+      16,
+      32,
+      36,
+      40,
+      44,
+      46
+    ],
+    "skip_sites": 0,
+    "trace_id_present": false
+  },
+  "reference": {
+    "status": "collection_or_setup_error",
+    "counts": {
+      "passed": 1,
+      "failed": 0,
+      "skipped": 0,
+      "error": 1,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": false,
+    "assertion_sites_executed": [
+      14,
+      16
+    ],
+    "assertion_observed": true,
+    "assertion_failure": false,
+    "returncode": 1,
+    "output": ".E                                                                       [100%]\n==================================== ERRORS ====================================\n___________________ ERROR at setup of test_update_item_price ___________________\nfile /tmp/reqtest-execution-p5b1lgcp/test_generated.py, line 20\n  def test_update_item_price(item_id, test_get_item):\nE       fixture 'test_get_item' not found\n>       available fixtures: capfd, capfdbinary, caplog, capsys, capsysbinary, doctest_namespace, item_id, monkeypatch, pytestconfig, record_property, record_testsuite_property, record_xml_attribute, recwarn, tmp_path, tmp_path_factory, tmpdir, tmpdir_factory\n>       use 'pytest --fixtures [testpath]' for help on them.\n\n/tmp/reqtest-execution-p5b1lgcp/test_generated.py:20\n=============================== warnings summary ===============================\ntest_generated.py::test_get_item\n  /usr/local/lib/python3.11/site-packages/_pytest/python.py:163: PytestReturnNotNoneWarning: Expected None, but test_generated.py::test_get_item returned {'name': 'Bar', 'description': 'The bartenders', 'price': 62.0, 'tax': 20.2, 'tags': []}, which will be an error in a future version of pytest.  Did you mean to use `assert` instead of `return`?\n    warnings.warn(\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ============================\nERROR test_generated.py::test_update_item_price\n1 passed, 1 warning, 1 error in 0.06s\n",
+    "collected": 2
+  },
+  "mutants": [],
+  "listed_mutants": 2,
+  "id": "F1-low-1-basic-20b-2",
+  "strategy": "basic",
+  "model": "openai/gpt-oss-20b",
+  "wording": "low",
+  "repeat": 2,
+  "generation_status": "returned",
+  "prompt_sha256": "df97fca45662febdc70de0aa7d4d97f4fe7f3fbfb7e5ee0539052f74912e7cfb",
+  "source_sha256": "74db1d88c0f2363b1484fdd959753e36dfc35f90ae7c89e48cec13d5094cc05c"
+}

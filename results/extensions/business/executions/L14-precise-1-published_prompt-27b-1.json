@@ -1,0 +1,58 @@
+{
+  "case_id": "L14",
+  "service": "library",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 1,
+    "assertion_sites": [
+      19,
+      26,
+      36,
+      40,
+      46,
+      51,
+      55,
+      59,
+      63,
+      67,
+      72,
+      76,
+      80,
+      85
+    ],
+    "skip_sites": 0,
+    "trace_id_present": false
+  },
+  "reference": {
+    "status": "assertion_failure",
+    "counts": {
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "error": 0,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": false,
+    "assertion_sites_executed": [
+      19
+    ],
+    "assertion_observed": true,
+    "assertion_failure": true,
+    "returncode": 1,
+    "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_________________ test_loan_lifecycle_amy_returns_sam_borrows __________________\ntest_generated.py:19: in test_loan_lifecycle_amy_returns_sam_borrows\n    assert response.status_code == 200, f\"Expected 200 for GET /loans/{book}, got {response.status_code}\"\nE   AssertionError: Expected 200 for GET /loans/atlas, got 404\nE   assert 404 == 200\nE    +  where 404 = <Response [404]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_loan_lifecycle_amy_returns_sam_borrows - Asser...\n1 failed in 0.08s\n",
+    "collected": 1
+  },
+  "mutants": [],
+  "listed_mutants": 1,
+  "id": "L14-precise-1-published_prompt-27b-1",
+  "strategy": "published_prompt",
+  "model": "qwen/qwen3.8-27b",
+  "wording": "precise",
+  "repeat": 1,
+  "generation_status": "returned",
+  "prompt_sha256": "b490b3e828fb553f5e25ac95882a7822c62f7fd43c6b98830bbbabafa34c1c43",
+  "source_sha256": "24a9d5249eb010319d065c3f5ba33f62ad02116974bfc9c9ba2d9292c58ce452"
+}

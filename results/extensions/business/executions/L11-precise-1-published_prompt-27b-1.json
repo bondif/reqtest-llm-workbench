@@ -1,0 +1,58 @@
+{
+  "case_id": "L11",
+  "service": "library",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 1,
+    "assertion_sites": [
+      21,
+      29,
+      33,
+      37,
+      41,
+      45,
+      49,
+      53,
+      57,
+      61,
+      65,
+      69,
+      73,
+      77
+    ],
+    "skip_sites": 0,
+    "trace_id_present": false
+  },
+  "reference": {
+    "status": "assertion_failure",
+    "counts": {
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "error": 0,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": false,
+    "assertion_sites_executed": [
+      21
+    ],
+    "assertion_observed": true,
+    "assertion_failure": true,
+    "returncode": 1,
+    "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n____________________ test_loan_lifecycle_with_renewal_limit ____________________\ntest_generated.py:21: in test_loan_lifecycle_with_renewal_limit\n    assert response.status_code == 200, f\"Expected 200 for GET /loans/{book}, got {response.status_code}\"\nE   AssertionError: Expected 200 for GET /loans/atlas, got 404\nE   assert 404 == 200\nE    +  where 404 = <Response [404]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_loan_lifecycle_with_renewal_limit - AssertionE...\n1 failed in 0.08s\n",
+    "collected": 1
+  },
+  "mutants": [],
+  "listed_mutants": 1,
+  "id": "L11-precise-1-published_prompt-27b-1",
+  "strategy": "published_prompt",
+  "model": "qwen/qwen3.8-27b",
+  "wording": "precise",
+  "repeat": 1,
+  "generation_status": "returned",
+  "prompt_sha256": "3c0c852be5de32cacde2070f0fce45b3243cb910dc539183cb80106379ba4369",
+  "source_sha256": "5ea7879c577595ea79dd4aa5318661d23de4313e5a746353d2193797bce87f43"
+}

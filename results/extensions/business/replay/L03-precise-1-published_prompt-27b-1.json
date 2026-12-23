@@ -1,0 +1,99 @@
+{
+  "id": "L03-precise-1-published_prompt-27b-1",
+  "case_id": "L03",
+  "source_sha256": "1639b77cd4ae9e3e704e866bfe19b00b54e17194d2787c6f02dd8d308600fc93",
+  "reference": {
+    "status": "captured",
+    "nodes": {
+      "test_generated.py::test_loan_and_clock_scenario": {
+        "setup": {
+          "nodeid": "test_generated.py::test_loan_and_clock_scenario",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_loan_and_clock_scenario",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_loan_and_clock_scenario",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          27,
+          34,
+          55,
+          72,
+          79,
+          86
+        ]
+      }
+    },
+    "collected": 1,
+    "returncode": 0,
+    "output": ".                                                                        [100%]\n1 passed in 0.08s\n"
+  },
+  "eligible_nodes": [
+    "test_generated.py::test_loan_and_clock_scenario"
+  ],
+  "mutants": [
+    {
+      "mutant_id": "L03-fault",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_loan_and_clock_scenario": {
+            "setup": {
+              "nodeid": "test_generated.py::test_loan_and_clock_scenario",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_loan_and_clock_scenario",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_loan_and_clock_scenario",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              27,
+              34,
+              55
+            ]
+          }
+        },
+        "collected": 1,
+        "returncode": 1,
+        "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_________________________ test_loan_and_clock_scenario _________________________\ntest_generated.py:55: in test_loan_and_clock_scenario\n    assert day_found, f\"Expected day 5 in response, got: {data2}\"\nE   AssertionError: Expected day 5 in response, got: {'day': 3}\nE   assert False\n=========================== short test summary info ============================\nFAILED test_generated.py::test_loan_and_clock_scenario - AssertionError: Expe...\n1 failed in 0.07s\n"
+      },
+      "detecting_nodes": [
+        "test_generated.py::test_loan_and_clock_scenario"
+      ]
+    }
+  ],
+  "listed_mutants": 1,
+  "strategy": "published_prompt",
+  "model": "qwen/qwen3.8-27b",
+  "wording": "precise",
+  "service": "library",
+  "repeat": 1,
+  "generation_status": "returned",
+  "prompt_sha256": "3323556611987cf7e2a944a871ef82345a2e3e5e4fb2844037797bbb6db781e7"
+}

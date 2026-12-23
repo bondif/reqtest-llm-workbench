@@ -1,0 +1,44 @@
+{
+  "id": "F2-high-1-basic-20b-2",
+  "case_id": "F2",
+  "service": "fastapi_items",
+  "wording": "high",
+  "fixture": 1,
+  "strategy": "basic",
+  "model": "openai/gpt-oss-20b",
+  "repeat": 2,
+  "prompt": "Write an executable self-contained Python pytest suite using requests for HTTP calls. Return Python code only. Use base URL http://127.0.0.1:8000. Do not skip tests or use external configuration.\nRequirement: PATCH an existing item with tags ['sale', 'new']. A later GET must return 200, exactly those tags in order and the original nonempty description.\nFixture: use existing item identifier 'bar'.\nOpenAPI or Swagger specification:\n{\"components\":{\"schemas\":{\"HTTPValidationError\":{\"properties\":{\"detail\":{\"items\":{\"$ref\":\"#/components/schemas/ValidationError\"},\"title\":\"Detail\",\"type\":\"array\"}},\"title\":\"HTTPValidationError\",\"type\":\"object\"},\"Item\":{\"properties\":{\"description\":{\"anyOf\":[{\"type\":\"string\"},{\"type\":\"null\"}],\"title\":\"Description\"},\"name\":{\"anyOf\":[{\"type\":\"string\"},{\"type\":\"null\"}],\"title\":\"Name\"},\"price\":{\"anyOf\":[{\"type\":\"number\"},{\"type\":\"null\"}],\"title\":\"Price\"},\"tags\":{\"default\":[],\"items\":{\"type\":\"string\"},\"title\":\"Tags\",\"type\":\"array\"},\"tax\":{\"default\":10.5,\"title\":\"Tax\",\"type\":\"number\"}},\"title\":\"Item\",\"type\":\"object\"},\"ValidationError\":{\"properties\":{\"loc\":{\"items\":{\"anyOf\":[{\"type\":\"string\"},{\"type\":\"integer\"}]},\"title\":\"Location\",\"type\":\"array\"},\"msg\":{\"title\":\"Message\",\"type\":\"string\"},\"type\":{\"title\":\"Error Type\",\"type\":\"string\"}},\"required\":[\"loc\",\"msg\",\"type\"],\"title\":\"ValidationError\",\"type\":\"object\"}}},\"info\":{\"title\":\"FastAPI\",\"version\":\"0.1.0\"},\"openapi\":\"3.1.0\",\"paths\":{\"/items/{item_id}\":{\"get\":{\"operationId\":\"read_item_items__item_id__get\",\"parameters\":[{\"in\":\"path\",\"name\":\"item_id\",\"required\":true,\"schema\":{\"title\":\"Item Id\",\"type\":\"string\"}}],\"responses\":{\"200\":{\"content\":{\"application/json\":{\"schema\":{\"$ref\":\"#/components/schemas/Item\"}}},\"description\":\"Successful Response\"},\"422\":{\"content\":{\"application/json\":{\"schema\":{\"$ref\":\"#/components/schemas/HTTPValidationError\"}}},\"description\":\"Validation Error\"}},\"summary\":\"Read Item\"},\"patch\":{\"operationId\":\"update_item_items__item_id__patch\",\"parameters\":[{\"in\":\"path\",\"name\":\"item_id\",\"required\":true,\"schema\":{\"title\":\"Item Id\",\"type\":\"string\"}}],\"requestBody\":{\"content\":{\"application/json\":{\"schema\":{\"$ref\":\"#/components/schemas/Item\"}}},\"required\":true},\"responses\":{\"200\":{\"content\":{\"application/json\":{\"schema\":{\"$ref\":\"#/components/schemas/Item\"}}},\"description\":\"Successful Response\"},\"422\":{\"content\":{\"application/json\":{\"schema\":{\"$ref\":\"#/components/schemas/HTTPValidationError\"}}},\"description\":\"Validation Error\"}},\"summary\":\"Update Item\"}}}}",
+  "prompt_sha256": "f0cb2013ac0dcf2bc6eed8f83c0db2ae731a58f1dd992eab9f7ef334af746cc0",
+  "raw": "```python\nimport pytest\nimport requests\n\nBASE_URL = \"http://127.0.0.1:8000\"\n\n\n@pytest.fixture(scope=\"module\")\ndef item_id():\n    \"\"\"Identifier of an existing item.\"\"\"\n    return \"bar\"\n\n\n@pytest.fixture(scope=\"module\")\ndef original_item(item_id):\n    \"\"\"Retrieve the original item before any modifications.\"\"\"\n    resp = requests.get(f\"{BASE_URL}/items/{item_id}\")\n    resp.raise_for_status()\n    return resp.json()\n\n\ndef test_patch_item_tags(item_id, original_item):\n    \"\"\"Patch the item to set tags to ['sale', 'new'].\"\"\"\n    payload = {\n        \"name\": original_item.get(\"name\"),\n        \"price\": original_item.get(\"price\"),\n        \"tax\": original_item.get(\"tax\"),\n        \"description\": original_item.get(\"description\"),\n        \"tags\": [\"sale\", \"new\"],\n    }\n    resp = requests.patch(f\"{BASE_URL}/items/{item_id}\", json=payload)\n    assert resp.status_code == 200, f\"PATCH failed: {resp.text}\"\n    updated = resp.json()\n    assert updated[\"tags\"] == [\"sale\", \"new\"], \"Tags not updated correctly\"\n    # Ensure other fields remain unchanged\n    assert updated[\"description\"] == original_item[\"description\"]\n    assert updated[\"name\"] == original_item[\"name\"]\n    assert updated[\"price\"] == original_item[\"price\"]\n    assert updated[\"tax\"] == original_item[\"tax\"]\n\n\ndef test_get_item_after_patch(item_id, original_item):\n    \"\"\"GET the item after patch and verify tags and description.\"\"\"\n    resp = requests.get(f\"{BASE_URL}/items/{item_id}\")\n    assert resp.status_code == 200, f\"GET failed: {resp.text}\"\n    item = resp.json()\n    # Tags must be exactly ['sale', 'new'] in order\n    assert item[\"tags\"] == [\"sale\", \"new\"], \"Tags not as expected after PATCH\"\n    # Description must be non‑empty and unchanged\n    assert item[\"description\"] == original_item[\"description\"], \"Description changed\"\n    assert item[\"description\"], \"Description is empty\"\n```",
+  "metadata": {
+    "latency_seconds": 1.2478671999415383,
+    "usage": {
+      "queue_time": 0.089064728,
+      "prompt_tokens": 664,
+      "prompt_time": 0.009098959,
+      "completion_tokens": 503,
+      "completion_time": 0.523569869,
+      "total_tokens": 1167,
+      "total_time": 0.532668828,
+      "prompt_tokens_details": {
+        "cached_tokens": 512
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 56
+      }
+    },
+    "finish_reason": "stop",
+    "message_fields": [
+      "content",
+      "reasoning",
+      "role"
+    ],
+    "reasoning_effort": "low",
+    "json_mode": false,
+    "json_schema": false,
+    "estimated_cost_usd": 0.00029395999999999996
+  },
+  "source": "import pytest\nimport requests\n\nBASE_URL = \"http://127.0.0.1:8000\"\n\n\n@pytest.fixture(scope=\"module\")\ndef item_id():\n    \"\"\"Identifier of an existing item.\"\"\"\n    return \"bar\"\n\n\n@pytest.fixture(scope=\"module\")\ndef original_item(item_id):\n    \"\"\"Retrieve the original item before any modifications.\"\"\"\n    resp = requests.get(f\"{BASE_URL}/items/{item_id}\")\n    resp.raise_for_status()\n    return resp.json()\n\n\ndef test_patch_item_tags(item_id, original_item):\n    \"\"\"Patch the item to set tags to ['sale', 'new'].\"\"\"\n    payload = {\n        \"name\": original_item.get(\"name\"),\n        \"price\": original_item.get(\"price\"),\n        \"tax\": original_item.get(\"tax\"),\n        \"description\": original_item.get(\"description\"),\n        \"tags\": [\"sale\", \"new\"],\n    }\n    resp = requests.patch(f\"{BASE_URL}/items/{item_id}\", json=payload)\n    assert resp.status_code == 200, f\"PATCH failed: {resp.text}\"\n    updated = resp.json()\n    assert updated[\"tags\"] == [\"sale\", \"new\"], \"Tags not updated correctly\"\n    # Ensure other fields remain unchanged\n    assert updated[\"description\"] == original_item[\"description\"]\n    assert updated[\"name\"] == original_item[\"name\"]\n    assert updated[\"price\"] == original_item[\"price\"]\n    assert updated[\"tax\"] == original_item[\"tax\"]\n\n\ndef test_get_item_after_patch(item_id, original_item):\n    \"\"\"GET the item after patch and verify tags and description.\"\"\"\n    resp = requests.get(f\"{BASE_URL}/items/{item_id}\")\n    assert resp.status_code == 200, f\"GET failed: {resp.text}\"\n    item = resp.json()\n    # Tags must be exactly ['sale', 'new'] in order\n    assert item[\"tags\"] == [\"sale\", \"new\"], \"Tags not as expected after PATCH\"\n    # Description must be non‑empty and unchanged\n    assert item[\"description\"] == original_item[\"description\"], \"Description changed\"\n    assert item[\"description\"], \"Description is empty\"\n",
+  "timestamp_utc": "2026-12-23T22:55:10.817311+00:00",
+  "generation_status": "returned"
+}

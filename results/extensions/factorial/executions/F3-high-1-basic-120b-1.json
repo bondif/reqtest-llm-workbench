@@ -1,0 +1,119 @@
+{
+  "case_id": "F3",
+  "service": "fastapi_items",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 2,
+    "assertion_sites": [
+      21,
+      36,
+      38,
+      39,
+      48,
+      52,
+      53,
+      56,
+      57
+    ],
+    "skip_sites": 0,
+    "trace_id_present": false
+  },
+  "reference": {
+    "status": "reference_pass",
+    "counts": {
+      "passed": 2,
+      "failed": 0,
+      "skipped": 0,
+      "error": 0,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": true,
+    "assertion_sites_executed": [
+      21,
+      36,
+      38,
+      39,
+      48,
+      52,
+      53,
+      56,
+      57
+    ],
+    "assertion_observed": true,
+    "assertion_failure": false,
+    "returncode": 0,
+    "output": "..                                                                       [100%]\n2 passed in 0.07s\n",
+    "collected": 2
+  },
+  "mutants": [
+    {
+      "mutant_id": "F3-ignore-null",
+      "status": "assertion_failure",
+      "counts": {
+        "passed": 0,
+        "failed": 2,
+        "skipped": 0,
+        "error": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "strict_pass": false,
+      "assertion_sites_executed": [
+        21,
+        36,
+        38,
+        48,
+        52,
+        53
+      ],
+      "assertion_observed": true,
+      "assertion_failure": true,
+      "returncode": 1,
+      "output": "FF                                                                       [100%]\n=================================== FAILURES ===================================\n_____________________ test_patch_item_set_description_null _____________________\ntest_generated.py:38: in test_patch_item_set_description_null\n    assert patched_item.get(\"description\") is None, \"Description should be null after PATCH\"\nE   AssertionError: Description should be null after PATCH\nE   assert 'The bartenders' is None\nE    +  where 'The bartenders' = <built-in method get of dict object at 0x7dd534f42700>('description')\nE    +    where <built-in method get of dict object at 0x7dd534f42700> = {'description': 'The bartenders', 'name': 'Bar', 'price': 62.0, 'tags': [], ...}.get\n__________________________ test_get_item_after_patch ___________________________\ntest_generated.py:53: in test_get_item_after_patch\n    assert item[\"description\"] is None, \"Description is not null as expected\"\nE   AssertionError: Description is not null as expected\nE   assert 'The bartenders' is None\n=========================== short test summary info ============================\nFAILED test_generated.py::test_patch_item_set_description_null - AssertionErr...\nFAILED test_generated.py::test_get_item_after_patch - AssertionError: Descrip...\n2 failed in 0.11s\n",
+      "collected": 2
+    },
+    {
+      "mutant_id": "F3-reset-name",
+      "status": "assertion_failure",
+      "counts": {
+        "passed": 0,
+        "failed": 2,
+        "skipped": 0,
+        "error": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "strict_pass": false,
+      "assertion_sites_executed": [
+        21,
+        36,
+        38,
+        39,
+        48,
+        52,
+        53,
+        56,
+        57
+      ],
+      "assertion_observed": true,
+      "assertion_failure": true,
+      "returncode": 1,
+      "output": "FF                                                                       [100%]\n=================================== FAILURES ===================================\n_____________________ test_patch_item_set_description_null _____________________\ntest_generated.py:39: in test_patch_item_set_description_null\n    assert patched_item.get(\"name\") == original_name, \"Name should remain unchanged\"\nE   AssertionError: Name should remain unchanged\nE   assert None == 'Bar'\nE    +  where None = <built-in method get of dict object at 0x789ad2966700>('name')\nE    +    where <built-in method get of dict object at 0x789ad2966700> = {'description': None, 'name': None, 'price': 62.0, 'tags': [], ...}.get\n__________________________ test_get_item_after_patch ___________________________\ntest_generated.py:57: in test_get_item_after_patch\n    assert isinstance(item[\"name\"], str) and item[\"name\"], \"Name should be a non‑empty string\"\nE   AssertionError: Name should be a non‑empty string\nE   assert (False)\nE    +  where False = isinstance(None, str)\n=========================== short test summary info ============================\nFAILED test_generated.py::test_patch_item_set_description_null - AssertionErr...\nFAILED test_generated.py::test_get_item_after_patch - AssertionError: Name sh...\n2 failed in 0.10s\n",
+      "collected": 2
+    }
+  ],
+  "listed_mutants": 2,
+  "id": "F3-high-1-basic-120b-1",
+  "strategy": "basic",
+  "model": "openai/gpt-oss-120b",
+  "wording": "high",
+  "repeat": 1,
+  "generation_status": "returned",
+  "prompt_sha256": "5bd7d550514e9c181301b612bd9626152b800be165a1700b46514d71e6db49ff",
+  "source_sha256": "37fe300fd07af272bc719025ac19daaa85d7dee2d7dc1faf5cbd387ff8ee8a9e"
+}

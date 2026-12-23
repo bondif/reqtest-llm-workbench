@@ -1,0 +1,480 @@
+{
+  "id": "W12-precise-1-basic-27b-1",
+  "case_id": "W12",
+  "source_sha256": "f6a073d7e5dce90da6579e723ec9bfd733a400b0e9c70958ece7dae8cc35f22d",
+  "reference": {
+    "status": "captured",
+    "nodes": {
+      "test_generated.py::test_initial_stock": {
+        "setup": {
+          "nodeid": "test_generated.py::test_initial_stock",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_initial_stock",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_initial_stock",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          10,
+          12,
+          15,
+          17
+        ]
+      },
+      "test_generated.py::test_reserve_order_with_alice": {
+        "setup": {
+          "nodeid": "test_generated.py::test_reserve_order_with_alice",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_reserve_order_with_alice",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_reserve_order_with_alice",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          26
+        ]
+      },
+      "test_generated.py::test_stock_decreased_after_reservation": {
+        "setup": {
+          "nodeid": "test_generated.py::test_stock_decreased_after_reservation",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_stock_decreased_after_reservation",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_stock_decreased_after_reservation",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          38,
+          43
+        ]
+      },
+      "test_generated.py::test_second_shipment_returns_409": {
+        "setup": {
+          "nodeid": "test_generated.py::test_second_shipment_returns_409",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_second_shipment_returns_409",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_second_shipment_returns_409",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          54,
+          58,
+          62
+        ]
+      },
+      "test_generated.py::test_delete_cancels_reservation": {
+        "setup": {
+          "nodeid": "test_generated.py::test_delete_cancels_reservation",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_delete_cancels_reservation",
+          "when": "call",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": true
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_delete_cancels_reservation",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          78
+        ]
+      },
+      "test_generated.py::test_order_with_bob_key": {
+        "setup": {
+          "nodeid": "test_generated.py::test_order_with_bob_key",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_order_with_bob_key",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_order_with_bob_key",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          103
+        ]
+      },
+      "test_generated.py::test_get_order": {
+        "setup": {
+          "nodeid": "test_generated.py::test_get_order",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_get_order",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_get_order",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          114,
+          118,
+          120,
+          121
+        ]
+      },
+      "test_generated.py::test_insufficient_stock_returns_error": {
+        "setup": {
+          "nodeid": "test_generated.py::test_insufficient_stock_returns_error",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_insufficient_stock_returns_error",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_insufficient_stock_returns_error",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          131
+        ]
+      }
+    },
+    "collected": 8,
+    "returncode": 1,
+    "output": "....F...                                                                 [100%]\n=================================== FAILURES ===================================\n_______________________ test_delete_cancels_reservation ________________________\ntest_generated.py:78: in test_delete_cancels_reservation\n    assert reserve_resp.status_code == 201\nE   assert 409 == 201\nE    +  where 409 = <Response [409]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_delete_cancels_reservation - assert 409 == 201\n1 failed, 7 passed in 0.11s\n"
+  },
+  "eligible_nodes": [
+    "test_generated.py::test_get_order",
+    "test_generated.py::test_initial_stock",
+    "test_generated.py::test_insufficient_stock_returns_error",
+    "test_generated.py::test_order_with_bob_key",
+    "test_generated.py::test_reserve_order_with_alice",
+    "test_generated.py::test_second_shipment_returns_409",
+    "test_generated.py::test_stock_decreased_after_reservation"
+  ],
+  "mutants": [
+    {
+      "mutant_id": "W12-fault",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_initial_stock": {
+            "setup": {
+              "nodeid": "test_generated.py::test_initial_stock",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_initial_stock",
+              "when": "call",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_initial_stock",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              10,
+              12,
+              15,
+              17
+            ]
+          },
+          "test_generated.py::test_reserve_order_with_alice": {
+            "setup": {
+              "nodeid": "test_generated.py::test_reserve_order_with_alice",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_reserve_order_with_alice",
+              "when": "call",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_reserve_order_with_alice",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              26
+            ]
+          },
+          "test_generated.py::test_stock_decreased_after_reservation": {
+            "setup": {
+              "nodeid": "test_generated.py::test_stock_decreased_after_reservation",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_stock_decreased_after_reservation",
+              "when": "call",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_stock_decreased_after_reservation",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              38,
+              43
+            ]
+          },
+          "test_generated.py::test_second_shipment_returns_409": {
+            "setup": {
+              "nodeid": "test_generated.py::test_second_shipment_returns_409",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_second_shipment_returns_409",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_second_shipment_returns_409",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              54,
+              58,
+              62
+            ]
+          },
+          "test_generated.py::test_delete_cancels_reservation": {
+            "setup": {
+              "nodeid": "test_generated.py::test_delete_cancels_reservation",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_delete_cancels_reservation",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_delete_cancels_reservation",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              78
+            ]
+          },
+          "test_generated.py::test_order_with_bob_key": {
+            "setup": {
+              "nodeid": "test_generated.py::test_order_with_bob_key",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_order_with_bob_key",
+              "when": "call",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_order_with_bob_key",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              103
+            ]
+          },
+          "test_generated.py::test_get_order": {
+            "setup": {
+              "nodeid": "test_generated.py::test_get_order",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_get_order",
+              "when": "call",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_get_order",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              114,
+              118,
+              120,
+              121
+            ]
+          },
+          "test_generated.py::test_insufficient_stock_returns_error": {
+            "setup": {
+              "nodeid": "test_generated.py::test_insufficient_stock_returns_error",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_insufficient_stock_returns_error",
+              "when": "call",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_insufficient_stock_returns_error",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              131
+            ]
+          }
+        },
+        "collected": 8,
+        "returncode": 1,
+        "output": "...FF...                                                                 [100%]\n=================================== FAILURES ===================================\n_______________________ test_second_shipment_returns_409 _______________________\ntest_generated.py:62: in test_second_shipment_returns_409\n    assert ship2_resp.status_code == 409\nE   assert 200 == 409\nE    +  where 200 = <Response [200]>.status_code\n_______________________ test_delete_cancels_reservation ________________________\ntest_generated.py:78: in test_delete_cancels_reservation\n    assert reserve_resp.status_code == 201\nE   assert 409 == 201\nE    +  where 409 = <Response [409]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_second_shipment_returns_409 - assert 200 == 409\nFAILED test_generated.py::test_delete_cancels_reservation - assert 409 == 201\n2 failed, 6 passed in 0.10s\n"
+      },
+      "detecting_nodes": [
+        "test_generated.py::test_second_shipment_returns_409"
+      ]
+    }
+  ],
+  "listed_mutants": 1,
+  "strategy": "basic",
+  "model": "qwen/qwen3.8-27b",
+  "wording": "precise",
+  "service": "warehouse",
+  "repeat": 1,
+  "generation_status": "returned",
+  "prompt_sha256": "439062a3d29c09285f1ed89f05a46b9e2fcb4300128d45c9233e9de9776d59f8"
+}

@@ -1,0 +1,111 @@
+{
+  "case_id": "F1",
+  "service": "fastapi_items",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 2,
+    "assertion_sites": [
+      44,
+      45,
+      54,
+      60,
+      66,
+      83,
+      87
+    ],
+    "skip_sites": 0,
+    "trace_id_present": false
+  },
+  "reference": {
+    "status": "reference_pass",
+    "counts": {
+      "passed": 2,
+      "failed": 0,
+      "skipped": 0,
+      "error": 0,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": true,
+    "assertion_sites_executed": [
+      44,
+      45,
+      54,
+      60,
+      66,
+      83,
+      87
+    ],
+    "assertion_observed": true,
+    "assertion_failure": false,
+    "returncode": 0,
+    "output": "..                                                                       [100%]\n2 passed in 0.07s\n",
+    "collected": 2
+  },
+  "mutants": [
+    {
+      "mutant_id": "F1-ignore-price",
+      "status": "assertion_failure",
+      "counts": {
+        "passed": 1,
+        "failed": 1,
+        "skipped": 0,
+        "error": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "strict_pass": false,
+      "assertion_sites_executed": [
+        44,
+        45,
+        54,
+        83,
+        87
+      ],
+      "assertion_observed": true,
+      "assertion_failure": true,
+      "returncode": 1,
+      "output": "F.                                                                       [100%]\n=================================== FAILURES ===================================\n___________________ test_update_price_preserves_other_fields ___________________\ntest_generated.py:54: in test_update_price_preserves_other_fields\n    assert updated[\"price\"] == pytest.approx(new_price), \"Price was not updated in response\"\nE   AssertionError: Price was not updated in response\nE   assert 50.2 == 51.43 ± 5.1e-05\nE     \nE     comparison failed\nE     Obtained: 50.2\nE     Expected: 51.43 ± 5.1e-05\n=========================== short test summary info ============================\nFAILED test_generated.py::test_update_price_preserves_other_fields - Assertio...\n1 failed, 1 passed in 0.08s\n",
+      "collected": 2
+    },
+    {
+      "mutant_id": "F1-reset-omitted",
+      "status": "assertion_failure",
+      "counts": {
+        "passed": 0,
+        "failed": 2,
+        "skipped": 0,
+        "error": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "strict_pass": false,
+      "assertion_sites_executed": [
+        44,
+        45,
+        54,
+        60,
+        66,
+        83
+      ],
+      "assertion_observed": true,
+      "assertion_failure": true,
+      "returncode": 1,
+      "output": "FF                                                                       [100%]\n=================================== FAILURES ===================================\n___________________ test_update_price_preserves_other_fields ___________________\ntest_generated.py:66: in test_update_price_preserves_other_fields\n    assert persisted.get(key) == value, f\"Field '{key}' changed unexpectedly\"\nE   AssertionError: Field 'name' changed unexpectedly\nE   assert None == 'Foo'\nE    +  where None = <built-in method get of dict object at 0x781a99384880>('name')\nE    +    where <built-in method get of dict object at 0x781a99384880> = {'description': None, 'name': None, 'price': 51.43, 'tags': [], ...}.get\n________________ test_patch_without_price_keeps_price_unchanged ________________\ntest_generated.py:83: in test_patch_without_price_keeps_price_unchanged\n    assert after_patch.get(\"price\") == original_price, \"Price changed when it shouldn't have\"\nE   AssertionError: Price changed when it shouldn't have\nE   assert None == 51.43\nE    +  where None = <built-in method get of dict object at 0x781a993aa4c0>('price')\nE    +    where <built-in method get of dict object at 0x781a993aa4c0> = {'description': 'Updated description only', 'name': None, 'price': None, 'tags': [], ...}.get\n=========================== short test summary info ============================\nFAILED test_generated.py::test_update_price_preserves_other_fields - Assertio...\nFAILED test_generated.py::test_patch_without_price_keeps_price_unchanged - As...\n2 failed in 0.08s\n",
+      "collected": 2
+    }
+  ],
+  "listed_mutants": 2,
+  "id": "F1-low-0-basic-120b-1",
+  "strategy": "basic",
+  "model": "openai/gpt-oss-120b",
+  "wording": "low",
+  "repeat": 1,
+  "generation_status": "returned",
+  "prompt_sha256": "fe910ae355a8d115d44c2165d1850fda111678646bd712e1aa9d8e5b20c76dbf",
+  "source_sha256": "7bfb209e0a743a6aa3a60a46695409059f599e89826cb2474e53899db29b99f2"
+}

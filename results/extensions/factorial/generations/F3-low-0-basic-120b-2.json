@@ -1,0 +1,41 @@
+{
+  "id": "F3-low-0-basic-120b-2",
+  "case_id": "F3",
+  "service": "fastapi_items",
+  "wording": "low",
+  "fixture": 0,
+  "strategy": "basic",
+  "model": "openai/gpt-oss-120b",
+  "repeat": 2,
+  "prompt": "Write an executable self-contained Python pytest suite using requests for HTTP calls. Return Python code only. Use base URL http://127.0.0.1:8000. Do not skip tests or use external configuration.\nRequirement: Clearing an existing item's description should persist while keeping its name.\nOpenAPI or Swagger specification:\n{\"components\":{\"schemas\":{\"HTTPValidationError\":{\"properties\":{\"detail\":{\"items\":{\"$ref\":\"#/components/schemas/ValidationError\"},\"title\":\"Detail\",\"type\":\"array\"}},\"title\":\"HTTPValidationError\",\"type\":\"object\"},\"Item\":{\"properties\":{\"description\":{\"anyOf\":[{\"type\":\"string\"},{\"type\":\"null\"}],\"title\":\"Description\"},\"name\":{\"anyOf\":[{\"type\":\"string\"},{\"type\":\"null\"}],\"title\":\"Name\"},\"price\":{\"anyOf\":[{\"type\":\"number\"},{\"type\":\"null\"}],\"title\":\"Price\"},\"tags\":{\"default\":[],\"items\":{\"type\":\"string\"},\"title\":\"Tags\",\"type\":\"array\"},\"tax\":{\"default\":10.5,\"title\":\"Tax\",\"type\":\"number\"}},\"title\":\"Item\",\"type\":\"object\"},\"ValidationError\":{\"properties\":{\"loc\":{\"items\":{\"anyOf\":[{\"type\":\"string\"},{\"type\":\"integer\"}]},\"title\":\"Location\",\"type\":\"array\"},\"msg\":{\"title\":\"Message\",\"type\":\"string\"},\"type\":{\"title\":\"Error Type\",\"type\":\"string\"}},\"required\":[\"loc\",\"msg\",\"type\"],\"title\":\"ValidationError\",\"type\":\"object\"}}},\"info\":{\"title\":\"FastAPI\",\"version\":\"0.1.0\"},\"openapi\":\"3.1.0\",\"paths\":{\"/items/{item_id}\":{\"get\":{\"operationId\":\"read_item_items__item_id__get\",\"parameters\":[{\"in\":\"path\",\"name\":\"item_id\",\"required\":true,\"schema\":{\"title\":\"Item Id\",\"type\":\"string\"}}],\"responses\":{\"200\":{\"content\":{\"application/json\":{\"schema\":{\"$ref\":\"#/components/schemas/Item\"}}},\"description\":\"Successful Response\"},\"422\":{\"content\":{\"application/json\":{\"schema\":{\"$ref\":\"#/components/schemas/HTTPValidationError\"}}},\"description\":\"Validation Error\"}},\"summary\":\"Read Item\"},\"patch\":{\"operationId\":\"update_item_items__item_id__patch\",\"parameters\":[{\"in\":\"path\",\"name\":\"item_id\",\"required\":true,\"schema\":{\"title\":\"Item Id\",\"type\":\"string\"}}],\"requestBody\":{\"content\":{\"application/json\":{\"schema\":{\"$ref\":\"#/components/schemas/Item\"}}},\"required\":true},\"responses\":{\"200\":{\"content\":{\"application/json\":{\"schema\":{\"$ref\":\"#/components/schemas/Item\"}}},\"description\":\"Successful Response\"},\"422\":{\"content\":{\"application/json\":{\"schema\":{\"$ref\":\"#/components/schemas/HTTPValidationError\"}}},\"description\":\"Validation Error\"}},\"summary\":\"Update Item\"}}}}",
+  "prompt_sha256": "88536d48948663e20ac3a6009dd8c019ad118fbbfa6d79bf0d07e70a608057a6",
+  "raw": "```python\nimport pytest\nimport requests\n\nBASE_URL = \"http://127.0.0.1:8000\"\n\n\n@pytest.fixture(scope=\"module\")\ndef existing_item_id():\n    \"\"\"\n    Fixture that provides an item_id that is expected to exist in the test server.\n    Adjust the value if your test data uses a different identifier.\n    \"\"\"\n    return \"1\"\n\n\ndef get_item(item_id: str) -> dict:\n    resp = requests.get(f\"{BASE_URL}/items/{item_id}\")\n    resp.raise_for_status()\n    return resp.json()\n\n\ndef patch_item(item_id: str, payload: dict) -> dict:\n    resp = requests.patch(\n        f\"{BASE_URL}/items/{item_id}\",\n        json=payload,\n        headers={\"Content-Type\": \"application/json\"},\n    )\n    resp.raise_for_status()\n    return resp.json()\n\n\ndef test_clear_description_keeps_name(existing_item_id):\n    \"\"\"\n    Ensure that setting the description to null (clearing it) updates the item,\n    the name stays unchanged, and the cleared description persists on subsequent reads.\n    \"\"\"\n    # 1. Retrieve the original item\n    original = get_item(existing_item_id)\n\n    # Guard: the item must have a name to begin with\n    assert \"name\" in original\n    original_name = original[\"name\"]\n\n    # 2. Clear the description via PATCH\n    updated = patch_item(existing_item_id, {\"description\": None})\n\n    # 3. Verify the response reflects the cleared description and unchanged name\n    assert updated.get(\"description\") is None, \"Description should be cleared (null)\"\n    assert updated.get(\"name\") == original_name, \"Name must remain unchanged after clearing description\"\n\n    # 4. Fetch the item again to ensure persistence\n    after_patch = get_item(existing_item_id)\n    assert after_patch.get(\"description\") is None, \"Cleared description must persist in storage\"\n    assert after_patch.get(\"name\") == original_name, \"Name must still be unchanged after re‑fetch\"\n```",
+  "metadata": {
+    "latency_seconds": 1.599850699887611,
+    "usage": {
+      "queue_time": 0.086117675,
+      "prompt_tokens": 635,
+      "prompt_time": 0.01484531,
+      "completion_tokens": 530,
+      "completion_time": 0.688164438,
+      "total_tokens": 1165,
+      "total_time": 0.703009748,
+      "completion_tokens_details": {
+        "reasoning_tokens": 106
+      }
+    },
+    "finish_reason": "stop",
+    "message_fields": [
+      "content",
+      "reasoning",
+      "role"
+    ],
+    "reasoning_effort": "low",
+    "json_mode": false,
+    "json_schema": false,
+    "estimated_cost_usd": 0.00058585
+  },
+  "source": "import pytest\nimport requests\n\nBASE_URL = \"http://127.0.0.1:8000\"\n\n\n@pytest.fixture(scope=\"module\")\ndef existing_item_id():\n    \"\"\"\n    Fixture that provides an item_id that is expected to exist in the test server.\n    Adjust the value if your test data uses a different identifier.\n    \"\"\"\n    return \"1\"\n\n\ndef get_item(item_id: str) -> dict:\n    resp = requests.get(f\"{BASE_URL}/items/{item_id}\")\n    resp.raise_for_status()\n    return resp.json()\n\n\ndef patch_item(item_id: str, payload: dict) -> dict:\n    resp = requests.patch(\n        f\"{BASE_URL}/items/{item_id}\",\n        json=payload,\n        headers={\"Content-Type\": \"application/json\"},\n    )\n    resp.raise_for_status()\n    return resp.json()\n\n\ndef test_clear_description_keeps_name(existing_item_id):\n    \"\"\"\n    Ensure that setting the description to null (clearing it) updates the item,\n    the name stays unchanged, and the cleared description persists on subsequent reads.\n    \"\"\"\n    # 1. Retrieve the original item\n    original = get_item(existing_item_id)\n\n    # Guard: the item must have a name to begin with\n    assert \"name\" in original\n    original_name = original[\"name\"]\n\n    # 2. Clear the description via PATCH\n    updated = patch_item(existing_item_id, {\"description\": None})\n\n    # 3. Verify the response reflects the cleared description and unchanged name\n    assert updated.get(\"description\") is None, \"Description should be cleared (null)\"\n    assert updated.get(\"name\") == original_name, \"Name must remain unchanged after clearing description\"\n\n    # 4. Fetch the item again to ensure persistence\n    after_patch = get_item(existing_item_id)\n    assert after_patch.get(\"description\") is None, \"Cleared description must persist in storage\"\n    assert after_patch.get(\"name\") == original_name, \"Name must still be unchanged after re‑fetch\"\n",
+  "timestamp_utc": "2026-12-23T22:54:11.432625+00:00",
+  "generation_status": "returned"
+}

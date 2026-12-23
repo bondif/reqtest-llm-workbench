@@ -1,0 +1,50 @@
+{
+  "case_id": "F2",
+  "service": "fastapi_items",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 2,
+    "assertion_sites": [
+      19,
+      23,
+      35,
+      39,
+      43
+    ],
+    "skip_sites": 0,
+    "trace_id_present": false
+  },
+  "reference": {
+    "status": "assertion_failure",
+    "counts": {
+      "passed": 0,
+      "failed": 2,
+      "skipped": 0,
+      "error": 0,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": false,
+    "assertion_sites_executed": [
+      19,
+      35
+    ],
+    "assertion_observed": true,
+    "assertion_failure": true,
+    "returncode": 1,
+    "output": "FF                                                                       [100%]\n=================================== FAILURES ===================================\n_________________________ test_patch_item_updates_tags _________________________\ntest_generated.py:19: in test_patch_item_updates_tags\n    assert response.status_code == 200, f\"Unexpected status {response.status_code}: {response.text}\"\nE   AssertionError: Unexpected status 500: Internal Server Error\nE   assert 500 == 200\nE    +  where 500 = <Response [500]>.status_code\n______________ test_get_item_returns_updated_tags_and_description ______________\ntest_generated.py:35: in test_get_item_returns_updated_tags_and_description\n    assert response.status_code == 200, f\"Unexpected status {response.status_code}: {response.text}\"\nE   AssertionError: Unexpected status 500: Internal Server Error\nE   assert 500 == 200\nE    +  where 500 = <Response [500]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_patch_item_updates_tags - AssertionError: Unex...\nFAILED test_generated.py::test_get_item_returns_updated_tags_and_description\n2 failed in 0.07s\n",
+    "collected": 2
+  },
+  "mutants": [],
+  "listed_mutants": 2,
+  "id": "F2-high-0-basic-120b-3",
+  "strategy": "basic",
+  "model": "openai/gpt-oss-120b",
+  "wording": "high",
+  "repeat": 3,
+  "generation_status": "returned",
+  "prompt_sha256": "56ba003de64710aa1977ee0d7fe56f4ca8650fd134d15c423549ad4b4ab91b4f",
+  "source_sha256": "6720e62ae229a6f4554790bc9d807238e3dde9d68c7b0509354e1672cbdc0070"
+}

@@ -45,7 +45,7 @@ def main():
         s=legacy[study][arm]["summary"]
         table1.append(line([name,condition,s["n"],s["syntax"],f'{s["official_pass"]} / {s["strict_pass"]}',
                             f'{s["official_kills"]} / {s["assertion_kills"]}',f'{s["mean_official"]*100:.2f}'+r"\%"]))
-    save(out/"table1-legacy-rows.tex",table1)
+    save(out/"table2-legacy-rows.tex",table1)
     structural=load(RESULTS/"req2test-expanded-summary.json")
     table2=[]
     for model, comparisons in (("120B",structural["languages"]),
@@ -61,7 +61,7 @@ def main():
                 lo,hi=[v*100 for v in contrast["bootstrap_95_ci"]]
                 entries.extend([f"{a:.2f} / {b:.2f}",f"${difference:+.2f}\\ [{lo:.2f},{hi:.2f}]$"])
             table2.append(line([model,language.upper() if language=="php" else "Java",*entries]))
-    save(out/"table2-structural-rows.tex",table2)
+    save(out/"table3-structural-rows.tex",table2)
     table3=[]
     table4=[]
     for folder,model,score_key in (("raitg-four-service-comparison","20B","equal_service_mean_requirement_mutant_score"),
@@ -80,19 +80,54 @@ def main():
                 row=data[key][service]
                 entries.append(f'{row["valid"]}/{row["requirements"]}; {row["mean_requirement_mutant_score"]*100:.2f}')
             table4.append(line([model,label,*entries]))
-    save(out/"table3-raitg-rows.tex",table3)
-    save(out/"table4-raitg-services-rows.tex",table4)
+    save(out/"supplement1-raitg-rows.tex",table3)
+    save(out/"supplement2-raitg-services-rows.tex",table4)
     primary=load(RESULTS/"prospective-diagnostic/summary.json")
     cells={(c["model"],c["wording"],c["strategy"]):c for c in primary["cells"]}
+    more=load(RESULTS/"extensions/analysis.json")
+    original=more["original"]
+    stages=original["stages"]
+    ablation=[]
+    for name,label in (("syntax","Compiles"),("test_function","Test function"),
+                       ("static_assertion","Static assertion"),("pytest_exit_zero","Exit zero"),
+                       ("strict","Strict gate"),("traced","Observed assertion")):
+        row=stages[name]
+        ablation.append(line([label,"Suites",row["retained"],row["excluded"]]))
+    mut=stages["mutation"]
+    ablation.extend([line(["Nonzero exit","Pairs",mut["process"],mut["executed"]-mut["process"]]),
+                     line(["Call assertion","Pairs",mut["attributable"],mut["process"]-mut["attributable"]])])
+    save(out/"table4-stages-rows.tex",ablation)
     table5=[]
     for model in ("20b","120b"):
         for wording,label in (("precise","Precise"),("vague","Less explicit")):
             entries=[]
             for condition in ("published_prompt","basic","traceable","contract"):
                 c=cells[f"openai/gpt-oss-{model}",wording,condition]
-                entries.append(f'{c["strict"]} / {c["score"]*100:.2f}')
+                detail=original["cells"][f"{model}-{wording}-{condition}"]
+                assert c["strict"]==detail["passes"] and abs(c["score"]-detail["score"])<1e-9
+                entries.append(f'{c["strict"]} / {c["score"]*100:.2f} / {detail["matched_score"]*100:.2f}')
             table5.append(line([model.upper(),label,*entries]))
     save(out/"table5-prospective-rows.tex",table5)
+    prompt_rows=[]
+    for key,label in (("published_prompt","Published"),("basic","Basic"),("traceable","Traceable"),("contract","Contract")):
+        row=original["strategy"][key]
+        def interval(metric):
+            if key=="basic":
+                return "Baseline"
+            sign=-1 if key!="published_prompt" else 1
+            contrast=original["contrasts"][key+"_minus_basic" if sign==1 else "basic_minus_"+key][metric]
+            a,b=sorted(round(x*sign*100,10) for x in contrast["interval"])
+            return "$"+f'{sign*contrast["difference"]*100:+.2f}\\ [{a:.2f},{b:.2f}]$'
+        prompt_rows.append(line([label,row["functions"],row["multi"],f'{row["score"]*100:.2f}',
+                                 f'{row["matched_score"]*100:.2f}',row["matched"]-row["kills"],
+                                 interval("score"),interval("matched_score")]))
+    save(out/"table6-rules-rows.tex",prompt_rows)
+    factorial=[]
+    for key in ("low-0","low-1","high-0","high-1"):
+        row=more["factorial"]["cells"][key]
+        factorial.append(line([key.split("-")[0].title(),"Given" if key.endswith("1") else "Absent",
+                               f'{row["passes"]}/{row["n"]}', f'{row["kills"]}/{2*row["n"]}', f'{100*row["score"]:.2f}']))
+    save(out/"table7-factorial-rows.tex",factorial)
     cluster=load(RESULTS/"supplementary-evidence/cluster-sensitivity.json")
     table6=[]
     for key,label in (
@@ -108,7 +143,7 @@ def main():
         lo,hi=[v*100 for v in row["leave_one_out_range"]]
         table6.append(line([label,f'{row["difference"]*100:.2f}',f'{row["p_exact"]:.5f}',
                             f'{row["p_holm"]:.3f}',f"$[{lo:.2f},{hi:.2f}]$"]))
-    save(out/"table6-sensitivity-rows.tex",table6)
+    save(out/"table8-sensitivity-rows.tex",table6)
     # Fig. 1 is the protocol schema. Fig. 2 derives all counts from the archive.
     save(out/"reqtest-diagnostic-workflow.mmd",(DIAGRAMS/"reqtest-diagnostic-workflow.mmd").read_text(encoding="utf-8-sig").splitlines())
     s=primary["total"]
@@ -119,13 +154,15 @@ def main():
     assert statuses["reference_pass"]==s["strict"]
     assert sum(n for name,n in statuses.items() if name not in {"reference_pass","syntax_error"})==s["syntax"]-s["strict"]
     values=[s["planned"],s["syntax"],s["planned"]-s["syntax"],s["strict"],s["syntax"]-s["strict"],s["full"],s["positive"]-s["full"]]
+    n,valid,syntax,passed,failed,both,one=values
+    assert s["observed"]==passed==both+one
     figure2=f'''flowchart LR
-    A["{values[0]} suites<br/>planned and returned"] --> B["{values[1]} valid Python<br/>with assertion sites"]
-    A --> X["{values[2]} syntax failure"]
-    B --> C["{values[3]} strict passes<br/>all with observed asserts"]
-    B --> Y["{values[4]} reference failures"]
-    C --> D["{values[5]} suites<br/>both mutants"]
-    C --> E["{values[6]} suites<br/>one mutant"]
+    A["{n} suites returned<br/>100% of plan"] --> B["{valid} valid · {100*valid/n:.1f}%<br/>Static sites found"]
+    A --> X["{syntax} syntax error<br/>{100*syntax/n:.1f}%"]
+    B --> C["{passed} pass · {100*passed/valid:.1f}%<br/>{s['observed']} traced · 100%"]
+    B --> Y["{failed} fail · {100*failed/valid:.1f}%<br/>Reference check"]
+    C --> D["{both} suites · {100*both/passed:.1f}%<br/>Both detected"]
+    C --> E["{one} suites · {100*one/passed:.1f}%<br/>One detected"]
     classDef neutral fill:#E8EEF6,stroke:#52677E,color:#1B3248;
     classDef pass fill:#E4F0E8,stroke:#588265,color:#173D28;
     classDef fail fill:#FAECE8,stroke:#A85B49,color:#722F1F;

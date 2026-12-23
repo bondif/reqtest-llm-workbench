@@ -1,0 +1,113 @@
+{
+  "case_id": "F1",
+  "service": "fastapi_items",
+  "static": {
+    "nonempty": true,
+    "syntax_valid": true,
+    "test_functions": 2,
+    "assertion_sites": [
+      21,
+      32,
+      36,
+      38,
+      39,
+      50,
+      53,
+      54,
+      55
+    ],
+    "skip_sites": 0,
+    "trace_id_present": false
+  },
+  "reference": {
+    "status": "reference_pass",
+    "counts": {
+      "passed": 2,
+      "failed": 0,
+      "skipped": 0,
+      "error": 0,
+      "xfailed": 0,
+      "xpassed": 0,
+      "deselected": 0
+    },
+    "strict_pass": true,
+    "assertion_sites_executed": [
+      32,
+      36,
+      38,
+      39,
+      50,
+      53,
+      54,
+      55
+    ],
+    "assertion_observed": true,
+    "assertion_failure": false,
+    "returncode": 0,
+    "output": "..                                                                       [100%]\n2 passed in 0.08s\n",
+    "collected": 2
+  },
+  "mutants": [
+    {
+      "mutant_id": "F1-ignore-price",
+      "status": "assertion_failure",
+      "counts": {
+        "passed": 0,
+        "failed": 2,
+        "skipped": 0,
+        "error": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "strict_pass": false,
+      "assertion_sites_executed": [
+        32,
+        36,
+        50,
+        53
+      ],
+      "assertion_observed": true,
+      "assertion_failure": true,
+      "returncode": 1,
+      "output": "FF                                                                       [100%]\n=================================== FAILURES ===================================\n_______________________________ test_patch_item ________________________________\ntest_generated.py:36: in test_patch_item\n    assert data.get(\"price\") == 12.75, \"Price was not updated correctly\"\nE   AssertionError: Price was not updated correctly\nE   assert 62.0 == 12.75\nE    +  where 62.0 = <built-in method get of dict object at 0x76e5cc1c2e40>('price')\nE    +    where <built-in method get of dict object at 0x76e5cc1c2e40> = {'description': 'The bartenders', 'name': 'Bar', 'price': 62.0, 'tags': [], ...}.get\n__________________________ test_get_item_after_patch ___________________________\ntest_generated.py:53: in test_get_item_after_patch\n    assert data.get(\"price\") == 12.75, \"Price is not 12.75 after PATCH\"\nE   AssertionError: Price is not 12.75 after PATCH\nE   assert 62.0 == 12.75\nE    +  where 62.0 = <built-in method get of dict object at 0x76e5cb1bec00>('price')\nE    +    where <built-in method get of dict object at 0x76e5cb1bec00> = {'description': 'The bartenders', 'name': 'Bar', 'price': 62.0, 'tags': [], ...}.get\n=========================== short test summary info ============================\nFAILED test_generated.py::test_patch_item - AssertionError: Price was not upd...\nFAILED test_generated.py::test_get_item_after_patch - AssertionError: Price i...\n2 failed in 0.08s\n",
+      "collected": 2
+    },
+    {
+      "mutant_id": "F1-reset-omitted",
+      "status": "assertion_failure",
+      "counts": {
+        "passed": 0,
+        "failed": 2,
+        "skipped": 0,
+        "error": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0
+      },
+      "strict_pass": false,
+      "assertion_sites_executed": [
+        32,
+        36,
+        38,
+        50,
+        53,
+        54
+      ],
+      "assertion_observed": true,
+      "assertion_failure": true,
+      "returncode": 1,
+      "output": "FF                                                                       [100%]\n=================================== FAILURES ===================================\n_______________________________ test_patch_item ________________________________\ntest_generated.py:38: in test_patch_item\n    assert data.get(\"name\") == original_item.get(\"name\"), \"Name changed unexpectedly\"\nE   AssertionError: Name changed unexpectedly\nE   assert None == 'Bar'\nE    +  where None = <built-in method get of dict object at 0x7339a628fb00>('name')\nE    +    where <built-in method get of dict object at 0x7339a628fb00> = {'description': None, 'name': None, 'price': 12.75, 'tags': [], ...}.get\nE    +  and   'Bar' = <built-in method get of dict object at 0x7339a5ef1600>('name')\nE    +    where <built-in method get of dict object at 0x7339a5ef1600> = {'description': 'The bartenders', 'name': 'Bar', 'price': 62.0, 'tags': [], ...}.get\n__________________________ test_get_item_after_patch ___________________________\ntest_generated.py:54: in test_get_item_after_patch\n    assert data.get(\"name\") == original_item.get(\"name\"), \"Name differs after PATCH\"\nE   AssertionError: Name differs after PATCH\nE   assert None == 'Bar'\nE    +  where None = <built-in method get of dict object at 0x7339a5d25180>('name')\nE    +    where <built-in method get of dict object at 0x7339a5d25180> = {'description': None, 'name': None, 'price': 12.75, 'tags': [], ...}.get\nE    +  and   'Bar' = <built-in method get of dict object at 0x7339a5ef1600>('name')\nE    +    where <built-in method get of dict object at 0x7339a5ef1600> = {'description': 'The bartenders', 'name': 'Bar', 'price': 62.0, 'tags': [], ...}.get\n=========================== short test summary info ============================\nFAILED test_generated.py::test_patch_item - AssertionError: Name changed unex...\nFAILED test_generated.py::test_get_item_after_patch - AssertionError: Name di...\n2 failed in 0.06s\n",
+      "collected": 2
+    }
+  ],
+  "listed_mutants": 2,
+  "id": "F1-high-1-basic-120b-3",
+  "strategy": "basic",
+  "model": "openai/gpt-oss-120b",
+  "wording": "high",
+  "repeat": 3,
+  "generation_status": "returned",
+  "prompt_sha256": "7395d7c5e2ca7b1de72471d3c5d15673225086c3b36780951dcd25ee195d3e60",
+  "source_sha256": "717fc9bf6a588988bae10dc4c8ae55a392f1ef7060b966733def1b14ebd27058"
+}

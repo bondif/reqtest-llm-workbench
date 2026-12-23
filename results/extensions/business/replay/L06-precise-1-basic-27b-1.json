@@ -1,0 +1,729 @@
+{
+  "id": "L06-precise-1-basic-27b-1",
+  "case_id": "L06",
+  "source_sha256": "e4b02cd1e99164dce4c51fed45bb4953109d62f073b751a6470736530f41a122",
+  "reference": {
+    "status": "captured",
+    "nodes": {
+      "test_generated.py::test_initial_state_no_loans": {
+        "setup": {
+          "nodeid": "test_generated.py::test_initial_state_no_loans",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_initial_state_no_loans",
+          "when": "call",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": true
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_initial_state_no_loans",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          12
+        ]
+      },
+      "test_generated.py::test_amy_borrows_atlas": {
+        "setup": {
+          "nodeid": "test_generated.py::test_amy_borrows_atlas",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_amy_borrows_atlas",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_amy_borrows_atlas",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          22
+        ]
+      },
+      "test_generated.py::test_amy_borrows_dune": {
+        "setup": {
+          "nodeid": "test_generated.py::test_amy_borrows_dune",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_amy_borrows_dune",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_amy_borrows_dune",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          28
+        ]
+      },
+      "test_generated.py::test_sam_borrows_emma": {
+        "setup": {
+          "nodeid": "test_generated.py::test_sam_borrows_emma",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_sam_borrows_emma",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_sam_borrows_emma",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          34
+        ]
+      },
+      "test_generated.py::test_amy_renews_atlas": {
+        "setup": {
+          "nodeid": "test_generated.py::test_amy_renews_atlas",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_amy_renews_atlas",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_amy_renews_atlas",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          40
+        ]
+      },
+      "test_generated.py::test_sam_renews_emma": {
+        "setup": {
+          "nodeid": "test_generated.py::test_sam_renews_emma",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_sam_renews_emma",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_sam_renews_emma",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          46
+        ]
+      },
+      "test_generated.py::test_desk_advances_clock": {
+        "setup": {
+          "nodeid": "test_generated.py::test_desk_advances_clock",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_desk_advances_clock",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_desk_advances_clock",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          52
+        ]
+      },
+      "test_generated.py::test_sam_cannot_return_amys_loan": {
+        "setup": {
+          "nodeid": "test_generated.py::test_sam_cannot_return_amys_loan",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_sam_cannot_return_amys_loan",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_sam_cannot_return_amys_loan",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          59
+        ]
+      },
+      "test_generated.py::test_sam_cannot_return_amys_dune": {
+        "setup": {
+          "nodeid": "test_generated.py::test_sam_cannot_return_amys_dune",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_sam_cannot_return_amys_dune",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_sam_cannot_return_amys_dune",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          65
+        ]
+      },
+      "test_generated.py::test_amy_returns_atlas": {
+        "setup": {
+          "nodeid": "test_generated.py::test_amy_returns_atlas",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_amy_returns_atlas",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_amy_returns_atlas",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          71
+        ]
+      },
+      "test_generated.py::test_sam_returns_emma": {
+        "setup": {
+          "nodeid": "test_generated.py::test_sam_returns_emma",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_sam_returns_emma",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_sam_returns_emma",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          77
+        ]
+      },
+      "test_generated.py::test_amy_returns_dune": {
+        "setup": {
+          "nodeid": "test_generated.py::test_amy_returns_dune",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_amy_returns_dune",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_amy_returns_dune",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          83
+        ]
+      },
+      "test_generated.py::test_all_loans_returned": {
+        "setup": {
+          "nodeid": "test_generated.py::test_all_loans_returned",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_all_loans_returned",
+          "when": "call",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": true
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_all_loans_returned",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          90
+        ]
+      }
+    },
+    "collected": 13,
+    "returncode": 1,
+    "output": "F...........F                                                            [100%]\n=================================== FAILURES ===================================\n_________________________ test_initial_state_no_loans __________________________\ntest_generated.py:12: in test_initial_state_no_loans\n    assert resp.status_code == 200\nE   assert 404 == 200\nE    +  where 404 = <Response [404]>.status_code\n___________________________ test_all_loans_returned ____________________________\ntest_generated.py:90: in test_all_loans_returned\n    assert resp.status_code == 200\nE   assert 404 == 200\nE    +  where 404 = <Response [404]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_initial_state_no_loans - assert 404 == 200\nFAILED test_generated.py::test_all_loans_returned - assert 404 == 200\n2 failed, 11 passed in 0.09s\n"
+  },
+  "eligible_nodes": [
+    "test_generated.py::test_amy_borrows_atlas",
+    "test_generated.py::test_amy_borrows_dune",
+    "test_generated.py::test_amy_renews_atlas",
+    "test_generated.py::test_amy_returns_atlas",
+    "test_generated.py::test_amy_returns_dune",
+    "test_generated.py::test_desk_advances_clock",
+    "test_generated.py::test_sam_borrows_emma",
+    "test_generated.py::test_sam_cannot_return_amys_dune",
+    "test_generated.py::test_sam_cannot_return_amys_loan",
+    "test_generated.py::test_sam_renews_emma",
+    "test_generated.py::test_sam_returns_emma"
+  ],
+  "mutants": [
+    {
+      "mutant_id": "L06-fault",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_initial_state_no_loans": {
+            "setup": {
+              "nodeid": "test_generated.py::test_initial_state_no_loans",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_initial_state_no_loans",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_initial_state_no_loans",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              12
+            ]
+          },
+          "test_generated.py::test_amy_borrows_atlas": {
+            "setup": {
+              "nodeid": "test_generated.py::test_amy_borrows_atlas",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_amy_borrows_atlas",
+              "when": "call",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_amy_borrows_atlas",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              22
+            ]
+          },
+          "test_generated.py::test_amy_borrows_dune": {
+            "setup": {
+              "nodeid": "test_generated.py::test_amy_borrows_dune",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_amy_borrows_dune",
+              "when": "call",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_amy_borrows_dune",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              28
+            ]
+          },
+          "test_generated.py::test_sam_borrows_emma": {
+            "setup": {
+              "nodeid": "test_generated.py::test_sam_borrows_emma",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_sam_borrows_emma",
+              "when": "call",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_sam_borrows_emma",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              34
+            ]
+          },
+          "test_generated.py::test_amy_renews_atlas": {
+            "setup": {
+              "nodeid": "test_generated.py::test_amy_renews_atlas",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_amy_renews_atlas",
+              "when": "call",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_amy_renews_atlas",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              40
+            ]
+          },
+          "test_generated.py::test_sam_renews_emma": {
+            "setup": {
+              "nodeid": "test_generated.py::test_sam_renews_emma",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_sam_renews_emma",
+              "when": "call",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_sam_renews_emma",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              46
+            ]
+          },
+          "test_generated.py::test_desk_advances_clock": {
+            "setup": {
+              "nodeid": "test_generated.py::test_desk_advances_clock",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_desk_advances_clock",
+              "when": "call",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_desk_advances_clock",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              52
+            ]
+          },
+          "test_generated.py::test_sam_cannot_return_amys_loan": {
+            "setup": {
+              "nodeid": "test_generated.py::test_sam_cannot_return_amys_loan",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_sam_cannot_return_amys_loan",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_sam_cannot_return_amys_loan",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              59
+            ]
+          },
+          "test_generated.py::test_sam_cannot_return_amys_dune": {
+            "setup": {
+              "nodeid": "test_generated.py::test_sam_cannot_return_amys_dune",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_sam_cannot_return_amys_dune",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_sam_cannot_return_amys_dune",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              65
+            ]
+          },
+          "test_generated.py::test_amy_returns_atlas": {
+            "setup": {
+              "nodeid": "test_generated.py::test_amy_returns_atlas",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_amy_returns_atlas",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_amy_returns_atlas",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              71
+            ]
+          },
+          "test_generated.py::test_sam_returns_emma": {
+            "setup": {
+              "nodeid": "test_generated.py::test_sam_returns_emma",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_sam_returns_emma",
+              "when": "call",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_sam_returns_emma",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              77
+            ]
+          },
+          "test_generated.py::test_amy_returns_dune": {
+            "setup": {
+              "nodeid": "test_generated.py::test_amy_returns_dune",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_amy_returns_dune",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_amy_returns_dune",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              83
+            ]
+          },
+          "test_generated.py::test_all_loans_returned": {
+            "setup": {
+              "nodeid": "test_generated.py::test_all_loans_returned",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_all_loans_returned",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_all_loans_returned",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              90
+            ]
+          }
+        },
+        "collected": 13,
+        "returncode": 1,
+        "output": "F......FFF.FF                                                            [100%]\n=================================== FAILURES ===================================\n_________________________ test_initial_state_no_loans __________________________\ntest_generated.py:12: in test_initial_state_no_loans\n    assert resp.status_code == 200\nE   assert 404 == 200\nE    +  where 404 = <Response [404]>.status_code\n_______________________ test_sam_cannot_return_amys_loan _______________________\ntest_generated.py:59: in test_sam_cannot_return_amys_loan\n    assert resp.status_code == 403\nE   assert 200 == 403\nE    +  where 200 = <Response [200]>.status_code\n_______________________ test_sam_cannot_return_amys_dune _______________________\ntest_generated.py:65: in test_sam_cannot_return_amys_dune\n    assert resp.status_code == 403\nE   assert 200 == 403\nE    +  where 200 = <Response [200]>.status_code\n____________________________ test_amy_returns_atlas ____________________________\ntest_generated.py:71: in test_amy_returns_atlas\n    assert resp.status_code == 200\nE   assert 404 == 200\nE    +  where 404 = <Response [404]>.status_code\n____________________________ test_amy_returns_dune _____________________________\ntest_generated.py:83: in test_amy_returns_dune\n    assert resp.status_code == 200\nE   assert 404 == 200\nE    +  where 404 = <Response [404]>.status_code\n___________________________ test_all_loans_returned ____________________________\ntest_generated.py:90: in test_all_loans_returned\n    assert resp.status_code == 200\nE   assert 404 == 200\nE    +  where 404 = <Response [404]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_initial_state_no_loans - assert 404 == 200\nFAILED test_generated.py::test_sam_cannot_return_amys_loan - assert 200 == 403\nFAILED test_generated.py::test_sam_cannot_return_amys_dune - assert 200 == 403\nFAILED test_generated.py::test_amy_returns_atlas - assert 404 == 200\nFAILED test_generated.py::test_amy_returns_dune - assert 404 == 200\nFAILED test_generated.py::test_all_loans_returned - assert 404 == 200\n6 failed, 7 passed in 0.10s\n"
+      },
+      "detecting_nodes": [
+        "test_generated.py::test_amy_returns_atlas",
+        "test_generated.py::test_amy_returns_dune",
+        "test_generated.py::test_sam_cannot_return_amys_dune",
+        "test_generated.py::test_sam_cannot_return_amys_loan"
+      ]
+    }
+  ],
+  "listed_mutants": 1,
+  "strategy": "basic",
+  "model": "qwen/qwen3.8-27b",
+  "wording": "precise",
+  "service": "library",
+  "repeat": 1,
+  "generation_status": "returned",
+  "prompt_sha256": "c31ae0fbd137032bd1c6cec3e78b38c5801f013afa6b10a0122a9659eb55eb20"
+}
