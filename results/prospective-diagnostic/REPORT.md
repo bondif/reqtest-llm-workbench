@@ -86,3 +86,7 @@ Fixture context minus fresh basic was +22.92 percentage points, descriptive inte
 ## Artifacts and limitations
 
 The [frozen plan](frozen-plan.json), [full primary summary](summary.json), [per-suite scores](scores.csv), [reference log evidence](reference-log-patterns.json), [follow-up plan](followup/frozen-plan.json) and [follow-up summary](followup/summary.json) are recomputable from the per-call and per-execution files. The [review packet](review-packet.csv) is unscored. The source revisions, environments, and protocols accompany the [reproduction guide](../../evaluation/prospective/README.md). The sample is small, the fault set is author constructed, and meaningful assertion semantics and mutant relevance have not been independently adjudicated.
+
+## Pilot planning
+
+The completed eight-intent experiment may serve as a pilot for planning additional intents. A two-sided normal approximation with the observed within-service paired variances, 80% target power, 5% significance, a 10-point effect and equal allocation to the same two services gives illustrative totals of 32 intents for published prompt versus basic, 22 for traceable versus basic, and 12 for contract versus basic. The variance estimates are unstable with four intents per service. This calculation does not account for between-project heterogeneity and was not a prospective power calculation. See pilot-planning.json and evaluation/prospective/plan_sample.py.

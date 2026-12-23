@@ -53,3 +53,7 @@ python evaluation/prospective/verify_artifacts.py --out results/prospective-diag
 ~~~
 
 The [follow-up generation script](followup.py) uses the original experiment's project ledger so both studies share one cap. It creates a separate frozen schedule and never overwrites the main study. The 48 returned test artifacts are replayed by the same restricted container runner.
+
+## Pilot planning for a future experiment
+
+After the main study, run python evaluation/prospective/plan_sample.py --out results/prospective-diagnostic to reproduce the illustrative normal-approximation sample size calculations. They use the prespecified ten-point practical effect and observed within-service paired differences as a pilot. They are limited to the two fixed services and do not provide a powered design for new projects.

@@ -1,0 +1,50 @@
+{
+  "design": "Post-hoc plug-in normal approximation for future equal allocation to these two fixed services",
+  "two_sided_alpha": 0.05,
+  "target_power": 0.8,
+  "practical_difference": 0.1,
+  "calls_per_condition_per_intent_wording_model": 3,
+  "contrasts": {
+    "published_prompt_minus_basic": {
+      "within_service_paired_variance": {
+        "fastapi_items": 0.06293402777777776,
+        "flaskrestx_todos": 0.015625000000000007
+      },
+      "intents_per_fixed_service": 16,
+      "total_intents": 32
+    },
+    "traceable_minus_basic": {
+      "within_service_paired_variance": {
+        "fastapi_items": 0.03761574074074075,
+        "flaskrestx_todos": 0.01548032407407408
+      },
+      "intents_per_fixed_service": 11,
+      "total_intents": 22
+    },
+    "contract_minus_basic": {
+      "within_service_paired_variance": {
+        "fastapi_items": 0.020254629629629626,
+        "flaskrestx_todos": 0.0073784722222222255
+      },
+      "intents_per_fixed_service": 6,
+      "total_intents": 12
+    },
+    "contract_minus_traceable": {
+      "within_service_paired_variance": {
+        "fastapi_items": 0.010416666666666668,
+        "flaskrestx_todos": 0.002314814814814817
+      },
+      "intents_per_fixed_service": 3,
+      "total_intents": 6
+    },
+    "120b_minus_20b": {
+      "within_service_paired_variance": {
+        "fastapi_items": 0.0064742476851851844,
+        "flaskrestx_todos": 0.05092592592592592
+      },
+      "intents_per_fixed_service": 12,
+      "total_intents": 24
+    }
+  },
+  "limitations": "Four intents per service yield unstable pilot variance; no project-sampling variance, multiplicity correction, attrition adjustment, or repeat-count optimization. A multi-service pilot and more conservative design are needed before confirmatory testing."
+}
