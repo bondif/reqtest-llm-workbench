@@ -1,0 +1,42 @@
+{
+  "id": "A015",
+  "model": "openai/gpt-oss-20b",
+  "timestamp_utc": "2026-12-23T21:19:09.920942+00:00",
+  "prompt_sha256": "5c88d10d8e4bd9041eac2f0e724f5848c4111528291198e0e672436f130a87bb",
+  "raw": "{\"reference_status\":\"reference_pass\",\"strict_pass\":true,\"mutant_status\":\"assertion_failure\",\"credit\":true,\"notes\":\"Mutant caused a 500 error, leading to an assertion failure.\"}",
+  "metadata": {
+    "latency_seconds": 0.7708579999161884,
+    "usage": {
+      "queue_time": 0.016149726,
+      "prompt_tokens": 702,
+      "prompt_time": 0.050458545,
+      "completion_tokens": 110,
+      "completion_time": 0.114589647,
+      "total_tokens": 812,
+      "total_time": 0.165048192,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 60
+      }
+    },
+    "finish_reason": "stop",
+    "message_fields": [
+      "content",
+      "reasoning",
+      "role"
+    ],
+    "reasoning_effort": "low",
+    "json_mode": true,
+    "json_schema": false,
+    "estimated_cost_usd": 0.00015894
+  },
+  "label": {
+    "reference_status": "reference_pass",
+    "strict_pass": true,
+    "mutant_status": "assertion_failure",
+    "credit": true,
+    "notes": "Mutant caused a 500 error, leading to an assertion failure."
+  }
+}

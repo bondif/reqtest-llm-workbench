@@ -1,0 +1,233 @@
+{
+  "id": "F1-precise-traceable-120b-3",
+  "case_id": "F1",
+  "source_sha256": "2f193c97ee1d6bb56d3b525f31e1fc148c9d60f4353723a79bae557d6ef33ab9",
+  "reference": {
+    "status": "captured",
+    "nodes": {
+      "test_generated.py::test_patch_item_updates_price_without_changing_other_fields": {
+        "setup": {
+          "nodeid": "test_generated.py::test_patch_item_updates_price_without_changing_other_fields",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_patch_item_updates_price_without_changing_other_fields",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_patch_item_updates_price_without_changing_other_fields",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          30,
+          34,
+          37,
+          43,
+          47,
+          48,
+          52,
+          56,
+          57,
+          60
+        ]
+      },
+      "test_generated.py::test_get_item_reflects_updated_price": {
+        "setup": {
+          "nodeid": "test_generated.py::test_get_item_reflects_updated_price",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_get_item_reflects_updated_price",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_get_item_reflects_updated_price",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          70,
+          72,
+          75,
+          77,
+          78
+        ]
+      }
+    },
+    "collected": 2,
+    "returncode": 0,
+    "output": "..                                                                       [100%]\n2 passed in 0.12s\n"
+  },
+  "eligible_nodes": [
+    "test_generated.py::test_get_item_reflects_updated_price",
+    "test_generated.py::test_patch_item_updates_price_without_changing_other_fields"
+  ],
+  "mutants": [
+    {
+      "mutant_id": "F1-ignore-price",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_patch_item_updates_price_without_changing_other_fields": {
+            "setup": {
+              "nodeid": "test_generated.py::test_patch_item_updates_price_without_changing_other_fields",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_patch_item_updates_price_without_changing_other_fields",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_patch_item_updates_price_without_changing_other_fields",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              30,
+              34,
+              37
+            ]
+          },
+          "test_generated.py::test_get_item_reflects_updated_price": {
+            "setup": {
+              "nodeid": "test_generated.py::test_get_item_reflects_updated_price",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_get_item_reflects_updated_price",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_get_item_reflects_updated_price",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              70,
+              72,
+              75
+            ]
+          }
+        },
+        "collected": 2,
+        "returncode": 1,
+        "output": "FF                                                                       [100%]\n=================================== FAILURES ===================================\n_________ test_patch_item_updates_price_without_changing_other_fields __________\ntest_generated.py:37: in test_patch_item_updates_price_without_changing_other_fields\n    assert patched_item.get(\"price\") == 12.75, \"Price was not updated correctly\"\nE   AssertionError: Price was not updated correctly\nE   assert 62.0 == 12.75\nE    +  where 62.0 = <built-in method get of dict object at 0x7ba10adf6380>('price')\nE    +    where <built-in method get of dict object at 0x7ba10adf6380> = {'description': 'The bartenders', 'name': 'Bar', 'price': 62.0, 'tags': [], ...}.get\n_____________________ test_get_item_reflects_updated_price _____________________\ntest_generated.py:75: in test_get_item_reflects_updated_price\n    assert item.get(\"price\") == 12.75, \"GET does not show updated price\"\nE   AssertionError: GET does not show updated price\nE   assert 62.0 == 12.75\nE    +  where 62.0 = <built-in method get of dict object at 0x7ba10ac325c0>('price')\nE    +    where <built-in method get of dict object at 0x7ba10ac325c0> = {'description': 'The bartenders', 'name': 'Bar', 'price': 62.0, 'tags': [], ...}.get\n=========================== short test summary info ============================\nFAILED test_generated.py::test_patch_item_updates_price_without_changing_other_fields\nFAILED test_generated.py::test_get_item_reflects_updated_price - AssertionErr...\n2 failed in 0.15s\n"
+      },
+      "detecting_nodes": [
+        "test_generated.py::test_get_item_reflects_updated_price",
+        "test_generated.py::test_patch_item_updates_price_without_changing_other_fields"
+      ]
+    },
+    {
+      "mutant_id": "F1-reset-omitted",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_patch_item_updates_price_without_changing_other_fields": {
+            "setup": {
+              "nodeid": "test_generated.py::test_patch_item_updates_price_without_changing_other_fields",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_patch_item_updates_price_without_changing_other_fields",
+              "when": "call",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_patch_item_updates_price_without_changing_other_fields",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              30,
+              34,
+              37,
+              43,
+              47,
+              48,
+              52,
+              56,
+              57,
+              60
+            ]
+          },
+          "test_generated.py::test_get_item_reflects_updated_price": {
+            "setup": {
+              "nodeid": "test_generated.py::test_get_item_reflects_updated_price",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_get_item_reflects_updated_price",
+              "when": "call",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_get_item_reflects_updated_price",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              70,
+              72,
+              75,
+              77,
+              78
+            ]
+          }
+        },
+        "collected": 2,
+        "returncode": 0,
+        "output": "..                                                                       [100%]\n2 passed in 0.12s\n"
+      },
+      "detecting_nodes": []
+    }
+  ],
+  "listed_mutants": 2
+}

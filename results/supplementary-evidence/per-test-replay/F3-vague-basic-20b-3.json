@@ -1,0 +1,101 @@
+{
+  "id": "F3-vague-basic-20b-3",
+  "case_id": "F3",
+  "source_sha256": "2c2bfcf5ebc9c414200a9fdd23a014c450f117465da7f80718bb62a1c4a81b3b",
+  "reference": {
+    "status": "captured",
+    "nodes": {
+      "test_generated.py::test_get_item": {
+        "setup": {
+          "nodeid": "test_generated.py::test_get_item",
+          "when": "setup",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_get_item",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": []
+      },
+      "test_generated.py::test_patch_null_description": {
+        "setup": {
+          "nodeid": "test_generated.py::test_patch_null_description",
+          "when": "setup",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_patch_null_description",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": []
+      },
+      "test_generated.py::test_patch_null_name": {
+        "setup": {
+          "nodeid": "test_generated.py::test_patch_null_name",
+          "when": "setup",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_patch_null_name",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": []
+      },
+      "test_generated.py::test_patch_null_price": {
+        "setup": {
+          "nodeid": "test_generated.py::test_patch_null_price",
+          "when": "setup",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_patch_null_price",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": []
+      },
+      "test_generated.py::test_patch_null_tags": {
+        "setup": {
+          "nodeid": "test_generated.py::test_patch_null_tags",
+          "when": "setup",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_patch_null_tags",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": []
+      }
+    },
+    "collected": 5,
+    "returncode": 1,
+    "output": "EEEEE                                                                    [100%]\n==================================== ERRORS ====================================\n_______________________ ERROR at setup of test_get_item ________________________\ntest_generated.py:53: in initial_item\n    return create_item(item_id, payload)\ntest_generated.py:27: in create_item\n    resp.raise_for_status()\n/usr/local/lib/python3.11/site-packages/requests/models.py:1024: in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nE   requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: http://127.0.0.1:8000/items/test-item-123\n________________ ERROR at setup of test_patch_null_description _________________\ntest_generated.py:53: in initial_item\n    return create_item(item_id, payload)\ntest_generated.py:27: in create_item\n    resp.raise_for_status()\n/usr/local/lib/python3.11/site-packages/requests/models.py:1024: in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nE   requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: http://127.0.0.1:8000/items/test-item-123\n____________________ ERROR at setup of test_patch_null_name ____________________\ntest_generated.py:53: in initial_item\n    return create_item(item_id, payload)\ntest_generated.py:27: in create_item\n    resp.raise_for_status()\n/usr/local/lib/python3.11/site-packages/requests/models.py:1024: in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nE   requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: http://127.0.0.1:8000/items/test-item-123\n___________________ ERROR at setup of test_patch_null_price ____________________\ntest_generated.py:53: in initial_item\n    return create_item(item_id, payload)\ntest_generated.py:27: in create_item\n    resp.raise_for_status()\n/usr/local/lib/python3.11/site-packages/requests/models.py:1024: in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nE   requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: http://127.0.0.1:8000/items/test-item-123\n____________________ ERROR at setup of test_patch_null_tags ____________________\ntest_generated.py:53: in initial_item\n    return create_item(item_id, payload)\ntest_generated.py:27: in create_item\n    resp.raise_for_status()\n/usr/local/lib/python3.11/site-packages/requests/models.py:1024: in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nE   requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: http://127.0.0.1:8000/items/test-item-123\n=========================== short test summary info ============================\nERROR test_generated.py::test_get_item - requests.exceptions.HTTPError: 500 S...\nERROR test_generated.py::test_patch_null_description - requests.exceptions.HT...\nERROR test_generated.py::test_patch_null_name - requests.exceptions.HTTPError...\nERROR test_generated.py::test_patch_null_price - requests.exceptions.HTTPErro...\nERROR test_generated.py::test_patch_null_tags - requests.exceptions.HTTPError...\n5 errors in 0.37s\n"
+  },
+  "eligible_nodes": [],
+  "mutants": [],
+  "listed_mutants": 2
+}

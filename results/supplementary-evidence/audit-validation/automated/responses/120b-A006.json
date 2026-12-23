@@ -1,0 +1,39 @@
+{
+  "id": "A006",
+  "model": "openai/gpt-oss-120b",
+  "timestamp_utc": "2026-12-23T21:17:19.341076+00:00",
+  "prompt_sha256": "0d100c5aec2bfbc2d97a3d14065be0d565f19f56e3ad7a01394c7b64160f566a",
+  "raw": "{\"reference_status\":\"reference_pass\",\"strict_pass\":true,\"mutant_status\":\"test_failure_other\",\"credit\":false,\"notes\":\"Reference run passed all tests; mutant run failed with a connection error, not an assertion failure.\"}",
+  "metadata": {
+    "latency_seconds": 1.2641290000174195,
+    "usage": {
+      "queue_time": 0.087006453,
+      "prompt_tokens": 1977,
+      "prompt_time": 0.045288736,
+      "completion_tokens": 163,
+      "completion_time": 0.248582342,
+      "total_tokens": 2140,
+      "total_time": 0.293871078,
+      "completion_tokens_details": {
+        "reasoning_tokens": 108
+      }
+    },
+    "finish_reason": "stop",
+    "message_fields": [
+      "content",
+      "reasoning",
+      "role"
+    ],
+    "reasoning_effort": "low",
+    "json_mode": true,
+    "json_schema": false,
+    "estimated_cost_usd": 0.0007681400000000001
+  },
+  "label": {
+    "reference_status": "reference_pass",
+    "strict_pass": true,
+    "mutant_status": "test_failure_other",
+    "credit": false,
+    "notes": "Reference run passed all tests; mutant run failed with a connection error, not an assertion failure."
+  }
+}

@@ -1,0 +1,216 @@
+{
+  "id": "T1-precise-basic-20b-1",
+  "case_id": "T1",
+  "source_sha256": "3c51c2efd239b83fa39375e721b245ec69607020bf57b7c7be55bd58f2ed4255",
+  "reference": {
+    "status": "captured",
+    "nodes": {
+      "test_generated.py::test_create_todo": {
+        "setup": {
+          "nodeid": "test_generated.py::test_create_todo",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_create_todo",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_create_todo",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          20,
+          26,
+          27
+        ]
+      },
+      "test_generated.py::test_list_todo": {
+        "setup": {
+          "nodeid": "test_generated.py::test_list_todo",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_list_todo",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_list_todo",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          36,
+          42,
+          45,
+          50
+        ]
+      }
+    },
+    "collected": 2,
+    "returncode": 0,
+    "output": "..                                                                       [100%]\n2 passed in 0.09s\n"
+  },
+  "eligible_nodes": [
+    "test_generated.py::test_create_todo",
+    "test_generated.py::test_list_todo"
+  ],
+  "mutants": [
+    {
+      "mutant_id": "T1-no-store",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_create_todo": {
+            "setup": {
+              "nodeid": "test_generated.py::test_create_todo",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_create_todo",
+              "when": "call",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_create_todo",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              20,
+              26,
+              27
+            ]
+          },
+          "test_generated.py::test_list_todo": {
+            "setup": {
+              "nodeid": "test_generated.py::test_list_todo",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_list_todo",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_list_todo",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              36,
+              42,
+              45
+            ]
+          }
+        },
+        "collected": 2,
+        "returncode": 1,
+        "output": ".F                                                                       [100%]\n=================================== FAILURES ===================================\n________________________________ test_list_todo ________________________________\ntest_generated.py:45: in test_list_todo\n    assert matching_items, \"No todo with task 'Check invoices' found in list\"\nE   AssertionError: No todo with task 'Check invoices' found in list\nE   assert []\n=========================== short test summary info ============================\nFAILED test_generated.py::test_list_todo - AssertionError: No todo with task ...\n1 failed, 1 passed in 0.12s\n"
+      },
+      "detecting_nodes": [
+        "test_generated.py::test_list_todo"
+      ]
+    },
+    {
+      "mutant_id": "T1-wrong-status",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_create_todo": {
+            "setup": {
+              "nodeid": "test_generated.py::test_create_todo",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_create_todo",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_create_todo",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              20
+            ]
+          },
+          "test_generated.py::test_list_todo": {
+            "setup": {
+              "nodeid": "test_generated.py::test_list_todo",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_list_todo",
+              "when": "call",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_list_todo",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              36,
+              42,
+              45,
+              50
+            ]
+          }
+        },
+        "collected": 2,
+        "returncode": 1,
+        "output": "F.                                                                       [100%]\n=================================== FAILURES ===================================\n_______________________________ test_create_todo _______________________________\ntest_generated.py:20: in test_create_todo\n    assert response.status_code == 201, f\"Expected 201, got {response.status_code}\"\nE   AssertionError: Expected 201, got 200\nE   assert 200 == 201\nE    +  where 200 = <Response [200]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_create_todo - AssertionError: Expected 201, go...\n1 failed, 1 passed in 0.22s\n"
+      },
+      "detecting_nodes": [
+        "test_generated.py::test_create_todo"
+      ]
+    }
+  ],
+  "listed_mutants": 2
+}

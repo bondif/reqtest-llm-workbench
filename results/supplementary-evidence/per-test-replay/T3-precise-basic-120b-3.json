@@ -1,0 +1,284 @@
+{
+  "id": "T3-precise-basic-120b-3",
+  "case_id": "T3",
+  "source_sha256": "039311c34ac768ce795210c5954685953e3a88e218fbea99a78c645b1477fcf5",
+  "reference": {
+    "status": "captured",
+    "nodes": {
+      "test_generated.py::test_delete_todo_returns_204": {
+        "setup": {
+          "nodeid": "test_generated.py::test_delete_todo_returns_204",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_delete_todo_returns_204",
+          "when": "call",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": true
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_delete_todo_returns_204",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          55
+        ]
+      },
+      "test_generated.py::test_get_deleted_todo_returns_404": {
+        "setup": {
+          "nodeid": "test_generated.py::test_get_deleted_todo_returns_404",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_get_deleted_todo_returns_404",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_get_deleted_todo_returns_404",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          63
+        ]
+      },
+      "test_generated.py::test_deleted_todo_not_in_list": {
+        "setup": {
+          "nodeid": "test_generated.py::test_deleted_todo_not_in_list",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_deleted_todo_not_in_list",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_deleted_todo_not_in_list",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          71,
+          75
+        ]
+      }
+    },
+    "collected": 3,
+    "returncode": 1,
+    "output": "F..                                                                      [100%]\n=================================== FAILURES ===================================\n_________________________ test_delete_todo_returns_204 _________________________\ntest_generated.py:55: in test_delete_todo_returns_204\n    assert resp.status_code == 204, f\"Expected 204, got {resp.status_code}\"\nE   AssertionError: Expected 204, got 404\nE   assert 404 == 204\nE    +  where 404 = <Response [404]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_delete_todo_returns_204 - AssertionError: Expe...\n1 failed, 2 passed in 0.11s\n"
+  },
+  "eligible_nodes": [
+    "test_generated.py::test_deleted_todo_not_in_list",
+    "test_generated.py::test_get_deleted_todo_returns_404"
+  ],
+  "mutants": [
+    {
+      "mutant_id": "T3-no-delete",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_delete_todo_returns_204": {
+            "setup": {
+              "nodeid": "test_generated.py::test_delete_todo_returns_204",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_delete_todo_returns_204",
+              "when": "call",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_delete_todo_returns_204",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              55
+            ]
+          },
+          "test_generated.py::test_get_deleted_todo_returns_404": {
+            "setup": {
+              "nodeid": "test_generated.py::test_get_deleted_todo_returns_404",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_get_deleted_todo_returns_404",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_get_deleted_todo_returns_404",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              63
+            ]
+          },
+          "test_generated.py::test_deleted_todo_not_in_list": {
+            "setup": {
+              "nodeid": "test_generated.py::test_deleted_todo_not_in_list",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_deleted_todo_not_in_list",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_deleted_todo_not_in_list",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              71,
+              75
+            ]
+          }
+        },
+        "collected": 3,
+        "returncode": 1,
+        "output": ".FF                                                                      [100%]\n=================================== FAILURES ===================================\n______________________ test_get_deleted_todo_returns_404 _______________________\ntest_generated.py:63: in test_get_deleted_todo_returns_404\n    assert resp.status_code == 404, f\"Expected 404, got {resp.status_code}\"\nE   AssertionError: Expected 404, got 200\nE   assert 200 == 404\nE    +  where 200 = <Response [200]>.status_code\n________________________ test_deleted_todo_not_in_list _________________________\ntest_generated.py:75: in test_deleted_todo_not_in_list\n    assert \"todo1\" not in ids, \"todo1 still present in todo list after deletion\"\nE   AssertionError: todo1 still present in todo list after deletion\nE   assert 'todo1' not in ['todo1', 'todo2', 'todo3', 'todo4']\n=========================== short test summary info ============================\nFAILED test_generated.py::test_get_deleted_todo_returns_404 - AssertionError:...\nFAILED test_generated.py::test_deleted_todo_not_in_list - AssertionError: tod...\n2 failed, 1 passed in 0.17s\n"
+      },
+      "detecting_nodes": [
+        "test_generated.py::test_deleted_todo_not_in_list",
+        "test_generated.py::test_get_deleted_todo_returns_404"
+      ]
+    },
+    {
+      "mutant_id": "T3-wrong-status",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_delete_todo_returns_204": {
+            "setup": {
+              "nodeid": "test_generated.py::test_delete_todo_returns_204",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_delete_todo_returns_204",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_delete_todo_returns_204",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              55
+            ]
+          },
+          "test_generated.py::test_get_deleted_todo_returns_404": {
+            "setup": {
+              "nodeid": "test_generated.py::test_get_deleted_todo_returns_404",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_get_deleted_todo_returns_404",
+              "when": "call",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_get_deleted_todo_returns_404",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              63
+            ]
+          },
+          "test_generated.py::test_deleted_todo_not_in_list": {
+            "setup": {
+              "nodeid": "test_generated.py::test_deleted_todo_not_in_list",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_deleted_todo_not_in_list",
+              "when": "call",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_deleted_todo_not_in_list",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              71,
+              75
+            ]
+          }
+        },
+        "collected": 3,
+        "returncode": 1,
+        "output": "F..                                                                      [100%]\n=================================== FAILURES ===================================\n_________________________ test_delete_todo_returns_204 _________________________\ntest_generated.py:55: in test_delete_todo_returns_204\n    assert resp.status_code == 204, f\"Expected 204, got {resp.status_code}\"\nE   AssertionError: Expected 204, got 404\nE   assert 404 == 204\nE    +  where 404 = <Response [404]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_delete_todo_returns_204 - AssertionError: Expe...\n1 failed, 2 passed in 0.15s\n"
+      },
+      "detecting_nodes": []
+    }
+  ],
+  "listed_mutants": 2
+}

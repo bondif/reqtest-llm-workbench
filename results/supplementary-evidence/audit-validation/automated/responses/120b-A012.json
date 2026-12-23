@@ -1,0 +1,42 @@
+{
+  "id": "A012",
+  "model": "openai/gpt-oss-120b",
+  "timestamp_utc": "2026-12-23T21:18:22.813724+00:00",
+  "prompt_sha256": "1eb264b51b6dd9072064d4723ba01f8502cd4ca244e4b764191d83345da71d53",
+  "raw": "{\"reference_status\":\"assertion_failure\",\"strict_pass\":false,\"mutant_status\":null,\"credit\":null,\"notes\":\"The test ran and failed due to an AssertionError checking for a 'title' error field.\"}",
+  "metadata": {
+    "latency_seconds": 0.906586299999617,
+    "usage": {
+      "queue_time": 0.018714724,
+      "prompt_tokens": 1516,
+      "prompt_time": 0.03213084,
+      "completion_tokens": 104,
+      "completion_time": 0.161983467,
+      "total_tokens": 1620,
+      "total_time": 0.194114307,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 50
+      }
+    },
+    "finish_reason": "stop",
+    "message_fields": [
+      "content",
+      "reasoning",
+      "role"
+    ],
+    "reasoning_effort": "low",
+    "json_mode": true,
+    "json_schema": false,
+    "estimated_cost_usd": 0.00057412
+  },
+  "label": {
+    "reference_status": "assertion_failure",
+    "strict_pass": false,
+    "mutant_status": null,
+    "credit": null,
+    "notes": "The test ran and failed due to an AssertionError checking for a 'title' error field."
+  }
+}

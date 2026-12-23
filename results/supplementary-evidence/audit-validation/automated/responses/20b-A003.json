@@ -1,0 +1,39 @@
+{
+  "id": "A003",
+  "model": "openai/gpt-oss-20b",
+  "timestamp_utc": "2026-12-23T21:19:31.331583+00:00",
+  "prompt_sha256": "3cd239a7ac73427fbf9834a1ed568dc7d3623da1fe240f39c5e9384a9c3d27cf",
+  "raw": "{\"reference_status\":\"reference_pass\",\"strict_pass\":true,\"mutant_status\":\"assertion_failure\",\"credit\":true,\"notes\":\"Reference test passed; mutant failed due to email mismatch.\"}",
+  "metadata": {
+    "latency_seconds": 1.019896600046195,
+    "usage": {
+      "queue_time": 0.036346509,
+      "prompt_tokens": 1333,
+      "prompt_time": 0.071665378,
+      "completion_tokens": 79,
+      "completion_time": 0.080175485,
+      "total_tokens": 1412,
+      "total_time": 0.151840863,
+      "completion_tokens_details": {
+        "reasoning_tokens": 32
+      }
+    },
+    "finish_reason": "stop",
+    "message_fields": [
+      "content",
+      "reasoning",
+      "role"
+    ],
+    "reasoning_effort": "low",
+    "json_mode": true,
+    "json_schema": false,
+    "estimated_cost_usd": 0.00025505
+  },
+  "label": {
+    "reference_status": "reference_pass",
+    "strict_pass": true,
+    "mutant_status": "assertion_failure",
+    "credit": true,
+    "notes": "Reference test passed; mutant failed due to email mismatch."
+  }
+}

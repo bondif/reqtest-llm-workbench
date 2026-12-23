@@ -1,0 +1,53 @@
+{
+  "id": "T2-precise-contract-20b-3",
+  "case_id": "T2",
+  "source_sha256": "e76231cb45ed4da714a4bcfba69588f61c81f2797b2aab15bbd826415cc6b0ab",
+  "reference": {
+    "status": "captured",
+    "nodes": {
+      "test_generated.py::test_put_update_todo1": {
+        "setup": {
+          "nodeid": "test_generated.py::test_put_update_todo1",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_put_update_todo1",
+          "when": "call",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": true
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_put_update_todo1",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          23,
+          25,
+          26,
+          27,
+          32,
+          34,
+          35,
+          36,
+          41,
+          43,
+          44,
+          47
+        ]
+      }
+    },
+    "collected": 1,
+    "returncode": 1,
+    "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n____________________________ test_put_update_todo1 _____________________________\ntest_generated.py:47: in test_put_update_todo1\n    assert get_todo2_json[\"task\"] == \"Initial task for todo2\", (\nE   AssertionError: GET todo2 task changed unexpectedly: ?????\nE   assert '?????' == 'Initial task for todo2'\nE     \nE     - Initial task for todo2\nE     + ?????\n=========================== short test summary info ============================\nFAILED test_generated.py::test_put_update_todo1 - AssertionError: GET todo2 t...\n1 failed in 0.11s\n"
+  },
+  "eligible_nodes": [],
+  "mutants": [],
+  "listed_mutants": 2
+}

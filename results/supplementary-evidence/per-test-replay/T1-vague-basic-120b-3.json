@@ -1,0 +1,196 @@
+{
+  "id": "T1-vague-basic-120b-3",
+  "case_id": "T1",
+  "source_sha256": "b006c371c6be34f19c56ed4c2532cec2381c19adba4644f9eeaa246858ad6a80",
+  "reference": {
+    "status": "captured",
+    "nodes": {
+      "test_generated.py::test_create_todo_and_see_it_in_collection": {
+        "setup": {
+          "nodeid": "test_generated.py::test_create_todo_and_see_it_in_collection",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_create_todo_and_see_it_in_collection",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_create_todo_and_see_it_in_collection",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          54,
+          56,
+          63,
+          65,
+          69,
+          74
+        ]
+      },
+      "test_generated.py::test_create_using_fixture": {
+        "setup": {
+          "nodeid": "test_generated.py::test_create_using_fixture",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_create_using_fixture",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_create_using_fixture",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          89,
+          91
+        ]
+      }
+    },
+    "collected": 2,
+    "returncode": 0,
+    "output": "..                                                                       [100%]\n2 passed in 0.16s\n"
+  },
+  "eligible_nodes": [
+    "test_generated.py::test_create_todo_and_see_it_in_collection",
+    "test_generated.py::test_create_using_fixture"
+  ],
+  "mutants": [
+    {
+      "mutant_id": "T1-no-store",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_create_todo_and_see_it_in_collection": {
+            "setup": {
+              "nodeid": "test_generated.py::test_create_todo_and_see_it_in_collection",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_create_todo_and_see_it_in_collection",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_create_todo_and_see_it_in_collection",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              54,
+              56,
+              63,
+              65,
+              69
+            ]
+          },
+          "test_generated.py::test_create_using_fixture": {
+            "setup": {
+              "nodeid": "test_generated.py::test_create_using_fixture",
+              "when": "setup",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_create_using_fixture",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": []
+          }
+        },
+        "collected": 2,
+        "returncode": 1,
+        "output": "FE                                                                       [100%]\n==================================== ERRORS ====================================\n_________________ ERROR at setup of test_create_using_fixture __________________\ntest_generated.py:29: in fresh_todo\n    assert matching, \"Created todo not found in list\"\nE   AssertionError: Created todo not found in list\nE   assert []\n=================================== FAILURES ===================================\n__________________ test_create_todo_and_see_it_in_collection ___________________\ntest_generated.py:69: in test_create_todo_and_see_it_in_collection\n    assert matching, \"Newly created todo not found in the collection\"\nE   AssertionError: Newly created todo not found in the collection\nE   assert []\n=========================== short test summary info ============================\nFAILED test_generated.py::test_create_todo_and_see_it_in_collection - Asserti...\nERROR test_generated.py::test_create_using_fixture - AssertionError: Created ...\n1 failed, 1 error in 0.15s\n"
+      },
+      "detecting_nodes": [
+        "test_generated.py::test_create_todo_and_see_it_in_collection"
+      ]
+    },
+    {
+      "mutant_id": "T1-wrong-status",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_create_todo_and_see_it_in_collection": {
+            "setup": {
+              "nodeid": "test_generated.py::test_create_todo_and_see_it_in_collection",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_create_todo_and_see_it_in_collection",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_create_todo_and_see_it_in_collection",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              54
+            ]
+          },
+          "test_generated.py::test_create_using_fixture": {
+            "setup": {
+              "nodeid": "test_generated.py::test_create_using_fixture",
+              "when": "setup",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_create_using_fixture",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": []
+          }
+        },
+        "collected": 2,
+        "returncode": 1,
+        "output": "FE                                                                       [100%]\n==================================== ERRORS ====================================\n_________________ ERROR at setup of test_create_using_fixture __________________\ntest_generated.py:21: in fresh_todo\n    assert resp.status_code == 201, f\"Create failed: {resp.text}\"\nE   AssertionError: Create failed: {\"task\": \"test-task-407ddb16-75b8-480b-8fff-fa06d18188b2\"}\nE     \nE   assert 200 == 201\nE    +  where 200 = <Response [200]>.status_code\n=================================== FAILURES ===================================\n__________________ test_create_todo_and_see_it_in_collection ___________________\ntest_generated.py:54: in test_create_todo_and_see_it_in_collection\n    assert create_resp.status_code == 201, f\"Expected 201, got {create_resp.status_code}: {create_resp.text}\"\nE   AssertionError: Expected 201, got 200: {\"task\": \"integration-test-777a2d17-c9c7-410b-87a9-e1e1d1606fba\"}\nE     \nE   assert 200 == 201\nE    +  where 200 = <Response [200]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_create_todo_and_see_it_in_collection - Asserti...\nERROR test_generated.py::test_create_using_fixture - AssertionError: Create f...\n1 failed, 1 error in 0.12s\n"
+      },
+      "detecting_nodes": [
+        "test_generated.py::test_create_todo_and_see_it_in_collection"
+      ]
+    }
+  ],
+  "listed_mutants": 2
+}

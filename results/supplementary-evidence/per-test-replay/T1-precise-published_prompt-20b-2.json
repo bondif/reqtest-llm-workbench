@@ -1,0 +1,140 @@
+{
+  "id": "T1-precise-published_prompt-20b-2",
+  "case_id": "T1",
+  "source_sha256": "4478765f0ffbd157e905c0c8a86a30b79971526147b4cdbcb396b882fd60b56c",
+  "reference": {
+    "status": "captured",
+    "nodes": {
+      "test_generated.py::test_create_and_list_todo[Check invoices]": {
+        "setup": {
+          "nodeid": "test_generated.py::test_create_and_list_todo[Check invoices]",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_create_and_list_todo[Check invoices]",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_create_and_list_todo[Check invoices]",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          18,
+          20,
+          21,
+          22,
+          27,
+          29,
+          36,
+          40,
+          42,
+          43
+        ]
+      }
+    },
+    "collected": 1,
+    "returncode": 0,
+    "output": ".                                                                        [100%]\n1 passed in 0.11s\n"
+  },
+  "eligible_nodes": [
+    "test_generated.py::test_create_and_list_todo[Check invoices]"
+  ],
+  "mutants": [
+    {
+      "mutant_id": "T1-no-store",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_create_and_list_todo[Check invoices]": {
+            "setup": {
+              "nodeid": "test_generated.py::test_create_and_list_todo[Check invoices]",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_create_and_list_todo[Check invoices]",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_create_and_list_todo[Check invoices]",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              18,
+              20,
+              21,
+              22,
+              27,
+              29,
+              36
+            ]
+          }
+        },
+        "collected": 1,
+        "returncode": 1,
+        "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n__________________ test_create_and_list_todo[Check invoices] ___________________\ntest_generated.py:36: in test_create_and_list_todo\n    assert matching_todos, f\"No todo with task '{task_name}' found in list\"\nE   AssertionError: No todo with task 'Check invoices' found in list\nE   assert []\n=========================== short test summary info ============================\nFAILED test_generated.py::test_create_and_list_todo[Check invoices] - Asserti...\n1 failed in 0.11s\n"
+      },
+      "detecting_nodes": [
+        "test_generated.py::test_create_and_list_todo[Check invoices]"
+      ]
+    },
+    {
+      "mutant_id": "T1-wrong-status",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_create_and_list_todo[Check invoices]": {
+            "setup": {
+              "nodeid": "test_generated.py::test_create_and_list_todo[Check invoices]",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_create_and_list_todo[Check invoices]",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_create_and_list_todo[Check invoices]",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              18
+            ]
+          }
+        },
+        "collected": 1,
+        "returncode": 1,
+        "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n__________________ test_create_and_list_todo[Check invoices] ___________________\ntest_generated.py:18: in test_create_and_list_todo\n    assert post_response.status_code == 201, f\"Expected 201, got {post_response.status_code}\"\nE   AssertionError: Expected 201, got 200\nE   assert 200 == 201\nE    +  where 200 = <Response [200]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_create_and_list_todo[Check invoices] - Asserti...\n1 failed in 0.15s\n"
+      },
+      "detecting_nodes": [
+        "test_generated.py::test_create_and_list_todo[Check invoices]"
+      ]
+    }
+  ],
+  "listed_mutants": 2
+}

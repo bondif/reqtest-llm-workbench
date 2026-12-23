@@ -1,0 +1,324 @@
+{
+  "id": "T1-precise-traceable-120b-1",
+  "case_id": "T1",
+  "source_sha256": "47755e5f3ccf3fd704fb037387ff47e074b32d8fed5404a8b71ee9f8672a98dd",
+  "reference": {
+    "status": "captured",
+    "nodes": {
+      "test_generated.py::test_create_todo_returns_201_and_correct_body": {
+        "setup": {
+          "nodeid": "test_generated.py::test_create_todo_returns_201_and_correct_body",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_create_todo_returns_201_and_correct_body",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_create_todo_returns_201_and_correct_body",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          27,
+          30,
+          36,
+          37
+        ]
+      },
+      "test_generated.py::test_get_todos_includes_created_item": {
+        "setup": {
+          "nodeid": "test_generated.py::test_get_todos_includes_created_item",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_get_todos_includes_created_item",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_get_todos_includes_created_item",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          50,
+          57,
+          58,
+          63,
+          72,
+          76,
+          77
+        ]
+      },
+      "test_generated.py::test_get_todos_returns_array_of_listedtodo": {
+        "setup": {
+          "nodeid": "test_generated.py::test_get_todos_returns_array_of_listedtodo",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_get_todos_returns_array_of_listedtodo",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_get_todos_returns_array_of_listedtodo",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          86,
+          88,
+          91,
+          93,
+          94,
+          96,
+          98,
+          99,
+          100
+        ]
+      }
+    },
+    "collected": 3,
+    "returncode": 0,
+    "output": "...                                                                      [100%]\n3 passed in 0.13s\n"
+  },
+  "eligible_nodes": [
+    "test_generated.py::test_create_todo_returns_201_and_correct_body",
+    "test_generated.py::test_get_todos_includes_created_item",
+    "test_generated.py::test_get_todos_returns_array_of_listedtodo"
+  ],
+  "mutants": [
+    {
+      "mutant_id": "T1-no-store",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_create_todo_returns_201_and_correct_body": {
+            "setup": {
+              "nodeid": "test_generated.py::test_create_todo_returns_201_and_correct_body",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_create_todo_returns_201_and_correct_body",
+              "when": "call",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_create_todo_returns_201_and_correct_body",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              27,
+              30,
+              36,
+              37
+            ]
+          },
+          "test_generated.py::test_get_todos_includes_created_item": {
+            "setup": {
+              "nodeid": "test_generated.py::test_get_todos_includes_created_item",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_get_todos_includes_created_item",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_get_todos_includes_created_item",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              50,
+              57,
+              58,
+              63,
+              72
+            ]
+          },
+          "test_generated.py::test_get_todos_returns_array_of_listedtodo": {
+            "setup": {
+              "nodeid": "test_generated.py::test_get_todos_returns_array_of_listedtodo",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_get_todos_returns_array_of_listedtodo",
+              "when": "call",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_get_todos_returns_array_of_listedtodo",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              86,
+              88,
+              91,
+              93,
+              94,
+              96,
+              98,
+              99,
+              100
+            ]
+          }
+        },
+        "collected": 3,
+        "returncode": 1,
+        "output": ".F.                                                                      [100%]\n=================================== FAILURES ===================================\n_____________________ test_get_todos_includes_created_item _____________________\ntest_generated.py:72: in test_get_todos_includes_created_item\n    assert matching, \"Created todo not found in list\"\nE   AssertionError: Created todo not found in list\nE   assert []\n=========================== short test summary info ============================\nFAILED test_generated.py::test_get_todos_includes_created_item - AssertionErr...\n1 failed, 2 passed in 0.12s\n"
+      },
+      "detecting_nodes": [
+        "test_generated.py::test_get_todos_includes_created_item"
+      ]
+    },
+    {
+      "mutant_id": "T1-wrong-status",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_create_todo_returns_201_and_correct_body": {
+            "setup": {
+              "nodeid": "test_generated.py::test_create_todo_returns_201_and_correct_body",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_create_todo_returns_201_and_correct_body",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_create_todo_returns_201_and_correct_body",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              27
+            ]
+          },
+          "test_generated.py::test_get_todos_includes_created_item": {
+            "setup": {
+              "nodeid": "test_generated.py::test_get_todos_includes_created_item",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_get_todos_includes_created_item",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_get_todos_includes_created_item",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              50
+            ]
+          },
+          "test_generated.py::test_get_todos_returns_array_of_listedtodo": {
+            "setup": {
+              "nodeid": "test_generated.py::test_get_todos_returns_array_of_listedtodo",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_get_todos_returns_array_of_listedtodo",
+              "when": "call",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_get_todos_returns_array_of_listedtodo",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              86,
+              88,
+              91,
+              93,
+              94,
+              96,
+              98,
+              99,
+              100
+            ]
+          }
+        },
+        "collected": 3,
+        "returncode": 1,
+        "output": "FF.                                                                      [100%]\n=================================== FAILURES ===================================\n________________ test_create_todo_returns_201_and_correct_body _________________\ntest_generated.py:27: in test_create_todo_returns_201_and_correct_body\n    assert response.status_code == 201, f\"Expected 201, got {response.status_code}\"\nE   AssertionError: Expected 201, got 200\nE   assert 200 == 201\nE    +  where 200 = <Response [200]>.status_code\n_____________________ test_get_todos_includes_created_item _____________________\ntest_generated.py:50: in test_get_todos_includes_created_item\n    assert create_resp.status_code == 201, \"Setup: failed to create todo\"\nE   AssertionError: Setup: failed to create todo\nE   assert 200 == 201\nE    +  where 200 = <Response [200]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_create_todo_returns_201_and_correct_body - Ass...\nFAILED test_generated.py::test_get_todos_includes_created_item - AssertionErr...\n2 failed, 1 passed in 0.19s\n"
+      },
+      "detecting_nodes": [
+        "test_generated.py::test_create_todo_returns_201_and_correct_body",
+        "test_generated.py::test_get_todos_includes_created_item"
+      ]
+    }
+  ],
+  "listed_mutants": 2
+}

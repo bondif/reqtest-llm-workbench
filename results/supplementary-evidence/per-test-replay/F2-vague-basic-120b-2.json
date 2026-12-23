@@ -1,0 +1,256 @@
+{
+  "id": "F2-vague-basic-120b-2",
+  "case_id": "F2",
+  "source_sha256": "16dc5b12ba6ed0572c7c0fc90f518ea42391348dddca7bd2a49c2aec620bc7f3",
+  "reference": {
+    "status": "captured",
+    "nodes": {
+      "test_generated.py::test_partial_update_preserves_description": {
+        "setup": {
+          "nodeid": "test_generated.py::test_partial_update_preserves_description",
+          "when": "setup",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": true
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_partial_update_preserves_description",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": []
+      },
+      "test_generated.py::test_full_update_overwrites_all_fields": {
+        "setup": {
+          "nodeid": "test_generated.py::test_full_update_overwrites_all_fields",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_full_update_overwrites_all_fields",
+          "when": "call",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": true
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_full_update_overwrites_all_fields",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          80
+        ]
+      },
+      "test_generated.py::test_invalid_patch_returns_422": {
+        "setup": {
+          "nodeid": "test_generated.py::test_invalid_patch_returns_422",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_invalid_patch_returns_422",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_invalid_patch_returns_422",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          100,
+          103,
+          104
+        ]
+      }
+    },
+    "collected": 3,
+    "returncode": 1,
+    "output": "EF.                                                                      [100%]\n==================================== ERRORS ====================================\n_________ ERROR at setup of test_partial_update_preserves_description __________\ntest_generated.py:29: in initial_item\n    assert resp.status_code == 200, f\"Failed to initialise item: {resp.text}\"\nE   AssertionError: Failed to initialise item: Internal Server Error\nE   assert 500 == 200\nE    +  where 500 = <Response [500]>.status_code\n=================================== FAILURES ===================================\n____________________ test_full_update_overwrites_all_fields ____________________\ntest_generated.py:80: in test_full_update_overwrites_all_fields\n    assert resp.status_code == 200, f\"Full PATCH failed: {resp.text}\"\nE   AssertionError: Full PATCH failed: Internal Server Error\nE   assert 500 == 200\nE    +  where 500 = <Response [500]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_full_update_overwrites_all_fields - AssertionE...\nERROR test_generated.py::test_partial_update_preserves_description - Assertio...\n1 failed, 1 passed, 1 error in 0.15s\n"
+  },
+  "eligible_nodes": [
+    "test_generated.py::test_invalid_patch_returns_422"
+  ],
+  "mutants": [
+    {
+      "mutant_id": "F2-ignore-tags",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_partial_update_preserves_description": {
+            "setup": {
+              "nodeid": "test_generated.py::test_partial_update_preserves_description",
+              "when": "setup",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_partial_update_preserves_description",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": []
+          },
+          "test_generated.py::test_full_update_overwrites_all_fields": {
+            "setup": {
+              "nodeid": "test_generated.py::test_full_update_overwrites_all_fields",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_full_update_overwrites_all_fields",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_full_update_overwrites_all_fields",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              80
+            ]
+          },
+          "test_generated.py::test_invalid_patch_returns_422": {
+            "setup": {
+              "nodeid": "test_generated.py::test_invalid_patch_returns_422",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_invalid_patch_returns_422",
+              "when": "call",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_invalid_patch_returns_422",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              100,
+              103,
+              104
+            ]
+          }
+        },
+        "collected": 3,
+        "returncode": 1,
+        "output": "EF.                                                                      [100%]\n==================================== ERRORS ====================================\n_________ ERROR at setup of test_partial_update_preserves_description __________\ntest_generated.py:29: in initial_item\n    assert resp.status_code == 200, f\"Failed to initialise item: {resp.text}\"\nE   AssertionError: Failed to initialise item: Internal Server Error\nE   assert 500 == 200\nE    +  where 500 = <Response [500]>.status_code\n=================================== FAILURES ===================================\n____________________ test_full_update_overwrites_all_fields ____________________\ntest_generated.py:80: in test_full_update_overwrites_all_fields\n    assert resp.status_code == 200, f\"Full PATCH failed: {resp.text}\"\nE   AssertionError: Full PATCH failed: Internal Server Error\nE   assert 500 == 200\nE    +  where 500 = <Response [500]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_full_update_overwrites_all_fields - AssertionE...\nERROR test_generated.py::test_partial_update_preserves_description - Assertio...\n1 failed, 1 passed, 1 error in 0.19s\n"
+      },
+      "detecting_nodes": []
+    },
+    {
+      "mutant_id": "F2-reset-description",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_partial_update_preserves_description": {
+            "setup": {
+              "nodeid": "test_generated.py::test_partial_update_preserves_description",
+              "when": "setup",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_partial_update_preserves_description",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": []
+          },
+          "test_generated.py::test_full_update_overwrites_all_fields": {
+            "setup": {
+              "nodeid": "test_generated.py::test_full_update_overwrites_all_fields",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_full_update_overwrites_all_fields",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_full_update_overwrites_all_fields",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              80
+            ]
+          },
+          "test_generated.py::test_invalid_patch_returns_422": {
+            "setup": {
+              "nodeid": "test_generated.py::test_invalid_patch_returns_422",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_invalid_patch_returns_422",
+              "when": "call",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_invalid_patch_returns_422",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              100,
+              103,
+              104
+            ]
+          }
+        },
+        "collected": 3,
+        "returncode": 1,
+        "output": "EF.                                                                      [100%]\n==================================== ERRORS ====================================\n_________ ERROR at setup of test_partial_update_preserves_description __________\ntest_generated.py:29: in initial_item\n    assert resp.status_code == 200, f\"Failed to initialise item: {resp.text}\"\nE   AssertionError: Failed to initialise item: Internal Server Error\nE   assert 500 == 200\nE    +  where 500 = <Response [500]>.status_code\n=================================== FAILURES ===================================\n____________________ test_full_update_overwrites_all_fields ____________________\ntest_generated.py:80: in test_full_update_overwrites_all_fields\n    assert resp.status_code == 200, f\"Full PATCH failed: {resp.text}\"\nE   AssertionError: Full PATCH failed: Internal Server Error\nE   assert 500 == 200\nE    +  where 500 = <Response [500]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_full_update_overwrites_all_fields - AssertionE...\nERROR test_generated.py::test_partial_update_preserves_description - Assertio...\n1 failed, 1 passed, 1 error in 0.26s\n"
+      },
+      "detecting_nodes": []
+    }
+  ],
+  "listed_mutants": 2
+}

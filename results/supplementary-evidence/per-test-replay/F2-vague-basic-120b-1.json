@@ -1,0 +1,33 @@
+{
+  "id": "F2-vague-basic-120b-1",
+  "case_id": "F2",
+  "source_sha256": "d597da779665d00f1d86ec27a2376eb10102d57d4fc8c7488fe1a34856c70c57",
+  "reference": {
+    "status": "captured",
+    "nodes": {
+      "test_generated.py::test_partial_update_tags_preserves_description": {
+        "setup": {
+          "nodeid": "test_generated.py::test_partial_update_tags_preserves_description",
+          "when": "setup",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": true
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_partial_update_tags_preserves_description",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": []
+      }
+    },
+    "collected": 1,
+    "returncode": 1,
+    "output": "E                                                                        [100%]\n==================================== ERRORS ====================================\n_______ ERROR at setup of test_partial_update_tags_preserves_description _______\ntest_generated.py:30: in ensure_item_exists\n    assert resp.status_code == 200, f\"Failed to initialise item: {resp.text}\"\nE   AssertionError: Failed to initialise item: Internal Server Error\nE   assert 500 == 200\nE    +  where 500 = <Response [500]>.status_code\n=========================== short test summary info ============================\nERROR test_generated.py::test_partial_update_tags_preserves_description - Ass...\n1 error in 0.11s\n"
+  },
+  "eligible_nodes": [],
+  "mutants": [],
+  "listed_mutants": 2
+}

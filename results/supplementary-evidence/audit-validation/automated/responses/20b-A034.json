@@ -1,0 +1,42 @@
+{
+  "id": "A034",
+  "model": "openai/gpt-oss-20b",
+  "timestamp_utc": "2026-12-23T21:18:55.270892+00:00",
+  "prompt_sha256": "8327562b33469344fe8aafd856325cc637276166742ae7e1ad1f3a9b61ef255f",
+  "raw": "{\"reference_status\":\"reference_pass\",\"strict_pass\":true,\"mutant_status\":\"assertion_failure\",\"credit\":true,\"notes\":\"Reference test passed; mutant test failed due to assertion error.\"}",
+  "metadata": {
+    "latency_seconds": 1.6176195000298321,
+    "usage": {
+      "queue_time": 0.1364139,
+      "prompt_tokens": 1915,
+      "prompt_time": 0.245323728,
+      "completion_tokens": 85,
+      "completion_time": 0.08932867,
+      "total_tokens": 2000,
+      "total_time": 0.334652398,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 37
+      }
+    },
+    "finish_reason": "stop",
+    "message_fields": [
+      "content",
+      "reasoning",
+      "role"
+    ],
+    "reasoning_effort": "low",
+    "json_mode": true,
+    "json_schema": false,
+    "estimated_cost_usd": 0.00035615
+  },
+  "label": {
+    "reference_status": "reference_pass",
+    "strict_pass": true,
+    "mutant_status": "assertion_failure",
+    "credit": true,
+    "notes": "Reference test passed; mutant test failed due to assertion error."
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "F3-vague-contract-120b-1",
+  "case_id": "F3",
+  "source_sha256": "171440163b0b9b078dc523e70d4b8a67e039660116901f481d34821ead0865fa",
+  "reference": {
+    "status": "captured",
+    "nodes": {
+      "test_generated.py::test_patch_clears_description_preserves_name": {
+        "setup": {
+          "nodeid": "test_generated.py::test_patch_clears_description_preserves_name",
+          "when": "setup",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": true
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_patch_clears_description_preserves_name",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": []
+      },
+      "test_generated.py::test_patch_without_description_keeps_existing_description": {
+        "setup": {
+          "nodeid": "test_generated.py::test_patch_without_description_keeps_existing_description",
+          "when": "setup",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": true
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_patch_without_description_keeps_existing_description",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": []
+      }
+    },
+    "collected": 2,
+    "returncode": 1,
+    "output": "EE                                                                       [100%]\n==================================== ERRORS ====================================\n________ ERROR at setup of test_patch_clears_description_preserves_name ________\ntest_generated.py:35: in existing_item\n    item = get_item(item_id)\ntest_generated.py:11: in get_item\n    assert resp.status_code == 200, f\"GET failed: {resp.status_code}\"\nE   AssertionError: GET failed: 500\nE   assert 500 == 200\nE    +  where 500 = <Response [500]>.status_code\n_ ERROR at setup of test_patch_without_description_keeps_existing_description __\ntest_generated.py:35: in existing_item\n    item = get_item(item_id)\ntest_generated.py:11: in get_item\n    assert resp.status_code == 200, f\"GET failed: {resp.status_code}\"\nE   AssertionError: GET failed: 500\nE   assert 500 == 200\nE    +  where 500 = <Response [500]>.status_code\n=========================== short test summary info ============================\nERROR test_generated.py::test_patch_clears_description_preserves_name - Asser...\nERROR test_generated.py::test_patch_without_description_keeps_existing_description\n2 errors in 0.16s\n"
+  },
+  "eligible_nodes": [],
+  "mutants": [],
+  "listed_mutants": 2
+}

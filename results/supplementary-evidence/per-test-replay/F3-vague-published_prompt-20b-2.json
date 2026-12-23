@@ -1,0 +1,42 @@
+{
+  "id": "F3-vague-published_prompt-20b-2",
+  "case_id": "F3",
+  "source_sha256": "7877cf4ed6921f3b2ceba0243bb5ec1f15277c8e6c479c61a9d325e735403fee",
+  "reference": {
+    "status": "captured",
+    "nodes": {
+      "test_generated.py::test_null_description_clears_description_preserves_name": {
+        "setup": {
+          "nodeid": "test_generated.py::test_null_description_clears_description_preserves_name",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_null_description_clears_description_preserves_name",
+          "when": "call",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": true
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_null_description_clears_description_preserves_name",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          21
+        ]
+      }
+    },
+    "collected": 1,
+    "returncode": 1,
+    "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n___________ test_null_description_clears_description_preserves_name ____________\ntest_generated.py:21: in test_null_description_clears_description_preserves_name\n    assert resp.status_code == 200, f\"Initial patch failed: {resp.text}\"\nE   AssertionError: Initial patch failed: Internal Server Error\nE   assert 500 == 200\nE    +  where 500 = <Response [500]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_null_description_clears_description_preserves_name\n1 failed in 0.17s\n"
+  },
+  "eligible_nodes": [],
+  "mutants": [],
+  "listed_mutants": 2
+}

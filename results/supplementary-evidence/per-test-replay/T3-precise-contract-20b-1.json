@@ -1,0 +1,42 @@
+{
+  "id": "T3-precise-contract-20b-1",
+  "case_id": "T3",
+  "source_sha256": "a47924d2067bc1844e9c7f86167a4499e0accd08fe361132d03ebfad1682e379",
+  "reference": {
+    "status": "captured",
+    "nodes": {
+      "test_generated.py::test_delete_todo1_persistence": {
+        "setup": {
+          "nodeid": "test_generated.py::test_delete_todo1_persistence",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_delete_todo1_persistence",
+          "when": "call",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": true
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_delete_todo1_persistence",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          44
+        ]
+      }
+    },
+    "collected": 1,
+    "returncode": 1,
+    "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n________________________ test_delete_todo1_persistence _________________________\ntest_generated.py:44: in test_delete_todo1_persistence\n    assert del_resp.status_code == 204, (\nE   AssertionError: Expected 204 on delete, got 404\nE   assert 404 == 204\nE    +  where 404 = <Response [404]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_delete_todo1_persistence - AssertionError: Exp...\n1 failed in 0.15s\n"
+  },
+  "eligible_nodes": [],
+  "mutants": [],
+  "listed_mutants": 2
+}

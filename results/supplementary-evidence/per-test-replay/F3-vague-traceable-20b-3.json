@@ -1,0 +1,78 @@
+{
+  "id": "F3-vague-traceable-20b-3",
+  "case_id": "F3",
+  "source_sha256": "46232407684168ab10ca1c6919dcf32089e987a33d4e4e27032f0d2f6e2f0179",
+  "reference": {
+    "status": "captured",
+    "nodes": {
+      "test_generated.py::test_null_description_clears_description": {
+        "setup": {
+          "nodeid": "test_generated.py::test_null_description_clears_description",
+          "when": "setup",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_null_description_clears_description",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": []
+      },
+      "test_generated.py::test_partial_update_preserves_other_fields": {
+        "setup": {
+          "nodeid": "test_generated.py::test_partial_update_preserves_other_fields",
+          "when": "setup",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_partial_update_preserves_other_fields",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": []
+      },
+      "test_generated.py::test_invalid_patch_returns_422": {
+        "setup": {
+          "nodeid": "test_generated.py::test_invalid_patch_returns_422",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_invalid_patch_returns_422",
+          "when": "call",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": true
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_invalid_patch_returns_422",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          95,
+          97,
+          100
+        ]
+      }
+    },
+    "collected": 3,
+    "returncode": 1,
+    "output": "EEF                                                                      [100%]\n==================================== ERRORS ====================================\n__________ ERROR at setup of test_null_description_clears_description __________\ntest_generated.py:39: in initial_item\n    return create_item(\ntest_generated.py:18: in create_item\n    resp.raise_for_status()\n/usr/local/lib/python3.11/site-packages/requests/models.py:1024: in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nE   requests.exceptions.HTTPError: 405 Client Error: Method Not Allowed for url: http://127.0.0.1:8000/items/test-item-123\n_________ ERROR at setup of test_partial_update_preserves_other_fields _________\ntest_generated.py:39: in initial_item\n    return create_item(\ntest_generated.py:18: in create_item\n    resp.raise_for_status()\n/usr/local/lib/python3.11/site-packages/requests/models.py:1024: in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nE   requests.exceptions.HTTPError: 405 Client Error: Method Not Allowed for url: http://127.0.0.1:8000/items/test-item-123\n=================================== FAILURES ===================================\n________________________ test_invalid_patch_returns_422 ________________________\ntest_generated.py:100: in test_invalid_patch_returns_422\n    assert [\"price\"] in locations, \"Error location for 'price' not reported\"\nE   AssertionError: Error location for 'price' not reported\nE   assert ['price'] in [['body', 'price']]\n=========================== short test summary info ============================\nFAILED test_generated.py::test_invalid_patch_returns_422 - AssertionError: Er...\nERROR test_generated.py::test_null_description_clears_description - requests....\nERROR test_generated.py::test_partial_update_preserves_other_fields - request...\n1 failed, 2 errors in 0.17s\n"
+  },
+  "eligible_nodes": [],
+  "mutants": [],
+  "listed_mutants": 2
+}

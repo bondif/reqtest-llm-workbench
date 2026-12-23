@@ -1,0 +1,160 @@
+{
+  "id": "T3-vague-published_prompt-120b-3",
+  "case_id": "T3",
+  "source_sha256": "583ea9342fae7eeaa02b6a0ba7b534805cecee85b94962fe0eb10c77e6041570",
+  "reference": {
+    "status": "captured",
+    "nodes": {
+      "test_generated.py::test_delete_todo_removes_it_from_individual_and_collection": {
+        "setup": {
+          "nodeid": "test_generated.py::test_delete_todo_removes_it_from_individual_and_collection",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_delete_todo_removes_it_from_individual_and_collection",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_delete_todo_removes_it_from_individual_and_collection",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          13,
+          15,
+          16,
+          20,
+          22,
+          26,
+          28,
+          32,
+          34,
+          35,
+          39,
+          43,
+          47,
+          49,
+          51
+        ]
+      }
+    },
+    "collected": 1,
+    "returncode": 0,
+    "output": ".                                                                        [100%]\n1 passed in 0.06s\n"
+  },
+  "eligible_nodes": [
+    "test_generated.py::test_delete_todo_removes_it_from_individual_and_collection"
+  ],
+  "mutants": [
+    {
+      "mutant_id": "T3-no-delete",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_delete_todo_removes_it_from_individual_and_collection": {
+            "setup": {
+              "nodeid": "test_generated.py::test_delete_todo_removes_it_from_individual_and_collection",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_delete_todo_removes_it_from_individual_and_collection",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_delete_todo_removes_it_from_individual_and_collection",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              13,
+              15,
+              16,
+              20,
+              22,
+              26,
+              28,
+              32,
+              34,
+              35,
+              39,
+              43
+            ]
+          }
+        },
+        "collected": 1,
+        "returncode": 1,
+        "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n__________ test_delete_todo_removes_it_from_individual_and_collection __________\ntest_generated.py:43: in test_delete_todo_removes_it_from_individual_and_collection\n    assert get_after_del.status_code == 404, \"Deleted todo should return 404 on individual GET\"\nE   AssertionError: Deleted todo should return 404 on individual GET\nE   assert 200 == 404\nE    +  where 200 = <Response [200]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_delete_todo_removes_it_from_individual_and_collection\n1 failed in 0.08s\n"
+      },
+      "detecting_nodes": [
+        "test_generated.py::test_delete_todo_removes_it_from_individual_and_collection"
+      ]
+    },
+    {
+      "mutant_id": "T3-wrong-status",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_delete_todo_removes_it_from_individual_and_collection": {
+            "setup": {
+              "nodeid": "test_generated.py::test_delete_todo_removes_it_from_individual_and_collection",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_delete_todo_removes_it_from_individual_and_collection",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_delete_todo_removes_it_from_individual_and_collection",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              13,
+              15,
+              16,
+              20,
+              22,
+              26,
+              28,
+              32,
+              34,
+              35,
+              39
+            ]
+          }
+        },
+        "collected": 1,
+        "returncode": 1,
+        "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n__________ test_delete_todo_removes_it_from_individual_and_collection __________\ntest_generated.py:39: in test_delete_todo_removes_it_from_individual_and_collection\n    assert del_resp.status_code == 204, f\"Delete failed: {del_resp.text}\"\nE   AssertionError: Delete failed: \"\"\nE     \nE   assert 200 == 204\nE    +  where 200 = <Response [200]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_delete_todo_removes_it_from_individual_and_collection\n1 failed in 0.10s\n"
+      },
+      "detecting_nodes": [
+        "test_generated.py::test_delete_todo_removes_it_from_individual_and_collection"
+      ]
+    }
+  ],
+  "listed_mutants": 2
+}

@@ -1,0 +1,33 @@
+{
+  "id": "F2-vague-traceable-120b-2",
+  "case_id": "F2",
+  "source_sha256": "76a8f78e0692302a245266f24b284b7bd9d12d534b082d7b14e20f4ae9914fde",
+  "reference": {
+    "status": "captured",
+    "nodes": {
+      "test_generated.py::test_partial_update_tags_preserves_description": {
+        "setup": {
+          "nodeid": "test_generated.py::test_partial_update_tags_preserves_description",
+          "when": "setup",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": true
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_partial_update_tags_preserves_description",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": []
+      }
+    },
+    "collected": 1,
+    "returncode": 1,
+    "output": "E                                                                        [100%]\n==================================== ERRORS ====================================\n_______ ERROR at setup of test_partial_update_tags_preserves_description _______\ntest_generated.py:24: in original_item\n    assert resp.status_code == 200, f\"Failed to fetch item {item_id}\"\nE   AssertionError: Failed to fetch item test-item-1\nE   assert 500 == 200\nE    +  where 500 = <Response [500]>.status_code\n=========================== short test summary info ============================\nERROR test_generated.py::test_partial_update_tags_preserves_description - Ass...\n1 error in 0.12s\n"
+  },
+  "eligible_nodes": [],
+  "mutants": [],
+  "listed_mutants": 2
+}

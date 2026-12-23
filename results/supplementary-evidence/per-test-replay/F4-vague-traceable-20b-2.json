@@ -1,0 +1,94 @@
+{
+  "id": "F4-vague-traceable-20b-2",
+  "case_id": "F4",
+  "source_sha256": "9d1231e93eeaa7b21cf71e2420790efbbcff397eb72f0b98ce1184cd4fc0f637",
+  "reference": {
+    "status": "captured",
+    "nodes": {
+      "test_generated.py::test_read_item_defaults": {
+        "setup": {
+          "nodeid": "test_generated.py::test_read_item_defaults",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_read_item_defaults",
+          "when": "call",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": true
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_read_item_defaults",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          40
+        ]
+      },
+      "test_generated.py::test_update_item_preserves_defaults": {
+        "setup": {
+          "nodeid": "test_generated.py::test_update_item_preserves_defaults",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_update_item_preserves_defaults",
+          "when": "call",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": true
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_update_item_preserves_defaults",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          81
+        ]
+      },
+      "test_generated.py::test_invalid_item_id_returns_422": {
+        "setup": {
+          "nodeid": "test_generated.py::test_invalid_item_id_returns_422",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_invalid_item_id_returns_422",
+          "when": "call",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": true
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_invalid_item_id_returns_422",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          105
+        ]
+      }
+    },
+    "collected": 3,
+    "returncode": 1,
+    "output": "FFF                                                                      [100%]\n=================================== FAILURES ===================================\n___________________________ test_read_item_defaults ____________________________\ntest_generated.py:40: in test_read_item_defaults\n    assert resp.status_code == 200, f\"PATCH failed: {resp.text}\"\nE   AssertionError: PATCH failed: Internal Server Error\nE   assert 500 == 200\nE    +  where 500 = <Response [500]>.status_code\n_____________________ test_update_item_preserves_defaults ______________________\ntest_generated.py:81: in test_update_item_preserves_defaults\n    assert resp.status_code == 200, f\"PATCH update failed: {resp.text}\"\nE   AssertionError: PATCH update failed: Internal Server Error\nE   assert 500 == 200\nE    +  where 500 = <Response [500]>.status_code\n_______________________ test_invalid_item_id_returns_422 _______________________\ntest_generated.py:105: in test_invalid_item_id_returns_422\n    assert resp.status_code == 422, (\nE   AssertionError: Expected 422 for invalid item_id, got 404\nE   assert 404 == 422\nE    +  where 404 = <Response [404]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_read_item_defaults - AssertionError: PATCH fai...\nFAILED test_generated.py::test_update_item_preserves_defaults - AssertionErro...\nFAILED test_generated.py::test_invalid_item_id_returns_422 - AssertionError: ...\n3 failed in 0.21s\n"
+  },
+  "eligible_nodes": [],
+  "mutants": [],
+  "listed_mutants": 2
+}

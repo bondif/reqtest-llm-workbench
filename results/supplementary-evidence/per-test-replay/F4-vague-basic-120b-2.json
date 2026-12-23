@@ -1,0 +1,440 @@
+{
+  "id": "F4-vague-basic-120b-2",
+  "case_id": "F4",
+  "source_sha256": "0e67cd643f155a076ba244f804d9cf5432b82f47f8dd5f00df31207426daec1b",
+  "reference": {
+    "status": "captured",
+    "nodes": {
+      "test_generated.py::test_read_item_defaults": {
+        "setup": {
+          "nodeid": "test_generated.py::test_read_item_defaults",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_read_item_defaults",
+          "when": "call",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": true
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_read_item_defaults",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          26
+        ]
+      },
+      "test_generated.py::test_update_item_partial": {
+        "setup": {
+          "nodeid": "test_generated.py::test_update_item_partial",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_update_item_partial",
+          "when": "call",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": true
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_update_item_partial",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          53
+        ]
+      },
+      "test_generated.py::test_update_item_full": {
+        "setup": {
+          "nodeid": "test_generated.py::test_update_item_full",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_update_item_full",
+          "when": "call",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": true
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_update_item_full",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          101
+        ]
+      },
+      "test_generated.py::test_invalid_item_id": {
+        "setup": {
+          "nodeid": "test_generated.py::test_invalid_item_id",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_invalid_item_id",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_invalid_item_id",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          118
+        ]
+      },
+      "test_generated.py::test_validation_error_on_patch": {
+        "setup": {
+          "nodeid": "test_generated.py::test_validation_error_on_patch",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_validation_error_on_patch",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_validation_error_on_patch",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          133,
+          136,
+          138
+        ]
+      }
+    },
+    "collected": 5,
+    "returncode": 1,
+    "output": "FFF..                                                                    [100%]\n=================================== FAILURES ===================================\n___________________________ test_read_item_defaults ____________________________\ntest_generated.py:26: in test_read_item_defaults\n    assert resp.status_code == 200, f\"Unexpected status {resp.status_code}: {resp.text}\"\nE   AssertionError: Unexpected status 500: Internal Server Error\nE   assert 500 == 200\nE    +  where 500 = <Response [500]>.status_code\n___________________________ test_update_item_partial ___________________________\ntest_generated.py:53: in test_update_item_partial\n    assert init_resp.status_code == 200, f\"Setup GET failed: {init_resp.text}\"\nE   AssertionError: Setup GET failed: Internal Server Error\nE   assert 500 == 200\nE    +  where 500 = <Response [500]>.status_code\n____________________________ test_update_item_full _____________________________\ntest_generated.py:101: in test_update_item_full\n    assert resp.status_code == 200, f\"Full PATCH failed: {resp.text}\"\nE   AssertionError: Full PATCH failed: Internal Server Error\nE   assert 500 == 200\nE    +  where 500 = <Response [500]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_read_item_defaults - AssertionError: Unexpecte...\nFAILED test_generated.py::test_update_item_partial - AssertionError: Setup GE...\nFAILED test_generated.py::test_update_item_full - AssertionError: Full PATCH ...\n3 failed, 2 passed in 0.16s\n"
+  },
+  "eligible_nodes": [
+    "test_generated.py::test_invalid_item_id",
+    "test_generated.py::test_validation_error_on_patch"
+  ],
+  "mutants": [
+    {
+      "mutant_id": "F4-tax",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_read_item_defaults": {
+            "setup": {
+              "nodeid": "test_generated.py::test_read_item_defaults",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_read_item_defaults",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_read_item_defaults",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              26
+            ]
+          },
+          "test_generated.py::test_update_item_partial": {
+            "setup": {
+              "nodeid": "test_generated.py::test_update_item_partial",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_update_item_partial",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_update_item_partial",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              53
+            ]
+          },
+          "test_generated.py::test_update_item_full": {
+            "setup": {
+              "nodeid": "test_generated.py::test_update_item_full",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_update_item_full",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_update_item_full",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              101
+            ]
+          },
+          "test_generated.py::test_invalid_item_id": {
+            "setup": {
+              "nodeid": "test_generated.py::test_invalid_item_id",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_invalid_item_id",
+              "when": "call",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_invalid_item_id",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              118
+            ]
+          },
+          "test_generated.py::test_validation_error_on_patch": {
+            "setup": {
+              "nodeid": "test_generated.py::test_validation_error_on_patch",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_validation_error_on_patch",
+              "when": "call",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_validation_error_on_patch",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              133,
+              136,
+              138
+            ]
+          }
+        },
+        "collected": 5,
+        "returncode": 1,
+        "output": "FFF..                                                                    [100%]\n=================================== FAILURES ===================================\n___________________________ test_read_item_defaults ____________________________\ntest_generated.py:26: in test_read_item_defaults\n    assert resp.status_code == 200, f\"Unexpected status {resp.status_code}: {resp.text}\"\nE   AssertionError: Unexpected status 500: Internal Server Error\nE   assert 500 == 200\nE    +  where 500 = <Response [500]>.status_code\n___________________________ test_update_item_partial ___________________________\ntest_generated.py:53: in test_update_item_partial\n    assert init_resp.status_code == 200, f\"Setup GET failed: {init_resp.text}\"\nE   AssertionError: Setup GET failed: Internal Server Error\nE   assert 500 == 200\nE    +  where 500 = <Response [500]>.status_code\n____________________________ test_update_item_full _____________________________\ntest_generated.py:101: in test_update_item_full\n    assert resp.status_code == 200, f\"Full PATCH failed: {resp.text}\"\nE   AssertionError: Full PATCH failed: Internal Server Error\nE   assert 500 == 200\nE    +  where 500 = <Response [500]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_read_item_defaults - AssertionError: Unexpecte...\nFAILED test_generated.py::test_update_item_partial - AssertionError: Setup GE...\nFAILED test_generated.py::test_update_item_full - AssertionError: Full PATCH ...\n3 failed, 2 passed in 0.15s\n"
+      },
+      "detecting_nodes": []
+    },
+    {
+      "mutant_id": "F4-tags",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_read_item_defaults": {
+            "setup": {
+              "nodeid": "test_generated.py::test_read_item_defaults",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_read_item_defaults",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_read_item_defaults",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              26
+            ]
+          },
+          "test_generated.py::test_update_item_partial": {
+            "setup": {
+              "nodeid": "test_generated.py::test_update_item_partial",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_update_item_partial",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_update_item_partial",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              53
+            ]
+          },
+          "test_generated.py::test_update_item_full": {
+            "setup": {
+              "nodeid": "test_generated.py::test_update_item_full",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_update_item_full",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_update_item_full",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              101
+            ]
+          },
+          "test_generated.py::test_invalid_item_id": {
+            "setup": {
+              "nodeid": "test_generated.py::test_invalid_item_id",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_invalid_item_id",
+              "when": "call",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_invalid_item_id",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              118
+            ]
+          },
+          "test_generated.py::test_validation_error_on_patch": {
+            "setup": {
+              "nodeid": "test_generated.py::test_validation_error_on_patch",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_validation_error_on_patch",
+              "when": "call",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_validation_error_on_patch",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              133,
+              136,
+              138
+            ]
+          }
+        },
+        "collected": 5,
+        "returncode": 1,
+        "output": "FFF..                                                                    [100%]\n=================================== FAILURES ===================================\n___________________________ test_read_item_defaults ____________________________\ntest_generated.py:26: in test_read_item_defaults\n    assert resp.status_code == 200, f\"Unexpected status {resp.status_code}: {resp.text}\"\nE   AssertionError: Unexpected status 500: Internal Server Error\nE   assert 500 == 200\nE    +  where 500 = <Response [500]>.status_code\n___________________________ test_update_item_partial ___________________________\ntest_generated.py:53: in test_update_item_partial\n    assert init_resp.status_code == 200, f\"Setup GET failed: {init_resp.text}\"\nE   AssertionError: Setup GET failed: Internal Server Error\nE   assert 500 == 200\nE    +  where 500 = <Response [500]>.status_code\n____________________________ test_update_item_full _____________________________\ntest_generated.py:101: in test_update_item_full\n    assert resp.status_code == 200, f\"Full PATCH failed: {resp.text}\"\nE   AssertionError: Full PATCH failed: Internal Server Error\nE   assert 500 == 200\nE    +  where 500 = <Response [500]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_read_item_defaults - AssertionError: Unexpecte...\nFAILED test_generated.py::test_update_item_partial - AssertionError: Setup GE...\nFAILED test_generated.py::test_update_item_full - AssertionError: Full PATCH ...\n3 failed, 2 passed in 0.16s\n"
+      },
+      "detecting_nodes": []
+    }
+  ],
+  "listed_mutants": 2
+}

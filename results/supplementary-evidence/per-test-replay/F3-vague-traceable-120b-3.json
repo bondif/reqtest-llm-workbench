@@ -1,0 +1,33 @@
+{
+  "id": "F3-vague-traceable-120b-3",
+  "case_id": "F3",
+  "source_sha256": "634145001b4a1bce288c977f32e3170440d9508bbabb2aa0e6818445254805dc",
+  "reference": {
+    "status": "captured",
+    "nodes": {
+      "test_generated.py::test_partial_update_clears_description_preserves_name": {
+        "setup": {
+          "nodeid": "test_generated.py::test_partial_update_clears_description_preserves_name",
+          "when": "setup",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": true
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_partial_update_clears_description_preserves_name",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": []
+      }
+    },
+    "collected": 1,
+    "returncode": 1,
+    "output": "E                                                                        [100%]\n==================================== ERRORS ====================================\n___ ERROR at setup of test_partial_update_clears_description_preserves_name ____\ntest_generated.py:23: in ensure_item_exists\n    assert resp.status_code == 200, f\"Failed to initialize item: {resp.text}\"\nE   AssertionError: Failed to initialize item: Internal Server Error\nE   assert 500 == 200\nE    +  where 500 = <Response [500]>.status_code\n=========================== short test summary info ============================\nERROR test_generated.py::test_partial_update_clears_description_preserves_name\n1 error in 0.13s\n"
+  },
+  "eligible_nodes": [],
+  "mutants": [],
+  "listed_mutants": 2
+}

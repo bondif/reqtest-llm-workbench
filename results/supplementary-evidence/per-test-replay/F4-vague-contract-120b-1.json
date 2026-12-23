@@ -1,0 +1,94 @@
+{
+  "id": "F4-vague-contract-120b-1",
+  "case_id": "F4",
+  "source_sha256": "cff8954cb0631380dabacf4f703c26ac9fb5d7862ff0faab8453f07f641ae70e",
+  "reference": {
+    "status": "captured",
+    "nodes": {
+      "test_generated.py::test_read_item_defaults": {
+        "setup": {
+          "nodeid": "test_generated.py::test_read_item_defaults",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_read_item_defaults",
+          "when": "call",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": true
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_read_item_defaults",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          38
+        ]
+      },
+      "test_generated.py::test_update_item_and_persist": {
+        "setup": {
+          "nodeid": "test_generated.py::test_update_item_and_persist",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_update_item_and_persist",
+          "when": "call",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": true
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_update_item_and_persist",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          70
+        ]
+      },
+      "test_generated.py::test_partial_update_preserves_unchanged_fields": {
+        "setup": {
+          "nodeid": "test_generated.py::test_partial_update_preserves_unchanged_fields",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_partial_update_preserves_unchanged_fields",
+          "when": "call",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": true
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_partial_update_preserves_unchanged_fields",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          95
+        ]
+      }
+    },
+    "collected": 3,
+    "returncode": 1,
+    "output": "FFF                                                                      [100%]\n=================================== FAILURES ===================================\n___________________________ test_read_item_defaults ____________________________\ntest_generated.py:38: in test_read_item_defaults\n    assert resp.status_code == 200, f\"Unexpected status: {resp.status_code}\"\nE   AssertionError: Unexpected status: 500\nE   assert 500 == 200\nE    +  where 500 = <Response [500]>.status_code\n_________________________ test_update_item_and_persist _________________________\ntest_generated.py:70: in test_update_item_and_persist\n    assert patch_resp.status_code == 200, f\"PATCH failed: {patch_resp.status_code}\"\nE   AssertionError: PATCH failed: 500\nE   assert 500 == 200\nE    +  where 500 = <Response [500]>.status_code\n________________ test_partial_update_preserves_unchanged_fields ________________\ntest_generated.py:95: in test_partial_update_preserves_unchanged_fields\n    assert resp.status_code == 200\nE   assert 500 == 200\nE    +  where 500 = <Response [500]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_read_item_defaults - AssertionError: Unexpecte...\nFAILED test_generated.py::test_update_item_and_persist - AssertionError: PATC...\nFAILED test_generated.py::test_partial_update_preserves_unchanged_fields - as...\n3 failed in 0.18s\n"
+  },
+  "eligible_nodes": [],
+  "mutants": [],
+  "listed_mutants": 2
+}

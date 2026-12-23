@@ -1,0 +1,225 @@
+{
+  "id": "F3-precise-traceable-120b-1",
+  "case_id": "F3",
+  "source_sha256": "01d02c4850a757000e3c745b9928aee95e0746e2bb59b3d7862e035db968ee94",
+  "reference": {
+    "status": "captured",
+    "nodes": {
+      "test_generated.py::test_patch_description_to_null_preserves_name": {
+        "setup": {
+          "nodeid": "test_generated.py::test_patch_description_to_null_preserves_name",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_patch_description_to_null_preserves_name",
+          "when": "call",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": true
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_patch_description_to_null_preserves_name",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          11,
+          22,
+          57,
+          58,
+          60,
+          61,
+          65,
+          66,
+          68
+        ]
+      },
+      "test_generated.py::test_patch_no_unintended_field_removal": {
+        "setup": {
+          "nodeid": "test_generated.py::test_patch_no_unintended_field_removal",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_patch_no_unintended_field_removal",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_patch_no_unintended_field_removal",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          11,
+          22,
+          86,
+          88,
+          92
+        ]
+      }
+    },
+    "collected": 2,
+    "returncode": 1,
+    "output": "F.                                                                       [100%]\n=================================== FAILURES ===================================\n________________ test_patch_description_to_null_preserves_name _________________\ntest_generated.py:68: in test_patch_description_to_null_preserves_name\n    assert fetched[\"price\"] == 42.0, \"Price changed unexpectedly\"\nE   AssertionError: Price changed unexpectedly\nE   assert 62.0 == 42.0\n=========================== short test summary info ============================\nFAILED test_generated.py::test_patch_description_to_null_preserves_name - Ass...\n1 failed, 1 passed in 0.19s\n"
+  },
+  "eligible_nodes": [
+    "test_generated.py::test_patch_no_unintended_field_removal"
+  ],
+  "mutants": [
+    {
+      "mutant_id": "F3-ignore-null",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_patch_description_to_null_preserves_name": {
+            "setup": {
+              "nodeid": "test_generated.py::test_patch_description_to_null_preserves_name",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_patch_description_to_null_preserves_name",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_patch_description_to_null_preserves_name",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              22,
+              57,
+              58
+            ]
+          },
+          "test_generated.py::test_patch_no_unintended_field_removal": {
+            "setup": {
+              "nodeid": "test_generated.py::test_patch_no_unintended_field_removal",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_patch_no_unintended_field_removal",
+              "when": "call",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_patch_no_unintended_field_removal",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              11,
+              22,
+              86,
+              88,
+              92
+            ]
+          }
+        },
+        "collected": 2,
+        "returncode": 1,
+        "output": "F.                                                                       [100%]\n=================================== FAILURES ===================================\n________________ test_patch_description_to_null_preserves_name _________________\ntest_generated.py:58: in test_patch_description_to_null_preserves_name\n    assert patched[\"description\"] is None, \"Description was not set to null\"\nE   AssertionError: Description was not set to null\nE   assert 'The bartenders' is None\n=========================== short test summary info ============================\nFAILED test_generated.py::test_patch_description_to_null_preserves_name - Ass...\n1 failed, 1 passed in 0.17s\n"
+      },
+      "detecting_nodes": []
+    },
+    {
+      "mutant_id": "F3-reset-name",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_patch_description_to_null_preserves_name": {
+            "setup": {
+              "nodeid": "test_generated.py::test_patch_description_to_null_preserves_name",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_patch_description_to_null_preserves_name",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_patch_description_to_null_preserves_name",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              22,
+              57,
+              58,
+              60,
+              61
+            ]
+          },
+          "test_generated.py::test_patch_no_unintended_field_removal": {
+            "setup": {
+              "nodeid": "test_generated.py::test_patch_no_unintended_field_removal",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_patch_no_unintended_field_removal",
+              "when": "call",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_patch_no_unintended_field_removal",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              11,
+              22,
+              86,
+              88,
+              92
+            ]
+          }
+        },
+        "collected": 2,
+        "returncode": 1,
+        "output": "F.                                                                       [100%]\n=================================== FAILURES ===================================\n________________ test_patch_description_to_null_preserves_name _________________\ntest_generated.py:61: in test_patch_description_to_null_preserves_name\n    assert patched[\"name\"] == \"Bar\", \"Name was altered by the PATCH\"\nE   AssertionError: Name was altered by the PATCH\nE   assert None == 'Bar'\n=========================== short test summary info ============================\nFAILED test_generated.py::test_patch_description_to_null_preserves_name - Ass...\n1 failed, 1 passed in 0.13s\n"
+      },
+      "detecting_nodes": []
+    }
+  ],
+  "listed_mutants": 2
+}

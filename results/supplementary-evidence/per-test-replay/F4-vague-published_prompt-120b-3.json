@@ -1,0 +1,153 @@
+{
+  "id": "F4-vague-published_prompt-120b-3",
+  "case_id": "F4",
+  "source_sha256": "df9f0d3786036fc5f9d849c9f729084bc3556ffb92aab6105fadbd58aa30fdd5",
+  "reference": {
+    "status": "captured",
+    "nodes": {
+      "test_generated.py::test_read_item_initial_defaults": {
+        "setup": {
+          "nodeid": "test_generated.py::test_read_item_initial_defaults",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_read_item_initial_defaults",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_read_item_initial_defaults",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          18,
+          21,
+          22,
+          23,
+          24,
+          25,
+          30,
+          32,
+          35,
+          36,
+          37,
+          38,
+          41,
+          42,
+          43,
+          44,
+          47,
+          48,
+          49,
+          50
+        ]
+      }
+    },
+    "collected": 1,
+    "returncode": 0,
+    "output": ".                                                                        [100%]\n1 passed in 0.16s\n"
+  },
+  "eligible_nodes": [
+    "test_generated.py::test_read_item_initial_defaults"
+  ],
+  "mutants": [
+    {
+      "mutant_id": "F4-tax",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_read_item_initial_defaults": {
+            "setup": {
+              "nodeid": "test_generated.py::test_read_item_initial_defaults",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_read_item_initial_defaults",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_read_item_initial_defaults",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              18,
+              21,
+              22,
+              23,
+              24
+            ]
+          }
+        },
+        "collected": 1,
+        "returncode": 1,
+        "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_______________________ test_read_item_initial_defaults ________________________\ntest_generated.py:24: in test_read_item_initial_defaults\n    assert patched_data.get(\"tax\") == 10.5, \"Default tax not applied on PATCH response\"\nE   AssertionError: Default tax not applied on PATCH response\nE   assert 0.0 == 10.5\nE    +  where 0.0 = <built-in method get of dict object at 0x751196ae9f80>('tax')\nE    +    where <built-in method get of dict object at 0x751196ae9f80> = {'description': None, 'name': 'Test Foo', 'price': 42.0, 'tags': [], ...}.get\n=========================== short test summary info ============================\nFAILED test_generated.py::test_read_item_initial_defaults - AssertionError: D...\n1 failed in 0.16s\n"
+      },
+      "detecting_nodes": [
+        "test_generated.py::test_read_item_initial_defaults"
+      ]
+    },
+    {
+      "mutant_id": "F4-tags",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_read_item_initial_defaults": {
+            "setup": {
+              "nodeid": "test_generated.py::test_read_item_initial_defaults",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_read_item_initial_defaults",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_read_item_initial_defaults",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              18,
+              21,
+              22,
+              23,
+              24,
+              25
+            ]
+          }
+        },
+        "collected": 1,
+        "returncode": 1,
+        "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_______________________ test_read_item_initial_defaults ________________________\ntest_generated.py:25: in test_read_item_initial_defaults\n    assert patched_data.get(\"tags\") == [], \"Default tags not applied on PATCH response\"\nE   AssertionError: Default tags not applied on PATCH response\nE   assert ['default'] == []\nE     \nE     Left contains one more item: 'default'\nE     Use -v to get more diff\n=========================== short test summary info ============================\nFAILED test_generated.py::test_read_item_initial_defaults - AssertionError: D...\n1 failed in 0.11s\n"
+      },
+      "detecting_nodes": [
+        "test_generated.py::test_read_item_initial_defaults"
+      ]
+    }
+  ],
+  "listed_mutants": 2
+}

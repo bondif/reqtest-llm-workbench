@@ -1,0 +1,129 @@
+{
+  "id": "T3-precise-contract-120b-3",
+  "case_id": "T3",
+  "source_sha256": "79b03a3ecd61ede24017603f7b6385f2e87aef9f414ddc0599457f1c4b9fe1f3",
+  "reference": {
+    "status": "captured",
+    "nodes": {
+      "test_generated.py::test_delete_todo_and_verify_absence": {
+        "setup": {
+          "nodeid": "test_generated.py::test_delete_todo_and_verify_absence",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_delete_todo_and_verify_absence",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_delete_todo_and_verify_absence",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          45,
+          51,
+          57,
+          63
+        ]
+      }
+    },
+    "collected": 1,
+    "returncode": 0,
+    "output": ".                                                                        [100%]\n1 passed in 0.16s\n"
+  },
+  "eligible_nodes": [
+    "test_generated.py::test_delete_todo_and_verify_absence"
+  ],
+  "mutants": [
+    {
+      "mutant_id": "T3-no-delete",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_delete_todo_and_verify_absence": {
+            "setup": {
+              "nodeid": "test_generated.py::test_delete_todo_and_verify_absence",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_delete_todo_and_verify_absence",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_delete_todo_and_verify_absence",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              45,
+              51
+            ]
+          }
+        },
+        "collected": 1,
+        "returncode": 1,
+        "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_____________________ test_delete_todo_and_verify_absence ______________________\ntest_generated.py:51: in test_delete_todo_and_verify_absence\n    assert get_resp.status_code == 404, (\nE   AssertionError: GET /todos/todo1 after deletion expected 404, got 200\nE   assert 200 == 404\nE    +  where 200 = <Response [200]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_delete_todo_and_verify_absence - AssertionErro...\n1 failed in 0.16s\n"
+      },
+      "detecting_nodes": [
+        "test_generated.py::test_delete_todo_and_verify_absence"
+      ]
+    },
+    {
+      "mutant_id": "T3-wrong-status",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_delete_todo_and_verify_absence": {
+            "setup": {
+              "nodeid": "test_generated.py::test_delete_todo_and_verify_absence",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_delete_todo_and_verify_absence",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_delete_todo_and_verify_absence",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              45
+            ]
+          }
+        },
+        "collected": 1,
+        "returncode": 1,
+        "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_____________________ test_delete_todo_and_verify_absence ______________________\ntest_generated.py:45: in test_delete_todo_and_verify_absence\n    assert delete_resp.status_code == 204, (\nE   AssertionError: DELETE /todos/todo1 expected 204, got 200\nE   assert 200 == 204\nE    +  where 200 = <Response [200]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_delete_todo_and_verify_absence - AssertionErro...\n1 failed in 0.14s\n"
+      },
+      "detecting_nodes": [
+        "test_generated.py::test_delete_todo_and_verify_absence"
+      ]
+    }
+  ],
+  "listed_mutants": 2
+}

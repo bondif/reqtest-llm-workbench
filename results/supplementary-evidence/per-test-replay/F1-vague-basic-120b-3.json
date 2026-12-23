@@ -1,0 +1,50 @@
+{
+  "id": "F1-vague-basic-120b-3",
+  "case_id": "F1",
+  "source_sha256": "f8536748f57d6c863f12f2a4e4dbaf771ec1fbae4bc3f23383fe055df8f332e8",
+  "reference": {
+    "status": "captured",
+    "nodes": {
+      "test_generated.py::test_partial_price_update_persists_other_fields": {
+        "setup": {
+          "nodeid": "test_generated.py::test_partial_price_update_persists_other_fields",
+          "when": "setup",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_partial_price_update_persists_other_fields",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": []
+      },
+      "test_generated.py::test_patch_without_price_keeps_price_unchanged": {
+        "setup": {
+          "nodeid": "test_generated.py::test_patch_without_price_keeps_price_unchanged",
+          "when": "setup",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_patch_without_price_keeps_price_unchanged",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": []
+      }
+    },
+    "collected": 2,
+    "returncode": 1,
+    "output": "EE                                                                       [100%]\n==================================== ERRORS ====================================\n______ ERROR at setup of test_partial_price_update_persists_other_fields _______\ntest_generated.py:35: in existing_item\n    return get_item(item_id)\ntest_generated.py:10: in get_item\n    resp.raise_for_status()\n/usr/local/lib/python3.11/site-packages/requests/models.py:1024: in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nE   requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: http://127.0.0.1:8000/items/test-item\n_______ ERROR at setup of test_patch_without_price_keeps_price_unchanged _______\ntest_generated.py:35: in existing_item\n    return get_item(item_id)\ntest_generated.py:10: in get_item\n    resp.raise_for_status()\n/usr/local/lib/python3.11/site-packages/requests/models.py:1024: in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nE   requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: http://127.0.0.1:8000/items/test-item\n=========================== short test summary info ============================\nERROR test_generated.py::test_partial_price_update_persists_other_fields - re...\nERROR test_generated.py::test_patch_without_price_keeps_price_unchanged - req...\n2 errors in 0.18s\n"
+  },
+  "eligible_nodes": [],
+  "mutants": [],
+  "listed_mutants": 2
+}

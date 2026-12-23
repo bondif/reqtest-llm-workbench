@@ -1,0 +1,305 @@
+{
+  "id": "F2-precise-basic-20b-2",
+  "case_id": "F2",
+  "source_sha256": "ce598f8053a9dc6d02b6d87081dc4ae4aebc68dfec829dcaedb560343fe6712c",
+  "reference": {
+    "status": "captured",
+    "nodes": {
+      "test_generated.py::test_patch_updates_only_tags": {
+        "setup": {
+          "nodeid": "test_generated.py::test_patch_updates_only_tags",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_patch_updates_only_tags",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_patch_updates_only_tags",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          34,
+          40,
+          42,
+          46,
+          47
+        ]
+      },
+      "test_generated.py::test_patch_with_partial_payload": {
+        "setup": {
+          "nodeid": "test_generated.py::test_patch_with_partial_payload",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_patch_with_partial_payload",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_patch_with_partial_payload",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          58,
+          60,
+          61,
+          62
+        ]
+      },
+      "test_generated.py::test_patch_invalid_payload": {
+        "setup": {
+          "nodeid": "test_generated.py::test_patch_invalid_payload",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_patch_invalid_payload",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_patch_invalid_payload",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          75,
+          77,
+          78,
+          80
+        ]
+      }
+    },
+    "collected": 3,
+    "returncode": 0,
+    "output": "...                                                                      [100%]\n3 passed in 0.12s\n"
+  },
+  "eligible_nodes": [
+    "test_generated.py::test_patch_invalid_payload",
+    "test_generated.py::test_patch_updates_only_tags",
+    "test_generated.py::test_patch_with_partial_payload"
+  ],
+  "mutants": [
+    {
+      "mutant_id": "F2-ignore-tags",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_patch_updates_only_tags": {
+            "setup": {
+              "nodeid": "test_generated.py::test_patch_updates_only_tags",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_patch_updates_only_tags",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_patch_updates_only_tags",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              34,
+              40
+            ]
+          },
+          "test_generated.py::test_patch_with_partial_payload": {
+            "setup": {
+              "nodeid": "test_generated.py::test_patch_with_partial_payload",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_patch_with_partial_payload",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_patch_with_partial_payload",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              58
+            ]
+          },
+          "test_generated.py::test_patch_invalid_payload": {
+            "setup": {
+              "nodeid": "test_generated.py::test_patch_invalid_payload",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_patch_invalid_payload",
+              "when": "call",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_patch_invalid_payload",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              75,
+              77,
+              78,
+              80
+            ]
+          }
+        },
+        "collected": 3,
+        "returncode": 1,
+        "output": "FF.                                                                      [100%]\n=================================== FAILURES ===================================\n_________________________ test_patch_updates_only_tags _________________________\ntest_generated.py:40: in test_patch_updates_only_tags\n    assert patched_item[\"tags\"] == [\"sale\", \"new\"]\nE   AssertionError: assert [] == ['sale', 'new']\nE     \nE     Right contains 2 more items, first extra item: 'sale'\nE     Use -v to get more diff\n_______________________ test_patch_with_partial_payload ________________________\ntest_generated.py:58: in test_patch_with_partial_payload\n    assert patched_item[\"tags\"] == [\"discount\"]\nE   AssertionError: assert [] == ['discount']\nE     \nE     Right contains one more item: 'discount'\nE     Use -v to get more diff\n=========================== short test summary info ============================\nFAILED test_generated.py::test_patch_updates_only_tags - AssertionError: asse...\nFAILED test_generated.py::test_patch_with_partial_payload - AssertionError: a...\n2 failed, 1 passed in 0.21s\n"
+      },
+      "detecting_nodes": [
+        "test_generated.py::test_patch_updates_only_tags",
+        "test_generated.py::test_patch_with_partial_payload"
+      ]
+    },
+    {
+      "mutant_id": "F2-reset-description",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_patch_updates_only_tags": {
+            "setup": {
+              "nodeid": "test_generated.py::test_patch_updates_only_tags",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_patch_updates_only_tags",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_patch_updates_only_tags",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              34,
+              40,
+              42
+            ]
+          },
+          "test_generated.py::test_patch_with_partial_payload": {
+            "setup": {
+              "nodeid": "test_generated.py::test_patch_with_partial_payload",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_patch_with_partial_payload",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_patch_with_partial_payload",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              58,
+              60
+            ]
+          },
+          "test_generated.py::test_patch_invalid_payload": {
+            "setup": {
+              "nodeid": "test_generated.py::test_patch_invalid_payload",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_patch_invalid_payload",
+              "when": "call",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_patch_invalid_payload",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              75,
+              77,
+              78,
+              80
+            ]
+          }
+        },
+        "collected": 3,
+        "returncode": 1,
+        "output": "FF.                                                                      [100%]\n=================================== FAILURES ===================================\n_________________________ test_patch_updates_only_tags _________________________\ntest_generated.py:42: in test_patch_updates_only_tags\n    assert patched_item[\"description\"] == \"The bartenders\"\nE   AssertionError: assert None == 'The bartenders'\n_______________________ test_patch_with_partial_payload ________________________\ntest_generated.py:60: in test_patch_with_partial_payload\n    assert patched_item[\"description\"] == \"The bartenders\"\nE   AssertionError: assert None == 'The bartenders'\n=========================== short test summary info ============================\nFAILED test_generated.py::test_patch_updates_only_tags - AssertionError: asse...\nFAILED test_generated.py::test_patch_with_partial_payload - AssertionError: a...\n2 failed, 1 passed in 0.14s\n"
+      },
+      "detecting_nodes": [
+        "test_generated.py::test_patch_updates_only_tags",
+        "test_generated.py::test_patch_with_partial_payload"
+      ]
+    }
+  ],
+  "listed_mutants": 2
+}

@@ -1,0 +1,13 @@
+{
+  "id": "T3-precise-contract-120b-1",
+  "case_id": "T3",
+  "source_sha256": "2d6cd17910812ea3b44269c83a7fb9295d789f534bd7475a90957f9b9dd3232a",
+  "reference": {
+    "status": "timeout",
+    "nodes": {},
+    "returncode": null
+  },
+  "eligible_nodes": [],
+  "mutants": [],
+  "listed_mutants": 2
+}

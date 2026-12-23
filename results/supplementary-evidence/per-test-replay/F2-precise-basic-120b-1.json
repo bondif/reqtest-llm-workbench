@@ -1,0 +1,215 @@
+{
+  "id": "F2-precise-basic-120b-1",
+  "case_id": "F2",
+  "source_sha256": "2bb42cc33ebc773c84f203787886ddc7e120c88d12ad88367d009fba152b23bf",
+  "reference": {
+    "status": "captured",
+    "nodes": {
+      "test_generated.py::test_patch_tags_preserves_description": {
+        "setup": {
+          "nodeid": "test_generated.py::test_patch_tags_preserves_description",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_patch_tags_preserves_description",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_patch_tags_preserves_description",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          86,
+          87,
+          93,
+          94
+        ]
+      },
+      "test_generated.py::test_patch_without_other_fields_keeps_existing_values": {
+        "setup": {
+          "nodeid": "test_generated.py::test_patch_without_other_fields_keeps_existing_values",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_patch_without_other_fields_keeps_existing_values",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_patch_without_other_fields_keeps_existing_values",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          114,
+          121,
+          124
+        ]
+      }
+    },
+    "collected": 2,
+    "returncode": 0,
+    "output": "..                                                                       [100%]\n2 passed in 0.24s\n"
+  },
+  "eligible_nodes": [
+    "test_generated.py::test_patch_tags_preserves_description",
+    "test_generated.py::test_patch_without_other_fields_keeps_existing_values"
+  ],
+  "mutants": [
+    {
+      "mutant_id": "F2-ignore-tags",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_patch_tags_preserves_description": {
+            "setup": {
+              "nodeid": "test_generated.py::test_patch_tags_preserves_description",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_patch_tags_preserves_description",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_patch_tags_preserves_description",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              86
+            ]
+          },
+          "test_generated.py::test_patch_without_other_fields_keeps_existing_values": {
+            "setup": {
+              "nodeid": "test_generated.py::test_patch_without_other_fields_keeps_existing_values",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_patch_without_other_fields_keeps_existing_values",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_patch_without_other_fields_keeps_existing_values",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              114,
+              121,
+              124
+            ]
+          }
+        },
+        "collected": 2,
+        "returncode": 1,
+        "output": "FF                                                                       [100%]\n=================================== FAILURES ===================================\n____________________ test_patch_tags_preserves_description _____________________\ntest_generated.py:86: in test_patch_tags_preserves_description\n    assert patched[\"tags\"] == new_tags, \"PATCH response does not contain the expected tags\"\nE   AssertionError: PATCH response does not contain the expected tags\nE   assert [] == ['sale', 'new']\nE     \nE     Right contains 2 more items, first extra item: 'sale'\nE     Use -v to get more diff\n____________ test_patch_without_other_fields_keeps_existing_values _____________\ntest_generated.py:124: in test_patch_without_other_fields_keeps_existing_values\n    assert after[\"tags\"] == new_tags, \"Tags not persisted after GET\"\nE   AssertionError: Tags not persisted after GET\nE   assert [] == ['clearance', 'limited']\nE     \nE     Right contains 2 more items, first extra item: 'clearance'\nE     Use -v to get more diff\n=========================== short test summary info ============================\nFAILED test_generated.py::test_patch_tags_preserves_description - AssertionEr...\nFAILED test_generated.py::test_patch_without_other_fields_keeps_existing_values\n2 failed in 0.27s\n"
+      },
+      "detecting_nodes": [
+        "test_generated.py::test_patch_tags_preserves_description",
+        "test_generated.py::test_patch_without_other_fields_keeps_existing_values"
+      ]
+    },
+    {
+      "mutant_id": "F2-reset-description",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_patch_tags_preserves_description": {
+            "setup": {
+              "nodeid": "test_generated.py::test_patch_tags_preserves_description",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_patch_tags_preserves_description",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_patch_tags_preserves_description",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              86,
+              87
+            ]
+          },
+          "test_generated.py::test_patch_without_other_fields_keeps_existing_values": {
+            "setup": {
+              "nodeid": "test_generated.py::test_patch_without_other_fields_keeps_existing_values",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_patch_without_other_fields_keeps_existing_values",
+              "when": "call",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_patch_without_other_fields_keeps_existing_values",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              114,
+              121,
+              124
+            ]
+          }
+        },
+        "collected": 2,
+        "returncode": 1,
+        "output": "F.                                                                       [100%]\n=================================== FAILURES ===================================\n____________________ test_patch_tags_preserves_description _____________________\ntest_generated.py:87: in test_patch_tags_preserves_description\n    assert (\nE   AssertionError: PATCH response altered the description\nE   assert None == 'The bartenders'\nE    +  where None = <built-in method get of dict object at 0x7106d277a180>('description')\nE    +    where <built-in method get of dict object at 0x7106d277a180> = {'description': None, 'name': 'Bar', 'price': 62.0, 'tags': ['sale', 'new'], ...}.get\n=========================== short test summary info ============================\nFAILED test_generated.py::test_patch_tags_preserves_description - AssertionEr...\n1 failed, 1 passed in 0.24s\n"
+      },
+      "detecting_nodes": [
+        "test_generated.py::test_patch_tags_preserves_description"
+      ]
+    }
+  ],
+  "listed_mutants": 2
+}

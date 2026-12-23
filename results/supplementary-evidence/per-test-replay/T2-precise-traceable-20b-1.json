@@ -1,0 +1,146 @@
+{
+  "id": "T2-precise-traceable-20b-1",
+  "case_id": "T2",
+  "source_sha256": "895e1f4688a790d7e54fb701e620d5f8141b3c467c41c03728b6cc0bba519600",
+  "reference": {
+    "status": "captured",
+    "nodes": {
+      "test_generated.py::test_put_update_todo1": {
+        "setup": {
+          "nodeid": "test_generated.py::test_put_update_todo1",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_put_update_todo1",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_put_update_todo1",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          23,
+          25,
+          26,
+          31,
+          33,
+          34,
+          39,
+          41,
+          43
+        ]
+      }
+    },
+    "collected": 1,
+    "returncode": 0,
+    "output": ".                                                                        [100%]\n1 passed in 0.08s\n"
+  },
+  "eligible_nodes": [
+    "test_generated.py::test_put_update_todo1"
+  ],
+  "mutants": [
+    {
+      "mutant_id": "T2-no-store",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_put_update_todo1": {
+            "setup": {
+              "nodeid": "test_generated.py::test_put_update_todo1",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_put_update_todo1",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_put_update_todo1",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              23,
+              25,
+              26,
+              31,
+              33,
+              34
+            ]
+          }
+        },
+        "collected": 1,
+        "returncode": 1,
+        "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n____________________________ test_put_update_todo1 _____________________________\ntest_generated.py:34: in test_put_update_todo1\n    assert get_json[\"task\"] == \"Review budget\", \"GET todo1 task not updated\"\nE   AssertionError: GET todo1 task not updated\nE   assert 'build an API' == 'Review budget'\nE     \nE     - Review budget\nE     + build an API\n=========================== short test summary info ============================\nFAILED test_generated.py::test_put_update_todo1 - AssertionError: GET todo1 t...\n1 failed in 0.12s\n"
+      },
+      "detecting_nodes": [
+        "test_generated.py::test_put_update_todo1"
+      ]
+    },
+    {
+      "mutant_id": "T2-overwrite-other",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_put_update_todo1": {
+            "setup": {
+              "nodeid": "test_generated.py::test_put_update_todo1",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_put_update_todo1",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_put_update_todo1",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              23,
+              25,
+              26,
+              31,
+              33,
+              34,
+              39,
+              41,
+              43
+            ]
+          }
+        },
+        "collected": 1,
+        "returncode": 1,
+        "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n____________________________ test_put_update_todo1 _____________________________\ntest_generated.py:43: in test_put_update_todo1\n    assert get_todo2_json[\"task\"] != \"Review budget\", \"todo2 task was unexpectedly changed\"\nE   AssertionError: todo2 task was unexpectedly changed\nE   assert 'Review budget' != 'Review budget'\n=========================== short test summary info ============================\nFAILED test_generated.py::test_put_update_todo1 - AssertionError: todo2 task ...\n1 failed in 0.11s\n"
+      },
+      "detecting_nodes": [
+        "test_generated.py::test_put_update_todo1"
+      ]
+    }
+  ],
+  "listed_mutants": 2
+}

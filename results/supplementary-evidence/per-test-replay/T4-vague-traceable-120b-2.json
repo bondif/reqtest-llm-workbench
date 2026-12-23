@@ -1,0 +1,100 @@
+{
+  "id": "T4-vague-traceable-120b-2",
+  "case_id": "T4",
+  "source_sha256": "dccce0a3455b2f310a34abd9445bd31bf2fe26bc382ff25eddf39c4b1e57df22",
+  "reference": {
+    "status": "captured",
+    "nodes": {
+      "test_generated.py::test_get_missing_todo_returns_404_and_identifies_todo": {
+        "setup": {
+          "nodeid": "test_generated.py::test_get_missing_todo_returns_404_and_identifies_todo",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_get_missing_todo_returns_404_and_identifies_todo",
+          "when": "call",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": true
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_get_missing_todo_returns_404_and_identifies_todo",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          65,
+          77,
+          78
+        ]
+      },
+      "test_generated.py::test_get_missing_todo_without_body_returns_404": {
+        "setup": {
+          "nodeid": "test_generated.py::test_get_missing_todo_without_body_returns_404",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_get_missing_todo_without_body_returns_404",
+          "when": "call",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": true
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_get_missing_todo_without_body_returns_404",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          95,
+          101
+        ]
+      },
+      "test_generated.py::test_create_and_delete_then_missing": {
+        "setup": {
+          "nodeid": "test_generated.py::test_create_and_delete_then_missing",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_create_and_delete_then_missing",
+          "when": "call",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": true
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_create_and_delete_then_missing",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          121,
+          126,
+          130,
+          133
+        ]
+      }
+    },
+    "collected": 3,
+    "returncode": 1,
+    "output": "FFF                                                                      [100%]\n=================================== FAILURES ===================================\n____________ test_get_missing_todo_returns_404_and_identifies_todo _____________\ntest_generated.py:78: in test_get_missing_todo_returns_404_and_identifies_todo\n    assert \"error\" in payload, \"Error payload must contain an 'error' key\"\nE   AssertionError: Error payload must contain an 'error' key\nE   assert 'error' in {'message': \"Todo nonexistent-todo-12345 doesn't exist\"}\n________________ test_get_missing_todo_without_body_returns_404 ________________\ntest_generated.py:101: in test_get_missing_todo_without_body_returns_404\n    assert \"error\" in payload, \"When error payload exists, it must contain 'error' key\"\nE   AssertionError: When error payload exists, it must contain 'error' key\nE   assert 'error' in {'message': \"Todo nonexistent-todo-12345 doesn't exist\"}\n_____________________ test_create_and_delete_then_missing ______________________\ntest_generated.py:133: in test_create_and_delete_then_missing\n    assert \"error\" in payload, \"Error payload must contain 'error' key after deletion\"\nE   AssertionError: Error payload must contain 'error' key after deletion\nE   assert 'error' in {'message': \"Todo todo4 doesn't exist. You have requested this URI [/todos/todo4] but did you mean /todos/ ?\"}\n=========================== short test summary info ============================\nFAILED test_generated.py::test_get_missing_todo_returns_404_and_identifies_todo\nFAILED test_generated.py::test_get_missing_todo_without_body_returns_404 - As...\nFAILED test_generated.py::test_create_and_delete_then_missing - AssertionErro...\n3 failed in 0.17s\n"
+  },
+  "eligible_nodes": [],
+  "mutants": [],
+  "listed_mutants": 2
+}

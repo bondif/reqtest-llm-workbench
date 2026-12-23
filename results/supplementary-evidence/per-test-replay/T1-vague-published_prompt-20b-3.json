@@ -1,0 +1,146 @@
+{
+  "id": "T1-vague-published_prompt-20b-3",
+  "case_id": "T1",
+  "source_sha256": "2b8c4f4887ea59a9f920dcdfb173f1b207a865ae6a37668b3fcd465b30879d65",
+  "reference": {
+    "status": "captured",
+    "nodes": {
+      "test_generated.py::test_create_todo_and_verify_in_list": {
+        "setup": {
+          "nodeid": "test_generated.py::test_create_todo_and_verify_in_list",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_create_todo_and_verify_in_list",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_create_todo_and_verify_in_list",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          21,
+          22,
+          26,
+          27,
+          28,
+          36,
+          37,
+          41,
+          49,
+          53,
+          54,
+          55,
+          56,
+          57
+        ]
+      }
+    },
+    "collected": 1,
+    "returncode": 0,
+    "output": ".                                                                        [100%]\n1 passed in 0.14s\n"
+  },
+  "eligible_nodes": [
+    "test_generated.py::test_create_todo_and_verify_in_list"
+  ],
+  "mutants": [
+    {
+      "mutant_id": "T1-no-store",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_create_todo_and_verify_in_list": {
+            "setup": {
+              "nodeid": "test_generated.py::test_create_todo_and_verify_in_list",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_create_todo_and_verify_in_list",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_create_todo_and_verify_in_list",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              21,
+              22,
+              26,
+              27,
+              28,
+              36,
+              37,
+              41,
+              49
+            ]
+          }
+        },
+        "collected": 1,
+        "returncode": 1,
+        "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_____________________ test_create_todo_and_verify_in_list ______________________\ntest_generated.py:49: in test_create_todo_and_verify_in_list\n    assert len(matching_todos) == 1, (\nE   AssertionError: Expected exactly one todo with task 'Test task 645c902f-fb62-4ace-a60b-1b1a36babbce', found 0\nE   assert 0 == 1\nE    +  where 0 = len([])\n=========================== short test summary info ============================\nFAILED test_generated.py::test_create_todo_and_verify_in_list - AssertionErro...\n1 failed in 0.13s\n"
+      },
+      "detecting_nodes": [
+        "test_generated.py::test_create_todo_and_verify_in_list"
+      ]
+    },
+    {
+      "mutant_id": "T1-wrong-status",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_create_todo_and_verify_in_list": {
+            "setup": {
+              "nodeid": "test_generated.py::test_create_todo_and_verify_in_list",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_create_todo_and_verify_in_list",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_create_todo_and_verify_in_list",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              21
+            ]
+          }
+        },
+        "collected": 1,
+        "returncode": 1,
+        "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_____________________ test_create_todo_and_verify_in_list ______________________\ntest_generated.py:21: in test_create_todo_and_verify_in_list\n    assert create_response.status_code == 201, f\"Expected 201, got {create_response.status_code}\"\nE   AssertionError: Expected 201, got 200\nE   assert 200 == 201\nE    +  where 200 = <Response [200]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_create_todo_and_verify_in_list - AssertionErro...\n1 failed in 0.11s\n"
+      },
+      "detecting_nodes": [
+        "test_generated.py::test_create_todo_and_verify_in_list"
+      ]
+    }
+  ],
+  "listed_mutants": 2
+}

@@ -1,0 +1,42 @@
+{
+  "id": "A012",
+  "model": "openai/gpt-oss-20b",
+  "timestamp_utc": "2026-12-23T21:18:18.468784+00:00",
+  "prompt_sha256": "1eb264b51b6dd9072064d4723ba01f8502cd4ca244e4b764191d83345da71d53",
+  "raw": "{\"reference_status\":\"assertion_failure\",\"strict_pass\":false,\"mutant_status\":null,\"credit\":null,\"notes\":\"Test failed due to missing 'title' key in validation errors.\"}",
+  "metadata": {
+    "latency_seconds": 1.15342149999924,
+    "usage": {
+      "queue_time": 0.123312335,
+      "prompt_tokens": 1516,
+      "prompt_time": 0.304128158,
+      "completion_tokens": 89,
+      "completion_time": 0.093595749,
+      "total_tokens": 1605,
+      "total_time": 0.397723907,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 41
+      }
+    },
+    "finish_reason": "stop",
+    "message_fields": [
+      "content",
+      "reasoning",
+      "role"
+    ],
+    "reasoning_effort": "low",
+    "json_mode": true,
+    "json_schema": false,
+    "estimated_cost_usd": 0.00028976000000000007
+  },
+  "label": {
+    "reference_status": "assertion_failure",
+    "strict_pass": false,
+    "mutant_status": null,
+    "credit": null,
+    "notes": "Test failed due to missing 'title' key in validation errors."
+  }
+}

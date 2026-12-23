@@ -1,0 +1,129 @@
+{
+  "id": "T3-precise-traceable-20b-2",
+  "case_id": "T3",
+  "source_sha256": "45dd2752e1829fd763b95a7a5dc59a07b7a5f11d05700c79d00fb9113901705f",
+  "reference": {
+    "status": "captured",
+    "nodes": {
+      "test_generated.py::test_delete_todo1_on_fresh_service": {
+        "setup": {
+          "nodeid": "test_generated.py::test_delete_todo1_on_fresh_service",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_delete_todo1_on_fresh_service",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_delete_todo1_on_fresh_service",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          23,
+          29,
+          35,
+          41
+        ]
+      }
+    },
+    "collected": 1,
+    "returncode": 0,
+    "output": ".                                                                        [100%]\n1 passed in 0.12s\n"
+  },
+  "eligible_nodes": [
+    "test_generated.py::test_delete_todo1_on_fresh_service"
+  ],
+  "mutants": [
+    {
+      "mutant_id": "T3-no-delete",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_delete_todo1_on_fresh_service": {
+            "setup": {
+              "nodeid": "test_generated.py::test_delete_todo1_on_fresh_service",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_delete_todo1_on_fresh_service",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_delete_todo1_on_fresh_service",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              23,
+              29
+            ]
+          }
+        },
+        "collected": 1,
+        "returncode": 1,
+        "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n______________________ test_delete_todo1_on_fresh_service ______________________\ntest_generated.py:29: in test_delete_todo1_on_fresh_service\n    assert get_resp.status_code == 404, (\nE   AssertionError: Expected 404 on GET /todos/todo1 after deletion, got 200\nE   assert 200 == 404\nE    +  where 200 = <Response [200]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_delete_todo1_on_fresh_service - AssertionError...\n1 failed in 0.13s\n"
+      },
+      "detecting_nodes": [
+        "test_generated.py::test_delete_todo1_on_fresh_service"
+      ]
+    },
+    {
+      "mutant_id": "T3-wrong-status",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_delete_todo1_on_fresh_service": {
+            "setup": {
+              "nodeid": "test_generated.py::test_delete_todo1_on_fresh_service",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_delete_todo1_on_fresh_service",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_delete_todo1_on_fresh_service",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              23
+            ]
+          }
+        },
+        "collected": 1,
+        "returncode": 1,
+        "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n______________________ test_delete_todo1_on_fresh_service ______________________\ntest_generated.py:23: in test_delete_todo1_on_fresh_service\n    assert delete_resp.status_code == 204, (\nE   AssertionError: Expected 204 on DELETE /todos/todo1, got 200\nE   assert 200 == 204\nE    +  where 200 = <Response [200]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_delete_todo1_on_fresh_service - AssertionError...\n1 failed in 0.10s\n"
+      },
+      "detecting_nodes": [
+        "test_generated.py::test_delete_todo1_on_fresh_service"
+      ]
+    }
+  ],
+  "listed_mutants": 2
+}

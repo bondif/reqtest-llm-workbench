@@ -1,0 +1,142 @@
+{
+  "id": "F2-precise-contract-120b-3",
+  "case_id": "F2",
+  "source_sha256": "991e3bf11398c5178cebbd6685f52207b61f92455c30f158d0068a1bb9f47473",
+  "reference": {
+    "status": "captured",
+    "nodes": {
+      "test_generated.py::test_patch_updates_tags_and_preserves_description": {
+        "setup": {
+          "nodeid": "test_generated.py::test_patch_updates_tags_and_preserves_description",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_patch_updates_tags_and_preserves_description",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_patch_updates_tags_and_preserves_description",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          11,
+          22,
+          58,
+          59,
+          60,
+          64,
+          67,
+          73,
+          74
+        ]
+      }
+    },
+    "collected": 1,
+    "returncode": 0,
+    "output": ".                                                                        [100%]\n1 passed in 0.11s\n"
+  },
+  "eligible_nodes": [
+    "test_generated.py::test_patch_updates_tags_and_preserves_description"
+  ],
+  "mutants": [
+    {
+      "mutant_id": "F2-ignore-tags",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_patch_updates_tags_and_preserves_description": {
+            "setup": {
+              "nodeid": "test_generated.py::test_patch_updates_tags_and_preserves_description",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_patch_updates_tags_and_preserves_description",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_patch_updates_tags_and_preserves_description",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              22,
+              58,
+              59,
+              60,
+              64
+            ]
+          }
+        },
+        "collected": 1,
+        "returncode": 1,
+        "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n______________ test_patch_updates_tags_and_preserves_description _______________\ntest_generated.py:64: in test_patch_updates_tags_and_preserves_description\n    assert patched_item[\"tags\"] == new_tags, \"Tags were not updated correctly\"\nE   AssertionError: Tags were not updated correctly\nE   assert [] == ['sale', 'new']\nE     \nE     Right contains 2 more items, first extra item: 'sale'\nE     Use -v to get more diff\n=========================== short test summary info ============================\nFAILED test_generated.py::test_patch_updates_tags_and_preserves_description\n1 failed in 0.12s\n"
+      },
+      "detecting_nodes": [
+        "test_generated.py::test_patch_updates_tags_and_preserves_description"
+      ]
+    },
+    {
+      "mutant_id": "F2-reset-description",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_patch_updates_tags_and_preserves_description": {
+            "setup": {
+              "nodeid": "test_generated.py::test_patch_updates_tags_and_preserves_description",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_patch_updates_tags_and_preserves_description",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_patch_updates_tags_and_preserves_description",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              22,
+              58,
+              59,
+              60,
+              64,
+              67
+            ]
+          }
+        },
+        "collected": 1,
+        "returncode": 1,
+        "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n______________ test_patch_updates_tags_and_preserves_description _______________\ntest_generated.py:67: in test_patch_updates_tags_and_preserves_description\n    assert (\nE   AssertionError: Description was altered by PATCH\nE   assert None == 'The bartenders'\n=========================== short test summary info ============================\nFAILED test_generated.py::test_patch_updates_tags_and_preserves_description\n1 failed in 0.14s\n"
+      },
+      "detecting_nodes": [
+        "test_generated.py::test_patch_updates_tags_and_preserves_description"
+      ]
+    }
+  ],
+  "listed_mutants": 2
+}

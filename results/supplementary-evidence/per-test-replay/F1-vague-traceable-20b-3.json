@@ -1,0 +1,33 @@
+{
+  "id": "F1-vague-traceable-20b-3",
+  "case_id": "F1",
+  "source_sha256": "d3866875015dc0dac49f697280e02f8499dfd756aecb2c2db52f31affc3ffcf6",
+  "reference": {
+    "status": "captured",
+    "nodes": {
+      "test_generated.py::test_partial_update_price_persists_and_preserves_other_fields": {
+        "setup": {
+          "nodeid": "test_generated.py::test_partial_update_price_persists_and_preserves_other_fields",
+          "when": "setup",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": true
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_partial_update_price_persists_and_preserves_other_fields",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": []
+      }
+    },
+    "collected": 1,
+    "returncode": 1,
+    "output": "E                                                                        [100%]\n==================================== ERRORS ====================================\n_ ERROR at setup of test_partial_update_price_persists_and_preserves_other_fields _\ntest_generated.py:18: in existing_item\n    assert response.status_code == 200, f\"Failed to fetch item {item_id}\"\nE   AssertionError: Failed to fetch item existing-item-id\nE   assert 500 == 200\nE    +  where 500 = <Response [500]>.status_code\n=========================== short test summary info ============================\nERROR test_generated.py::test_partial_update_price_persists_and_preserves_other_fields\n1 error in 0.10s\n"
+  },
+  "eligible_nodes": [],
+  "mutants": [],
+  "listed_mutants": 2
+}

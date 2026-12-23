@@ -1,0 +1,42 @@
+{
+  "id": "F2-vague-contract-120b-1",
+  "case_id": "F2",
+  "source_sha256": "d0ea0779b51cbcdfbca030ea30bffde97ec5c41bd1cb632bb78756a6bda1636e",
+  "reference": {
+    "status": "captured",
+    "nodes": {
+      "test_generated.py::test_partial_update_tags_preserves_description": {
+        "setup": {
+          "nodeid": "test_generated.py::test_partial_update_tags_preserves_description",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_partial_update_tags_preserves_description",
+          "when": "call",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": true
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_partial_update_tags_preserves_description",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          11
+        ]
+      }
+    },
+    "collected": 1,
+    "returncode": 1,
+    "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n________________ test_partial_update_tags_preserves_description ________________\ntest_generated.py:58: in test_partial_update_tags_preserves_description\n    original = get_item(existing_item_id)\ntest_generated.py:11: in get_item\n    assert resp.status_code == 200, f\"GET failed: {resp.status_code}\"\nE   AssertionError: GET failed: 500\nE   assert 500 == 200\nE    +  where 500 = <Response [500]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_partial_update_tags_preserves_description - As...\n1 failed in 0.15s\n"
+  },
+  "eligible_nodes": [],
+  "mutants": [],
+  "listed_mutants": 2
+}

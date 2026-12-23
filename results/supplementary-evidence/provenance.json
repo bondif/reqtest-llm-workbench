@@ -1,0 +1,37 @@
+{
+  "public_clone_check": {
+    "date_utc": "2026-12-23",
+    "url": "https://github.com/bondif/reqtest-llm-workbench.git",
+    "head": "2b45e24adce0d9b00756ae10431a35a9336d2fcf",
+    "exploratory_commit": "e7a060ba4cd8bc89adba85430a3bbce698d750d3",
+    "anonymous_https": true,
+    "python": "3.13.14",
+    "prospective_files_verified": 879,
+    "legacy_rebuild": true,
+    "evidence_matrix_inputs_verified": 12,
+    "test_passes": 114,
+    "test_skips": 6
+  },
+  "req2test": {
+    "hub_revision": "ba004b626d9e4e510faa4bf6d05a178b6837d84f",
+    "dataset_doi": "10.57967/hf/9646",
+    "file_sha256": "62fc92bbb1bdefd23eccfd39df4c001879a846f94f72fbfed099611492c5ec81",
+    "file_size": 383871410,
+    "metadata_verified_utc": "2026-12-23"
+  },
+  "raitg": {
+    "version": "v5.0.0",
+    "version_doi": "10.5281/zenodo.22697536",
+    "concept_doi": "10.5281/zenodo.20285103",
+    "source_commit": "aede3cdff9f1050b428610fa3f4ee82c4870c709",
+    "zenodo_file_md5": "3ac1d3b18565537521e844d6f3a7a797",
+    "metadata_verified_utc": "2026-12-23"
+  },
+  "figures": {
+    "mermaid": "11.12.2",
+    "mermaid_js_sha256": "d0830a6c05546e9edb8fe20a8f545f3e0dc7c4c3134d584bad9c13a99d7a71e0",
+    "browser": "Chrome 159.0.8154.59",
+    "pillow": "12.3.0",
+    "both_pngs_identical_to_paper": true
+  }
+}

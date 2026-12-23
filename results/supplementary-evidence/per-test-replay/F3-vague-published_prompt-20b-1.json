@@ -1,0 +1,13 @@
+{
+  "id": "F3-vague-published_prompt-20b-1",
+  "case_id": "F3",
+  "source_sha256": "9d6ae66b40f69757ae862b35fbba8c6225fe430a10b8a1673e6ed12a4f063c67",
+  "reference": {
+    "status": "invalid_source",
+    "nodes": {},
+    "returncode": null
+  },
+  "eligible_nodes": [],
+  "mutants": [],
+  "listed_mutants": 2
+}

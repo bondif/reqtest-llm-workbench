@@ -1,0 +1,33 @@
+{
+  "id": "F1-vague-traceable-120b-1",
+  "case_id": "F1",
+  "source_sha256": "05699f5022ff7672d44dc619eb1ea347647040b1b9347bf9fdcbcd538327a233",
+  "reference": {
+    "status": "captured",
+    "nodes": {
+      "test_generated.py::test_partial_price_update_persists_and_preserves_other_fields": {
+        "setup": {
+          "nodeid": "test_generated.py::test_partial_price_update_persists_and_preserves_other_fields",
+          "when": "setup",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": true
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_partial_price_update_persists_and_preserves_other_fields",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": []
+      }
+    },
+    "collected": 1,
+    "returncode": 1,
+    "output": "E                                                                        [100%]\n==================================== ERRORS ====================================\n_ ERROR at setup of test_partial_price_update_persists_and_preserves_other_fields _\ntest_generated.py:18: in existing_item\n    assert resp.status_code == 200, f\"Pre‑condition failed: item {item_id} not found\"\nE   AssertionError: Pre‑condition failed: item test-item not found\nE   assert 500 == 200\nE    +  where 500 = <Response [500]>.status_code\n=========================== short test summary info ============================\nERROR test_generated.py::test_partial_price_update_persists_and_preserves_other_fields\n1 error in 0.15s\n"
+  },
+  "eligible_nodes": [],
+  "mutants": [],
+  "listed_mutants": 2
+}

@@ -1,0 +1,88 @@
+{
+  "id": "F2-vague-basic-20b-2",
+  "case_id": "F2",
+  "source_sha256": "04eb88669f9f6f9462ccc615d0f082fcda67e262c62a517e1ab4566d66d3b32c",
+  "reference": {
+    "status": "captured",
+    "nodes": {
+      "test_generated.py::test_partial_update_tags_preserves_description": {
+        "setup": {
+          "nodeid": "test_generated.py::test_partial_update_tags_preserves_description",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_partial_update_tags_preserves_description",
+          "when": "call",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_partial_update_tags_preserves_description",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": []
+      },
+      "test_generated.py::test_partial_update_tags_with_empty_list": {
+        "setup": {
+          "nodeid": "test_generated.py::test_partial_update_tags_with_empty_list",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_partial_update_tags_with_empty_list",
+          "when": "call",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_partial_update_tags_with_empty_list",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": []
+      },
+      "test_generated.py::test_partial_update_tags_with_null_description": {
+        "setup": {
+          "nodeid": "test_generated.py::test_partial_update_tags_with_null_description",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_partial_update_tags_with_null_description",
+          "when": "call",
+          "outcome": "skipped",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_partial_update_tags_with_null_description",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": []
+      }
+    },
+    "collected": 3,
+    "returncode": 1,
+    "output": "FFs                                                                      [100%]\n=================================== FAILURES ===================================\n________________ test_partial_update_tags_preserves_description ________________\ntest_generated.py:43: in test_partial_update_tags_preserves_description\n    original_item = get_item(EXISTING_ITEM_ID)\ntest_generated.py:12: in get_item\n    resp.raise_for_status()\n/usr/local/lib/python3.11/site-packages/requests/models.py:1024: in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nE   requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: http://127.0.0.1:8000/items/test-item\n___________________ test_partial_update_tags_with_empty_list ___________________\ntest_generated.py:71: in test_partial_update_tags_with_empty_list\n    original_item = get_item(EXISTING_ITEM_ID)\ntest_generated.py:12: in get_item\n    resp.raise_for_status()\n/usr/local/lib/python3.11/site-packages/requests/models.py:1024: in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nE   requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: http://127.0.0.1:8000/items/test-item\n=========================== short test summary info ============================\nFAILED test_generated.py::test_partial_update_tags_preserves_description - re...\nFAILED test_generated.py::test_partial_update_tags_with_empty_list - requests...\n2 failed, 1 skipped in 0.16s\n"
+  },
+  "eligible_nodes": [],
+  "mutants": [],
+  "listed_mutants": 2
+}

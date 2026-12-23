@@ -1,0 +1,33 @@
+{
+  "id": "A065",
+  "model": "openai/gpt-oss-20b",
+  "timestamp_utc": "2026-12-23T21:18:36.026946+00:00",
+  "prompt_sha256": "16944934db137bfb18831bdff882e93c4173cdfeea2700b8948e297fcf6c09d1",
+  "raw": "{\"reference_status\":\"reference_pass\",\"strict_pass\":true,\"mutant_status\":\"test_failure_other\",\"credit\":null,\"notes\":\"Reference test passed; mutant failed with HTTPError during password update.\"}",
+  "metadata": {
+    "latency_seconds": 1.400198599905707,
+    "usage": {
+      "queue_time": 0.136362431,
+      "prompt_tokens": 1816,
+      "prompt_time": 0.115202697,
+      "completion_tokens": 138,
+      "completion_time": 0.146815116,
+      "total_tokens": 1954,
+      "total_time": 0.262017813,
+      "completion_tokens_details": {
+        "reasoning_tokens": 89
+      }
+    },
+    "finish_reason": "stop",
+    "message_fields": [
+      "content",
+      "reasoning",
+      "role"
+    ],
+    "reasoning_effort": "low",
+    "json_mode": true,
+    "json_schema": false,
+    "estimated_cost_usd": 0.00035840000000000004
+  },
+  "label": null
+}

@@ -1,0 +1,88 @@
+{
+  "id": "F1-vague-basic-120b-2",
+  "case_id": "F1",
+  "source_sha256": "6bc6b029f9df6a213ad81b5106c7ea91f3e7f538f5a5f111007c4b3a56ac9c27",
+  "reference": {
+    "status": "captured",
+    "nodes": {
+      "test_generated.py::test_partial_price_update_preserves_other_fields[1-99.99]": {
+        "setup": {
+          "nodeid": "test_generated.py::test_partial_price_update_preserves_other_fields[1-99.99]",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_partial_price_update_preserves_other_fields[1-99.99]",
+          "when": "call",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_partial_price_update_preserves_other_fields[1-99.99]",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": []
+      },
+      "test_generated.py::test_partial_price_update_preserves_other_fields[2-0.0]": {
+        "setup": {
+          "nodeid": "test_generated.py::test_partial_price_update_preserves_other_fields[2-0.0]",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_partial_price_update_preserves_other_fields[2-0.0]",
+          "when": "call",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_partial_price_update_preserves_other_fields[2-0.0]",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": []
+      },
+      "test_generated.py::test_partial_price_update_preserves_other_fields[3-1234.56]": {
+        "setup": {
+          "nodeid": "test_generated.py::test_partial_price_update_preserves_other_fields[3-1234.56]",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_partial_price_update_preserves_other_fields[3-1234.56]",
+          "when": "call",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_partial_price_update_preserves_other_fields[3-1234.56]",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": []
+      }
+    },
+    "collected": 3,
+    "returncode": 1,
+    "output": "FFF                                                                      [100%]\n=================================== FAILURES ===================================\n__________ test_partial_price_update_preserves_other_fields[1-99.99] ___________\ntest_generated.py:41: in test_partial_price_update_preserves_other_fields\n    original = get_item(item_id)\ntest_generated.py:10: in get_item\n    resp.raise_for_status()\n/usr/local/lib/python3.11/site-packages/requests/models.py:1024: in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nE   requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: http://127.0.0.1:8000/items/1\n___________ test_partial_price_update_preserves_other_fields[2-0.0] ____________\ntest_generated.py:41: in test_partial_price_update_preserves_other_fields\n    original = get_item(item_id)\ntest_generated.py:10: in get_item\n    resp.raise_for_status()\n/usr/local/lib/python3.11/site-packages/requests/models.py:1024: in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nE   requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: http://127.0.0.1:8000/items/2\n_________ test_partial_price_update_preserves_other_fields[3-1234.56] __________\ntest_generated.py:41: in test_partial_price_update_preserves_other_fields\n    original = get_item(item_id)\ntest_generated.py:10: in get_item\n    resp.raise_for_status()\n/usr/local/lib/python3.11/site-packages/requests/models.py:1024: in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nE   requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: http://127.0.0.1:8000/items/3\n=========================== short test summary info ============================\nFAILED test_generated.py::test_partial_price_update_preserves_other_fields[1-99.99]\nFAILED test_generated.py::test_partial_price_update_preserves_other_fields[2-0.0]\nFAILED test_generated.py::test_partial_price_update_preserves_other_fields[3-1234.56]\n3 failed in 0.23s\n"
+  },
+  "eligible_nodes": [],
+  "mutants": [],
+  "listed_mutants": 2
+}

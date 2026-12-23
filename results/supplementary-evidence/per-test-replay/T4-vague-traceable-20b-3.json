@@ -1,0 +1,128 @@
+{
+  "id": "T4-vague-traceable-20b-3",
+  "case_id": "T4",
+  "source_sha256": "436f71501ac94fd5eb048b3c9fa3e5f69dd2ed4947dfa529a8674f7d119c4078",
+  "reference": {
+    "status": "captured",
+    "nodes": {
+      "test_generated.py::test_missing_todo_returns_not_found": {
+        "setup": {
+          "nodeid": "test_generated.py::test_missing_todo_returns_not_found",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_missing_todo_returns_not_found",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_missing_todo_returns_not_found",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          28,
+          32,
+          42
+        ]
+      }
+    },
+    "collected": 1,
+    "returncode": 0,
+    "output": ".                                                                        [100%]\n1 passed in 0.11s\n"
+  },
+  "eligible_nodes": [
+    "test_generated.py::test_missing_todo_returns_not_found"
+  ],
+  "mutants": [
+    {
+      "mutant_id": "T4-wrong-status",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_missing_todo_returns_not_found": {
+            "setup": {
+              "nodeid": "test_generated.py::test_missing_todo_returns_not_found",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_missing_todo_returns_not_found",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_missing_todo_returns_not_found",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              28,
+              32
+            ]
+          }
+        },
+        "collected": 1,
+        "returncode": 1,
+        "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_____________________ test_missing_todo_returns_not_found ______________________\ntest_generated.py:32: in test_missing_todo_returns_not_found\n    assert get_resp.status_code == 404, f\"Expected 404, got {get_resp.status_code}\"\nE   AssertionError: Expected 404, got 400\nE   assert 400 == 404\nE    +  where 400 = <Response [400]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_missing_todo_returns_not_found - AssertionErro...\n1 failed in 0.12s\n"
+      },
+      "detecting_nodes": [
+        "test_generated.py::test_missing_todo_returns_not_found"
+      ]
+    },
+    {
+      "mutant_id": "T4-no-id",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_missing_todo_returns_not_found": {
+            "setup": {
+              "nodeid": "test_generated.py::test_missing_todo_returns_not_found",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_missing_todo_returns_not_found",
+              "when": "call",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_missing_todo_returns_not_found",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              28,
+              32,
+              42
+            ]
+          }
+        },
+        "collected": 1,
+        "returncode": 0,
+        "output": ".                                                                        [100%]\n1 passed in 0.11s\n"
+      },
+      "detecting_nodes": []
+    }
+  ],
+  "listed_mutants": 2
+}

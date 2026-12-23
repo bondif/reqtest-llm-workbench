@@ -1,0 +1,225 @@
+{
+  "id": "T2-vague-traceable-120b-2",
+  "case_id": "T2",
+  "source_sha256": "988bb28233296e78232e1db64764d58f6b44ad3c311f7772cf5883ce65aba09d",
+  "reference": {
+    "status": "captured",
+    "nodes": {
+      "test_generated.py::test_update_persists_without_affecting_others": {
+        "setup": {
+          "nodeid": "test_generated.py::test_update_persists_without_affecting_others",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_update_persists_without_affecting_others",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_update_persists_without_affecting_others",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          18,
+          32,
+          39,
+          62,
+          73,
+          77,
+          82
+        ]
+      },
+      "test_generated.py::test_list_reflects_updates": {
+        "setup": {
+          "nodeid": "test_generated.py::test_list_reflects_updates",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_list_reflects_updates",
+          "when": "call",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_list_reflects_updates",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          25,
+          32,
+          104,
+          106
+        ]
+      }
+    },
+    "collected": 2,
+    "returncode": 1,
+    "output": ".F                                                                       [100%]\n=================================== FAILURES ===================================\n__________________________ test_list_reflects_updates __________________________\ntest_generated.py:106: in test_list_reflects_updates\n    assert id_to_task[todo_ids[1]] == \"initial task 2\", \"Second todo task changed unexpectedly\"\nE   KeyError: 'todo5'\n=========================== short test summary info ============================\nFAILED test_generated.py::test_list_reflects_updates - KeyError: 'todo5'\n1 failed, 1 passed in 0.12s\n"
+  },
+  "eligible_nodes": [
+    "test_generated.py::test_update_persists_without_affecting_others"
+  ],
+  "mutants": [
+    {
+      "mutant_id": "T2-no-store",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_update_persists_without_affecting_others": {
+            "setup": {
+              "nodeid": "test_generated.py::test_update_persists_without_affecting_others",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_update_persists_without_affecting_others",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_update_persists_without_affecting_others",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              18,
+              32,
+              62,
+              73,
+              77
+            ]
+          },
+          "test_generated.py::test_list_reflects_updates": {
+            "setup": {
+              "nodeid": "test_generated.py::test_list_reflects_updates",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_list_reflects_updates",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_list_reflects_updates",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              25,
+              32,
+              104
+            ]
+          }
+        },
+        "collected": 2,
+        "returncode": 1,
+        "output": "FF                                                                       [100%]\n=================================== FAILURES ===================================\n________________ test_update_persists_without_affecting_others _________________\ntest_generated.py:77: in test_update_persists_without_affecting_others\n    assert fetched_updated[\"task\"] == new_task, \"Fetched todo does not reflect updated task\"\nE   AssertionError: Fetched todo does not reflect updated task\nE   assert 'initial task 2' == 'updated task for second todo'\nE     \nE     - updated task for second todo\nE     + initial task 2\n__________________________ test_list_reflects_updates __________________________\ntest_generated.py:104: in test_list_reflects_updates\n    assert id_to_task[todo_ids[0]] == new_task_first, \"List does not show updated task for first todo\"\nE   AssertionError: List does not show updated task for first todo\nE   assert 'initial task 1' == 'first todo new task'\nE     \nE     - first todo new task\nE     + initial task 1\n=========================== short test summary info ============================\nFAILED test_generated.py::test_update_persists_without_affecting_others - Ass...\nFAILED test_generated.py::test_list_reflects_updates - AssertionError: List d...\n2 failed in 0.12s\n"
+      },
+      "detecting_nodes": [
+        "test_generated.py::test_update_persists_without_affecting_others"
+      ]
+    },
+    {
+      "mutant_id": "T2-overwrite-other",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_update_persists_without_affecting_others": {
+            "setup": {
+              "nodeid": "test_generated.py::test_update_persists_without_affecting_others",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_update_persists_without_affecting_others",
+              "when": "call",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_update_persists_without_affecting_others",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              18,
+              32,
+              39,
+              62,
+              73,
+              77,
+              82
+            ]
+          },
+          "test_generated.py::test_list_reflects_updates": {
+            "setup": {
+              "nodeid": "test_generated.py::test_list_reflects_updates",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_list_reflects_updates",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_list_reflects_updates",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              25,
+              32,
+              104,
+              106
+            ]
+          }
+        },
+        "collected": 2,
+        "returncode": 1,
+        "output": ".F                                                                       [100%]\n=================================== FAILURES ===================================\n__________________________ test_list_reflects_updates __________________________\ntest_generated.py:106: in test_list_reflects_updates\n    assert id_to_task[todo_ids[1]] == \"initial task 2\", \"Second todo task changed unexpectedly\"\nE   KeyError: 'todo5'\n=========================== short test summary info ============================\nFAILED test_generated.py::test_list_reflects_updates - KeyError: 'todo5'\n1 failed, 1 passed in 0.14s\n"
+      },
+      "detecting_nodes": []
+    }
+  ],
+  "listed_mutants": 2
+}

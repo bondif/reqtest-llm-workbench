@@ -1,0 +1,127 @@
+{
+  "id": "T4-precise-contract-120b-1",
+  "case_id": "T4",
+  "source_sha256": "81cb83040705dac8f6f7c2d1a9f1cbf85c65f32a87b8794a852b1f46331a6840",
+  "reference": {
+    "status": "captured",
+    "nodes": {
+      "test_generated.py::test_get_nonexistent_todo_returns_404": {
+        "setup": {
+          "nodeid": "test_generated.py::test_get_nonexistent_todo_returns_404",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_get_nonexistent_todo_returns_404",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_get_nonexistent_todo_returns_404",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          25,
+          37
+        ]
+      }
+    },
+    "collected": 1,
+    "returncode": 0,
+    "output": ".                                                                        [100%]\n1 passed in 0.11s\n"
+  },
+  "eligible_nodes": [
+    "test_generated.py::test_get_nonexistent_todo_returns_404"
+  ],
+  "mutants": [
+    {
+      "mutant_id": "T4-wrong-status",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_get_nonexistent_todo_returns_404": {
+            "setup": {
+              "nodeid": "test_generated.py::test_get_nonexistent_todo_returns_404",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_get_nonexistent_todo_returns_404",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_get_nonexistent_todo_returns_404",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              25
+            ]
+          }
+        },
+        "collected": 1,
+        "returncode": 1,
+        "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n____________________ test_get_nonexistent_todo_returns_404 _____________________\ntest_generated.py:25: in test_get_nonexistent_todo_returns_404\n    assert response.status_code == 404, f\"Expected 404, got {response.status_code}\"\nE   AssertionError: Expected 404, got 400\nE   assert 400 == 404\nE    +  where 400 = <Response [400]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_get_nonexistent_todo_returns_404 - AssertionEr...\n1 failed in 0.10s\n"
+      },
+      "detecting_nodes": [
+        "test_generated.py::test_get_nonexistent_todo_returns_404"
+      ]
+    },
+    {
+      "mutant_id": "T4-no-id",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_get_nonexistent_todo_returns_404": {
+            "setup": {
+              "nodeid": "test_generated.py::test_get_nonexistent_todo_returns_404",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_get_nonexistent_todo_returns_404",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_get_nonexistent_todo_returns_404",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              25,
+              37
+            ]
+          }
+        },
+        "collected": 1,
+        "returncode": 1,
+        "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n____________________ test_get_nonexistent_todo_returns_404 _____________________\ntest_generated.py:37: in test_get_nonexistent_todo_returns_404\n    assert todo_id.lower() in payload_str, (\nE   AssertionError: Error payload does not mention missing todo ID 'does-not-exist'. Payload: {'message': 'Missing item'}\nE   assert 'does-not-exist' in \"{'message': 'missing item'}\"\nE    +  where 'does-not-exist' = <built-in method lower of str object at 0x7d9374c92af0>()\nE    +    where <built-in method lower of str object at 0x7d9374c92af0> = 'does-not-exist'.lower\n=========================== short test summary info ============================\nFAILED test_generated.py::test_get_nonexistent_todo_returns_404 - AssertionEr...\n1 failed in 0.15s\n"
+      },
+      "detecting_nodes": [
+        "test_generated.py::test_get_nonexistent_todo_returns_404"
+      ]
+    }
+  ],
+  "listed_mutants": 2
+}

@@ -1,0 +1,136 @@
+{
+  "id": "F1-precise-basic-120b-3",
+  "case_id": "F1",
+  "source_sha256": "9f1b0df831e6a0f30d1f20c737fe8f010c3a5afa8043151bdbb167ce6210a282",
+  "reference": {
+    "status": "captured",
+    "nodes": {
+      "test_generated.py::test_patch_updates_price_without_altering_other_fields": {
+        "setup": {
+          "nodeid": "test_generated.py::test_patch_updates_price_without_altering_other_fields",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_patch_updates_price_without_altering_other_fields",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_patch_updates_price_without_altering_other_fields",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          67,
+          68,
+          70,
+          71,
+          75,
+          76,
+          77,
+          80,
+          81
+        ]
+      }
+    },
+    "collected": 1,
+    "returncode": 0,
+    "output": ".                                                                        [100%]\n1 passed in 0.23s\n"
+  },
+  "eligible_nodes": [
+    "test_generated.py::test_patch_updates_price_without_altering_other_fields"
+  ],
+  "mutants": [
+    {
+      "mutant_id": "F1-ignore-price",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_patch_updates_price_without_altering_other_fields": {
+            "setup": {
+              "nodeid": "test_generated.py::test_patch_updates_price_without_altering_other_fields",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_patch_updates_price_without_altering_other_fields",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_patch_updates_price_without_altering_other_fields",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              67,
+              68
+            ]
+          }
+        },
+        "collected": 1,
+        "returncode": 1,
+        "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n____________ test_patch_updates_price_without_altering_other_fields ____________\ntest_generated.py:68: in test_patch_updates_price_without_altering_other_fields\n    assert patched_item.get(\"price\") == 12.75, \"Price was not updated\"\nE   AssertionError: Price was not updated\nE   assert 62.0 == 12.75\nE    +  where 62.0 = <built-in method get of dict object at 0x720805321080>('price')\nE    +    where <built-in method get of dict object at 0x720805321080> = {'description': 'initial description', 'name': 'Bar', 'price': 62.0, 'tags': ['test'], ...}.get\n=========================== short test summary info ============================\nFAILED test_generated.py::test_patch_updates_price_without_altering_other_fields\n1 failed in 0.20s\n"
+      },
+      "detecting_nodes": [
+        "test_generated.py::test_patch_updates_price_without_altering_other_fields"
+      ]
+    },
+    {
+      "mutant_id": "F1-reset-omitted",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_patch_updates_price_without_altering_other_fields": {
+            "setup": {
+              "nodeid": "test_generated.py::test_patch_updates_price_without_altering_other_fields",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_patch_updates_price_without_altering_other_fields",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_patch_updates_price_without_altering_other_fields",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              67,
+              68,
+              70
+            ]
+          }
+        },
+        "collected": 1,
+        "returncode": 1,
+        "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n____________ test_patch_updates_price_without_altering_other_fields ____________\ntest_generated.py:70: in test_patch_updates_price_without_altering_other_fields\n    assert patched_item.get(\"name\") == \"Bar\", \"Name should remain unchanged\"\nE   AssertionError: Name should remain unchanged\nE   assert None == 'Bar'\nE    +  where None = <built-in method get of dict object at 0x76cba0915540>('name')\nE    +    where <built-in method get of dict object at 0x76cba0915540> = {'description': None, 'name': None, 'price': 12.75, 'tags': [], ...}.get\n=========================== short test summary info ============================\nFAILED test_generated.py::test_patch_updates_price_without_altering_other_fields\n1 failed in 0.23s\n"
+      },
+      "detecting_nodes": [
+        "test_generated.py::test_patch_updates_price_without_altering_other_fields"
+      ]
+    }
+  ],
+  "listed_mutants": 2
+}

@@ -1,0 +1,180 @@
+{
+  "id": "T2-vague-published_prompt-120b-1",
+  "case_id": "T2",
+  "source_sha256": "d760747199ed9f62cce617675a182f993ebf46b96cbbc6b908b8a1689e194baa",
+  "reference": {
+    "status": "captured",
+    "nodes": {
+      "test_generated.py::test_update_todo_persists_without_altering_other_todos": {
+        "setup": {
+          "nodeid": "test_generated.py::test_update_todo_persists_without_altering_other_todos",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_update_todo_persists_without_altering_other_todos",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_update_todo_persists_without_altering_other_todos",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          13,
+          16,
+          17,
+          23,
+          25,
+          27,
+          28,
+          31,
+          38,
+          40,
+          41,
+          51,
+          53,
+          54,
+          95,
+          96,
+          97,
+          106,
+          107,
+          122,
+          123
+        ]
+      }
+    },
+    "collected": 1,
+    "returncode": 0,
+    "output": ".                                                                        [100%]\n1 passed in 0.13s\n"
+  },
+  "eligible_nodes": [
+    "test_generated.py::test_update_todo_persists_without_altering_other_todos"
+  ],
+  "mutants": [
+    {
+      "mutant_id": "T2-no-store",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_update_todo_persists_without_altering_other_todos": {
+            "setup": {
+              "nodeid": "test_generated.py::test_update_todo_persists_without_altering_other_todos",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_update_todo_persists_without_altering_other_todos",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_update_todo_persists_without_altering_other_todos",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              13,
+              16,
+              17,
+              23,
+              25,
+              27,
+              28,
+              31,
+              38,
+              40,
+              41,
+              51,
+              53,
+              54,
+              95,
+              96,
+              97,
+              106
+            ]
+          }
+        },
+        "collected": 1,
+        "returncode": 1,
+        "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n____________ test_update_todo_persists_without_altering_other_todos ____________\ntest_generated.py:106: in test_update_todo_persists_without_altering_other_todos\n    assert fetched_a[\"task\"] == new_task_a, \"Todo A task was not updated\"\nE   AssertionError: Todo A task was not updated\nE   assert 'initial task A' == 'updated task A'\nE     \nE     - updated task A\nE     + initial task A\n=========================== short test summary info ============================\nFAILED test_generated.py::test_update_todo_persists_without_altering_other_todos\n1 failed in 0.13s\n"
+      },
+      "detecting_nodes": [
+        "test_generated.py::test_update_todo_persists_without_altering_other_todos"
+      ]
+    },
+    {
+      "mutant_id": "T2-overwrite-other",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_update_todo_persists_without_altering_other_todos": {
+            "setup": {
+              "nodeid": "test_generated.py::test_update_todo_persists_without_altering_other_todos",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_update_todo_persists_without_altering_other_todos",
+              "when": "call",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_update_todo_persists_without_altering_other_todos",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              13,
+              16,
+              17,
+              23,
+              25,
+              27,
+              28,
+              31,
+              38,
+              40,
+              41,
+              51,
+              53,
+              54,
+              95,
+              96,
+              97,
+              106,
+              107,
+              122,
+              123
+            ]
+          }
+        },
+        "collected": 1,
+        "returncode": 0,
+        "output": ".                                                                        [100%]\n1 passed in 0.16s\n"
+      },
+      "detecting_nodes": []
+    }
+  ],
+  "listed_mutants": 2
+}

@@ -1,0 +1,42 @@
+{
+  "id": "A062",
+  "model": "openai/gpt-oss-120b",
+  "timestamp_utc": "2026-12-23T21:18:50.144947+00:00",
+  "prompt_sha256": "d59f9638dd3ac98217eb78abc954af1920f08c275be88e5536c1b86011633e17",
+  "raw": "{\"reference_status\":\"assertion_failure\",\"strict_pass\":false,\"mutant_status\":null,\"credit\":null,\"notes\":\"The test executed and failed due to an AssertionError (status code 404 not in (401,403)).\"}",
+  "metadata": {
+    "latency_seconds": 1.0505614000139758,
+    "usage": {
+      "queue_time": 0.004827282,
+      "prompt_tokens": 1691,
+      "prompt_time": 0.034429466,
+      "completion_tokens": 91,
+      "completion_time": 0.126441325,
+      "total_tokens": 1782,
+      "total_time": 0.160870791,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 34
+      }
+    },
+    "finish_reason": "stop",
+    "message_fields": [
+      "content",
+      "reasoning",
+      "role"
+    ],
+    "reasoning_effort": "low",
+    "json_mode": true,
+    "json_schema": false,
+    "estimated_cost_usd": 0.0006226399999999999
+  },
+  "label": {
+    "reference_status": "assertion_failure",
+    "strict_pass": false,
+    "mutant_status": null,
+    "credit": null,
+    "notes": "The test executed and failed due to an AssertionError (status code 404 not in (401,403))."
+  }
+}

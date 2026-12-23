@@ -1,0 +1,142 @@
+{
+  "id": "F3-precise-contract-120b-3",
+  "case_id": "F3",
+  "source_sha256": "c1b01c6f9cc727c44b2e642d7685d6ba7805047f8ef2245bb8b8194b76a4985f",
+  "reference": {
+    "status": "captured",
+    "nodes": {
+      "test_generated.py::test_patch_description_to_null_and_verify_persistence": {
+        "setup": {
+          "nodeid": "test_generated.py::test_patch_description_to_null_and_verify_persistence",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_patch_description_to_null_and_verify_persistence",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_patch_description_to_null_and_verify_persistence",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          17,
+          20,
+          21,
+          27,
+          32,
+          33,
+          36,
+          37,
+          42,
+          44,
+          46
+        ]
+      }
+    },
+    "collected": 1,
+    "returncode": 0,
+    "output": ".                                                                        [100%]\n1 passed in 0.11s\n"
+  },
+  "eligible_nodes": [
+    "test_generated.py::test_patch_description_to_null_and_verify_persistence"
+  ],
+  "mutants": [
+    {
+      "mutant_id": "F3-ignore-null",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_patch_description_to_null_and_verify_persistence": {
+            "setup": {
+              "nodeid": "test_generated.py::test_patch_description_to_null_and_verify_persistence",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_patch_description_to_null_and_verify_persistence",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_patch_description_to_null_and_verify_persistence",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              17,
+              20,
+              21
+            ]
+          }
+        },
+        "collected": 1,
+        "returncode": 1,
+        "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n____________ test_patch_description_to_null_and_verify_persistence _____________\ntest_generated.py:21: in test_patch_description_to_null_and_verify_persistence\n    assert data[\"description\"] is None, \"Description was not set to null in PATCH response\"\nE   AssertionError: Description was not set to null in PATCH response\nE   assert 'The bartenders' is None\n=========================== short test summary info ============================\nFAILED test_generated.py::test_patch_description_to_null_and_verify_persistence\n1 failed in 0.12s\n"
+      },
+      "detecting_nodes": [
+        "test_generated.py::test_patch_description_to_null_and_verify_persistence"
+      ]
+    },
+    {
+      "mutant_id": "F3-reset-name",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_patch_description_to_null_and_verify_persistence": {
+            "setup": {
+              "nodeid": "test_generated.py::test_patch_description_to_null_and_verify_persistence",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_patch_description_to_null_and_verify_persistence",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_patch_description_to_null_and_verify_persistence",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              17,
+              20,
+              21,
+              27,
+              32,
+              33
+            ]
+          }
+        },
+        "collected": 1,
+        "returncode": 1,
+        "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n____________ test_patch_description_to_null_and_verify_persistence _____________\ntest_generated.py:33: in test_patch_description_to_null_and_verify_persistence\n    assert item[\"name\"] is not None, \"Item name should not be null after PATCH\"\nE   AssertionError: Item name should not be null after PATCH\nE   assert None is not None\n=========================== short test summary info ============================\nFAILED test_generated.py::test_patch_description_to_null_and_verify_persistence\n1 failed in 0.16s\n"
+      },
+      "detecting_nodes": [
+        "test_generated.py::test_patch_description_to_null_and_verify_persistence"
+      ]
+    }
+  ],
+  "listed_mutants": 2
+}

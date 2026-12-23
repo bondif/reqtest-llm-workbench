@@ -1,0 +1,42 @@
+{
+  "id": "A043",
+  "model": "openai/gpt-oss-20b",
+  "timestamp_utc": "2026-12-23T21:19:34.572542+00:00",
+  "prompt_sha256": "02e01ad04cf090cb058b45b14a6a71000081125283dd7d2445925115c696bc9e",
+  "raw": "{\"reference_status\":\"reference_pass\",\"strict_pass\":true,\"mutant_status\":\"assertion_failure\",\"credit\":true,\"notes\":\"Mutant fails due to mismatched email in profile response.\"}",
+  "metadata": {
+    "latency_seconds": 0.8292651000665501,
+    "usage": {
+      "queue_time": 0.016380233,
+      "prompt_tokens": 1387,
+      "prompt_time": 0.069091241,
+      "completion_tokens": 81,
+      "completion_time": 0.089516533,
+      "total_tokens": 1468,
+      "total_time": 0.158607774,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 33
+      }
+    },
+    "finish_reason": "stop",
+    "message_fields": [
+      "content",
+      "reasoning",
+      "role"
+    ],
+    "reasoning_effort": "low",
+    "json_mode": true,
+    "json_schema": false,
+    "estimated_cost_usd": 0.00026495000000000007
+  },
+  "label": {
+    "reference_status": "reference_pass",
+    "strict_pass": true,
+    "mutant_status": "assertion_failure",
+    "credit": true,
+    "notes": "Mutant fails due to mismatched email in profile response."
+  }
+}

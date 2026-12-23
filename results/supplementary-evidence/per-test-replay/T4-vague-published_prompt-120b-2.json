@@ -1,0 +1,43 @@
+{
+  "id": "T4-vague-published_prompt-120b-2",
+  "case_id": "T4",
+  "source_sha256": "1a6688615e10dc8a84992fea97a1fbeb92d5ee1d029987bb719a2912576ece09",
+  "reference": {
+    "status": "captured",
+    "nodes": {
+      "test_generated.py::test_get_missing_todo_returns_not_found": {
+        "setup": {
+          "nodeid": "test_generated.py::test_get_missing_todo_returns_not_found",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_get_missing_todo_returns_not_found",
+          "when": "call",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": true
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_get_missing_todo_returns_not_found",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          18,
+          27
+        ]
+      }
+    },
+    "collected": 1,
+    "returncode": 1,
+    "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n___________________ test_get_missing_todo_returns_not_found ____________________\ntest_generated.py:27: in test_get_missing_todo_returns_not_found\n    assert any(\nE   AssertionError: Response JSON does not identify missing todo ID: {'message': \"Todo todo_not_exist_12345 doesn't exist\"}\nE   assert False\nE    +  where False = any(<generator object test_get_missing_todo_returns_not_found.<locals>.<genexpr> at 0x7f82ca1e4f40>)\n=========================== short test summary info ============================\nFAILED test_generated.py::test_get_missing_todo_returns_not_found - Assertion...\n1 failed in 0.15s\n"
+  },
+  "eligible_nodes": [],
+  "mutants": [],
+  "listed_mutants": 2
+}

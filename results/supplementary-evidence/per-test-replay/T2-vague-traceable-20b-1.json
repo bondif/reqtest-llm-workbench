@@ -1,0 +1,33 @@
+{
+  "id": "T2-vague-traceable-20b-1",
+  "case_id": "T2",
+  "source_sha256": "e82d9871c448217a49b1db0f5fbd07c374479384aadc42a1d937004999de6e1f",
+  "reference": {
+    "status": "captured",
+    "nodes": {
+      "test_generated.py::test_update_persists_change_without_affecting_others": {
+        "setup": {
+          "nodeid": "test_generated.py::test_update_persists_change_without_affecting_others",
+          "when": "setup",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_update_persists_change_without_affecting_others",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": []
+      }
+    },
+    "collected": 1,
+    "returncode": 1,
+    "output": "E                                                                        [100%]\n==================================== ERRORS ====================================\n____ ERROR at setup of test_update_persists_change_without_affecting_others ____\ntest_generated.py:59: in initial_todos\n    ids.append(todo[\"id\"])\nE   KeyError: 'id'\n=========================== short test summary info ============================\nERROR test_generated.py::test_update_persists_change_without_affecting_others\n1 error in 0.11s\n"
+  },
+  "eligible_nodes": [],
+  "mutants": [],
+  "listed_mutants": 2
+}

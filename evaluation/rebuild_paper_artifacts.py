@@ -1,0 +1,141 @@
+"""Regenerate the paper's table rows and Mermaid diagram sources from archived data."""
+from __future__ import annotations
+import argparse
+import hashlib
+import json
+from pathlib import Path
+
+ROOT=Path(__file__).resolve().parents[1]
+RESULTS=ROOT/"results"
+DIAGRAMS=ROOT/"evaluation/prospective/diagrams"
+
+def load(path):
+    return json.loads(path.read_text(encoding="utf-8"))
+
+def line(values):
+    return " & ".join(map(str,values))+r" \\"
+
+def save(path, rows):
+    path.write_text("\n".join(rows)+"\n",encoding="utf-8",newline="\n")
+
+def main():
+    p=argparse.ArgumentParser()
+    p.add_argument("--out",type=Path,required=True)
+    args=p.parse_args()
+    out=args.out
+    out.mkdir(parents=True,exist_ok=True)
+    legacy=load(RESULTS/"legacy-diagnostic-audit.json")
+    configs=[
+        ("fastapi-unscored-40","reqtest_traceable20","FastAPI precise","Traceable"),
+        ("fastapi-unscored-40","reqtest_contract20","","Contract"),
+        ("fastapi-unscored-40","golden_tests","","Ref."),
+        *[(f"fastapi-adapted-v{v}","adapted_prompt","",f"Adapted prompt {v-3}") for v in (4,5,6)],
+        ("nestjs-holdout-18","reqtest_traceable20","NestJS","Traceable"),
+        ("nestjs-holdout-18","reqtest_contract20","","Contract"),
+        ("todoapp-14","reqtest_traceable20","TodoApp","Traceable"),
+        ("todoapp-14","reqtest_contract20","","Contract"),
+        ("todoapp-14","golden_tests","","Ref."),
+        ("fastapi-vague-22","traceable","FastAPI less explicit","Traceable"),
+        ("fastapi-vague-22","contract","","Contract"),
+        ("fastapi-vague-22","apitestgenie-prompt","","Adapted prompt"),
+        ("fastapi-vague-22","golden","","Ref."),
+    ]
+    table1=[]
+    for study,arm,name,condition in configs:
+        s=legacy[study][arm]["summary"]
+        table1.append(line([name,condition,s["n"],s["syntax"],f'{s["official_pass"]} / {s["strict_pass"]}',
+                            f'{s["official_kills"]} / {s["assertion_kills"]}',f'{s["mean_official"]*100:.2f}'+r"\%"]))
+    save(out/"table1-legacy-rows.tex",table1)
+    structural=load(RESULTS/"req2test-expanded-summary.json")
+    table2=[]
+    for model, comparisons in (("120B",structural["languages"]),
+                               ("20B",structural["additional_model_replication"]["languages"])):
+        for language in ("java","php"):
+            comparison=comparisons[language]
+            entries=[]
+            for metric in ("reference_token_f1","evidence_support"):
+                a,b=[comparison["methods"][condition]["summary"][metric]*100
+                     for condition in ("traceable","rag")]
+                contrast=comparison["paired_differences"][metric]
+                difference=contrast["mean_difference_b_minus_a"]*100
+                lo,hi=[v*100 for v in contrast["bootstrap_95_ci"]]
+                entries.extend([f"{a:.2f} / {b:.2f}",f"${difference:+.2f}\\ [{lo:.2f},{hi:.2f}]$"])
+            table2.append(line([model,language.upper() if language=="php" else "Java",*entries]))
+    save(out/"table2-structural-rows.tex",table2)
+    table3=[]
+    table4=[]
+    for folder,model,score_key in (("raitg-four-service-comparison","20B","equal_service_mean_requirement_mutant_score"),
+                                   ("raitg-four-service-120b","120B","equal_service_requirement_mutant_score")):
+        data=load(RESULTS/folder/"analysis.json")["arm_summaries"]
+        for n,(key,label) in enumerate((("reqtest_traceable","ReqTest traceable"),("raitg_gptoss_reqonly","RAITG requirement"),
+                              ("raitg_gptoss_full","RAITG source"),("raitg_published_reqonly","Published requirement"),
+                              ("raitg_published_full","Published source"))):
+            row=data[key]
+            table3.append(line([model if n==0 else "",label,f'{row["equal_service_valid_rate"]*100:.2f}',f'{row[score_key]*100:.2f}']))
+        for service,label in (("fastapi-task-manager","Task Manager"),
+                              ("fastapi-restful","FastAPI-restful"),("httpbin","httpbin"),("flaskr","Flaskr")):
+            entries=[]
+            for key in ("reqtest_traceable","raitg_gptoss_reqonly","raitg_gptoss_full",
+                        "raitg_published_reqonly","raitg_published_full"):
+                row=data[key][service]
+                entries.append(f'{row["valid"]}/{row["requirements"]}; {row["mean_requirement_mutant_score"]*100:.2f}')
+            table4.append(line([model,label,*entries]))
+    save(out/"table3-raitg-rows.tex",table3)
+    save(out/"table4-raitg-services-rows.tex",table4)
+    primary=load(RESULTS/"prospective-diagnostic/summary.json")
+    cells={(c["model"],c["wording"],c["strategy"]):c for c in primary["cells"]}
+    table5=[]
+    for model in ("20b","120b"):
+        for wording,label in (("precise","Precise"),("vague","Less explicit")):
+            entries=[]
+            for condition in ("published_prompt","basic","traceable","contract"):
+                c=cells[f"openai/gpt-oss-{model}",wording,condition]
+                entries.append(f'{c["strict"]} / {c["score"]*100:.2f}')
+            table5.append(line([model.upper(),label,*entries]))
+    save(out/"table5-prospective-rows.tex",table5)
+    cluster=load(RESULTS/"supplementary-evidence/cluster-sensitivity.json")
+    table6=[]
+    for key,label in (
+        ("published_prompt_minus_basic","Published prompt minus basic"),
+        ("traceable_minus_basic","Traceable minus basic"),
+        ("contract_minus_basic","Contract minus basic"),
+        ("traceable_minus_published_prompt","Traceable minus published prompt"),
+        ("contract_minus_published_prompt","Contract minus published prompt"),
+        ("contract_minus_traceable","Contract minus traceable"),
+        ("precise_minus_vague","Precise minus less explicit"),
+        ("120b_minus_20b","120B minus 20B")):
+        row=cluster["contrasts"][key]
+        lo,hi=[v*100 for v in row["leave_one_out_range"]]
+        table6.append(line([label,f'{row["difference"]*100:.2f}',f'{row["p_exact"]:.5f}',
+                            f'{row["p_holm"]:.3f}',f"$[{lo:.2f},{hi:.2f}]$"]))
+    save(out/"table6-sensitivity-rows.tex",table6)
+    # Fig. 1 is the protocol schema. Fig. 2 derives all counts from the archive.
+    save(out/"reqtest-diagnostic-workflow.mmd",(DIAGRAMS/"reqtest-diagnostic-workflow.mmd").read_text(encoding="utf-8-sig").splitlines())
+    s=primary["total"]
+    statuses=s["status"]
+    assert sum(statuses.values())==s["planned"]
+    assert s["syntax"]==s["structure_and_test"]
+    assert statuses["syntax_error"]==s["planned"]-s["syntax"]
+    assert statuses["reference_pass"]==s["strict"]
+    assert sum(n for name,n in statuses.items() if name not in {"reference_pass","syntax_error"})==s["syntax"]-s["strict"]
+    values=[s["planned"],s["syntax"],s["planned"]-s["syntax"],s["strict"],s["syntax"]-s["strict"],s["full"],s["positive"]-s["full"]]
+    figure2=f'''flowchart LR
+    A["{values[0]} suites<br/>planned and returned"] --> B["{values[1]} valid Python<br/>with assertion sites"]
+    A --> X["{values[2]} syntax failure"]
+    B --> C["{values[3]} strict passes<br/>all with observed asserts"]
+    B --> Y["{values[4]} reference failures"]
+    C --> D["{values[5]} suites<br/>both mutants"]
+    C --> E["{values[6]} suites<br/>one mutant"]
+    classDef neutral fill:#E8EEF6,stroke:#52677E,color:#1B3248;
+    classDef pass fill:#E4F0E8,stroke:#588265,color:#173D28;
+    classDef fail fill:#FAECE8,stroke:#A85B49,color:#722F1F;
+    class A,B neutral;
+    class C,D,E pass;
+    class X,Y fail;'''
+    save(out/"reqtest-diagnostic-results.mmd",figure2.splitlines())
+    assert figure2.strip()==(DIAGRAMS/"reqtest-diagnostic-results.mmd").read_text(encoding="utf-8-sig").strip()
+    paths=sorted(out.glob("*.tex"))+sorted(out.glob("*.mmd"))
+    save(out/"source-SHA256SUMS",[f"{hashlib.sha256(f.read_bytes()).hexdigest()}  {f.name}" for f in paths])
+    print("Generated table rows and diagram source in",out)
+
+if __name__=="__main__":main()

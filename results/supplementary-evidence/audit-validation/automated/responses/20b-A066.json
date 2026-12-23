@@ -1,0 +1,42 @@
+{
+  "id": "A066",
+  "model": "openai/gpt-oss-20b",
+  "timestamp_utc": "2026-12-23T21:18:00.410137+00:00",
+  "prompt_sha256": "db6005693545e536dc2f7dcbba230b078ef13faf143d2a03fb174eb0ca69d142",
+  "raw": "{\"reference_status\":\"reference_pass\",\"strict_pass\":true,\"mutant_status\":null,\"credit\":null,\"notes\":\"All tests passed with zero failures.\"}",
+  "metadata": {
+    "latency_seconds": 0.9774058000184596,
+    "usage": {
+      "queue_time": 0.015353932,
+      "prompt_tokens": 1401,
+      "prompt_time": 0.120171815,
+      "completion_tokens": 78,
+      "completion_time": 0.081305875,
+      "total_tokens": 1479,
+      "total_time": 0.20147769,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 37
+      }
+    },
+    "finish_reason": "stop",
+    "message_fields": [
+      "content",
+      "reasoning",
+      "role"
+    ],
+    "reasoning_effort": "low",
+    "json_mode": true,
+    "json_schema": false,
+    "estimated_cost_usd": 0.00026625
+  },
+  "label": {
+    "reference_status": "reference_pass",
+    "strict_pass": true,
+    "mutant_status": null,
+    "credit": null,
+    "notes": "All tests passed with zero failures."
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "T3-vague-published_prompt-20b-1",
+  "case_id": "T3",
+  "source_sha256": "f657a8d1f7e729f10a50ad93dc7ee15c09af682d8e0a58a5b6e3fb8cef85e7b7",
+  "reference": {
+    "status": "captured",
+    "nodes": {
+      "test_generated.py::test_delete_existing_todo_removes_from_retrieval_and_collection": {
+        "setup": {
+          "nodeid": "test_generated.py::test_delete_existing_todo_removes_from_retrieval_and_collection",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_delete_existing_todo_removes_from_retrieval_and_collection",
+          "when": "call",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": true
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_delete_existing_todo_removes_from_retrieval_and_collection",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          14,
+          16,
+          17,
+          18,
+          22,
+          24,
+          27,
+          29,
+          33,
+          34,
+          38,
+          39
+        ]
+      }
+    },
+    "collected": 1,
+    "returncode": 1,
+    "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_______ test_delete_existing_todo_removes_from_retrieval_and_collection ________\ntest_generated.py:39: in test_delete_existing_todo_removes_from_retrieval_and_collection\n    assert get_resp.content == b\"\", \"GET after delete should return empty body\"\nE   AssertionError: GET after delete should return empty body\nE   assert b'{\"message\":.../todos/ ?\"}\\n' == b''\nE     \nE     Use -v to get more diff\n=========================== short test summary info ============================\nFAILED test_generated.py::test_delete_existing_todo_removes_from_retrieval_and_collection\n1 failed in 0.19s\n"
+  },
+  "eligible_nodes": [],
+  "mutants": [],
+  "listed_mutants": 2
+}

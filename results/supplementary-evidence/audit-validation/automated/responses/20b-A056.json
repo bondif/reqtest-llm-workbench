@@ -1,0 +1,42 @@
+{
+  "id": "A056",
+  "model": "openai/gpt-oss-20b",
+  "timestamp_utc": "2026-12-23T21:18:13.362603+00:00",
+  "prompt_sha256": "f5370bbe68696364a4416a9e7cc2aac0e439487d85156ef43c7ecdc1cd78e27a",
+  "raw": "{\"reference_status\":\"reference_pass\",\"strict_pass\":true,\"mutant_status\":\"assertion_failure\",\"credit\":true,\"notes\":\"Mutant fails due to 400 status on GET, matching assertion_failure.\"}",
+  "metadata": {
+    "latency_seconds": 0.9106193999759853,
+    "usage": {
+      "queue_time": 0.015745974,
+      "prompt_tokens": 1570,
+      "prompt_time": 0.082920806,
+      "completion_tokens": 78,
+      "completion_time": 0.08441704,
+      "total_tokens": 1648,
+      "total_time": 0.167337846,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 27
+      }
+    },
+    "finish_reason": "stop",
+    "message_fields": [
+      "content",
+      "reasoning",
+      "role"
+    ],
+    "reasoning_effort": "low",
+    "json_mode": true,
+    "json_schema": false,
+    "estimated_cost_usd": 0.00029498
+  },
+  "label": {
+    "reference_status": "reference_pass",
+    "strict_pass": true,
+    "mutant_status": "assertion_failure",
+    "credit": true,
+    "notes": "Mutant fails due to 400 status on GET, matching assertion_failure."
+  }
+}

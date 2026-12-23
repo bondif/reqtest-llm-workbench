@@ -1,0 +1,213 @@
+{
+  "id": "T2-precise-basic-20b-3",
+  "case_id": "T2",
+  "source_sha256": "8f1d6f36dda8f5907c7e35b1d6792ed4a5ef99f7629c2678d1cb5ab3eba5c13e",
+  "reference": {
+    "status": "captured",
+    "nodes": {
+      "test_generated.py::test_put_updates_todo1": {
+        "setup": {
+          "nodeid": "test_generated.py::test_put_updates_todo1",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_put_updates_todo1",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_put_updates_todo1",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          16,
+          18,
+          23,
+          25
+        ]
+      },
+      "test_generated.py::test_todo2_still_initial": {
+        "setup": {
+          "nodeid": "test_generated.py::test_todo2_still_initial",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_todo2_still_initial",
+          "when": "call",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": true
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_todo2_still_initial",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          31,
+          36
+        ]
+      }
+    },
+    "collected": 2,
+    "returncode": 1,
+    "output": ".F                                                                       [100%]\n=================================== FAILURES ===================================\n___________________________ test_todo2_still_initial ___________________________\ntest_generated.py:36: in test_todo2_still_initial\n    assert get_json.get(\"task\") == expected_initial_task, (\nE   AssertionError: todo2 task changed unexpectedly: ?????\nE   assert '?????' == 'Initial task for todo2'\nE     \nE     - Initial task for todo2\nE     + ?????\n=========================== short test summary info ============================\nFAILED test_generated.py::test_todo2_still_initial - AssertionError: todo2 ta...\n1 failed, 1 passed in 0.14s\n"
+  },
+  "eligible_nodes": [
+    "test_generated.py::test_put_updates_todo1"
+  ],
+  "mutants": [
+    {
+      "mutant_id": "T2-no-store",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_put_updates_todo1": {
+            "setup": {
+              "nodeid": "test_generated.py::test_put_updates_todo1",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_put_updates_todo1",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_put_updates_todo1",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              16,
+              18,
+              23,
+              25
+            ]
+          },
+          "test_generated.py::test_todo2_still_initial": {
+            "setup": {
+              "nodeid": "test_generated.py::test_todo2_still_initial",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_todo2_still_initial",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_todo2_still_initial",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              31,
+              36
+            ]
+          }
+        },
+        "collected": 2,
+        "returncode": 1,
+        "output": "FF                                                                       [100%]\n=================================== FAILURES ===================================\n____________________________ test_put_updates_todo1 ____________________________\ntest_generated.py:25: in test_put_updates_todo1\n    assert get_json.get(\"task\") == \"Review budget\", \"GET did not return updated task\"\nE   AssertionError: GET did not return updated task\nE   assert 'build an API' == 'Review budget'\nE     \nE     - Review budget\nE     + build an API\n___________________________ test_todo2_still_initial ___________________________\ntest_generated.py:36: in test_todo2_still_initial\n    assert get_json.get(\"task\") == expected_initial_task, (\nE   AssertionError: todo2 task changed unexpectedly: ?????\nE   assert '?????' == 'Initial task for todo2'\nE     \nE     - Initial task for todo2\nE     + ?????\n=========================== short test summary info ============================\nFAILED test_generated.py::test_put_updates_todo1 - AssertionError: GET did no...\nFAILED test_generated.py::test_todo2_still_initial - AssertionError: todo2 ta...\n2 failed in 0.17s\n"
+      },
+      "detecting_nodes": [
+        "test_generated.py::test_put_updates_todo1"
+      ]
+    },
+    {
+      "mutant_id": "T2-overwrite-other",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_put_updates_todo1": {
+            "setup": {
+              "nodeid": "test_generated.py::test_put_updates_todo1",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_put_updates_todo1",
+              "when": "call",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_put_updates_todo1",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              16,
+              18,
+              23,
+              25
+            ]
+          },
+          "test_generated.py::test_todo2_still_initial": {
+            "setup": {
+              "nodeid": "test_generated.py::test_todo2_still_initial",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_todo2_still_initial",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_todo2_still_initial",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              31,
+              36
+            ]
+          }
+        },
+        "collected": 2,
+        "returncode": 1,
+        "output": ".F                                                                       [100%]\n=================================== FAILURES ===================================\n___________________________ test_todo2_still_initial ___________________________\ntest_generated.py:36: in test_todo2_still_initial\n    assert get_json.get(\"task\") == expected_initial_task, (\nE   AssertionError: todo2 task changed unexpectedly: Review budget\nE   assert 'Review budget' == 'Initial task for todo2'\nE     \nE     - Initial task for todo2\nE     + Review budget\n=========================== short test summary info ============================\nFAILED test_generated.py::test_todo2_still_initial - AssertionError: todo2 ta...\n1 failed, 1 passed in 0.15s\n"
+      },
+      "detecting_nodes": []
+    }
+  ],
+  "listed_mutants": 2
+}

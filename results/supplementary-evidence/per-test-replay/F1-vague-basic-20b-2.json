@@ -1,0 +1,129 @@
+{
+  "id": "F1-vague-basic-20b-2",
+  "case_id": "F1",
+  "source_sha256": "9ba29db43a80176bd7ffdf908ae2ef77fa8631c23859d0e21febeaa1ab6a0cca",
+  "reference": {
+    "status": "captured",
+    "nodes": {
+      "test_generated.py::test_partial_update_price_preserves_other_fields": {
+        "setup": {
+          "nodeid": "test_generated.py::test_partial_update_price_preserves_other_fields",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_partial_update_price_preserves_other_fields",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_partial_update_price_preserves_other_fields",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          50,
+          56,
+          60,
+          64
+        ]
+      }
+    },
+    "collected": 1,
+    "returncode": 0,
+    "output": ".                                                                        [100%]\n1 passed in 0.08s\n"
+  },
+  "eligible_nodes": [
+    "test_generated.py::test_partial_update_price_preserves_other_fields"
+  ],
+  "mutants": [
+    {
+      "mutant_id": "F1-ignore-price",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_partial_update_price_preserves_other_fields": {
+            "setup": {
+              "nodeid": "test_generated.py::test_partial_update_price_preserves_other_fields",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_partial_update_price_preserves_other_fields",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_partial_update_price_preserves_other_fields",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              50
+            ]
+          }
+        },
+        "collected": 1,
+        "returncode": 1,
+        "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_______________ test_partial_update_price_preserves_other_fields _______________\ntest_generated.py:50: in test_partial_update_price_preserves_other_fields\n    assert patched[\"price\"] == new_price, \"Price was not updated correctly\"\nE   AssertionError: Price was not updated correctly\nE   assert 50.2 == 51.43\n=========================== short test summary info ============================\nFAILED test_generated.py::test_partial_update_price_preserves_other_fields - ...\n1 failed in 0.19s\n"
+      },
+      "detecting_nodes": [
+        "test_generated.py::test_partial_update_price_preserves_other_fields"
+      ]
+    },
+    {
+      "mutant_id": "F1-reset-omitted",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_partial_update_price_preserves_other_fields": {
+            "setup": {
+              "nodeid": "test_generated.py::test_partial_update_price_preserves_other_fields",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_partial_update_price_preserves_other_fields",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_partial_update_price_preserves_other_fields",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              50,
+              56
+            ]
+          }
+        },
+        "collected": 1,
+        "returncode": 1,
+        "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_______________ test_partial_update_price_preserves_other_fields _______________\ntest_generated.py:56: in test_partial_update_price_preserves_other_fields\n    assert patched[key] == original[key], f\"Field '{key}' was altered during patch\"\nE   AssertionError: Field 'name' was altered during patch\nE   assert None == 'Foo'\n=========================== short test summary info ============================\nFAILED test_generated.py::test_partial_update_price_preserves_other_fields - ...\n1 failed in 0.15s\n"
+      },
+      "detecting_nodes": [
+        "test_generated.py::test_partial_update_price_preserves_other_fields"
+      ]
+    }
+  ],
+  "listed_mutants": 2
+}

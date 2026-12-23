@@ -1,0 +1,42 @@
+{
+  "id": "A063",
+  "model": "openai/gpt-oss-20b",
+  "timestamp_utc": "2026-12-23T21:19:35.430148+00:00",
+  "prompt_sha256": "09db8a6a8873ab2f1365bf0ed54127896ee5675e5dad2c891807e5a98762f34b",
+  "raw": "{\"reference_status\":\"test_failure_other\",\"strict_pass\":false,\"mutant_status\":null,\"credit\":null,\"notes\":\"Test failed with HTTPError 404 during user registration.\"}",
+  "metadata": {
+    "latency_seconds": 0.975321999983862,
+    "usage": {
+      "queue_time": 0.016228092,
+      "prompt_tokens": 1755,
+      "prompt_time": 0.134024594,
+      "completion_tokens": 103,
+      "completion_time": 0.111241413,
+      "total_tokens": 1858,
+      "total_time": 0.245266007,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 57
+      }
+    },
+    "finish_reason": "stop",
+    "message_fields": [
+      "content",
+      "reasoning",
+      "role"
+    ],
+    "reasoning_effort": "low",
+    "json_mode": true,
+    "json_schema": false,
+    "estimated_cost_usd": 0.00033543
+  },
+  "label": {
+    "reference_status": "test_failure_other",
+    "strict_pass": false,
+    "mutant_status": null,
+    "credit": null,
+    "notes": "Test failed with HTTPError 404 during user registration."
+  }
+}

@@ -1,0 +1,230 @@
+{
+  "id": "F1-precise-basic-120b-2",
+  "case_id": "F1",
+  "source_sha256": "b105b6124e73df81f29a3fe847f319ffa15999efa24925b9f2107e194dfd46b9",
+  "reference": {
+    "status": "captured",
+    "nodes": {
+      "test_generated.py::test_patch_item_updates_price_without_altering_other_fields": {
+        "setup": {
+          "nodeid": "test_generated.py::test_patch_item_updates_price_without_altering_other_fields",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_patch_item_updates_price_without_altering_other_fields",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_patch_item_updates_price_without_altering_other_fields",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          38,
+          42,
+          43,
+          44,
+          56,
+          60,
+          61,
+          62,
+          66,
+          69,
+          70,
+          71
+        ]
+      },
+      "test_generated.py::test_patch_item_with_extra_fields_is_ignored": {
+        "setup": {
+          "nodeid": "test_generated.py::test_patch_item_with_extra_fields_is_ignored",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_patch_item_with_extra_fields_is_ignored",
+          "when": "call",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": true
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_patch_item_with_extra_fields_is_ignored",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          89,
+          93,
+          94
+        ]
+      }
+    },
+    "collected": 2,
+    "returncode": 1,
+    "output": ".F                                                                       [100%]\n=================================== FAILURES ===================================\n_________________ test_patch_item_with_extra_fields_is_ignored _________________\ntest_generated.py:94: in test_patch_item_with_extra_fields_is_ignored\n    assert \"description\" not in result\nE   AssertionError: assert 'description' not in {'description': 'should be ignored', 'name': 'Bar', 'price': 15.0, 'tags': [], ...}\n=========================== short test summary info ============================\nFAILED test_generated.py::test_patch_item_with_extra_fields_is_ignored - Asse...\n1 failed, 1 passed in 0.16s\n"
+  },
+  "eligible_nodes": [
+    "test_generated.py::test_patch_item_updates_price_without_altering_other_fields"
+  ],
+  "mutants": [
+    {
+      "mutant_id": "F1-ignore-price",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_patch_item_updates_price_without_altering_other_fields": {
+            "setup": {
+              "nodeid": "test_generated.py::test_patch_item_updates_price_without_altering_other_fields",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_patch_item_updates_price_without_altering_other_fields",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_patch_item_updates_price_without_altering_other_fields",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              38,
+              42,
+              43,
+              44,
+              56,
+              60
+            ]
+          },
+          "test_generated.py::test_patch_item_with_extra_fields_is_ignored": {
+            "setup": {
+              "nodeid": "test_generated.py::test_patch_item_with_extra_fields_is_ignored",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_patch_item_with_extra_fields_is_ignored",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_patch_item_with_extra_fields_is_ignored",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              89,
+              93
+            ]
+          }
+        },
+        "collected": 2,
+        "returncode": 1,
+        "output": "FF                                                                       [100%]\n=================================== FAILURES ===================================\n_________ test_patch_item_updates_price_without_altering_other_fields __________\ntest_generated.py:60: in test_patch_item_updates_price_without_altering_other_fields\n    assert patched_item[\"price\"] == pytest.approx(new_price)\nE   assert 62.0 == 12.75 ± 1.3e-05\nE     \nE     comparison failed\nE     Obtained: 62.0\nE     Expected: 12.75 ± 1.3e-05\n_________________ test_patch_item_with_extra_fields_is_ignored _________________\ntest_generated.py:93: in test_patch_item_with_extra_fields_is_ignored\n    assert result[\"price\"] == pytest.approx(15.0)\nE   assert 62.0 == 15.0 ± 1.5e-05\nE     \nE     comparison failed\nE     Obtained: 62.0\nE     Expected: 15.0 ± 1.5e-05\n=========================== short test summary info ============================\nFAILED test_generated.py::test_patch_item_updates_price_without_altering_other_fields\nFAILED test_generated.py::test_patch_item_with_extra_fields_is_ignored - asse...\n2 failed in 0.13s\n"
+      },
+      "detecting_nodes": [
+        "test_generated.py::test_patch_item_updates_price_without_altering_other_fields"
+      ]
+    },
+    {
+      "mutant_id": "F1-reset-omitted",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_patch_item_updates_price_without_altering_other_fields": {
+            "setup": {
+              "nodeid": "test_generated.py::test_patch_item_updates_price_without_altering_other_fields",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_patch_item_updates_price_without_altering_other_fields",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_patch_item_updates_price_without_altering_other_fields",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              38,
+              42,
+              43,
+              44,
+              56,
+              60,
+              61
+            ]
+          },
+          "test_generated.py::test_patch_item_with_extra_fields_is_ignored": {
+            "setup": {
+              "nodeid": "test_generated.py::test_patch_item_with_extra_fields_is_ignored",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_patch_item_with_extra_fields_is_ignored",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_patch_item_with_extra_fields_is_ignored",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              89,
+              93,
+              94
+            ]
+          }
+        },
+        "collected": 2,
+        "returncode": 1,
+        "output": "FF                                                                       [100%]\n=================================== FAILURES ===================================\n_________ test_patch_item_updates_price_without_altering_other_fields __________\ntest_generated.py:61: in test_patch_item_updates_price_without_altering_other_fields\n    assert patched_item[\"name\"] == original_item[\"name\"]\nE   AssertionError: assert None == 'Bar'\n_________________ test_patch_item_with_extra_fields_is_ignored _________________\ntest_generated.py:94: in test_patch_item_with_extra_fields_is_ignored\n    assert \"description\" not in result\nE   AssertionError: assert 'description' not in {'description': 'should be ignored', 'name': None, 'price': 15.0, 'tags': [], ...}\n=========================== short test summary info ============================\nFAILED test_generated.py::test_patch_item_updates_price_without_altering_other_fields\nFAILED test_generated.py::test_patch_item_with_extra_fields_is_ignored - Asse...\n2 failed in 0.10s\n"
+      },
+      "detecting_nodes": [
+        "test_generated.py::test_patch_item_updates_price_without_altering_other_fields"
+      ]
+    }
+  ],
+  "listed_mutants": 2
+}

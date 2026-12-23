@@ -1,0 +1,303 @@
+{
+  "id": "F2-precise-basic-120b-3",
+  "case_id": "F2",
+  "source_sha256": "ec3b113b2bd3274fd1d0c8c2c62947daffdb0975a097c4be439e0838779357b7",
+  "reference": {
+    "status": "captured",
+    "nodes": {
+      "test_generated.py::test_patch_updates_tags_preserves_description": {
+        "setup": {
+          "nodeid": "test_generated.py::test_patch_updates_tags_preserves_description",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_patch_updates_tags_preserves_description",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_patch_updates_tags_preserves_description",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          62,
+          66,
+          69,
+          73,
+          76
+        ]
+      },
+      "test_generated.py::test_patch_partial_update_does_not_remove_other_fields": {
+        "setup": {
+          "nodeid": "test_generated.py::test_patch_partial_update_does_not_remove_other_fields",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_patch_partial_update_does_not_remove_other_fields",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_patch_partial_update_does_not_remove_other_fields",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          87,
+          93,
+          99,
+          101
+        ]
+      },
+      "test_generated.py::test_invalid_payload_returns_422": {
+        "setup": {
+          "nodeid": "test_generated.py::test_invalid_payload_returns_422",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_invalid_payload_returns_422",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_invalid_payload_returns_422",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          112,
+          115
+        ]
+      }
+    },
+    "collected": 3,
+    "returncode": 0,
+    "output": "...                                                                      [100%]\n3 passed in 0.28s\n"
+  },
+  "eligible_nodes": [
+    "test_generated.py::test_invalid_payload_returns_422",
+    "test_generated.py::test_patch_partial_update_does_not_remove_other_fields",
+    "test_generated.py::test_patch_updates_tags_preserves_description"
+  ],
+  "mutants": [
+    {
+      "mutant_id": "F2-ignore-tags",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_patch_updates_tags_preserves_description": {
+            "setup": {
+              "nodeid": "test_generated.py::test_patch_updates_tags_preserves_description",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_patch_updates_tags_preserves_description",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_patch_updates_tags_preserves_description",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              62,
+              66
+            ]
+          },
+          "test_generated.py::test_patch_partial_update_does_not_remove_other_fields": {
+            "setup": {
+              "nodeid": "test_generated.py::test_patch_partial_update_does_not_remove_other_fields",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_patch_partial_update_does_not_remove_other_fields",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_patch_partial_update_does_not_remove_other_fields",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              87,
+              93,
+              99,
+              101
+            ]
+          },
+          "test_generated.py::test_invalid_payload_returns_422": {
+            "setup": {
+              "nodeid": "test_generated.py::test_invalid_payload_returns_422",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_invalid_payload_returns_422",
+              "when": "call",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_invalid_payload_returns_422",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              112,
+              115
+            ]
+          }
+        },
+        "collected": 3,
+        "returncode": 1,
+        "output": "FF.                                                                      [100%]\n=================================== FAILURES ===================================\n________________ test_patch_updates_tags_preserves_description _________________\ntest_generated.py:66: in test_patch_updates_tags_preserves_description\n    assert patched_item.get(\"tags\") == new_tags, \"Tags were not updated correctly\"\nE   AssertionError: Tags were not updated correctly\nE   assert [] == ['sale', 'new']\nE     \nE     Right contains 2 more items, first extra item: 'sale'\nE     Use -v to get more diff\n____________ test_patch_partial_update_does_not_remove_other_fields ____________\ntest_generated.py:99: in test_patch_partial_update_does_not_remove_other_fields\n    assert updated_item[\"tags\"] == new_tags, \"Tags were not updated correctly\"\nE   AssertionError: Tags were not updated correctly\nE   assert [] == ['clearance']\nE     \nE     Right contains one more item: 'clearance'\nE     Use -v to get more diff\n=========================== short test summary info ============================\nFAILED test_generated.py::test_patch_updates_tags_preserves_description - Ass...\nFAILED test_generated.py::test_patch_partial_update_does_not_remove_other_fields\n2 failed, 1 passed in 0.23s\n"
+      },
+      "detecting_nodes": [
+        "test_generated.py::test_patch_partial_update_does_not_remove_other_fields",
+        "test_generated.py::test_patch_updates_tags_preserves_description"
+      ]
+    },
+    {
+      "mutant_id": "F2-reset-description",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_patch_updates_tags_preserves_description": {
+            "setup": {
+              "nodeid": "test_generated.py::test_patch_updates_tags_preserves_description",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_patch_updates_tags_preserves_description",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_patch_updates_tags_preserves_description",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              62,
+              66,
+              69
+            ]
+          },
+          "test_generated.py::test_patch_partial_update_does_not_remove_other_fields": {
+            "setup": {
+              "nodeid": "test_generated.py::test_patch_partial_update_does_not_remove_other_fields",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_patch_partial_update_does_not_remove_other_fields",
+              "when": "call",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_patch_partial_update_does_not_remove_other_fields",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              87,
+              93,
+              99,
+              101
+            ]
+          },
+          "test_generated.py::test_invalid_payload_returns_422": {
+            "setup": {
+              "nodeid": "test_generated.py::test_invalid_payload_returns_422",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_invalid_payload_returns_422",
+              "when": "call",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_invalid_payload_returns_422",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              112,
+              115
+            ]
+          }
+        },
+        "collected": 3,
+        "returncode": 1,
+        "output": "F..                                                                      [100%]\n=================================== FAILURES ===================================\n________________ test_patch_updates_tags_preserves_description _________________\ntest_generated.py:69: in test_patch_updates_tags_preserves_description\n    assert patched_item.get(\"description\") == \"The bartenders\", \"Description was altered\"\nE   AssertionError: Description was altered\nE   assert None == 'The bartenders'\nE    +  where None = <built-in method get of dict object at 0x772bfee4f100>('description')\nE    +    where <built-in method get of dict object at 0x772bfee4f100> = {'description': None, 'name': 'bar', 'price': 12.34, 'tags': ['sale', 'new'], ...}.get\n=========================== short test summary info ============================\nFAILED test_generated.py::test_patch_updates_tags_preserves_description - Ass...\n1 failed, 2 passed in 0.25s\n"
+      },
+      "detecting_nodes": [
+        "test_generated.py::test_patch_updates_tags_preserves_description"
+      ]
+    }
+  ],
+  "listed_mutants": 2
+}

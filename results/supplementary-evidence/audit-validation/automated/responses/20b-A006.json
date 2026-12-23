@@ -1,0 +1,42 @@
+{
+  "id": "A006",
+  "model": "openai/gpt-oss-20b",
+  "timestamp_utc": "2026-12-23T21:18:57.771737+00:00",
+  "prompt_sha256": "0d100c5aec2bfbc2d97a3d14065be0d565f19f56e3ad7a01394c7b64160f566a",
+  "raw": "{\"reference_status\":\"reference_pass\",\"strict_pass\":true,\"mutant_status\":\"test_failure_other\",\"credit\":true,\"notes\":\"Reference test passed; mutant failed with a connection exception.\"}",
+  "metadata": {
+    "latency_seconds": 0.8063898000400513,
+    "usage": {
+      "queue_time": 0.002927436,
+      "prompt_tokens": 1977,
+      "prompt_time": 0.129300931,
+      "completion_tokens": 113,
+      "completion_time": 0.117403023,
+      "total_tokens": 2090,
+      "total_time": 0.246703954,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 66
+      }
+    },
+    "finish_reason": "stop",
+    "message_fields": [
+      "content",
+      "reasoning",
+      "role"
+    ],
+    "reasoning_effort": "low",
+    "json_mode": true,
+    "json_schema": false,
+    "estimated_cost_usd": 0.00037677
+  },
+  "label": {
+    "reference_status": "reference_pass",
+    "strict_pass": true,
+    "mutant_status": "test_failure_other",
+    "credit": true,
+    "notes": "Reference test passed; mutant failed with a connection exception."
+  }
+}

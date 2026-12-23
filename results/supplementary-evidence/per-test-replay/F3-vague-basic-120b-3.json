@@ -1,0 +1,50 @@
+{
+  "id": "F3-vague-basic-120b-3",
+  "case_id": "F3",
+  "source_sha256": "82c8889cc4a2ba852b8fd20a99c305c4f38b3a4083faf0efef6a28a2357a2626",
+  "reference": {
+    "status": "captured",
+    "nodes": {
+      "test_generated.py::test_description_cleared_by_null": {
+        "setup": {
+          "nodeid": "test_generated.py::test_description_cleared_by_null",
+          "when": "setup",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": true
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_description_cleared_by_null",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": []
+      },
+      "test_generated.py::test_partial_update_preserves_other_fields": {
+        "setup": {
+          "nodeid": "test_generated.py::test_partial_update_preserves_other_fields",
+          "when": "setup",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": true
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_partial_update_preserves_other_fields",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": []
+      }
+    },
+    "collected": 2,
+    "returncode": 1,
+    "output": "EE                                                                       [100%]\n==================================== ERRORS ====================================\n______________ ERROR at setup of test_description_cleared_by_null ______________\ntest_generated.py:25: in item_id\n    assert resp.status_code == 200, f\"Setup failed: {resp.text}\"\nE   AssertionError: Setup failed: Internal Server Error\nE   assert 500 == 200\nE    +  where 500 = <Response [500]>.status_code\n_________ ERROR at setup of test_partial_update_preserves_other_fields _________\ntest_generated.py:25: in item_id\n    assert resp.status_code == 200, f\"Setup failed: {resp.text}\"\nE   AssertionError: Setup failed: Internal Server Error\nE   assert 500 == 200\nE    +  where 500 = <Response [500]>.status_code\n=========================== short test summary info ============================\nERROR test_generated.py::test_description_cleared_by_null - AssertionError: S...\nERROR test_generated.py::test_partial_update_preserves_other_fields - Asserti...\n2 errors in 0.16s\n"
+  },
+  "eligible_nodes": [],
+  "mutants": [],
+  "listed_mutants": 2
+}

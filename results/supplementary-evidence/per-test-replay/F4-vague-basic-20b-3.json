@@ -1,0 +1,311 @@
+{
+  "id": "F4-vague-basic-20b-3",
+  "case_id": "F4",
+  "source_sha256": "09c7dc33621fc6e58cdccfe4b91d020422c81fb28a80ee7572c60508404bedc1",
+  "reference": {
+    "status": "captured",
+    "nodes": {
+      "test_generated.py::test_read_item_defaults": {
+        "setup": {
+          "nodeid": "test_generated.py::test_read_item_defaults",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_read_item_defaults",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_read_item_defaults",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          29,
+          33,
+          34,
+          37,
+          38,
+          39
+        ]
+      },
+      "test_generated.py::test_update_item_partial": {
+        "setup": {
+          "nodeid": "test_generated.py::test_update_item_partial",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_update_item_partial",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_update_item_partial",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          49,
+          60,
+          64,
+          68,
+          71,
+          72,
+          75
+        ]
+      },
+      "test_generated.py::test_read_item_invalid_id": {
+        "setup": {
+          "nodeid": "test_generated.py::test_read_item_invalid_id",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_read_item_invalid_id",
+          "when": "call",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": true
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_read_item_invalid_id",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          83
+        ]
+      }
+    },
+    "collected": 3,
+    "returncode": 1,
+    "output": "..F                                                                      [100%]\n=================================== FAILURES ===================================\n__________________________ test_read_item_invalid_id ___________________________\ntest_generated.py:83: in test_read_item_invalid_id\n    assert resp.status_code == 422, f\"Expected 422, got {resp.status_code}\"\nE   AssertionError: Expected 422, got 500\nE   assert 500 == 422\nE    +  where 500 = <Response [500]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_read_item_invalid_id - AssertionError: Expecte...\n1 failed, 2 passed in 0.23s\n"
+  },
+  "eligible_nodes": [
+    "test_generated.py::test_read_item_defaults",
+    "test_generated.py::test_update_item_partial"
+  ],
+  "mutants": [
+    {
+      "mutant_id": "F4-tax",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_read_item_defaults": {
+            "setup": {
+              "nodeid": "test_generated.py::test_read_item_defaults",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_read_item_defaults",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_read_item_defaults",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              29,
+              33,
+              34
+            ]
+          },
+          "test_generated.py::test_update_item_partial": {
+            "setup": {
+              "nodeid": "test_generated.py::test_update_item_partial",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_update_item_partial",
+              "when": "call",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_update_item_partial",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              49,
+              60,
+              64,
+              68,
+              71,
+              72,
+              75
+            ]
+          },
+          "test_generated.py::test_read_item_invalid_id": {
+            "setup": {
+              "nodeid": "test_generated.py::test_read_item_invalid_id",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_read_item_invalid_id",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_read_item_invalid_id",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              83
+            ]
+          }
+        },
+        "collected": 3,
+        "returncode": 1,
+        "output": "F.F                                                                      [100%]\n=================================== FAILURES ===================================\n___________________________ test_read_item_defaults ____________________________\ntest_generated.py:34: in test_read_item_defaults\n    assert data[\"tax\"] == 10.5, f\"Expected default tax 10.5, got {data['tax']}\"\nE   AssertionError: Expected default tax 10.5, got 0.0\nE   assert 0.0 == 10.5\n__________________________ test_read_item_invalid_id ___________________________\ntest_generated.py:83: in test_read_item_invalid_id\n    assert resp.status_code == 422, f\"Expected 422, got {resp.status_code}\"\nE   AssertionError: Expected 422, got 500\nE   assert 500 == 422\nE    +  where 500 = <Response [500]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_read_item_defaults - AssertionError: Expected ...\nFAILED test_generated.py::test_read_item_invalid_id - AssertionError: Expecte...\n2 failed, 1 passed in 0.18s\n"
+      },
+      "detecting_nodes": [
+        "test_generated.py::test_read_item_defaults"
+      ]
+    },
+    {
+      "mutant_id": "F4-tags",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_read_item_defaults": {
+            "setup": {
+              "nodeid": "test_generated.py::test_read_item_defaults",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_read_item_defaults",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_read_item_defaults",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              29,
+              33,
+              34,
+              37,
+              38,
+              39
+            ]
+          },
+          "test_generated.py::test_update_item_partial": {
+            "setup": {
+              "nodeid": "test_generated.py::test_update_item_partial",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_update_item_partial",
+              "when": "call",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_update_item_partial",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              49,
+              60,
+              64,
+              68,
+              71,
+              72
+            ]
+          },
+          "test_generated.py::test_read_item_invalid_id": {
+            "setup": {
+              "nodeid": "test_generated.py::test_read_item_invalid_id",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_read_item_invalid_id",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_read_item_invalid_id",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              83
+            ]
+          }
+        },
+        "collected": 3,
+        "returncode": 1,
+        "output": "F.F                                                                      [100%]\n=================================== FAILURES ===================================\n___________________________ test_read_item_defaults ____________________________\ntest_generated.py:39: in test_read_item_defaults\n    assert data[\"tags\"] == [], f\"Expected empty tags list, got {data['tags']}\"\nE   AssertionError: Expected empty tags list, got ['default']\nE   assert ['default'] == []\nE     \nE     Left contains one more item: 'default'\nE     Use -v to get more diff\n__________________________ test_read_item_invalid_id ___________________________\ntest_generated.py:83: in test_read_item_invalid_id\n    assert resp.status_code == 422, f\"Expected 422, got {resp.status_code}\"\nE   AssertionError: Expected 422, got 500\nE   assert 500 == 422\nE    +  where 500 = <Response [500]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_read_item_defaults - AssertionError: Expected ...\nFAILED test_generated.py::test_read_item_invalid_id - AssertionError: Expecte...\n2 failed, 1 passed in 0.20s\n"
+      },
+      "detecting_nodes": [
+        "test_generated.py::test_read_item_defaults"
+      ]
+    }
+  ],
+  "listed_mutants": 2
+}

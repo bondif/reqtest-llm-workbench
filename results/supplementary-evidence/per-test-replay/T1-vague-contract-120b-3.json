@@ -1,0 +1,139 @@
+{
+  "id": "T1-vague-contract-120b-3",
+  "case_id": "T1",
+  "source_sha256": "700924e2f1d11e9274c29ec1ee3798316a6733fa14ea873dae880b819c54cbc2",
+  "reference": {
+    "status": "captured",
+    "nodes": {
+      "test_generated.py::test_create_todo_and_verify_persistence": {
+        "setup": {
+          "nodeid": "test_generated.py::test_create_todo_and_verify_persistence",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_create_todo_and_verify_persistence",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_create_todo_and_verify_persistence",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          34,
+          37,
+          38,
+          42,
+          45,
+          53,
+          57,
+          58,
+          63,
+          65
+        ]
+      }
+    },
+    "collected": 1,
+    "returncode": 0,
+    "output": ".                                                                        [100%]\n1 passed in 0.13s\n"
+  },
+  "eligible_nodes": [
+    "test_generated.py::test_create_todo_and_verify_persistence"
+  ],
+  "mutants": [
+    {
+      "mutant_id": "T1-no-store",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_create_todo_and_verify_persistence": {
+            "setup": {
+              "nodeid": "test_generated.py::test_create_todo_and_verify_persistence",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_create_todo_and_verify_persistence",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_create_todo_and_verify_persistence",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              34,
+              37,
+              38,
+              42,
+              45,
+              53
+            ]
+          }
+        },
+        "collected": 1,
+        "returncode": 1,
+        "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n___________________ test_create_todo_and_verify_persistence ____________________\ntest_generated.py:53: in test_create_todo_and_verify_persistence\n    assert matching, \"Created todo should be present in the todo collection\"\nE   AssertionError: Created todo should be present in the todo collection\nE   assert []\n=========================== short test summary info ============================\nFAILED test_generated.py::test_create_todo_and_verify_persistence - Assertion...\n1 failed in 0.12s\n"
+      },
+      "detecting_nodes": [
+        "test_generated.py::test_create_todo_and_verify_persistence"
+      ]
+    },
+    {
+      "mutant_id": "T1-wrong-status",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_create_todo_and_verify_persistence": {
+            "setup": {
+              "nodeid": "test_generated.py::test_create_todo_and_verify_persistence",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_create_todo_and_verify_persistence",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_create_todo_and_verify_persistence",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              34
+            ]
+          }
+        },
+        "collected": 1,
+        "returncode": 1,
+        "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n___________________ test_create_todo_and_verify_persistence ____________________\ntest_generated.py:34: in test_create_todo_and_verify_persistence\n    assert post_resp.status_code == 201, f\"Expected 201, got {post_resp.status_code}\"\nE   AssertionError: Expected 201, got 200\nE   assert 200 == 201\nE    +  where 200 = <Response [200]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_create_todo_and_verify_persistence - Assertion...\n1 failed in 0.14s\n"
+      },
+      "detecting_nodes": [
+        "test_generated.py::test_create_todo_and_verify_persistence"
+      ]
+    }
+  ],
+  "listed_mutants": 2
+}

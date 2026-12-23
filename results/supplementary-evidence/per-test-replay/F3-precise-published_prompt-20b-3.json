@@ -1,0 +1,50 @@
+{
+  "id": "F3-precise-published_prompt-20b-3",
+  "case_id": "F3",
+  "source_sha256": "e8cca74806b61f0312ce30f3d7b4a61e3c999e6eca1944b0091f3c4e64d56968",
+  "reference": {
+    "status": "captured",
+    "nodes": {
+      "test_generated.py::test_patch_item_description_null_preserves_name": {
+        "setup": {
+          "nodeid": "test_generated.py::test_patch_item_description_null_preserves_name",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_patch_item_description_null_preserves_name",
+          "when": "call",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": true
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_patch_item_description_null_preserves_name",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          35,
+          37,
+          38,
+          39,
+          43,
+          45,
+          46,
+          47,
+          49
+        ]
+      }
+    },
+    "collected": 1,
+    "returncode": 1,
+    "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_______________ test_patch_item_description_null_preserves_name ________________\ntest_generated.py:49: in test_patch_item_description_null_preserves_name\n    assert get_data.get(\"price\") == 10.0, \"Price changed unexpectedly\"\nE   AssertionError: Price changed unexpectedly\nE   assert 62.0 == 10.0\nE    +  where 62.0 = <built-in method get of dict object at 0x7fb0ce411600>('price')\nE    +    where <built-in method get of dict object at 0x7fb0ce411600> = {'description': None, 'name': 'Bar', 'price': 62.0, 'tags': [], ...}.get\n=========================== short test summary info ============================\nFAILED test_generated.py::test_patch_item_description_null_preserves_name - A...\n1 failed in 0.15s\n"
+  },
+  "eligible_nodes": [],
+  "mutants": [],
+  "listed_mutants": 2
+}

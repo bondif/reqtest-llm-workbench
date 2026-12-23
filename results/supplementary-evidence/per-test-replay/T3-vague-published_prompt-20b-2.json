@@ -1,0 +1,141 @@
+{
+  "id": "T3-vague-published_prompt-20b-2",
+  "case_id": "T3",
+  "source_sha256": "e82d145784dd7ff0ae6673a684430048fa8e0b7e11a9ec17a578094fdee17a35",
+  "reference": {
+    "status": "captured",
+    "nodes": {
+      "test_generated.py::test_delete_todo_removes_from_collection_and_individual_retrieval": {
+        "setup": {
+          "nodeid": "test_generated.py::test_delete_todo_removes_from_collection_and_individual_retrieval",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_delete_todo_removes_from_collection_and_individual_retrieval",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_delete_todo_removes_from_collection_and_individual_retrieval",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          39,
+          41,
+          42,
+          46,
+          47,
+          51,
+          55,
+          57,
+          59
+        ]
+      }
+    },
+    "collected": 1,
+    "returncode": 0,
+    "output": ".                                                                        [100%]\n1 passed in 0.08s\n"
+  },
+  "eligible_nodes": [
+    "test_generated.py::test_delete_todo_removes_from_collection_and_individual_retrieval"
+  ],
+  "mutants": [
+    {
+      "mutant_id": "T3-no-delete",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_delete_todo_removes_from_collection_and_individual_retrieval": {
+            "setup": {
+              "nodeid": "test_generated.py::test_delete_todo_removes_from_collection_and_individual_retrieval",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_delete_todo_removes_from_collection_and_individual_retrieval",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_delete_todo_removes_from_collection_and_individual_retrieval",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              39,
+              41,
+              42,
+              46,
+              47,
+              51
+            ]
+          }
+        },
+        "collected": 1,
+        "returncode": 1,
+        "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n______ test_delete_todo_removes_from_collection_and_individual_retrieval _______\ntest_generated.py:51: in test_delete_todo_removes_from_collection_and_individual_retrieval\n    assert get_after_del.status_code == 404, f\"Expected 404, got {get_after_del.status_code}\"\nE   AssertionError: Expected 404, got 200\nE   assert 200 == 404\nE    +  where 200 = <Response [200]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_delete_todo_removes_from_collection_and_individual_retrieval\n1 failed in 0.15s\n"
+      },
+      "detecting_nodes": [
+        "test_generated.py::test_delete_todo_removes_from_collection_and_individual_retrieval"
+      ]
+    },
+    {
+      "mutant_id": "T3-wrong-status",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_delete_todo_removes_from_collection_and_individual_retrieval": {
+            "setup": {
+              "nodeid": "test_generated.py::test_delete_todo_removes_from_collection_and_individual_retrieval",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_delete_todo_removes_from_collection_and_individual_retrieval",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_delete_todo_removes_from_collection_and_individual_retrieval",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              39,
+              41,
+              42,
+              46
+            ]
+          }
+        },
+        "collected": 1,
+        "returncode": 1,
+        "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n______ test_delete_todo_removes_from_collection_and_individual_retrieval _______\ntest_generated.py:46: in test_delete_todo_removes_from_collection_and_individual_retrieval\n    assert del_resp.status_code == 204, f\"Expected 204, got {del_resp.status_code}\"\nE   AssertionError: Expected 204, got 200\nE   assert 200 == 204\nE    +  where 200 = <Response [200]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_delete_todo_removes_from_collection_and_individual_retrieval\n1 failed in 0.09s\n"
+      },
+      "detecting_nodes": [
+        "test_generated.py::test_delete_todo_removes_from_collection_and_individual_retrieval"
+      ]
+    }
+  ],
+  "listed_mutants": 2
+}

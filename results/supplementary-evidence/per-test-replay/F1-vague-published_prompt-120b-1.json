@@ -1,0 +1,42 @@
+{
+  "id": "F1-vague-published_prompt-120b-1",
+  "case_id": "F1",
+  "source_sha256": "ab44a8be3eb44680dabc874fe7744674a45fe136f170cd637c12038df14fc1a1",
+  "reference": {
+    "status": "captured",
+    "nodes": {
+      "test_generated.py::test_partial_price_update_persists_and_preserves_other_fields": {
+        "setup": {
+          "nodeid": "test_generated.py::test_partial_price_update_persists_and_preserves_other_fields",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_partial_price_update_persists_and_preserves_other_fields",
+          "when": "call",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": true
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_partial_price_update_persists_and_preserves_other_fields",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          11
+        ]
+      }
+    },
+    "collected": 1,
+    "returncode": 1,
+    "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n________ test_partial_price_update_persists_and_preserves_other_fields _________\ntest_generated.py:11: in test_partial_price_update_persists_and_preserves_other_fields\n    assert get_resp.status_code == 200, f\"GET failed with {get_resp.status_code}\"\nE   AssertionError: GET failed with 500\nE   assert 500 == 200\nE    +  where 500 = <Response [500]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_partial_price_update_persists_and_preserves_other_fields\n1 failed in 0.15s\n"
+  },
+  "eligible_nodes": [],
+  "mutants": [],
+  "listed_mutants": 2
+}

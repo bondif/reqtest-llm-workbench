@@ -1,0 +1,147 @@
+{
+  "id": "F1-precise-contract-120b-3",
+  "case_id": "F1",
+  "source_sha256": "5ff325ba93954b20002e3945fa820911e8c0a2741f20223f1a6bb1225abf6416",
+  "reference": {
+    "status": "captured",
+    "nodes": {
+      "test_generated.py::test_patch_updates_price_without_altering_other_fields": {
+        "setup": {
+          "nodeid": "test_generated.py::test_patch_updates_price_without_altering_other_fields",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_patch_updates_price_without_altering_other_fields",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_patch_updates_price_without_altering_other_fields",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          22,
+          26,
+          27,
+          28,
+          38,
+          42,
+          43,
+          44,
+          48,
+          52,
+          53,
+          54
+        ]
+      }
+    },
+    "collected": 1,
+    "returncode": 0,
+    "output": ".                                                                        [100%]\n1 passed in 0.14s\n"
+  },
+  "eligible_nodes": [
+    "test_generated.py::test_patch_updates_price_without_altering_other_fields"
+  ],
+  "mutants": [
+    {
+      "mutant_id": "F1-ignore-price",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_patch_updates_price_without_altering_other_fields": {
+            "setup": {
+              "nodeid": "test_generated.py::test_patch_updates_price_without_altering_other_fields",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_patch_updates_price_without_altering_other_fields",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_patch_updates_price_without_altering_other_fields",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              22,
+              26,
+              27,
+              28,
+              38,
+              42
+            ]
+          }
+        },
+        "collected": 1,
+        "returncode": 1,
+        "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n____________ test_patch_updates_price_without_altering_other_fields ____________\ntest_generated.py:42: in test_patch_updates_price_without_altering_other_fields\n    assert patched_item[\"price\"] == pytest.approx(new_price), \"PATCH response price mismatch\"\nE   AssertionError: PATCH response price mismatch\nE   assert 62.0 == 12.75 ± 1.3e-05\nE     \nE     comparison failed\nE     Obtained: 62.0\nE     Expected: 12.75 ± 1.3e-05\n=========================== short test summary info ============================\nFAILED test_generated.py::test_patch_updates_price_without_altering_other_fields\n1 failed in 0.12s\n"
+      },
+      "detecting_nodes": [
+        "test_generated.py::test_patch_updates_price_without_altering_other_fields"
+      ]
+    },
+    {
+      "mutant_id": "F1-reset-omitted",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_patch_updates_price_without_altering_other_fields": {
+            "setup": {
+              "nodeid": "test_generated.py::test_patch_updates_price_without_altering_other_fields",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_patch_updates_price_without_altering_other_fields",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_patch_updates_price_without_altering_other_fields",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              22,
+              26,
+              27,
+              28,
+              38,
+              42,
+              43
+            ]
+          }
+        },
+        "collected": 1,
+        "returncode": 1,
+        "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n____________ test_patch_updates_price_without_altering_other_fields ____________\ntest_generated.py:43: in test_patch_updates_price_without_altering_other_fields\n    assert patched_item[\"name\"] == expected_name, \"PATCH response altered 'name'\"\nE   AssertionError: PATCH response altered 'name'\nE   assert None == 'Bar'\n=========================== short test summary info ============================\nFAILED test_generated.py::test_patch_updates_price_without_altering_other_fields\n1 failed in 0.09s\n"
+      },
+      "detecting_nodes": [
+        "test_generated.py::test_patch_updates_price_without_altering_other_fields"
+      ]
+    }
+  ],
+  "listed_mutants": 2
+}

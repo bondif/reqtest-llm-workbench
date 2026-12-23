@@ -1,0 +1,94 @@
+{
+  "id": "F4-vague-contract-120b-3",
+  "case_id": "F4",
+  "source_sha256": "99c4623302d6a6a8974a6f634439a874a10217500da8e38f86047a92e524b746",
+  "reference": {
+    "status": "captured",
+    "nodes": {
+      "test_generated.py::test_read_item_defaults": {
+        "setup": {
+          "nodeid": "test_generated.py::test_read_item_defaults",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_read_item_defaults",
+          "when": "call",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": true
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_read_item_defaults",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          43
+        ]
+      },
+      "test_generated.py::test_update_item_and_verify_persistence": {
+        "setup": {
+          "nodeid": "test_generated.py::test_update_item_and_verify_persistence",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_update_item_and_verify_persistence",
+          "when": "call",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": true
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_update_item_and_verify_persistence",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          70
+        ]
+      },
+      "test_generated.py::test_partial_update_respects_defaults": {
+        "setup": {
+          "nodeid": "test_generated.py::test_partial_update_respects_defaults",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_partial_update_respects_defaults",
+          "when": "call",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": true
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_partial_update_respects_defaults",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          99
+        ]
+      }
+    },
+    "collected": 3,
+    "returncode": 1,
+    "output": "FFF                                                                      [100%]\n=================================== FAILURES ===================================\n___________________________ test_read_item_defaults ____________________________\ntest_generated.py:43: in test_read_item_defaults\n    assert resp.status_code == 200, f\"Unexpected status: {resp.status_code}\"\nE   AssertionError: Unexpected status: 500\nE   assert 500 == 200\nE    +  where 500 = <Response [500]>.status_code\n___________________ test_update_item_and_verify_persistence ____________________\ntest_generated.py:70: in test_update_item_and_verify_persistence\n    assert patch_resp.status_code == 200, f\"PATCH failed with {patch_resp.status_code}\"\nE   AssertionError: PATCH failed with 500\nE   assert 500 == 200\nE    +  where 500 = <Response [500]>.status_code\n____________________ test_partial_update_respects_defaults _____________________\ntest_generated.py:99: in test_partial_update_respects_defaults\n    assert patch_resp.status_code == 200, f\"Partial PATCH failed with {patch_resp.status_code}\"\nE   AssertionError: Partial PATCH failed with 500\nE   assert 500 == 200\nE    +  where 500 = <Response [500]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_read_item_defaults - AssertionError: Unexpecte...\nFAILED test_generated.py::test_update_item_and_verify_persistence - Assertion...\nFAILED test_generated.py::test_partial_update_respects_defaults - AssertionEr...\n3 failed in 0.14s\n"
+  },
+  "eligible_nodes": [],
+  "mutants": [],
+  "listed_mutants": 2
+}

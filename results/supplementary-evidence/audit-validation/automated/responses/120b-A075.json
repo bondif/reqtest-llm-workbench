@@ -1,0 +1,42 @@
+{
+  "id": "A075",
+  "model": "openai/gpt-oss-120b",
+  "timestamp_utc": "2026-12-23T21:18:59.644148+00:00",
+  "prompt_sha256": "d1a0702561ce5ab6d849af5334cdd90bdb4865c6bc5a8a3e5a3ee4c47c889550",
+  "raw": "{\"reference_status\":\"reference_pass\",\"strict_pass\":true,\"mutant_status\":null,\"credit\":null,\"notes\":\"Valid source executed with 1 passed test and no failures.\"}",
+  "metadata": {
+    "latency_seconds": 0.7718538000481203,
+    "usage": {
+      "queue_time": 0.039640223,
+      "prompt_tokens": 1446,
+      "prompt_time": 0.053997811,
+      "completion_tokens": 107,
+      "completion_time": 0.139779561,
+      "total_tokens": 1553,
+      "total_time": 0.193777372,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 61
+      }
+    },
+    "finish_reason": "stop",
+    "message_fields": [
+      "content",
+      "reasoning",
+      "role"
+    ],
+    "reasoning_effort": "low",
+    "json_mode": true,
+    "json_schema": false,
+    "estimated_cost_usd": 0.00055315
+  },
+  "label": {
+    "reference_status": "reference_pass",
+    "strict_pass": true,
+    "mutant_status": null,
+    "credit": null,
+    "notes": "Valid source executed with 1 passed test and no failures."
+  }
+}

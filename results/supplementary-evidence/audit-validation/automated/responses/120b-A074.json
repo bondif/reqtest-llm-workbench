@@ -1,0 +1,42 @@
+{
+  "id": "A074",
+  "model": "openai/gpt-oss-120b",
+  "timestamp_utc": "2026-12-23T21:18:02.905209+00:00",
+  "prompt_sha256": "557f8e28ce1008111a3d2d4802c7ecf266c5ee437c67fb84dd53e4a0dbe77aa2",
+  "raw": "{\"reference_status\":\"reference_pass\",\"strict_pass\":true,\"mutant_status\":null,\"credit\":null,\"notes\":\"Source is valid and pytest reports 1 passed test with exit code 0.\"}",
+  "metadata": {
+    "latency_seconds": 1.1080794999143109,
+    "usage": {
+      "queue_time": 0.017807456,
+      "prompt_tokens": 911,
+      "prompt_time": 0.016628344,
+      "completion_tokens": 95,
+      "completion_time": 0.144336184,
+      "total_tokens": 1006,
+      "total_time": 0.160964528,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 45
+      }
+    },
+    "finish_reason": "stop",
+    "message_fields": [
+      "content",
+      "reasoning",
+      "role"
+    ],
+    "reasoning_effort": "low",
+    "json_mode": true,
+    "json_schema": false,
+    "estimated_cost_usd": 0.00036807999999999996
+  },
+  "label": {
+    "reference_status": "reference_pass",
+    "strict_pass": true,
+    "mutant_status": null,
+    "credit": null,
+    "notes": "Source is valid and pytest reports 1 passed test with exit code 0."
+  }
+}

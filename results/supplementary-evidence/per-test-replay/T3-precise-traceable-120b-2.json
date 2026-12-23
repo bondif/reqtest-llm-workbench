@@ -1,0 +1,67 @@
+{
+  "id": "T3-precise-traceable-120b-2",
+  "case_id": "T3",
+  "source_sha256": "9933d91eba5d0296380aa9723346d46a916e1f9d26ab9ac27a4c9e950b415fa8",
+  "reference": {
+    "status": "captured",
+    "nodes": {
+      "test_generated.py::test_delete_todo_returns_204": {
+        "setup": {
+          "nodeid": "test_generated.py::test_delete_todo_returns_204",
+          "when": "setup",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": true
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_delete_todo_returns_204",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": []
+      },
+      "test_generated.py::test_get_deleted_todo_returns_404": {
+        "setup": {
+          "nodeid": "test_generated.py::test_get_deleted_todo_returns_404",
+          "when": "setup",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": true
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_get_deleted_todo_returns_404",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": []
+      },
+      "test_generated.py::test_deleted_todo_not_in_list": {
+        "setup": {
+          "nodeid": "test_generated.py::test_deleted_todo_not_in_list",
+          "when": "setup",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": true
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_deleted_todo_not_in_list",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": []
+      }
+    },
+    "collected": 3,
+    "returncode": 1,
+    "output": "EEE                                                                      [100%]\n==================================== ERRORS ====================================\n________________ ERROR at setup of test_delete_todo_returns_204 ________________\ntest_generated.py:46: in todo1\n    assert todo_id == \"todo1\", f\"Expected todo id 'todo1', got '{todo_id}'\"\nE   AssertionError: Expected todo id 'todo1', got 'todo4'\nE   assert 'todo4' == 'todo1'\nE     \nE     - todo1\nE     ?     ^\nE     + todo4\nE     ?     ^\n_____________ ERROR at setup of test_get_deleted_todo_returns_404 ______________\ntest_generated.py:46: in todo1\n    assert todo_id == \"todo1\", f\"Expected todo id 'todo1', got '{todo_id}'\"\nE   AssertionError: Expected todo id 'todo1', got 'todo4'\nE   assert 'todo4' == 'todo1'\nE     \nE     - todo1\nE     ?     ^\nE     + todo4\nE     ?     ^\n_______________ ERROR at setup of test_deleted_todo_not_in_list ________________\ntest_generated.py:46: in todo1\n    assert todo_id == \"todo1\", f\"Expected todo id 'todo1', got '{todo_id}'\"\nE   AssertionError: Expected todo id 'todo1', got 'todo4'\nE   assert 'todo4' == 'todo1'\nE     \nE     - todo1\nE     ?     ^\nE     + todo4\nE     ?     ^\n=========================== short test summary info ============================\nERROR test_generated.py::test_delete_todo_returns_204 - AssertionError: Expec...\nERROR test_generated.py::test_get_deleted_todo_returns_404 - AssertionError: ...\nERROR test_generated.py::test_deleted_todo_not_in_list - AssertionError: Expe...\n3 errors in 0.14s\n"
+  },
+  "eligible_nodes": [],
+  "mutants": [],
+  "listed_mutants": 2
+}

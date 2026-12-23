@@ -1,0 +1,33 @@
+{
+  "id": "F1-vague-traceable-20b-2",
+  "case_id": "F1",
+  "source_sha256": "8517a9a7693572aa90f4b7c8722f98765a251676b626e2f8852b47bf2e83e4dc",
+  "reference": {
+    "status": "captured",
+    "nodes": {
+      "test_generated.py::test_partial_update_price_preserves_other_fields": {
+        "setup": {
+          "nodeid": "test_generated.py::test_partial_update_price_preserves_other_fields",
+          "when": "setup",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": true
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_partial_update_price_preserves_other_fields",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": []
+      }
+    },
+    "collected": 1,
+    "returncode": 1,
+    "output": "E                                                                        [100%]\n==================================== ERRORS ====================================\n______ ERROR at setup of test_partial_update_price_preserves_other_fields ______\ntest_generated.py:18: in existing_item\n    assert resp.status_code == 200, f\"Item {item_id} not found\"\nE   AssertionError: Item item123 not found\nE   assert 500 == 200\nE    +  where 500 = <Response [500]>.status_code\n=========================== short test summary info ============================\nERROR test_generated.py::test_partial_update_price_preserves_other_fields - A...\n1 error in 0.10s\n"
+  },
+  "eligible_nodes": [],
+  "mutants": [],
+  "listed_mutants": 2
+}

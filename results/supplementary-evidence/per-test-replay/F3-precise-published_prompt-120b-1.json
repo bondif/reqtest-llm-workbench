@@ -1,0 +1,149 @@
+{
+  "id": "F3-precise-published_prompt-120b-1",
+  "case_id": "F3",
+  "source_sha256": "9324d46de26717bdb188c68e71c1b9baf210725e70022a9ca151b4d1ea40c020",
+  "reference": {
+    "status": "captured",
+    "nodes": {
+      "test_generated.py::test_patch_description_to_null_preserves_name": {
+        "setup": {
+          "nodeid": "test_generated.py::test_patch_description_to_null_preserves_name",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_patch_description_to_null_preserves_name",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_patch_description_to_null_preserves_name",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          12,
+          15,
+          16,
+          27,
+          30,
+          31,
+          33,
+          34,
+          38,
+          42,
+          43,
+          44,
+          45
+        ]
+      }
+    },
+    "collected": 1,
+    "returncode": 0,
+    "output": ".                                                                        [100%]\n1 passed in 0.15s\n"
+  },
+  "eligible_nodes": [
+    "test_generated.py::test_patch_description_to_null_preserves_name"
+  ],
+  "mutants": [
+    {
+      "mutant_id": "F3-ignore-null",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_patch_description_to_null_preserves_name": {
+            "setup": {
+              "nodeid": "test_generated.py::test_patch_description_to_null_preserves_name",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_patch_description_to_null_preserves_name",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_patch_description_to_null_preserves_name",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              12,
+              15,
+              16,
+              27,
+              30,
+              31
+            ]
+          }
+        },
+        "collected": 1,
+        "returncode": 1,
+        "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n________________ test_patch_description_to_null_preserves_name _________________\ntest_generated.py:31: in test_patch_description_to_null_preserves_name\n    assert patched_item[\"description\"] is None, \"Description was not set to null\"\nE   AssertionError: Description was not set to null\nE   assert 'The bartenders' is None\n=========================== short test summary info ============================\nFAILED test_generated.py::test_patch_description_to_null_preserves_name - Ass...\n1 failed in 0.17s\n"
+      },
+      "detecting_nodes": [
+        "test_generated.py::test_patch_description_to_null_preserves_name"
+      ]
+    },
+    {
+      "mutant_id": "F3-reset-name",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_patch_description_to_null_preserves_name": {
+            "setup": {
+              "nodeid": "test_generated.py::test_patch_description_to_null_preserves_name",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_patch_description_to_null_preserves_name",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_patch_description_to_null_preserves_name",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              12,
+              15,
+              16,
+              27,
+              30,
+              31,
+              33,
+              34
+            ]
+          }
+        },
+        "collected": 1,
+        "returncode": 1,
+        "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n________________ test_patch_description_to_null_preserves_name _________________\ntest_generated.py:34: in test_patch_description_to_null_preserves_name\n    assert patched_item[\"name\"] == original_name, \"Name was altered by PATCH\"\nE   AssertionError: Name was altered by PATCH\nE   assert None == 'Bar'\n=========================== short test summary info ============================\nFAILED test_generated.py::test_patch_description_to_null_preserves_name - Ass...\n1 failed in 0.15s\n"
+      },
+      "detecting_nodes": [
+        "test_generated.py::test_patch_description_to_null_preserves_name"
+      ]
+    }
+  ],
+  "listed_mutants": 2
+}

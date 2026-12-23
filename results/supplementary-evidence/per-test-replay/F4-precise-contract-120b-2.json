@@ -1,0 +1,228 @@
+{
+  "id": "F4-precise-contract-120b-2",
+  "case_id": "F4",
+  "source_sha256": "4c1d7b3570b3802493c3bc01fe169247443101baf8fc0fcb6cb8b633d40234a3",
+  "reference": {
+    "status": "captured",
+    "nodes": {
+      "test_generated.py::test_get_existing_item": {
+        "setup": {
+          "nodeid": "test_generated.py::test_get_existing_item",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_get_existing_item",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_get_existing_item",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          19,
+          24,
+          27,
+          28,
+          30,
+          31,
+          32
+        ]
+      },
+      "test_generated.py::test_update_item_and_verify_persistence": {
+        "setup": {
+          "nodeid": "test_generated.py::test_update_item_and_verify_persistence",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_update_item_and_verify_persistence",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_update_item_and_verify_persistence",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          55,
+          59,
+          63,
+          66
+        ]
+      }
+    },
+    "collected": 2,
+    "returncode": 0,
+    "output": "..                                                                       [100%]\n2 passed in 0.14s\n"
+  },
+  "eligible_nodes": [
+    "test_generated.py::test_get_existing_item",
+    "test_generated.py::test_update_item_and_verify_persistence"
+  ],
+  "mutants": [
+    {
+      "mutant_id": "F4-tax",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_get_existing_item": {
+            "setup": {
+              "nodeid": "test_generated.py::test_get_existing_item",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_get_existing_item",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_get_existing_item",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              19,
+              24,
+              27,
+              28
+            ]
+          },
+          "test_generated.py::test_update_item_and_verify_persistence": {
+            "setup": {
+              "nodeid": "test_generated.py::test_update_item_and_verify_persistence",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_update_item_and_verify_persistence",
+              "when": "call",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_update_item_and_verify_persistence",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              55,
+              59,
+              63,
+              66
+            ]
+          }
+        },
+        "collected": 2,
+        "returncode": 1,
+        "output": "F.                                                                       [100%]\n=================================== FAILURES ===================================\n____________________________ test_get_existing_item ____________________________\ntest_generated.py:28: in test_get_existing_item\n    assert data[\"tax\"] == 10.5, f\"Expected default tax 10.5, got {data['tax']}\"\nE   AssertionError: Expected default tax 10.5, got 0.0\nE   assert 0.0 == 10.5\n=========================== short test summary info ============================\nFAILED test_generated.py::test_get_existing_item - AssertionError: Expected d...\n1 failed, 1 passed in 0.23s\n"
+      },
+      "detecting_nodes": [
+        "test_generated.py::test_get_existing_item"
+      ]
+    },
+    {
+      "mutant_id": "F4-tags",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_get_existing_item": {
+            "setup": {
+              "nodeid": "test_generated.py::test_get_existing_item",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_get_existing_item",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_get_existing_item",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              19,
+              24,
+              27,
+              28,
+              30,
+              31,
+              32
+            ]
+          },
+          "test_generated.py::test_update_item_and_verify_persistence": {
+            "setup": {
+              "nodeid": "test_generated.py::test_update_item_and_verify_persistence",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_update_item_and_verify_persistence",
+              "when": "call",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_update_item_and_verify_persistence",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              55,
+              59,
+              63,
+              66
+            ]
+          }
+        },
+        "collected": 2,
+        "returncode": 1,
+        "output": "F.                                                                       [100%]\n=================================== FAILURES ===================================\n____________________________ test_get_existing_item ____________________________\ntest_generated.py:32: in test_get_existing_item\n    assert data[\"tags\"] == [], f\"Expected empty tags list, got {data['tags']}\"\nE   AssertionError: Expected empty tags list, got ['default']\nE   assert ['default'] == []\nE     \nE     Left contains one more item: 'default'\nE     Use -v to get more diff\n=========================== short test summary info ============================\nFAILED test_generated.py::test_get_existing_item - AssertionError: Expected e...\n1 failed, 1 passed in 0.16s\n"
+      },
+      "detecting_nodes": [
+        "test_generated.py::test_get_existing_item"
+      ]
+    }
+  ],
+  "listed_mutants": 2
+}

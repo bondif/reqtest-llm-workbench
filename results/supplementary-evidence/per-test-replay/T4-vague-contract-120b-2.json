@@ -1,0 +1,370 @@
+{
+  "id": "T4-vague-contract-120b-2",
+  "case_id": "T4",
+  "source_sha256": "6fc1a6abf0f591aaa0c214b12bb928876aa6a1f2002b49c37a9aa8495986fbf7",
+  "reference": {
+    "status": "captured",
+    "nodes": {
+      "test_generated.py::test_create_and_retrieve_todo": {
+        "setup": {
+          "nodeid": "test_generated.py::test_create_and_retrieve_todo",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_create_and_retrieve_todo",
+          "when": "call",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": true
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_create_and_retrieve_todo",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          16,
+          20
+        ]
+      },
+      "test_generated.py::test_update_todo_and_verify_persistence": {
+        "setup": {
+          "nodeid": "test_generated.py::test_update_todo_and_verify_persistence",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_update_todo_and_verify_persistence",
+          "when": "call",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": true
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_update_todo_and_verify_persistence",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          16,
+          20
+        ]
+      },
+      "test_generated.py::test_delete_todo_and_confirm_removal": {
+        "setup": {
+          "nodeid": "test_generated.py::test_delete_todo_and_confirm_removal",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_delete_todo_and_confirm_removal",
+          "when": "call",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": true
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_delete_todo_and_confirm_removal",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          16,
+          20
+        ]
+      },
+      "test_generated.py::test_missing_todo_returns_not_found_error": {
+        "setup": {
+          "nodeid": "test_generated.py::test_missing_todo_returns_not_found_error",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_missing_todo_returns_not_found_error",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_missing_todo_returns_not_found_error",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          95,
+          97
+        ]
+      }
+    },
+    "collected": 4,
+    "returncode": 1,
+    "output": "FFF.                                                                     [100%]\n=================================== FAILURES ===================================\n________________________ test_create_and_retrieve_todo _________________________\ntest_generated.py:47: in test_create_and_retrieve_todo\n    todo_id = _create_todo(task)\ntest_generated.py:20: in _create_todo\n    assert location, \"Location header missing after creation\"\nE   AssertionError: Location header missing after creation\nE   assert None\n___________________ test_update_todo_and_verify_persistence ____________________\ntest_generated.py:60: in test_update_todo_and_verify_persistence\n    todo_id = _create_todo(original_task)\ntest_generated.py:20: in _create_todo\n    assert location, \"Location header missing after creation\"\nE   AssertionError: Location header missing after creation\nE   assert None\n_____________________ test_delete_todo_and_confirm_removal _____________________\ntest_generated.py:78: in test_delete_todo_and_confirm_removal\n    todo_id = _create_todo(\"Task to be deleted\")\ntest_generated.py:20: in _create_todo\n    assert location, \"Location header missing after creation\"\nE   AssertionError: Location header missing after creation\nE   assert None\n=========================== short test summary info ============================\nFAILED test_generated.py::test_create_and_retrieve_todo - AssertionError: Loc...\nFAILED test_generated.py::test_update_todo_and_verify_persistence - Assertion...\nFAILED test_generated.py::test_delete_todo_and_confirm_removal - AssertionErr...\n3 failed, 1 passed in 0.13s\n"
+  },
+  "eligible_nodes": [
+    "test_generated.py::test_missing_todo_returns_not_found_error"
+  ],
+  "mutants": [
+    {
+      "mutant_id": "T4-wrong-status",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_create_and_retrieve_todo": {
+            "setup": {
+              "nodeid": "test_generated.py::test_create_and_retrieve_todo",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_create_and_retrieve_todo",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_create_and_retrieve_todo",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              16,
+              20
+            ]
+          },
+          "test_generated.py::test_update_todo_and_verify_persistence": {
+            "setup": {
+              "nodeid": "test_generated.py::test_update_todo_and_verify_persistence",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_update_todo_and_verify_persistence",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_update_todo_and_verify_persistence",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              16,
+              20
+            ]
+          },
+          "test_generated.py::test_delete_todo_and_confirm_removal": {
+            "setup": {
+              "nodeid": "test_generated.py::test_delete_todo_and_confirm_removal",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_delete_todo_and_confirm_removal",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_delete_todo_and_confirm_removal",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              16,
+              20
+            ]
+          },
+          "test_generated.py::test_missing_todo_returns_not_found_error": {
+            "setup": {
+              "nodeid": "test_generated.py::test_missing_todo_returns_not_found_error",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_missing_todo_returns_not_found_error",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_missing_todo_returns_not_found_error",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              95
+            ]
+          }
+        },
+        "collected": 4,
+        "returncode": 1,
+        "output": "FFFF                                                                     [100%]\n=================================== FAILURES ===================================\n________________________ test_create_and_retrieve_todo _________________________\ntest_generated.py:47: in test_create_and_retrieve_todo\n    todo_id = _create_todo(task)\ntest_generated.py:20: in _create_todo\n    assert location, \"Location header missing after creation\"\nE   AssertionError: Location header missing after creation\nE   assert None\n___________________ test_update_todo_and_verify_persistence ____________________\ntest_generated.py:60: in test_update_todo_and_verify_persistence\n    todo_id = _create_todo(original_task)\ntest_generated.py:20: in _create_todo\n    assert location, \"Location header missing after creation\"\nE   AssertionError: Location header missing after creation\nE   assert None\n_____________________ test_delete_todo_and_confirm_removal _____________________\ntest_generated.py:78: in test_delete_todo_and_confirm_removal\n    todo_id = _create_todo(\"Task to be deleted\")\ntest_generated.py:20: in _create_todo\n    assert location, \"Location header missing after creation\"\nE   AssertionError: Location header missing after creation\nE   assert None\n__________________ test_missing_todo_returns_not_found_error ___________________\ntest_generated.py:95: in test_missing_todo_returns_not_found_error\n    assert resp.status_code == 404, f\"Expected 404 for missing todo, got {resp.status_code}\"\nE   AssertionError: Expected 404 for missing todo, got 400\nE   assert 400 == 404\nE    +  where 400 = <Response [400]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_create_and_retrieve_todo - AssertionError: Loc...\nFAILED test_generated.py::test_update_todo_and_verify_persistence - Assertion...\nFAILED test_generated.py::test_delete_todo_and_confirm_removal - AssertionErr...\nFAILED test_generated.py::test_missing_todo_returns_not_found_error - Asserti...\n4 failed in 0.17s\n"
+      },
+      "detecting_nodes": [
+        "test_generated.py::test_missing_todo_returns_not_found_error"
+      ]
+    },
+    {
+      "mutant_id": "T4-no-id",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_create_and_retrieve_todo": {
+            "setup": {
+              "nodeid": "test_generated.py::test_create_and_retrieve_todo",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_create_and_retrieve_todo",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_create_and_retrieve_todo",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              16,
+              20
+            ]
+          },
+          "test_generated.py::test_update_todo_and_verify_persistence": {
+            "setup": {
+              "nodeid": "test_generated.py::test_update_todo_and_verify_persistence",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_update_todo_and_verify_persistence",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_update_todo_and_verify_persistence",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              16,
+              20
+            ]
+          },
+          "test_generated.py::test_delete_todo_and_confirm_removal": {
+            "setup": {
+              "nodeid": "test_generated.py::test_delete_todo_and_confirm_removal",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_delete_todo_and_confirm_removal",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_delete_todo_and_confirm_removal",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              16,
+              20
+            ]
+          },
+          "test_generated.py::test_missing_todo_returns_not_found_error": {
+            "setup": {
+              "nodeid": "test_generated.py::test_missing_todo_returns_not_found_error",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_missing_todo_returns_not_found_error",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_missing_todo_returns_not_found_error",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              95,
+              97
+            ]
+          }
+        },
+        "collected": 4,
+        "returncode": 1,
+        "output": "FFFF                                                                     [100%]\n=================================== FAILURES ===================================\n________________________ test_create_and_retrieve_todo _________________________\ntest_generated.py:47: in test_create_and_retrieve_todo\n    todo_id = _create_todo(task)\ntest_generated.py:20: in _create_todo\n    assert location, \"Location header missing after creation\"\nE   AssertionError: Location header missing after creation\nE   assert None\n___________________ test_update_todo_and_verify_persistence ____________________\ntest_generated.py:60: in test_update_todo_and_verify_persistence\n    todo_id = _create_todo(original_task)\ntest_generated.py:20: in _create_todo\n    assert location, \"Location header missing after creation\"\nE   AssertionError: Location header missing after creation\nE   assert None\n_____________________ test_delete_todo_and_confirm_removal _____________________\ntest_generated.py:78: in test_delete_todo_and_confirm_removal\n    todo_id = _create_todo(\"Task to be deleted\")\ntest_generated.py:20: in _create_todo\n    assert location, \"Location header missing after creation\"\nE   AssertionError: Location header missing after creation\nE   assert None\n__________________ test_missing_todo_returns_not_found_error ___________________\ntest_generated.py:97: in test_missing_todo_returns_not_found_error\n    assert non_existent_id in resp.text, (\nE   AssertionError: Response for missing todo does not identify the requested ID. Body: {\"message\": \"Missing item\"}\nE     \nE   assert 'todo-does-not-exist-12345' in '{\"message\": \"Missing item\"}\\n'\nE    +  where '{\"message\": \"Missing item\"}\\n' = <Response [404]>.text\n=========================== short test summary info ============================\nFAILED test_generated.py::test_create_and_retrieve_todo - AssertionError: Loc...\nFAILED test_generated.py::test_update_todo_and_verify_persistence - Assertion...\nFAILED test_generated.py::test_delete_todo_and_confirm_removal - AssertionErr...\nFAILED test_generated.py::test_missing_todo_returns_not_found_error - Asserti...\n4 failed in 0.19s\n"
+      },
+      "detecting_nodes": [
+        "test_generated.py::test_missing_todo_returns_not_found_error"
+      ]
+    }
+  ],
+  "listed_mutants": 2
+}

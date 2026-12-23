@@ -1,0 +1,297 @@
+{
+  "id": "F4-vague-contract-20b-3",
+  "case_id": "F4",
+  "source_sha256": "e3390df70a6057891dc81be9e4d760a4accdf10a602cb4bfd60e903e5aadf443",
+  "reference": {
+    "status": "captured",
+    "nodes": {
+      "test_generated.py::test_read_item_defaults": {
+        "setup": {
+          "nodeid": "test_generated.py::test_read_item_defaults",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_read_item_defaults",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_read_item_defaults",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          54,
+          55,
+          56,
+          59,
+          60,
+          61
+        ]
+      },
+      "test_generated.py::test_patch_item_updates_and_persists": {
+        "setup": {
+          "nodeid": "test_generated.py::test_patch_item_updates_and_persists",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_patch_item_updates_and_persists",
+          "when": "call",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_patch_item_updates_and_persists",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          77,
+          79,
+          80,
+          87
+        ]
+      },
+      "test_generated.py::test_read_item_after_patch_resets_to_defaults": {
+        "setup": {
+          "nodeid": "test_generated.py::test_read_item_after_patch_resets_to_defaults",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_read_item_after_patch_resets_to_defaults",
+          "when": "call",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_read_item_after_patch_resets_to_defaults",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": []
+      }
+    },
+    "collected": 3,
+    "returncode": 1,
+    "output": ".FF                                                                      [100%]\n=================================== FAILURES ===================================\n_____________________ test_patch_item_updates_and_persists _____________________\ntest_generated.py:97: in test_patch_item_updates_and_persists\n    patch_item(TEST_ITEM_ID, original_payload)\ntest_generated.py:34: in patch_item\n    resp.raise_for_status()\n/usr/local/lib/python3.11/site-packages/requests/models.py:1024: in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nE   requests.exceptions.HTTPError: 422 Client Error: Unprocessable Entity for url: http://127.0.0.1:8000/items/foo\n________________ test_read_item_after_patch_resets_to_defaults _________________\ntest_generated.py:111: in test_read_item_after_patch_resets_to_defaults\n    patch_item(TEST_ITEM_ID, reset_payload)\ntest_generated.py:34: in patch_item\n    resp.raise_for_status()\n/usr/local/lib/python3.11/site-packages/requests/models.py:1024: in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nE   requests.exceptions.HTTPError: 422 Client Error: Unprocessable Entity for url: http://127.0.0.1:8000/items/foo\n=========================== short test summary info ============================\nFAILED test_generated.py::test_patch_item_updates_and_persists - requests.exc...\nFAILED test_generated.py::test_read_item_after_patch_resets_to_defaults - req...\n2 failed, 1 passed in 0.15s\n"
+  },
+  "eligible_nodes": [
+    "test_generated.py::test_read_item_defaults"
+  ],
+  "mutants": [
+    {
+      "mutant_id": "F4-tax",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_read_item_defaults": {
+            "setup": {
+              "nodeid": "test_generated.py::test_read_item_defaults",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_read_item_defaults",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_read_item_defaults",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              54,
+              55,
+              56,
+              59
+            ]
+          },
+          "test_generated.py::test_patch_item_updates_and_persists": {
+            "setup": {
+              "nodeid": "test_generated.py::test_patch_item_updates_and_persists",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_patch_item_updates_and_persists",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_patch_item_updates_and_persists",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              77,
+              79,
+              80,
+              87
+            ]
+          },
+          "test_generated.py::test_read_item_after_patch_resets_to_defaults": {
+            "setup": {
+              "nodeid": "test_generated.py::test_read_item_after_patch_resets_to_defaults",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_read_item_after_patch_resets_to_defaults",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_read_item_after_patch_resets_to_defaults",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": []
+          }
+        },
+        "collected": 3,
+        "returncode": 1,
+        "output": "FFF                                                                      [100%]\n=================================== FAILURES ===================================\n___________________________ test_read_item_defaults ____________________________\ntest_generated.py:59: in test_read_item_defaults\n    assert item[\"tax\"] == 10.5, \"Default tax should be 10.5\"\nE   AssertionError: Default tax should be 10.5\nE   assert 0.0 == 10.5\n_____________________ test_patch_item_updates_and_persists _____________________\ntest_generated.py:97: in test_patch_item_updates_and_persists\n    patch_item(TEST_ITEM_ID, original_payload)\ntest_generated.py:34: in patch_item\n    resp.raise_for_status()\n/usr/local/lib/python3.11/site-packages/requests/models.py:1024: in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nE   requests.exceptions.HTTPError: 422 Client Error: Unprocessable Entity for url: http://127.0.0.1:8000/items/foo\n________________ test_read_item_after_patch_resets_to_defaults _________________\ntest_generated.py:111: in test_read_item_after_patch_resets_to_defaults\n    patch_item(TEST_ITEM_ID, reset_payload)\ntest_generated.py:34: in patch_item\n    resp.raise_for_status()\n/usr/local/lib/python3.11/site-packages/requests/models.py:1024: in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nE   requests.exceptions.HTTPError: 422 Client Error: Unprocessable Entity for url: http://127.0.0.1:8000/items/foo\n=========================== short test summary info ============================\nFAILED test_generated.py::test_read_item_defaults - AssertionError: Default t...\nFAILED test_generated.py::test_patch_item_updates_and_persists - requests.exc...\nFAILED test_generated.py::test_read_item_after_patch_resets_to_defaults - req...\n3 failed in 0.16s\n"
+      },
+      "detecting_nodes": [
+        "test_generated.py::test_read_item_defaults"
+      ]
+    },
+    {
+      "mutant_id": "F4-tags",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_read_item_defaults": {
+            "setup": {
+              "nodeid": "test_generated.py::test_read_item_defaults",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_read_item_defaults",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_read_item_defaults",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              54,
+              55,
+              56,
+              59,
+              60,
+              61
+            ]
+          },
+          "test_generated.py::test_patch_item_updates_and_persists": {
+            "setup": {
+              "nodeid": "test_generated.py::test_patch_item_updates_and_persists",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_patch_item_updates_and_persists",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_patch_item_updates_and_persists",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              77,
+              79,
+              80,
+              87
+            ]
+          },
+          "test_generated.py::test_read_item_after_patch_resets_to_defaults": {
+            "setup": {
+              "nodeid": "test_generated.py::test_read_item_after_patch_resets_to_defaults",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_read_item_after_patch_resets_to_defaults",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_read_item_after_patch_resets_to_defaults",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": []
+          }
+        },
+        "collected": 3,
+        "returncode": 1,
+        "output": "FFF                                                                      [100%]\n=================================== FAILURES ===================================\n___________________________ test_read_item_defaults ____________________________\ntest_generated.py:61: in test_read_item_defaults\n    assert item[\"tags\"] == [], \"Default tags should be an empty list\"\nE   AssertionError: Default tags should be an empty list\nE   assert ['default'] == []\nE     \nE     Left contains one more item: 'default'\nE     Use -v to get more diff\n_____________________ test_patch_item_updates_and_persists _____________________\ntest_generated.py:97: in test_patch_item_updates_and_persists\n    patch_item(TEST_ITEM_ID, original_payload)\ntest_generated.py:34: in patch_item\n    resp.raise_for_status()\n/usr/local/lib/python3.11/site-packages/requests/models.py:1024: in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nE   requests.exceptions.HTTPError: 422 Client Error: Unprocessable Entity for url: http://127.0.0.1:8000/items/foo\n________________ test_read_item_after_patch_resets_to_defaults _________________\ntest_generated.py:111: in test_read_item_after_patch_resets_to_defaults\n    patch_item(TEST_ITEM_ID, reset_payload)\ntest_generated.py:34: in patch_item\n    resp.raise_for_status()\n/usr/local/lib/python3.11/site-packages/requests/models.py:1024: in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nE   requests.exceptions.HTTPError: 422 Client Error: Unprocessable Entity for url: http://127.0.0.1:8000/items/foo\n=========================== short test summary info ============================\nFAILED test_generated.py::test_read_item_defaults - AssertionError: Default t...\nFAILED test_generated.py::test_patch_item_updates_and_persists - requests.exc...\nFAILED test_generated.py::test_read_item_after_patch_resets_to_defaults - req...\n3 failed in 0.16s\n"
+      },
+      "detecting_nodes": [
+        "test_generated.py::test_read_item_defaults"
+      ]
+    }
+  ],
+  "listed_mutants": 2
+}

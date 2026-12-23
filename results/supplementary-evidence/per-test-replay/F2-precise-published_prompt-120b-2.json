@@ -1,0 +1,148 @@
+{
+  "id": "F2-precise-published_prompt-120b-2",
+  "case_id": "F2",
+  "source_sha256": "a24ae94b27eb1816638576f69650f862f9c7f75aec3940633e1e12d62cea3d0b",
+  "reference": {
+    "status": "captured",
+    "nodes": {
+      "test_generated.py::test_patch_item_tags_preserves_description_and_exposes_change": {
+        "setup": {
+          "nodeid": "test_generated.py::test_patch_item_tags_preserves_description_and_exposes_change",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_patch_item_tags_preserves_description_and_exposes_change",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_patch_item_tags_preserves_description_and_exposes_change",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          14,
+          16,
+          17,
+          28,
+          30,
+          32,
+          33,
+          39,
+          41,
+          44,
+          45,
+          53,
+          54
+        ]
+      }
+    },
+    "collected": 1,
+    "returncode": 0,
+    "output": ".                                                                        [100%]\n1 passed in 0.19s\n"
+  },
+  "eligible_nodes": [
+    "test_generated.py::test_patch_item_tags_preserves_description_and_exposes_change"
+  ],
+  "mutants": [
+    {
+      "mutant_id": "F2-ignore-tags",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_patch_item_tags_preserves_description_and_exposes_change": {
+            "setup": {
+              "nodeid": "test_generated.py::test_patch_item_tags_preserves_description_and_exposes_change",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_patch_item_tags_preserves_description_and_exposes_change",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_patch_item_tags_preserves_description_and_exposes_change",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              14,
+              16,
+              17,
+              28,
+              30,
+              32
+            ]
+          }
+        },
+        "collected": 1,
+        "returncode": 1,
+        "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n________ test_patch_item_tags_preserves_description_and_exposes_change _________\ntest_generated.py:32: in test_patch_item_tags_preserves_description_and_exposes_change\n    assert patched_data.get(\"tags\") == new_tags, \"PATCH response tags do not match payload\"\nE   AssertionError: PATCH response tags do not match payload\nE   assert [] == ['sale', 'new']\nE     \nE     Right contains 2 more items, first extra item: 'sale'\nE     Use -v to get more diff\n=========================== short test summary info ============================\nFAILED test_generated.py::test_patch_item_tags_preserves_description_and_exposes_change\n1 failed in 0.15s\n"
+      },
+      "detecting_nodes": [
+        "test_generated.py::test_patch_item_tags_preserves_description_and_exposes_change"
+      ]
+    },
+    {
+      "mutant_id": "F2-reset-description",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_patch_item_tags_preserves_description_and_exposes_change": {
+            "setup": {
+              "nodeid": "test_generated.py::test_patch_item_tags_preserves_description_and_exposes_change",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_patch_item_tags_preserves_description_and_exposes_change",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_patch_item_tags_preserves_description_and_exposes_change",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              14,
+              16,
+              17,
+              28,
+              30,
+              32,
+              33
+            ]
+          }
+        },
+        "collected": 1,
+        "returncode": 1,
+        "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n________ test_patch_item_tags_preserves_description_and_exposes_change _________\ntest_generated.py:33: in test_patch_item_tags_preserves_description_and_exposes_change\n    assert patched_data.get(\"description\") == expected_description, (\nE   AssertionError: PATCH response description was altered\nE   assert None == 'The bartenders'\nE    +  where None = <built-in method get of dict object at 0x79ce0a9a9780>('description')\nE    +    where <built-in method get of dict object at 0x79ce0a9a9780> = {'description': None, 'name': 'Bar', 'price': 62.0, 'tags': ['sale', 'new'], ...}.get\n=========================== short test summary info ============================\nFAILED test_generated.py::test_patch_item_tags_preserves_description_and_exposes_change\n1 failed in 0.23s\n"
+      },
+      "detecting_nodes": [
+        "test_generated.py::test_patch_item_tags_preserves_description_and_exposes_change"
+      ]
+    }
+  ],
+  "listed_mutants": 2
+}

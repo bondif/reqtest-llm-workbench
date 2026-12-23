@@ -1,0 +1,42 @@
+{
+  "id": "T2-vague-contract-20b-3",
+  "case_id": "T2",
+  "source_sha256": "42195f4d521c32a268156b0692f3c72fa4e7b7e69650952ef7699dc96455e941",
+  "reference": {
+    "status": "captured",
+    "nodes": {
+      "test_generated.py::test_update_todo_persists_changes_and_ignores_others": {
+        "setup": {
+          "nodeid": "test_generated.py::test_update_todo_persists_changes_and_ignores_others",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_update_todo_persists_changes_and_ignores_others",
+          "when": "call",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_update_todo_persists_changes_and_ignores_others",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          16
+        ]
+      }
+    },
+    "collected": 1,
+    "returncode": 1,
+    "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_____________ test_update_todo_persists_changes_and_ignores_others _____________\ntest_generated.py:56: in test_update_todo_persists_changes_and_ignores_others\n    updated = update_todo(todo2[\"id\"], new_task)\nE   KeyError: 'id'\n=========================== short test summary info ============================\nFAILED test_generated.py::test_update_todo_persists_changes_and_ignores_others\n1 failed in 0.10s\n"
+  },
+  "eligible_nodes": [],
+  "mutants": [],
+  "listed_mutants": 2
+}

@@ -1,0 +1,42 @@
+{
+  "id": "A051",
+  "model": "openai/gpt-oss-20b",
+  "timestamp_utc": "2026-12-23T21:17:36.419632+00:00",
+  "prompt_sha256": "a0599d12fd3640ebefc142043d57ed79084214dd65cc4beb500077ad566ac9e3",
+  "raw": "{\"reference_status\":\"reference_pass\",\"strict_pass\":true,\"mutant_status\":null,\"credit\":null,\"notes\":\"Single test passed with exit code 0 and no failures.\"}",
+  "metadata": {
+    "latency_seconds": 0.6411737999878824,
+    "usage": {
+      "queue_time": 0.016701479,
+      "prompt_tokens": 1160,
+      "prompt_time": 0.061804506,
+      "completion_tokens": 76,
+      "completion_time": 0.081630937,
+      "total_tokens": 1236,
+      "total_time": 0.143435443,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 30
+      }
+    },
+    "finish_reason": "stop",
+    "message_fields": [
+      "content",
+      "reasoning",
+      "role"
+    ],
+    "reasoning_effort": "low",
+    "json_mode": true,
+    "json_schema": false,
+    "estimated_cost_usd": 0.00022456
+  },
+  "label": {
+    "reference_status": "reference_pass",
+    "strict_pass": true,
+    "mutant_status": null,
+    "credit": null,
+    "notes": "Single test passed with exit code 0 and no failures."
+  }
+}

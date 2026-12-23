@@ -1,0 +1,42 @@
+{
+  "id": "F1-vague-contract-120b-3",
+  "case_id": "F1",
+  "source_sha256": "7e66c642ceaa341202c707103f2e07ed60f0d1c14505e70d2e34ee146f64c27e",
+  "reference": {
+    "status": "captured",
+    "nodes": {
+      "test_generated.py::test_partial_update_price_persists_and_preserves_other_fields": {
+        "setup": {
+          "nodeid": "test_generated.py::test_partial_update_price_persists_and_preserves_other_fields",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_partial_update_price_persists_and_preserves_other_fields",
+          "when": "call",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": true
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_partial_update_price_persists_and_preserves_other_fields",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          21
+        ]
+      }
+    },
+    "collected": 1,
+    "returncode": 1,
+    "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n________ test_partial_update_price_persists_and_preserves_other_fields _________\ntest_generated.py:21: in test_partial_update_price_persists_and_preserves_other_fields\n    assert get_resp.status_code == 200, f\"GET /items/{item_id} failed: {get_resp.text}\"\nE   AssertionError: GET /items/1 failed: Internal Server Error\nE   assert 500 == 200\nE    +  where 500 = <Response [500]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_partial_update_price_persists_and_preserves_other_fields\n1 failed in 0.12s\n"
+  },
+  "eligible_nodes": [],
+  "mutants": [],
+  "listed_mutants": 2
+}

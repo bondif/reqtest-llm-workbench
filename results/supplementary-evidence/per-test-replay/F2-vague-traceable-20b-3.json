@@ -1,0 +1,33 @@
+{
+  "id": "F2-vague-traceable-20b-3",
+  "case_id": "F2",
+  "source_sha256": "ee9211f2f55f10d460c36be80f6825113e01cc353e263d155b279672d562193c",
+  "reference": {
+    "status": "captured",
+    "nodes": {
+      "test_generated.py::test_partial_update_tags_preserves_description": {
+        "setup": {
+          "nodeid": "test_generated.py::test_partial_update_tags_preserves_description",
+          "when": "setup",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_partial_update_tags_preserves_description",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": []
+      }
+    },
+    "collected": 1,
+    "returncode": 1,
+    "output": "E                                                                        [100%]\n==================================== ERRORS ====================================\n_______ ERROR at setup of test_partial_update_tags_preserves_description _______\ntest_generated.py:32: in existing_item\n    item = get_item(item_id)\ntest_generated.py:12: in get_item\n    resp.raise_for_status()\n/usr/local/lib/python3.11/site-packages/requests/models.py:1024: in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nE   requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: http://127.0.0.1:8000/items/test-item\n=========================== short test summary info ============================\nERROR test_generated.py::test_partial_update_tags_preserves_description - req...\n1 error in 0.13s\n"
+  },
+  "eligible_nodes": [],
+  "mutants": [],
+  "listed_mutants": 2
+}

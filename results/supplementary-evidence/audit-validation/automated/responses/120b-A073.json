@@ -1,0 +1,42 @@
+{
+  "id": "A073",
+  "model": "openai/gpt-oss-120b",
+  "timestamp_utc": "2026-12-23T21:18:20.942203+00:00",
+  "prompt_sha256": "c67c32a2056da29b09bf0b3ffe0c51135b7e011fc9250b0ff8f7892365d8784f",
+  "raw": "{\"reference_status\":\"empty_source\",\"strict_pass\":false,\"mutant_status\":null,\"credit\":null,\"notes\":\"The provided source file is empty, so no tests could be collected.\"}",
+  "metadata": {
+    "latency_seconds": 0.9224685999797657,
+    "usage": {
+      "queue_time": 0.018247728,
+      "prompt_tokens": 554,
+      "prompt_time": 0.008199653,
+      "completion_tokens": 98,
+      "completion_time": 0.129940544,
+      "total_tokens": 652,
+      "total_time": 0.138140197,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 50
+      }
+    },
+    "finish_reason": "stop",
+    "message_fields": [
+      "content",
+      "reasoning",
+      "role"
+    ],
+    "reasoning_effort": "low",
+    "json_mode": true,
+    "json_schema": false,
+    "estimated_cost_usd": 0.0002524
+  },
+  "label": {
+    "reference_status": "empty_source",
+    "strict_pass": false,
+    "mutant_status": null,
+    "credit": null,
+    "notes": "The provided source file is empty, so no tests could be collected."
+  }
+}

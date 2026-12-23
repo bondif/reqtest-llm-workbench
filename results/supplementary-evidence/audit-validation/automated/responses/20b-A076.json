@@ -1,0 +1,42 @@
+{
+  "id": "A076",
+  "model": "openai/gpt-oss-20b",
+  "timestamp_utc": "2026-12-23T21:18:01.424944+00:00",
+  "prompt_sha256": "e3780d770884fe237e7a88cfb308cc81ea8515a6a88d4eb4e1b0aaa1a7f0299f",
+  "raw": "{\"reference_status\":\"reference_pass\",\"strict_pass\":true,\"mutant_status\":\"assertion_failure\",\"credit\":true,\"notes\":\"Reference test passed; mutant failed due to status code mismatch.\"}",
+  "metadata": {
+    "latency_seconds": 0.7107610000530258,
+    "usage": {
+      "queue_time": 0.01556697,
+      "prompt_tokens": 1058,
+      "prompt_time": 0.059913572,
+      "completion_tokens": 85,
+      "completion_time": 0.088816643,
+      "total_tokens": 1143,
+      "total_time": 0.148730215,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 37
+      }
+    },
+    "finish_reason": "stop",
+    "message_fields": [
+      "content",
+      "reasoning",
+      "role"
+    ],
+    "reasoning_effort": "low",
+    "json_mode": true,
+    "json_schema": false,
+    "estimated_cost_usd": 0.00021046000000000001
+  },
+  "label": {
+    "reference_status": "reference_pass",
+    "strict_pass": true,
+    "mutant_status": "assertion_failure",
+    "credit": true,
+    "notes": "Reference test passed; mutant failed due to status code mismatch."
+  }
+}

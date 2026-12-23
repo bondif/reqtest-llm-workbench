@@ -1,0 +1,97 @@
+{
+  "id": "F1-vague-contract-20b-2",
+  "case_id": "F1",
+  "source_sha256": "f0818b3153f5c81df191dbe671b6a78d7060efa1d816a6484f0a5d43c05df329",
+  "reference": {
+    "status": "captured",
+    "nodes": {
+      "test_generated.py::test_partial_update_price_persists_and_preserves_other_fields": {
+        "setup": {
+          "nodeid": "test_generated.py::test_partial_update_price_persists_and_preserves_other_fields",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_partial_update_price_persists_and_preserves_other_fields",
+          "when": "call",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_partial_update_price_persists_and_preserves_other_fields",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": []
+      },
+      "test_generated.py::test_partial_update_price_invalid_type": {
+        "setup": {
+          "nodeid": "test_generated.py::test_partial_update_price_invalid_type",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_partial_update_price_invalid_type",
+          "when": "call",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": true
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_partial_update_price_invalid_type",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          83,
+          87,
+          88,
+          89,
+          91,
+          92
+        ]
+      },
+      "test_generated.py::test_partial_update_price_missing_payload": {
+        "setup": {
+          "nodeid": "test_generated.py::test_partial_update_price_missing_payload",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_partial_update_price_missing_payload",
+          "when": "call",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": true
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_partial_update_price_missing_payload",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          103
+        ]
+      }
+    },
+    "collected": 3,
+    "returncode": 1,
+    "output": "FFF                                                                      [100%]\n=================================== FAILURES ===================================\n________ test_partial_update_price_persists_and_preserves_other_fields _________\ntest_generated.py:38: in test_partial_update_price_persists_and_preserves_other_fields\n    original = get_item(existing_item_id)\ntest_generated.py:11: in get_item\n    resp.raise_for_status()\n/usr/local/lib/python3.11/site-packages/requests/models.py:1024: in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nE   requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: http://127.0.0.1:8000/items/1\n____________________ test_partial_update_price_invalid_type ____________________\ntest_generated.py:92: in test_partial_update_price_invalid_type\n    assert set(error.keys()) == {\"loc\", \"msg\", \"type\"}, \"Validation error should have loc, msg, type\"\nE   AssertionError: Validation error should have loc, msg, type\nE   assert {'input', 'lo...'msg', 'type'} == {'loc', 'msg', 'type'}\nE     \nE     Extra items in the left set:\nE     'input'\nE     Use -v to get more diff\n__________________ test_partial_update_price_missing_payload ___________________\ntest_generated.py:103: in test_partial_update_price_missing_payload\n    assert resp.status_code == 422, \"PATCH with empty payload should return 422\"\nE   AssertionError: PATCH with empty payload should return 422\nE   assert 500 == 422\nE    +  where 500 = <Response [500]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_partial_update_price_persists_and_preserves_other_fields\nFAILED test_generated.py::test_partial_update_price_invalid_type - AssertionE...\nFAILED test_generated.py::test_partial_update_price_missing_payload - Asserti...\n3 failed in 0.18s\n"
+  },
+  "eligible_nodes": [],
+  "mutants": [],
+  "listed_mutants": 2
+}

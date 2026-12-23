@@ -1,0 +1,42 @@
+{
+  "id": "A007",
+  "model": "openai/gpt-oss-20b",
+  "timestamp_utc": "2026-12-23T21:18:53.193660+00:00",
+  "prompt_sha256": "659a871f6dd91e77dc554a2ed566e52b369264e5a8ad32af02f60c6b0b7f5555",
+  "raw": "{\"reference_status\":\"assertion_failure\",\"strict_pass\":false,\"mutant_status\":null,\"credit\":null,\"notes\":\"Test failed due to missing 'author' field in comment response.\"}",
+  "metadata": {
+    "latency_seconds": 0.8656245999736711,
+    "usage": {
+      "queue_time": 0.136460508,
+      "prompt_tokens": 1658,
+      "prompt_time": 0.101268174,
+      "completion_tokens": 79,
+      "completion_time": 0.089400368,
+      "total_tokens": 1737,
+      "total_time": 0.190668542,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 31
+      }
+    },
+    "finish_reason": "stop",
+    "message_fields": [
+      "content",
+      "reasoning",
+      "role"
+    ],
+    "reasoning_effort": "low",
+    "json_mode": true,
+    "json_schema": false,
+    "estimated_cost_usd": 0.0003103
+  },
+  "label": {
+    "reference_status": "assertion_failure",
+    "strict_pass": false,
+    "mutant_status": null,
+    "credit": null,
+    "notes": "Test failed due to missing 'author' field in comment response."
+  }
+}

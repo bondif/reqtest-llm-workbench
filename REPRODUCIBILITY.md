@@ -4,6 +4,14 @@ The saved reports below can be inspected without an API key. Repeating model gen
 
 The cross study synthesis is in [`results/evidence-analysis.md`](results/evidence-analysis.md), with [machine readable values](results/evidence-matrix.json) and a [rebuild script](evaluation/build_evidence_matrix.py). Run `python evaluation/build_evidence_matrix.py --check` to verify the matrix against saved input hashes without model inference.
 
+## Supplementary evidence verification
+
+The original evidence releases e7a060b and 2b45e24 were checked from a fresh public HTTPS clone on 2026-12-23 under Python 3.13.14. The prospective manifest verified 879 files, the legacy audit and cross-study matrix rebuilt, and 114 tests passed with 6 upstream-dependent skips.
+
+The [supplementary evidence guide](results/supplementary-evidence/README.md) records the exact regeneration commands for Tables 1–6 and Figures 1 and 2, the clustered sign-flip and mixed-effects sensitivity analysis, per-test gating replay, independent automated Groq audit checks, and verification of the original Req2Test held-out identities. The additional revision manifest is verified by python evaluation/prospective/verify_artifacts.py --out results/supplementary-evidence --check.
+
+Run `python evaluation/rebuild_paper_artifacts.py --out results/paper-artifacts` to regenerate the numerical rows of all six manuscript tables and both Mermaid sources. Table 6 uses the cluster analysis rebuilt by `python evaluation/prospective/cluster_sensitivity.py --parent results/prospective-diagnostic --out results/supplementary-evidence`. The guide specifies the archived inputs to each table and the separate PNG rendering command.
+
 ## Integrated diagnostic evidence
 
 - [Frozen prospective design and replay guide](evaluation/prospective/README.md), [primary analysis](results/prospective-diagnostic/summary.json), [per-suite scores](results/prospective-diagnostic/scores.csv) and [frozen schedule](results/prospective-diagnostic/frozen-plan.json).

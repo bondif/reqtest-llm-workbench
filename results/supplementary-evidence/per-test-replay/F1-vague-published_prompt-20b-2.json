@@ -1,0 +1,42 @@
+{
+  "id": "F1-vague-published_prompt-20b-2",
+  "case_id": "F1",
+  "source_sha256": "36ab35b94288db4ddab2a3b91ef57200f79e9d33db6889e43062a54cbcabd491",
+  "reference": {
+    "status": "captured",
+    "nodes": {
+      "test_generated.py::test_partial_update_price_preserves_other_fields": {
+        "setup": {
+          "nodeid": "test_generated.py::test_partial_update_price_preserves_other_fields",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_partial_update_price_preserves_other_fields",
+          "when": "call",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": true
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_partial_update_price_preserves_other_fields",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          11
+        ]
+      }
+    },
+    "collected": 1,
+    "returncode": 1,
+    "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_______________ test_partial_update_price_preserves_other_fields _______________\ntest_generated.py:11: in test_partial_update_price_preserves_other_fields\n    assert get_resp.status_code == 200, f\"GET failed with status {get_resp.status_code}\"\nE   AssertionError: GET failed with status 500\nE   assert 500 == 200\nE    +  where 500 = <Response [500]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_partial_update_price_preserves_other_fields - ...\n1 failed in 0.12s\n"
+  },
+  "eligible_nodes": [],
+  "mutants": [],
+  "listed_mutants": 2
+}

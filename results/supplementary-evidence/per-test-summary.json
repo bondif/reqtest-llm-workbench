@@ -1,0 +1,5095 @@
+{
+  "total": {
+    "suites": 384,
+    "eligible_suites": 277,
+    "eligible_nodes": 457,
+    "original_kills": 473,
+    "matched_node_kills": 504,
+    "listed_pairs": 768
+  },
+  "archived_gate_pass": {
+    "suites": 245,
+    "eligible_suites": 245,
+    "eligible_nodes": 399,
+    "original_kills": 473,
+    "matched_node_kills": 473,
+    "listed_pairs": 490
+  },
+  "archived_gate_fail": {
+    "suites": 139,
+    "eligible_suites": 32,
+    "eligible_nodes": 58,
+    "original_kills": 0,
+    "matched_node_kills": 31,
+    "listed_pairs": 278
+  },
+  "primary_score": 0.6158854166666666,
+  "matched_node_score": 0.65625,
+  "reference_capture_status": {
+    "captured": 382,
+    "invalid_source": 1,
+    "timeout": 1
+  },
+  "mutant_capture_status": {
+    "captured": 554
+  },
+  "matched_positive": 267,
+  "changed_kill_count": 22,
+  "rows": [
+    {
+      "id": "F1-precise-basic-120b-1",
+      "case_id": "F1",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 3,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "F1-precise-basic-120b-2",
+      "case_id": "F1",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "F1-precise-basic-120b-3",
+      "case_id": "F1",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "F1-precise-basic-20b-1",
+      "case_id": "F1",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "F1-precise-basic-20b-2",
+      "case_id": "F1",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "F1-precise-basic-20b-3",
+      "case_id": "F1",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "F1-precise-contract-120b-1",
+      "case_id": "F1",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "F1-precise-contract-120b-2",
+      "case_id": "F1",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "F1-precise-contract-120b-3",
+      "case_id": "F1",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "F1-precise-contract-20b-1",
+      "case_id": "F1",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "F1-precise-contract-20b-2",
+      "case_id": "F1",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "F1-precise-contract-20b-3",
+      "case_id": "F1",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "F1-precise-published_prompt-120b-1",
+      "case_id": "F1",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "F1-precise-published_prompt-120b-2",
+      "case_id": "F1",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "F1-precise-published_prompt-120b-3",
+      "case_id": "F1",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "F1-precise-published_prompt-20b-1",
+      "case_id": "F1",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "F1-precise-published_prompt-20b-2",
+      "case_id": "F1",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "F1-precise-published_prompt-20b-3",
+      "case_id": "F1",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "F1-precise-traceable-120b-1",
+      "case_id": "F1",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "F1-precise-traceable-120b-2",
+      "case_id": "F1",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 2,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "F1-precise-traceable-120b-3",
+      "case_id": "F1",
+      "original_strict": true,
+      "original_kills": 1,
+      "eligible_nodes": 2,
+      "matched_node_kills": 1,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "F1-precise-traceable-20b-1",
+      "case_id": "F1",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "F1-precise-traceable-20b-2",
+      "case_id": "F1",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "F1-precise-traceable-20b-3",
+      "case_id": "F1",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "F1-vague-basic-120b-1",
+      "case_id": "F1",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 3,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "F1-vague-basic-120b-2",
+      "case_id": "F1",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 0,
+      "matched_node_kills": 0,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": []
+    },
+    {
+      "id": "F1-vague-basic-120b-3",
+      "case_id": "F1",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 0,
+      "matched_node_kills": 0,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": []
+    },
+    {
+      "id": "F1-vague-basic-20b-1",
+      "case_id": "F1",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "F1-vague-basic-20b-2",
+      "case_id": "F1",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "F1-vague-basic-20b-3",
+      "case_id": "F1",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "F1-vague-contract-120b-1",
+      "case_id": "F1",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 0,
+      "matched_node_kills": 0,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": []
+    },
+    {
+      "id": "F1-vague-contract-120b-2",
+      "case_id": "F1",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 0,
+      "matched_node_kills": 0,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": []
+    },
+    {
+      "id": "F1-vague-contract-120b-3",
+      "case_id": "F1",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 0,
+      "matched_node_kills": 0,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": []
+    },
+    {
+      "id": "F1-vague-contract-20b-1",
+      "case_id": "F1",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 0,
+      "matched_node_kills": 0,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": []
+    },
+    {
+      "id": "F1-vague-contract-20b-2",
+      "case_id": "F1",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 0,
+      "matched_node_kills": 0,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": []
+    },
+    {
+      "id": "F1-vague-contract-20b-3",
+      "case_id": "F1",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 0,
+      "matched_node_kills": 0,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": []
+    },
+    {
+      "id": "F1-vague-published_prompt-120b-1",
+      "case_id": "F1",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 0,
+      "matched_node_kills": 0,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": []
+    },
+    {
+      "id": "F1-vague-published_prompt-120b-2",
+      "case_id": "F1",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 0,
+      "matched_node_kills": 0,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": []
+    },
+    {
+      "id": "F1-vague-published_prompt-120b-3",
+      "case_id": "F1",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 0,
+      "matched_node_kills": 0,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": []
+    },
+    {
+      "id": "F1-vague-published_prompt-20b-1",
+      "case_id": "F1",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 0,
+      "matched_node_kills": 0,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": []
+    },
+    {
+      "id": "F1-vague-published_prompt-20b-2",
+      "case_id": "F1",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 0,
+      "matched_node_kills": 0,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": []
+    },
+    {
+      "id": "F1-vague-published_prompt-20b-3",
+      "case_id": "F1",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 0,
+      "matched_node_kills": 0,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": []
+    },
+    {
+      "id": "F1-vague-traceable-120b-1",
+      "case_id": "F1",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 0,
+      "matched_node_kills": 0,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": []
+    },
+    {
+      "id": "F1-vague-traceable-120b-2",
+      "case_id": "F1",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 0,
+      "matched_node_kills": 0,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": []
+    },
+    {
+      "id": "F1-vague-traceable-120b-3",
+      "case_id": "F1",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 0,
+      "matched_node_kills": 0,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": []
+    },
+    {
+      "id": "F1-vague-traceable-20b-1",
+      "case_id": "F1",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 0,
+      "matched_node_kills": 0,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": []
+    },
+    {
+      "id": "F1-vague-traceable-20b-2",
+      "case_id": "F1",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 0,
+      "matched_node_kills": 0,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": []
+    },
+    {
+      "id": "F1-vague-traceable-20b-3",
+      "case_id": "F1",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 0,
+      "matched_node_kills": 0,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": []
+    },
+    {
+      "id": "F2-precise-basic-120b-1",
+      "case_id": "F2",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 2,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "F2-precise-basic-120b-2",
+      "case_id": "F2",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "F2-precise-basic-120b-3",
+      "case_id": "F2",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 3,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "F2-precise-basic-20b-1",
+      "case_id": "F2",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 3,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "F2-precise-basic-20b-2",
+      "case_id": "F2",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 3,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "F2-precise-basic-20b-3",
+      "case_id": "F2",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 3,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "F2-precise-contract-120b-1",
+      "case_id": "F2",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "F2-precise-contract-120b-2",
+      "case_id": "F2",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 1,
+      "matched_node_kills": 1,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "F2-precise-contract-120b-3",
+      "case_id": "F2",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "F2-precise-contract-20b-1",
+      "case_id": "F2",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "F2-precise-contract-20b-2",
+      "case_id": "F2",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "F2-precise-contract-20b-3",
+      "case_id": "F2",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "F2-precise-published_prompt-120b-1",
+      "case_id": "F2",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "F2-precise-published_prompt-120b-2",
+      "case_id": "F2",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "F2-precise-published_prompt-120b-3",
+      "case_id": "F2",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "F2-precise-published_prompt-20b-1",
+      "case_id": "F2",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "F2-precise-published_prompt-20b-2",
+      "case_id": "F2",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "F2-precise-published_prompt-20b-3",
+      "case_id": "F2",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "F2-precise-traceable-120b-1",
+      "case_id": "F2",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "F2-precise-traceable-120b-2",
+      "case_id": "F2",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 3,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "F2-precise-traceable-120b-3",
+      "case_id": "F2",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "F2-precise-traceable-20b-1",
+      "case_id": "F2",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "F2-precise-traceable-20b-2",
+      "case_id": "F2",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "F2-precise-traceable-20b-3",
+      "case_id": "F2",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "F2-vague-basic-120b-1",
+      "case_id": "F2",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 0,
+      "matched_node_kills": 0,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": []
+    },
+    {
+      "id": "F2-vague-basic-120b-2",
+      "case_id": "F2",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 1,
+      "matched_node_kills": 0,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "F2-vague-basic-120b-3",
+      "case_id": "F2",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 0,
+      "matched_node_kills": 0,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": []
+    },
+    {
+      "id": "F2-vague-basic-20b-1",
+      "case_id": "F2",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 0,
+      "matched_node_kills": 0,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": []
+    },
+    {
+      "id": "F2-vague-basic-20b-2",
+      "case_id": "F2",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 0,
+      "matched_node_kills": 0,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": []
+    },
+    {
+      "id": "F2-vague-basic-20b-3",
+      "case_id": "F2",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 0,
+      "matched_node_kills": 0,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": []
+    },
+    {
+      "id": "F2-vague-contract-120b-1",
+      "case_id": "F2",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 0,
+      "matched_node_kills": 0,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": []
+    },
+    {
+      "id": "F2-vague-contract-120b-2",
+      "case_id": "F2",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 0,
+      "matched_node_kills": 0,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": []
+    },
+    {
+      "id": "F2-vague-contract-120b-3",
+      "case_id": "F2",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 0,
+      "matched_node_kills": 0,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": []
+    },
+    {
+      "id": "F2-vague-contract-20b-1",
+      "case_id": "F2",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 0,
+      "matched_node_kills": 0,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": []
+    },
+    {
+      "id": "F2-vague-contract-20b-2",
+      "case_id": "F2",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 0,
+      "matched_node_kills": 0,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": []
+    },
+    {
+      "id": "F2-vague-contract-20b-3",
+      "case_id": "F2",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 0,
+      "matched_node_kills": 0,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": []
+    },
+    {
+      "id": "F2-vague-published_prompt-120b-1",
+      "case_id": "F2",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 0,
+      "matched_node_kills": 0,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": []
+    },
+    {
+      "id": "F2-vague-published_prompt-120b-2",
+      "case_id": "F2",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 0,
+      "matched_node_kills": 0,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": []
+    },
+    {
+      "id": "F2-vague-published_prompt-120b-3",
+      "case_id": "F2",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 0,
+      "matched_node_kills": 0,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": []
+    },
+    {
+      "id": "F2-vague-published_prompt-20b-1",
+      "case_id": "F2",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 0,
+      "matched_node_kills": 0,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": []
+    },
+    {
+      "id": "F2-vague-published_prompt-20b-2",
+      "case_id": "F2",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 0,
+      "matched_node_kills": 0,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": []
+    },
+    {
+      "id": "F2-vague-published_prompt-20b-3",
+      "case_id": "F2",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 0,
+      "matched_node_kills": 0,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": []
+    },
+    {
+      "id": "F2-vague-traceable-120b-1",
+      "case_id": "F2",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 0,
+      "matched_node_kills": 0,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": []
+    },
+    {
+      "id": "F2-vague-traceable-120b-2",
+      "case_id": "F2",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 0,
+      "matched_node_kills": 0,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": []
+    },
+    {
+      "id": "F2-vague-traceable-120b-3",
+      "case_id": "F2",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 0,
+      "matched_node_kills": 0,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": []
+    },
+    {
+      "id": "F2-vague-traceable-20b-1",
+      "case_id": "F2",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 0,
+      "matched_node_kills": 0,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": []
+    },
+    {
+      "id": "F2-vague-traceable-20b-2",
+      "case_id": "F2",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 0,
+      "matched_node_kills": 0,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": []
+    },
+    {
+      "id": "F2-vague-traceable-20b-3",
+      "case_id": "F2",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 0,
+      "matched_node_kills": 0,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": []
+    },
+    {
+      "id": "F3-precise-basic-120b-1",
+      "case_id": "F3",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 2,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "F3-precise-basic-120b-2",
+      "case_id": "F3",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 3,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "F3-precise-basic-120b-3",
+      "case_id": "F3",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 2,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "F3-precise-basic-20b-1",
+      "case_id": "F3",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 2,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "F3-precise-basic-20b-2",
+      "case_id": "F3",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 2,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "F3-precise-basic-20b-3",
+      "case_id": "F3",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 2,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "F3-precise-contract-120b-1",
+      "case_id": "F3",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "F3-precise-contract-120b-2",
+      "case_id": "F3",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "F3-precise-contract-120b-3",
+      "case_id": "F3",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "F3-precise-contract-20b-1",
+      "case_id": "F3",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "F3-precise-contract-20b-2",
+      "case_id": "F3",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 2,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "F3-precise-contract-20b-3",
+      "case_id": "F3",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "F3-precise-published_prompt-120b-1",
+      "case_id": "F3",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "F3-precise-published_prompt-120b-2",
+      "case_id": "F3",
+      "original_strict": true,
+      "original_kills": 1,
+      "eligible_nodes": 1,
+      "matched_node_kills": 1,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "F3-precise-published_prompt-120b-3",
+      "case_id": "F3",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "F3-precise-published_prompt-20b-1",
+      "case_id": "F3",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 0,
+      "matched_node_kills": 0,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": []
+    },
+    {
+      "id": "F3-precise-published_prompt-20b-2",
+      "case_id": "F3",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 0,
+      "matched_node_kills": 0,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": []
+    },
+    {
+      "id": "F3-precise-published_prompt-20b-3",
+      "case_id": "F3",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 0,
+      "matched_node_kills": 0,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": []
+    },
+    {
+      "id": "F3-precise-traceable-120b-1",
+      "case_id": "F3",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 1,
+      "matched_node_kills": 0,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "F3-precise-traceable-120b-2",
+      "case_id": "F3",
+      "original_strict": true,
+      "original_kills": 1,
+      "eligible_nodes": 2,
+      "matched_node_kills": 1,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "F3-precise-traceable-120b-3",
+      "case_id": "F3",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 2,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "F3-precise-traceable-20b-1",
+      "case_id": "F3",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 2,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "F3-precise-traceable-20b-2",
+      "case_id": "F3",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 2,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "F3-precise-traceable-20b-3",
+      "case_id": "F3",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 2,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "F3-vague-basic-120b-1",
+      "case_id": "F3",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 0,
+      "matched_node_kills": 0,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": []
+    },
+    {
+      "id": "F3-vague-basic-120b-2",
+      "case_id": "F3",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 0,
+      "matched_node_kills": 0,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": []
+    },
+    {
+      "id": "F3-vague-basic-120b-3",
+      "case_id": "F3",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 0,
+      "matched_node_kills": 0,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": []
+    },
+    {
+      "id": "F3-vague-basic-20b-1",
+      "case_id": "F3",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 0,
+      "matched_node_kills": 0,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": []
+    },
+    {
+      "id": "F3-vague-basic-20b-2",
+      "case_id": "F3",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 0,
+      "matched_node_kills": 0,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": []
+    },
+    {
+      "id": "F3-vague-basic-20b-3",
+      "case_id": "F3",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 0,
+      "matched_node_kills": 0,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": []
+    },
+    {
+      "id": "F3-vague-contract-120b-1",
+      "case_id": "F3",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 0,
+      "matched_node_kills": 0,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": []
+    },
+    {
+      "id": "F3-vague-contract-120b-2",
+      "case_id": "F3",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 0,
+      "matched_node_kills": 0,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": []
+    },
+    {
+      "id": "F3-vague-contract-120b-3",
+      "case_id": "F3",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 0,
+      "matched_node_kills": 0,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": []
+    },
+    {
+      "id": "F3-vague-contract-20b-1",
+      "case_id": "F3",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 0,
+      "matched_node_kills": 0,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": []
+    },
+    {
+      "id": "F3-vague-contract-20b-2",
+      "case_id": "F3",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 0,
+      "matched_node_kills": 0,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": []
+    },
+    {
+      "id": "F3-vague-contract-20b-3",
+      "case_id": "F3",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 0,
+      "matched_node_kills": 0,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": []
+    },
+    {
+      "id": "F3-vague-published_prompt-120b-1",
+      "case_id": "F3",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 0,
+      "matched_node_kills": 0,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": []
+    },
+    {
+      "id": "F3-vague-published_prompt-120b-2",
+      "case_id": "F3",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 0,
+      "matched_node_kills": 0,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": []
+    },
+    {
+      "id": "F3-vague-published_prompt-120b-3",
+      "case_id": "F3",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 0,
+      "matched_node_kills": 0,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": []
+    },
+    {
+      "id": "F3-vague-published_prompt-20b-1",
+      "case_id": "F3",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 0,
+      "matched_node_kills": 0,
+      "listed_mutants": 2,
+      "reference_status": "invalid_source",
+      "mutant_statuses": []
+    },
+    {
+      "id": "F3-vague-published_prompt-20b-2",
+      "case_id": "F3",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 0,
+      "matched_node_kills": 0,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": []
+    },
+    {
+      "id": "F3-vague-published_prompt-20b-3",
+      "case_id": "F3",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 0,
+      "matched_node_kills": 0,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": []
+    },
+    {
+      "id": "F3-vague-traceable-120b-1",
+      "case_id": "F3",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 0,
+      "matched_node_kills": 0,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": []
+    },
+    {
+      "id": "F3-vague-traceable-120b-2",
+      "case_id": "F3",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 0,
+      "matched_node_kills": 0,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": []
+    },
+    {
+      "id": "F3-vague-traceable-120b-3",
+      "case_id": "F3",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 0,
+      "matched_node_kills": 0,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": []
+    },
+    {
+      "id": "F3-vague-traceable-20b-1",
+      "case_id": "F3",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 0,
+      "matched_node_kills": 0,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": []
+    },
+    {
+      "id": "F3-vague-traceable-20b-2",
+      "case_id": "F3",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 0,
+      "matched_node_kills": 0,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": []
+    },
+    {
+      "id": "F3-vague-traceable-20b-3",
+      "case_id": "F3",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 0,
+      "matched_node_kills": 0,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": []
+    },
+    {
+      "id": "F4-precise-basic-120b-1",
+      "case_id": "F4",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "F4-precise-basic-120b-2",
+      "case_id": "F4",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 0,
+      "matched_node_kills": 0,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": []
+    },
+    {
+      "id": "F4-precise-basic-120b-3",
+      "case_id": "F4",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "F4-precise-basic-20b-1",
+      "case_id": "F4",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "F4-precise-basic-20b-2",
+      "case_id": "F4",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "F4-precise-basic-20b-3",
+      "case_id": "F4",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "F4-precise-contract-120b-1",
+      "case_id": "F4",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "F4-precise-contract-120b-2",
+      "case_id": "F4",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 2,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "F4-precise-contract-120b-3",
+      "case_id": "F4",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "F4-precise-contract-20b-1",
+      "case_id": "F4",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "F4-precise-contract-20b-2",
+      "case_id": "F4",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "F4-precise-contract-20b-3",
+      "case_id": "F4",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "F4-precise-published_prompt-120b-1",
+      "case_id": "F4",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "F4-precise-published_prompt-120b-2",
+      "case_id": "F4",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "F4-precise-published_prompt-120b-3",
+      "case_id": "F4",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "F4-precise-published_prompt-20b-1",
+      "case_id": "F4",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "F4-precise-published_prompt-20b-2",
+      "case_id": "F4",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "F4-precise-published_prompt-20b-3",
+      "case_id": "F4",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "F4-precise-traceable-120b-1",
+      "case_id": "F4",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "F4-precise-traceable-120b-2",
+      "case_id": "F4",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "F4-precise-traceable-120b-3",
+      "case_id": "F4",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "F4-precise-traceable-20b-1",
+      "case_id": "F4",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "F4-precise-traceable-20b-2",
+      "case_id": "F4",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "F4-precise-traceable-20b-3",
+      "case_id": "F4",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "F4-vague-basic-120b-1",
+      "case_id": "F4",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 1,
+      "matched_node_kills": 0,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "F4-vague-basic-120b-2",
+      "case_id": "F4",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 2,
+      "matched_node_kills": 0,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "F4-vague-basic-120b-3",
+      "case_id": "F4",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 0,
+      "matched_node_kills": 0,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": []
+    },
+    {
+      "id": "F4-vague-basic-20b-1",
+      "case_id": "F4",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 2,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "F4-vague-basic-20b-2",
+      "case_id": "F4",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 3,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "F4-vague-basic-20b-3",
+      "case_id": "F4",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 2,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "F4-vague-contract-120b-1",
+      "case_id": "F4",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 0,
+      "matched_node_kills": 0,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": []
+    },
+    {
+      "id": "F4-vague-contract-120b-2",
+      "case_id": "F4",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 0,
+      "matched_node_kills": 0,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": []
+    },
+    {
+      "id": "F4-vague-contract-120b-3",
+      "case_id": "F4",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 0,
+      "matched_node_kills": 0,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": []
+    },
+    {
+      "id": "F4-vague-contract-20b-1",
+      "case_id": "F4",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 0,
+      "matched_node_kills": 0,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": []
+    },
+    {
+      "id": "F4-vague-contract-20b-2",
+      "case_id": "F4",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 3,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "F4-vague-contract-20b-3",
+      "case_id": "F4",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "F4-vague-published_prompt-120b-1",
+      "case_id": "F4",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 0,
+      "matched_node_kills": 0,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": []
+    },
+    {
+      "id": "F4-vague-published_prompt-120b-2",
+      "case_id": "F4",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "F4-vague-published_prompt-120b-3",
+      "case_id": "F4",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "F4-vague-published_prompt-20b-1",
+      "case_id": "F4",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 0,
+      "matched_node_kills": 0,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": []
+    },
+    {
+      "id": "F4-vague-published_prompt-20b-2",
+      "case_id": "F4",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 0,
+      "matched_node_kills": 0,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": []
+    },
+    {
+      "id": "F4-vague-published_prompt-20b-3",
+      "case_id": "F4",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 0,
+      "matched_node_kills": 0,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": []
+    },
+    {
+      "id": "F4-vague-traceable-120b-1",
+      "case_id": "F4",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 1,
+      "matched_node_kills": 0,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "F4-vague-traceable-120b-2",
+      "case_id": "F4",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 0,
+      "matched_node_kills": 0,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": []
+    },
+    {
+      "id": "F4-vague-traceable-120b-3",
+      "case_id": "F4",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 1,
+      "matched_node_kills": 0,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "F4-vague-traceable-20b-1",
+      "case_id": "F4",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 2,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "F4-vague-traceable-20b-2",
+      "case_id": "F4",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 0,
+      "matched_node_kills": 0,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": []
+    },
+    {
+      "id": "F4-vague-traceable-20b-3",
+      "case_id": "F4",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 1,
+      "matched_node_kills": 0,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T1-precise-basic-120b-1",
+      "case_id": "T1",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 5,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T1-precise-basic-120b-2",
+      "case_id": "T1",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 2,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T1-precise-basic-120b-3",
+      "case_id": "T1",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 5,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T1-precise-basic-20b-1",
+      "case_id": "T1",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 2,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T1-precise-basic-20b-2",
+      "case_id": "T1",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 2,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T1-precise-basic-20b-3",
+      "case_id": "T1",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 2,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T1-precise-contract-120b-1",
+      "case_id": "T1",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 2,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T1-precise-contract-120b-2",
+      "case_id": "T1",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 2,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T1-precise-contract-120b-3",
+      "case_id": "T1",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 2,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T1-precise-contract-20b-1",
+      "case_id": "T1",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T1-precise-contract-20b-2",
+      "case_id": "T1",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T1-precise-contract-20b-3",
+      "case_id": "T1",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T1-precise-published_prompt-120b-1",
+      "case_id": "T1",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T1-precise-published_prompt-120b-2",
+      "case_id": "T1",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T1-precise-published_prompt-120b-3",
+      "case_id": "T1",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T1-precise-published_prompt-20b-1",
+      "case_id": "T1",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T1-precise-published_prompt-20b-2",
+      "case_id": "T1",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T1-precise-published_prompt-20b-3",
+      "case_id": "T1",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T1-precise-traceable-120b-1",
+      "case_id": "T1",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 3,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T1-precise-traceable-120b-2",
+      "case_id": "T1",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 2,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T1-precise-traceable-120b-3",
+      "case_id": "T1",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 2,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T1-precise-traceable-20b-1",
+      "case_id": "T1",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T1-precise-traceable-20b-2",
+      "case_id": "T1",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T1-precise-traceable-20b-3",
+      "case_id": "T1",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T1-vague-basic-120b-1",
+      "case_id": "T1",
+      "original_strict": true,
+      "original_kills": 1,
+      "eligible_nodes": 3,
+      "matched_node_kills": 1,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T1-vague-basic-120b-2",
+      "case_id": "T1",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 3,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T1-vague-basic-120b-3",
+      "case_id": "T1",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 2,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T1-vague-basic-20b-1",
+      "case_id": "T1",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T1-vague-basic-20b-2",
+      "case_id": "T1",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T1-vague-basic-20b-3",
+      "case_id": "T1",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T1-vague-contract-120b-1",
+      "case_id": "T1",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 0,
+      "matched_node_kills": 0,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": []
+    },
+    {
+      "id": "T1-vague-contract-120b-2",
+      "case_id": "T1",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 2,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T1-vague-contract-120b-3",
+      "case_id": "T1",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T1-vague-contract-20b-1",
+      "case_id": "T1",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T1-vague-contract-20b-2",
+      "case_id": "T1",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T1-vague-contract-20b-3",
+      "case_id": "T1",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T1-vague-published_prompt-120b-1",
+      "case_id": "T1",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T1-vague-published_prompt-120b-2",
+      "case_id": "T1",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T1-vague-published_prompt-120b-3",
+      "case_id": "T1",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T1-vague-published_prompt-20b-1",
+      "case_id": "T1",
+      "original_strict": true,
+      "original_kills": 1,
+      "eligible_nodes": 1,
+      "matched_node_kills": 1,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T1-vague-published_prompt-20b-2",
+      "case_id": "T1",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T1-vague-published_prompt-20b-3",
+      "case_id": "T1",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T1-vague-traceable-120b-1",
+      "case_id": "T1",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T1-vague-traceable-120b-2",
+      "case_id": "T1",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T1-vague-traceable-120b-3",
+      "case_id": "T1",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T1-vague-traceable-20b-1",
+      "case_id": "T1",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T1-vague-traceable-20b-2",
+      "case_id": "T1",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T1-vague-traceable-20b-3",
+      "case_id": "T1",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T2-precise-basic-120b-1",
+      "case_id": "T2",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 1,
+      "matched_node_kills": 1,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T2-precise-basic-120b-2",
+      "case_id": "T2",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 3,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T2-precise-basic-120b-3",
+      "case_id": "T2",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 3,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T2-precise-basic-20b-1",
+      "case_id": "T2",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 1,
+      "matched_node_kills": 1,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T2-precise-basic-20b-2",
+      "case_id": "T2",
+      "original_strict": true,
+      "original_kills": 1,
+      "eligible_nodes": 2,
+      "matched_node_kills": 1,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T2-precise-basic-20b-3",
+      "case_id": "T2",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 1,
+      "matched_node_kills": 1,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T2-precise-contract-120b-1",
+      "case_id": "T2",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T2-precise-contract-120b-2",
+      "case_id": "T2",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 0,
+      "matched_node_kills": 0,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": []
+    },
+    {
+      "id": "T2-precise-contract-120b-3",
+      "case_id": "T2",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T2-precise-contract-20b-1",
+      "case_id": "T2",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 0,
+      "matched_node_kills": 0,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": []
+    },
+    {
+      "id": "T2-precise-contract-20b-2",
+      "case_id": "T2",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 0,
+      "matched_node_kills": 0,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": []
+    },
+    {
+      "id": "T2-precise-contract-20b-3",
+      "case_id": "T2",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 0,
+      "matched_node_kills": 0,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": []
+    },
+    {
+      "id": "T2-precise-published_prompt-120b-1",
+      "case_id": "T2",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T2-precise-published_prompt-120b-2",
+      "case_id": "T2",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 0,
+      "matched_node_kills": 0,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": []
+    },
+    {
+      "id": "T2-precise-published_prompt-120b-3",
+      "case_id": "T2",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T2-precise-published_prompt-20b-1",
+      "case_id": "T2",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T2-precise-published_prompt-20b-2",
+      "case_id": "T2",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T2-precise-published_prompt-20b-3",
+      "case_id": "T2",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T2-precise-traceable-120b-1",
+      "case_id": "T2",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 2,
+      "matched_node_kills": 1,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T2-precise-traceable-120b-2",
+      "case_id": "T2",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 3,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T2-precise-traceable-120b-3",
+      "case_id": "T2",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 3,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T2-precise-traceable-20b-1",
+      "case_id": "T2",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T2-precise-traceable-20b-2",
+      "case_id": "T2",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 2,
+      "matched_node_kills": 1,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T2-precise-traceable-20b-3",
+      "case_id": "T2",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 0,
+      "matched_node_kills": 0,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": []
+    },
+    {
+      "id": "T2-vague-basic-120b-1",
+      "case_id": "T2",
+      "original_strict": true,
+      "original_kills": 1,
+      "eligible_nodes": 4,
+      "matched_node_kills": 1,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T2-vague-basic-120b-2",
+      "case_id": "T2",
+      "original_strict": true,
+      "original_kills": 1,
+      "eligible_nodes": 5,
+      "matched_node_kills": 1,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T2-vague-basic-120b-3",
+      "case_id": "T2",
+      "original_strict": true,
+      "original_kills": 1,
+      "eligible_nodes": 5,
+      "matched_node_kills": 1,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T2-vague-basic-20b-1",
+      "case_id": "T2",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 4,
+      "matched_node_kills": 1,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T2-vague-basic-20b-2",
+      "case_id": "T2",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 4,
+      "matched_node_kills": 1,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T2-vague-basic-20b-3",
+      "case_id": "T2",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 4,
+      "matched_node_kills": 1,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T2-vague-contract-120b-1",
+      "case_id": "T2",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 4,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T2-vague-contract-120b-2",
+      "case_id": "T2",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 2,
+      "matched_node_kills": 0,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T2-vague-contract-120b-3",
+      "case_id": "T2",
+      "original_strict": true,
+      "original_kills": 1,
+      "eligible_nodes": 3,
+      "matched_node_kills": 1,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T2-vague-contract-20b-1",
+      "case_id": "T2",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 0,
+      "matched_node_kills": 0,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": []
+    },
+    {
+      "id": "T2-vague-contract-20b-2",
+      "case_id": "T2",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 0,
+      "matched_node_kills": 0,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": []
+    },
+    {
+      "id": "T2-vague-contract-20b-3",
+      "case_id": "T2",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 0,
+      "matched_node_kills": 0,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": []
+    },
+    {
+      "id": "T2-vague-published_prompt-120b-1",
+      "case_id": "T2",
+      "original_strict": true,
+      "original_kills": 1,
+      "eligible_nodes": 1,
+      "matched_node_kills": 1,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T2-vague-published_prompt-120b-2",
+      "case_id": "T2",
+      "original_strict": true,
+      "original_kills": 1,
+      "eligible_nodes": 1,
+      "matched_node_kills": 1,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T2-vague-published_prompt-120b-3",
+      "case_id": "T2",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T2-vague-published_prompt-20b-1",
+      "case_id": "T2",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 0,
+      "matched_node_kills": 0,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": []
+    },
+    {
+      "id": "T2-vague-published_prompt-20b-2",
+      "case_id": "T2",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 0,
+      "matched_node_kills": 0,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": []
+    },
+    {
+      "id": "T2-vague-published_prompt-20b-3",
+      "case_id": "T2",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 0,
+      "matched_node_kills": 0,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": []
+    },
+    {
+      "id": "T2-vague-traceable-120b-1",
+      "case_id": "T2",
+      "original_strict": true,
+      "original_kills": 1,
+      "eligible_nodes": 1,
+      "matched_node_kills": 1,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T2-vague-traceable-120b-2",
+      "case_id": "T2",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 1,
+      "matched_node_kills": 1,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T2-vague-traceable-120b-3",
+      "case_id": "T2",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 4,
+      "matched_node_kills": 1,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T2-vague-traceable-20b-1",
+      "case_id": "T2",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 0,
+      "matched_node_kills": 0,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": []
+    },
+    {
+      "id": "T2-vague-traceable-20b-2",
+      "case_id": "T2",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 0,
+      "matched_node_kills": 0,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": []
+    },
+    {
+      "id": "T2-vague-traceable-20b-3",
+      "case_id": "T2",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 0,
+      "matched_node_kills": 0,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": []
+    },
+    {
+      "id": "T3-precise-basic-120b-1",
+      "case_id": "T3",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 0,
+      "matched_node_kills": 0,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": []
+    },
+    {
+      "id": "T3-precise-basic-120b-2",
+      "case_id": "T3",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 0,
+      "matched_node_kills": 0,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": []
+    },
+    {
+      "id": "T3-precise-basic-120b-3",
+      "case_id": "T3",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 2,
+      "matched_node_kills": 1,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T3-precise-basic-20b-1",
+      "case_id": "T3",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T3-precise-basic-20b-2",
+      "case_id": "T3",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T3-precise-basic-20b-3",
+      "case_id": "T3",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 2,
+      "matched_node_kills": 1,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T3-precise-contract-120b-1",
+      "case_id": "T3",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 0,
+      "matched_node_kills": 0,
+      "listed_mutants": 2,
+      "reference_status": "timeout",
+      "mutant_statuses": []
+    },
+    {
+      "id": "T3-precise-contract-120b-2",
+      "case_id": "T3",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T3-precise-contract-120b-3",
+      "case_id": "T3",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T3-precise-contract-20b-1",
+      "case_id": "T3",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 0,
+      "matched_node_kills": 0,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": []
+    },
+    {
+      "id": "T3-precise-contract-20b-2",
+      "case_id": "T3",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T3-precise-contract-20b-3",
+      "case_id": "T3",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T3-precise-published_prompt-120b-1",
+      "case_id": "T3",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T3-precise-published_prompt-120b-2",
+      "case_id": "T3",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T3-precise-published_prompt-120b-3",
+      "case_id": "T3",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T3-precise-published_prompt-20b-1",
+      "case_id": "T3",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T3-precise-published_prompt-20b-2",
+      "case_id": "T3",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T3-precise-published_prompt-20b-3",
+      "case_id": "T3",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T3-precise-traceable-120b-1",
+      "case_id": "T3",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T3-precise-traceable-120b-2",
+      "case_id": "T3",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 0,
+      "matched_node_kills": 0,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": []
+    },
+    {
+      "id": "T3-precise-traceable-120b-3",
+      "case_id": "T3",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T3-precise-traceable-20b-1",
+      "case_id": "T3",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T3-precise-traceable-20b-2",
+      "case_id": "T3",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T3-precise-traceable-20b-3",
+      "case_id": "T3",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T3-vague-basic-120b-1",
+      "case_id": "T3",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 6,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T3-vague-basic-120b-2",
+      "case_id": "T3",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 6,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T3-vague-basic-120b-3",
+      "case_id": "T3",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 6,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T3-vague-basic-20b-1",
+      "case_id": "T3",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T3-vague-basic-20b-2",
+      "case_id": "T3",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T3-vague-basic-20b-3",
+      "case_id": "T3",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T3-vague-contract-120b-1",
+      "case_id": "T3",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 5,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T3-vague-contract-120b-2",
+      "case_id": "T3",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 5,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T3-vague-contract-120b-3",
+      "case_id": "T3",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 1,
+      "matched_node_kills": 0,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T3-vague-contract-20b-1",
+      "case_id": "T3",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T3-vague-contract-20b-2",
+      "case_id": "T3",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T3-vague-contract-20b-3",
+      "case_id": "T3",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 2,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T3-vague-published_prompt-120b-1",
+      "case_id": "T3",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T3-vague-published_prompt-120b-2",
+      "case_id": "T3",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T3-vague-published_prompt-120b-3",
+      "case_id": "T3",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T3-vague-published_prompt-20b-1",
+      "case_id": "T3",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 0,
+      "matched_node_kills": 0,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": []
+    },
+    {
+      "id": "T3-vague-published_prompt-20b-2",
+      "case_id": "T3",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T3-vague-published_prompt-20b-3",
+      "case_id": "T3",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 0,
+      "matched_node_kills": 0,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": []
+    },
+    {
+      "id": "T3-vague-traceable-120b-1",
+      "case_id": "T3",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 1,
+      "matched_node_kills": 0,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T3-vague-traceable-120b-2",
+      "case_id": "T3",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 5,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T3-vague-traceable-120b-3",
+      "case_id": "T3",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 5,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T3-vague-traceable-20b-1",
+      "case_id": "T3",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T3-vague-traceable-20b-2",
+      "case_id": "T3",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T3-vague-traceable-20b-3",
+      "case_id": "T3",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T4-precise-basic-120b-1",
+      "case_id": "T4",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T4-precise-basic-120b-2",
+      "case_id": "T4",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T4-precise-basic-120b-3",
+      "case_id": "T4",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T4-precise-basic-20b-1",
+      "case_id": "T4",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 4,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T4-precise-basic-20b-2",
+      "case_id": "T4",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 2,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T4-precise-basic-20b-3",
+      "case_id": "T4",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 4,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T4-precise-contract-120b-1",
+      "case_id": "T4",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T4-precise-contract-120b-2",
+      "case_id": "T4",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 2,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T4-precise-contract-120b-3",
+      "case_id": "T4",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 4,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T4-precise-contract-20b-1",
+      "case_id": "T4",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T4-precise-contract-20b-2",
+      "case_id": "T4",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T4-precise-contract-20b-3",
+      "case_id": "T4",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T4-precise-published_prompt-120b-1",
+      "case_id": "T4",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T4-precise-published_prompt-120b-2",
+      "case_id": "T4",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T4-precise-published_prompt-120b-3",
+      "case_id": "T4",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T4-precise-published_prompt-20b-1",
+      "case_id": "T4",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T4-precise-published_prompt-20b-2",
+      "case_id": "T4",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T4-precise-published_prompt-20b-3",
+      "case_id": "T4",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T4-precise-traceable-120b-1",
+      "case_id": "T4",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T4-precise-traceable-120b-2",
+      "case_id": "T4",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T4-precise-traceable-120b-3",
+      "case_id": "T4",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T4-precise-traceable-20b-1",
+      "case_id": "T4",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 3,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T4-precise-traceable-20b-2",
+      "case_id": "T4",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T4-precise-traceable-20b-3",
+      "case_id": "T4",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 3,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T4-vague-basic-120b-1",
+      "case_id": "T4",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 2,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T4-vague-basic-120b-2",
+      "case_id": "T4",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 5,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T4-vague-basic-120b-3",
+      "case_id": "T4",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 6,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T4-vague-basic-20b-1",
+      "case_id": "T4",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 5,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T4-vague-basic-20b-2",
+      "case_id": "T4",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 5,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T4-vague-basic-20b-3",
+      "case_id": "T4",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 5,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T4-vague-contract-120b-1",
+      "case_id": "T4",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 2,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T4-vague-contract-120b-2",
+      "case_id": "T4",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T4-vague-contract-120b-3",
+      "case_id": "T4",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 3,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T4-vague-contract-20b-1",
+      "case_id": "T4",
+      "original_strict": true,
+      "original_kills": 1,
+      "eligible_nodes": 1,
+      "matched_node_kills": 1,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T4-vague-contract-20b-2",
+      "case_id": "T4",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T4-vague-contract-20b-3",
+      "case_id": "T4",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T4-vague-published_prompt-120b-1",
+      "case_id": "T4",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T4-vague-published_prompt-120b-2",
+      "case_id": "T4",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 0,
+      "matched_node_kills": 0,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": []
+    },
+    {
+      "id": "T4-vague-published_prompt-120b-3",
+      "case_id": "T4",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T4-vague-published_prompt-20b-1",
+      "case_id": "T4",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T4-vague-published_prompt-20b-2",
+      "case_id": "T4",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T4-vague-published_prompt-20b-3",
+      "case_id": "T4",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 1,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T4-vague-traceable-120b-1",
+      "case_id": "T4",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 2,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T4-vague-traceable-120b-2",
+      "case_id": "T4",
+      "original_strict": false,
+      "original_kills": 0,
+      "eligible_nodes": 0,
+      "matched_node_kills": 0,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": []
+    },
+    {
+      "id": "T4-vague-traceable-120b-3",
+      "case_id": "T4",
+      "original_strict": true,
+      "original_kills": 2,
+      "eligible_nodes": 2,
+      "matched_node_kills": 2,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T4-vague-traceable-20b-1",
+      "case_id": "T4",
+      "original_strict": true,
+      "original_kills": 1,
+      "eligible_nodes": 1,
+      "matched_node_kills": 1,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T4-vague-traceable-20b-2",
+      "case_id": "T4",
+      "original_strict": true,
+      "original_kills": 1,
+      "eligible_nodes": 1,
+      "matched_node_kills": 1,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    },
+    {
+      "id": "T4-vague-traceable-20b-3",
+      "case_id": "T4",
+      "original_strict": true,
+      "original_kills": 1,
+      "eligible_nodes": 1,
+      "matched_node_kills": 1,
+      "listed_mutants": 2,
+      "reference_status": "captured",
+      "mutant_statuses": [
+        "captured",
+        "captured"
+      ]
+    }
+  ]
+}

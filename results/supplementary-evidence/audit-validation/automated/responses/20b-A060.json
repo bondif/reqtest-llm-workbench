@@ -1,0 +1,42 @@
+{
+  "id": "A060",
+  "model": "openai/gpt-oss-20b",
+  "timestamp_utc": "2026-12-23T21:19:02.871539+00:00",
+  "prompt_sha256": "765cc66c55ca6749f4e09b5dc71dccfbce7bba91b43b9331f6cfd7e60e3a5d91",
+  "raw": "{\"reference_status\":\"reference_pass\",\"strict_pass\":true,\"mutant_status\":\"assertion_failure\",\"credit\":true,\"notes\":\"Reference test passed; mutant failed due to unexpected 200 status code.\"}",
+  "metadata": {
+    "latency_seconds": 0.8366977000841871,
+    "usage": {
+      "queue_time": 0.13644521,
+      "prompt_tokens": 1316,
+      "prompt_time": 0.093421142,
+      "completion_tokens": 77,
+      "completion_time": 0.081084893,
+      "total_tokens": 1393,
+      "total_time": 0.174506035,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 27
+      }
+    },
+    "finish_reason": "stop",
+    "message_fields": [
+      "content",
+      "reasoning",
+      "role"
+    ],
+    "reasoning_effort": "low",
+    "json_mode": true,
+    "json_schema": false,
+    "estimated_cost_usd": 0.00025144
+  },
+  "label": {
+    "reference_status": "reference_pass",
+    "strict_pass": true,
+    "mutant_status": "assertion_failure",
+    "credit": true,
+    "notes": "Reference test passed; mutant failed due to unexpected 200 status code."
+  }
+}

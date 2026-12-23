@@ -1,0 +1,42 @@
+{
+  "id": "A063",
+  "model": "openai/gpt-oss-120b",
+  "timestamp_utc": "2026-12-23T21:18:32.948062+00:00",
+  "prompt_sha256": "09db8a6a8873ab2f1365bf0ed54127896ee5675e5dad2c891807e5a98762f34b",
+  "raw": "{\"reference_status\":\"test_failure_other\",\"strict_pass\":false,\"mutant_status\":null,\"credit\":null,\"notes\":\"The test raised an HTTPError during execution, causing a failure without an AssertionError.\"}",
+  "metadata": {
+    "latency_seconds": 0.8347071999451146,
+    "usage": {
+      "queue_time": 0.017489439,
+      "prompt_tokens": 1755,
+      "prompt_time": 0.036210061,
+      "completion_tokens": 123,
+      "completion_time": 0.172247639,
+      "total_tokens": 1878,
+      "total_time": 0.2084577,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 71
+      }
+    },
+    "finish_reason": "stop",
+    "message_fields": [
+      "content",
+      "reasoning",
+      "role"
+    ],
+    "reasoning_effort": "low",
+    "json_mode": true,
+    "json_schema": false,
+    "estimated_cost_usd": 0.00066648
+  },
+  "label": {
+    "reference_status": "test_failure_other",
+    "strict_pass": false,
+    "mutant_status": null,
+    "credit": null,
+    "notes": "The test raised an HTTPError during execution, causing a failure without an AssertionError."
+  }
+}

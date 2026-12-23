@@ -1,0 +1,42 @@
+{
+  "id": "A071",
+  "model": "openai/gpt-oss-20b",
+  "timestamp_utc": "2026-12-23T21:19:32.400092+00:00",
+  "prompt_sha256": "4d70e6da4373b7c8010f490981b880abff36196a6084d4bce50f17e1043b19a6",
+  "raw": "{\"reference_status\":\"reference_pass\",\"strict_pass\":true,\"mutant_status\":\"assertion_failure\",\"credit\":true,\"notes\":\"Mutant fails due to is_active being False, matching assertion failure.\"}",
+  "metadata": {
+    "latency_seconds": 1.123901700018905,
+    "usage": {
+      "queue_time": 0.036464697,
+      "prompt_tokens": 1779,
+      "prompt_time": 0.183909369,
+      "completion_tokens": 82,
+      "completion_time": 0.08318242,
+      "total_tokens": 1861,
+      "total_time": 0.267091789,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 32
+      }
+    },
+    "finish_reason": "stop",
+    "message_fields": [
+      "content",
+      "reasoning",
+      "role"
+    ],
+    "reasoning_effort": "low",
+    "json_mode": true,
+    "json_schema": false,
+    "estimated_cost_usd": 0.00033194999999999996
+  },
+  "label": {
+    "reference_status": "reference_pass",
+    "strict_pass": true,
+    "mutant_status": "assertion_failure",
+    "credit": true,
+    "notes": "Mutant fails due to is_active being False, matching assertion failure."
+  }
+}

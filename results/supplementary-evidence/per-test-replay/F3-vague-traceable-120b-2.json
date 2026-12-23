@@ -1,0 +1,42 @@
+{
+  "id": "F3-vague-traceable-120b-2",
+  "case_id": "F3",
+  "source_sha256": "53a387e183a7e1f0906bb68532a5c5179a634032751b61dab5a1fe89cbff7e7a",
+  "reference": {
+    "status": "captured",
+    "nodes": {
+      "test_generated.py::test_partial_update_clears_description_preserves_name": {
+        "setup": {
+          "nodeid": "test_generated.py::test_partial_update_clears_description_preserves_name",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_partial_update_clears_description_preserves_name",
+          "when": "call",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": true
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_partial_update_clears_description_preserves_name",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          16
+        ]
+      }
+    },
+    "collected": 1,
+    "returncode": 1,
+    "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n____________ test_partial_update_clears_description_preserves_name _____________\ntest_generated.py:36: in test_partial_update_clears_description_preserves_name\n    original = get_item(item_id)\ntest_generated.py:16: in get_item\n    assert resp.status_code == 200, f\"GET failed: {resp.status_code} {resp.text}\"\nE   AssertionError: GET failed: 500 Internal Server Error\nE   assert 500 == 200\nE    +  where 500 = <Response [500]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_partial_update_clears_description_preserves_name\n1 failed in 0.12s\n"
+  },
+  "eligible_nodes": [],
+  "mutants": [],
+  "listed_mutants": 2
+}

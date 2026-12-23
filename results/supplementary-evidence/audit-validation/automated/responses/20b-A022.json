@@ -1,0 +1,42 @@
+{
+  "id": "A022",
+  "model": "openai/gpt-oss-20b",
+  "timestamp_utc": "2026-12-23T21:19:56.809413+00:00",
+  "prompt_sha256": "ca828181c2fdeb330de2d10fec28e50246e686a6e1190cc2d8528ab3aa3e6aa6",
+  "raw": "{\"reference_status\":\"reference_pass\",\"strict_pass\":true,\"mutant_status\":\"assertion_failure\",\"credit\":true,\"notes\":\"Mutant fails due to full_name mismatch assertion.\"}",
+  "metadata": {
+    "latency_seconds": 1.0829264000058174,
+    "usage": {
+      "queue_time": 0.01522337,
+      "prompt_tokens": 1576,
+      "prompt_time": 0.082444072,
+      "completion_tokens": 78,
+      "completion_time": 0.079430031,
+      "total_tokens": 1654,
+      "total_time": 0.161874103,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 32
+      }
+    },
+    "finish_reason": "stop",
+    "message_fields": [
+      "content",
+      "reasoning",
+      "role"
+    ],
+    "reasoning_effort": "low",
+    "json_mode": true,
+    "json_schema": false,
+    "estimated_cost_usd": 0.000296
+  },
+  "label": {
+    "reference_status": "reference_pass",
+    "strict_pass": true,
+    "mutant_status": "assertion_failure",
+    "credit": true,
+    "notes": "Mutant fails due to full_name mismatch assertion."
+  }
+}

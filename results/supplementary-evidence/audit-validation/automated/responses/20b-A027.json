@@ -1,0 +1,42 @@
+{
+  "id": "A027",
+  "model": "openai/gpt-oss-20b",
+  "timestamp_utc": "2026-12-23T21:18:48.145574+00:00",
+  "prompt_sha256": "0d9ca24391f963b86945c8acb86756397aac3d0760de4100fbaf69605e161b0e",
+  "raw": "{\"reference_status\":\"reference_pass\",\"strict_pass\":true,\"mutant_status\":\"assertion_failure\",\"credit\":true,\"notes\":\"Reference test passed; mutant failed due to 403 status on delete.\"}",
+  "metadata": {
+    "latency_seconds": 0.9658370999386534,
+    "usage": {
+      "queue_time": 0.0157164,
+      "prompt_tokens": 1302,
+      "prompt_time": 0.077775891,
+      "completion_tokens": 88,
+      "completion_time": 0.091643825,
+      "total_tokens": 1390,
+      "total_time": 0.169419716,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 38
+      }
+    },
+    "finish_reason": "stop",
+    "message_fields": [
+      "content",
+      "reasoning",
+      "role"
+    ],
+    "reasoning_effort": "low",
+    "json_mode": true,
+    "json_schema": false,
+    "estimated_cost_usd": 0.00025302
+  },
+  "label": {
+    "reference_status": "reference_pass",
+    "strict_pass": true,
+    "mutant_status": "assertion_failure",
+    "credit": true,
+    "notes": "Reference test passed; mutant failed due to 403 status on delete."
+  }
+}

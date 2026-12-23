@@ -1,0 +1,42 @@
+{
+  "id": "A019",
+  "model": "openai/gpt-oss-20b",
+  "timestamp_utc": "2026-12-23T21:19:24.311427+00:00",
+  "prompt_sha256": "9589798b9d8120cb549a10cd500ea17e5e65df98df1a0081f4495fcb92df7b81",
+  "raw": "{\"reference_status\":\"reference_pass\",\"strict_pass\":true,\"mutant_status\":\"assertion_failure\",\"credit\":true,\"notes\":\"Mutant fails due to mismatched error message\"}",
+  "metadata": {
+    "latency_seconds": 0.7025120999896899,
+    "usage": {
+      "queue_time": 0.003346204,
+      "prompt_tokens": 1347,
+      "prompt_time": 0.059081699,
+      "completion_tokens": 82,
+      "completion_time": 0.083817544,
+      "total_tokens": 1429,
+      "total_time": 0.142899243,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 37
+      }
+    },
+    "finish_reason": "stop",
+    "message_fields": [
+      "content",
+      "reasoning",
+      "role"
+    ],
+    "reasoning_effort": "low",
+    "json_mode": true,
+    "json_schema": false,
+    "estimated_cost_usd": 0.00025851
+  },
+  "label": {
+    "reference_status": "reference_pass",
+    "strict_pass": true,
+    "mutant_status": "assertion_failure",
+    "credit": true,
+    "notes": "Mutant fails due to mismatched error message"
+  }
+}

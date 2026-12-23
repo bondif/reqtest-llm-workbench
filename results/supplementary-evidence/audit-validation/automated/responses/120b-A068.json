@@ -1,0 +1,42 @@
+{
+  "id": "A068",
+  "model": "openai/gpt-oss-120b",
+  "timestamp_utc": "2026-12-23T21:18:04.049426+00:00",
+  "prompt_sha256": "6a0607f1f4f56513351486bec63f9a07b7af4064c509407cf115bf9683e70045",
+  "raw": "{\"reference_status\":\"test_failure_other\",\"strict_pass\":false,\"mutant_status\":null,\"credit\":null,\"notes\":\"Test execution failed with a KeyError, not an assertion failure.\"}",
+  "metadata": {
+    "latency_seconds": 1.0686935000121593,
+    "usage": {
+      "queue_time": 0.018353078,
+      "prompt_tokens": 1779,
+      "prompt_time": 0.037253511,
+      "completion_tokens": 120,
+      "completion_time": 0.171264446,
+      "total_tokens": 1899,
+      "total_time": 0.208517957,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 72
+      }
+    },
+    "finish_reason": "stop",
+    "message_fields": [
+      "content",
+      "reasoning",
+      "role"
+    ],
+    "reasoning_effort": "low",
+    "json_mode": true,
+    "json_schema": false,
+    "estimated_cost_usd": 0.00067227
+  },
+  "label": {
+    "reference_status": "test_failure_other",
+    "strict_pass": false,
+    "mutant_status": null,
+    "credit": null,
+    "notes": "Test execution failed with a KeyError, not an assertion failure."
+  }
+}

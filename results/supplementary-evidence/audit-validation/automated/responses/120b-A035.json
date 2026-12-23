@@ -1,0 +1,39 @@
+{
+  "id": "A035",
+  "model": "openai/gpt-oss-120b",
+  "timestamp_utc": "2026-12-23T21:19:09.128140+00:00",
+  "prompt_sha256": "7ed95267b1b1aacbca2c9a6a1a89214bfe25ba485ec1ba035c34a9fc53ec78a3",
+  "raw": "{\"reference_status\":\"assertion_failure\",\"strict_pass\":false,\"mutant_status\":null,\"credit\":null,\"notes\":\"Test executed and failed due to an AssertionError in the login step.\"}",
+  "metadata": {
+    "latency_seconds": 0.7383611999684945,
+    "usage": {
+      "queue_time": 0.03728314,
+      "prompt_tokens": 1472,
+      "prompt_time": 0.035738584,
+      "completion_tokens": 102,
+      "completion_time": 0.138624049,
+      "total_tokens": 1574,
+      "total_time": 0.174362633,
+      "completion_tokens_details": {
+        "reasoning_tokens": 53
+      }
+    },
+    "finish_reason": "stop",
+    "message_fields": [
+      "content",
+      "reasoning",
+      "role"
+    ],
+    "reasoning_effort": "low",
+    "json_mode": true,
+    "json_schema": false,
+    "estimated_cost_usd": 0.00055818
+  },
+  "label": {
+    "reference_status": "assertion_failure",
+    "strict_pass": false,
+    "mutant_status": null,
+    "credit": null,
+    "notes": "Test executed and failed due to an AssertionError in the login step."
+  }
+}

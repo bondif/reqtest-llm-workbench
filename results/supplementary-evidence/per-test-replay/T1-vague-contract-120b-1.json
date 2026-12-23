@@ -1,0 +1,50 @@
+{
+  "id": "T1-vague-contract-120b-1",
+  "case_id": "T1",
+  "source_sha256": "963c9e1687599ce0528e1932035f35d8831341e6dd5cec803e4a4f5b47d66671",
+  "reference": {
+    "status": "captured",
+    "nodes": {
+      "test_generated.py::test_create_todo_and_verify_persistence": {
+        "setup": {
+          "nodeid": "test_generated.py::test_create_todo_and_verify_persistence",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_create_todo_and_verify_persistence",
+          "when": "call",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_create_todo_and_verify_persistence",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          43,
+          46,
+          47,
+          59,
+          61,
+          65,
+          71,
+          72,
+          73
+        ]
+      }
+    },
+    "collected": 1,
+    "returncode": 1,
+    "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n___________________ test_create_todo_and_verify_persistence ____________________\ntest_generated.py:78: in test_create_todo_and_verify_persistence\n    clean_todos.created_id = listed_todo[\"id\"]\nE   AttributeError: 'NoneType' object has no attribute 'created_id'\n=========================== short test summary info ============================\nFAILED test_generated.py::test_create_todo_and_verify_persistence - Attribute...\n1 failed in 0.16s\n"
+  },
+  "eligible_nodes": [],
+  "mutants": [],
+  "listed_mutants": 2
+}

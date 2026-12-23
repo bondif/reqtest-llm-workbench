@@ -1,0 +1,210 @@
+{
+  "id": "F2-precise-contract-120b-2",
+  "case_id": "F2",
+  "source_sha256": "19fd1304e666d62bf0a4b487a3ff8c2a48b541a01d0063e6a4844c24db7dd91b",
+  "reference": {
+    "status": "captured",
+    "nodes": {
+      "test_generated.py::test_patch_updates_tags_and_preserves_description": {
+        "setup": {
+          "nodeid": "test_generated.py::test_patch_updates_tags_and_preserves_description",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_patch_updates_tags_and_preserves_description",
+          "when": "call",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": true
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_patch_updates_tags_and_preserves_description",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          24,
+          62,
+          63
+        ]
+      },
+      "test_generated.py::test_patch_without_tags_keeps_existing_tags": {
+        "setup": {
+          "nodeid": "test_generated.py::test_patch_without_tags_keeps_existing_tags",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_patch_without_tags_keeps_existing_tags",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_patch_without_tags_keeps_existing_tags",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          24,
+          94
+        ]
+      }
+    },
+    "collected": 2,
+    "returncode": 1,
+    "output": "F.                                                                       [100%]\n=================================== FAILURES ===================================\n______________ test_patch_updates_tags_and_preserves_description _______________\ntest_generated.py:63: in test_patch_updates_tags_and_preserves_description\n    assert patched.get(\"name\") == \"bar\", \"Item name should remain unchanged\"\nE   AssertionError: Item name should remain unchanged\nE   assert 'Bar' == 'bar'\nE     \nE     - bar\nE     + Bar\n=========================== short test summary info ============================\nFAILED test_generated.py::test_patch_updates_tags_and_preserves_description\n1 failed, 1 passed in 0.17s\n"
+  },
+  "eligible_nodes": [
+    "test_generated.py::test_patch_without_tags_keeps_existing_tags"
+  ],
+  "mutants": [
+    {
+      "mutant_id": "F2-ignore-tags",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_patch_updates_tags_and_preserves_description": {
+            "setup": {
+              "nodeid": "test_generated.py::test_patch_updates_tags_and_preserves_description",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_patch_updates_tags_and_preserves_description",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_patch_updates_tags_and_preserves_description",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              24,
+              62,
+              63
+            ]
+          },
+          "test_generated.py::test_patch_without_tags_keeps_existing_tags": {
+            "setup": {
+              "nodeid": "test_generated.py::test_patch_without_tags_keeps_existing_tags",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_patch_without_tags_keeps_existing_tags",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_patch_without_tags_keeps_existing_tags",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              24,
+              94
+            ]
+          }
+        },
+        "collected": 2,
+        "returncode": 1,
+        "output": "FF                                                                       [100%]\n=================================== FAILURES ===================================\n______________ test_patch_updates_tags_and_preserves_description _______________\ntest_generated.py:63: in test_patch_updates_tags_and_preserves_description\n    assert patched.get(\"name\") == \"bar\", \"Item name should remain unchanged\"\nE   AssertionError: Item name should remain unchanged\nE   assert 'Bar' == 'bar'\nE     \nE     - bar\nE     + Bar\n_________________ test_patch_without_tags_keeps_existing_tags __________________\ntest_generated.py:94: in test_patch_without_tags_keeps_existing_tags\n    assert patched.get(\"tags\") == [\"initial\"], \"Tags were unexpectedly cleared\"\nE   AssertionError: Tags were unexpectedly cleared\nE   assert [] == ['initial']\nE     \nE     Right contains one more item: 'initial'\nE     Use -v to get more diff\n=========================== short test summary info ============================\nFAILED test_generated.py::test_patch_updates_tags_and_preserves_description\nFAILED test_generated.py::test_patch_without_tags_keeps_existing_tags - Asser...\n2 failed in 0.15s\n"
+      },
+      "detecting_nodes": [
+        "test_generated.py::test_patch_without_tags_keeps_existing_tags"
+      ]
+    },
+    {
+      "mutant_id": "F2-reset-description",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_patch_updates_tags_and_preserves_description": {
+            "setup": {
+              "nodeid": "test_generated.py::test_patch_updates_tags_and_preserves_description",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_patch_updates_tags_and_preserves_description",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_patch_updates_tags_and_preserves_description",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              24,
+              62,
+              63
+            ]
+          },
+          "test_generated.py::test_patch_without_tags_keeps_existing_tags": {
+            "setup": {
+              "nodeid": "test_generated.py::test_patch_without_tags_keeps_existing_tags",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_patch_without_tags_keeps_existing_tags",
+              "when": "call",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_patch_without_tags_keeps_existing_tags",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              24,
+              94
+            ]
+          }
+        },
+        "collected": 2,
+        "returncode": 1,
+        "output": "F.                                                                       [100%]\n=================================== FAILURES ===================================\n______________ test_patch_updates_tags_and_preserves_description _______________\ntest_generated.py:63: in test_patch_updates_tags_and_preserves_description\n    assert patched.get(\"name\") == \"bar\", \"Item name should remain unchanged\"\nE   AssertionError: Item name should remain unchanged\nE   assert 'Bar' == 'bar'\nE     \nE     - bar\nE     + Bar\n=========================== short test summary info ============================\nFAILED test_generated.py::test_patch_updates_tags_and_preserves_description\n1 failed, 1 passed in 0.18s\n"
+      },
+      "detecting_nodes": []
+    }
+  ],
+  "listed_mutants": 2
+}

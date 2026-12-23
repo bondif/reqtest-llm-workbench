@@ -1,0 +1,301 @@
+{
+  "id": "F2-precise-basic-20b-1",
+  "case_id": "F2",
+  "source_sha256": "4df833217e8f7ee6de019dcdda8b53d8ffe43cee976194f00a33d9fe7ce3204f",
+  "reference": {
+    "status": "captured",
+    "nodes": {
+      "test_generated.py::test_get_existing_item": {
+        "setup": {
+          "nodeid": "test_generated.py::test_get_existing_item",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_get_existing_item",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_get_existing_item",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          15,
+          17,
+          18
+        ]
+      },
+      "test_generated.py::test_patch_item_tags": {
+        "setup": {
+          "nodeid": "test_generated.py::test_patch_item_tags",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_patch_item_tags",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_patch_item_tags",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          28,
+          31,
+          33
+        ]
+      },
+      "test_generated.py::test_get_item_after_patch": {
+        "setup": {
+          "nodeid": "test_generated.py::test_get_item_after_patch",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_get_item_after_patch",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_get_item_after_patch",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          38,
+          40,
+          41
+        ]
+      }
+    },
+    "collected": 3,
+    "returncode": 0,
+    "output": "...                                                                      [100%]\n3 passed in 0.12s\n"
+  },
+  "eligible_nodes": [
+    "test_generated.py::test_get_existing_item",
+    "test_generated.py::test_get_item_after_patch",
+    "test_generated.py::test_patch_item_tags"
+  ],
+  "mutants": [
+    {
+      "mutant_id": "F2-ignore-tags",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_get_existing_item": {
+            "setup": {
+              "nodeid": "test_generated.py::test_get_existing_item",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_get_existing_item",
+              "when": "call",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_get_existing_item",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              15,
+              17,
+              18
+            ]
+          },
+          "test_generated.py::test_patch_item_tags": {
+            "setup": {
+              "nodeid": "test_generated.py::test_patch_item_tags",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_patch_item_tags",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_patch_item_tags",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              28,
+              31
+            ]
+          },
+          "test_generated.py::test_get_item_after_patch": {
+            "setup": {
+              "nodeid": "test_generated.py::test_get_item_after_patch",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_get_item_after_patch",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_get_item_after_patch",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              38,
+              40
+            ]
+          }
+        },
+        "collected": 3,
+        "returncode": 1,
+        "output": ".FF                                                                      [100%]\n=================================== FAILURES ===================================\n_____________________________ test_patch_item_tags _____________________________\ntest_generated.py:31: in test_patch_item_tags\n    assert updated[\"tags\"] == [\"sale\", \"new\"], \"Tags were not updated correctly\"\nE   AssertionError: Tags were not updated correctly\nE   assert [] == ['sale', 'new']\nE     \nE     Right contains 2 more items, first extra item: 'sale'\nE     Use -v to get more diff\n__________________________ test_get_item_after_patch ___________________________\ntest_generated.py:40: in test_get_item_after_patch\n    assert data[\"tags\"] == [\"sale\", \"new\"], \"Tags did not persist after PATCH\"\nE   AssertionError: Tags did not persist after PATCH\nE   assert [] == ['sale', 'new']\nE     \nE     Right contains 2 more items, first extra item: 'sale'\nE     Use -v to get more diff\n=========================== short test summary info ============================\nFAILED test_generated.py::test_patch_item_tags - AssertionError: Tags were no...\nFAILED test_generated.py::test_get_item_after_patch - AssertionError: Tags di...\n2 failed, 1 passed in 0.11s\n"
+      },
+      "detecting_nodes": [
+        "test_generated.py::test_get_item_after_patch",
+        "test_generated.py::test_patch_item_tags"
+      ]
+    },
+    {
+      "mutant_id": "F2-reset-description",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_get_existing_item": {
+            "setup": {
+              "nodeid": "test_generated.py::test_get_existing_item",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_get_existing_item",
+              "when": "call",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_get_existing_item",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              15,
+              17,
+              18
+            ]
+          },
+          "test_generated.py::test_patch_item_tags": {
+            "setup": {
+              "nodeid": "test_generated.py::test_patch_item_tags",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_patch_item_tags",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_patch_item_tags",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              28,
+              31,
+              33
+            ]
+          },
+          "test_generated.py::test_get_item_after_patch": {
+            "setup": {
+              "nodeid": "test_generated.py::test_get_item_after_patch",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_get_item_after_patch",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_get_item_after_patch",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              38,
+              40,
+              41
+            ]
+          }
+        },
+        "collected": 3,
+        "returncode": 1,
+        "output": ".FF                                                                      [100%]\n=================================== FAILURES ===================================\n_____________________________ test_patch_item_tags _____________________________\ntest_generated.py:33: in test_patch_item_tags\n    assert updated[\"description\"] == \"The bartenders\", \"Description was altered\"\nE   AssertionError: Description was altered\nE   assert None == 'The bartenders'\n__________________________ test_get_item_after_patch ___________________________\ntest_generated.py:41: in test_get_item_after_patch\n    assert data[\"description\"] == \"The bartenders\", \"Description changed after PATCH\"\nE   AssertionError: Description changed after PATCH\nE   assert None == 'The bartenders'\n=========================== short test summary info ============================\nFAILED test_generated.py::test_patch_item_tags - AssertionError: Description ...\nFAILED test_generated.py::test_get_item_after_patch - AssertionError: Descrip...\n2 failed, 1 passed in 0.19s\n"
+      },
+      "detecting_nodes": [
+        "test_generated.py::test_get_item_after_patch",
+        "test_generated.py::test_patch_item_tags"
+      ]
+    }
+  ],
+  "listed_mutants": 2
+}

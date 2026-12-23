@@ -1,0 +1,127 @@
+{
+  "id": "F1-vague-basic-20b-1",
+  "case_id": "F1",
+  "source_sha256": "84e15a689c1f722b8438d550be9e76356ed3c7281385911e78b43d27f221e4a3",
+  "reference": {
+    "status": "captured",
+    "nodes": {
+      "test_generated.py::test_partial_update_preserves_other_fields": {
+        "setup": {
+          "nodeid": "test_generated.py::test_partial_update_preserves_other_fields",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_partial_update_preserves_other_fields",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_partial_update_preserves_other_fields",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          47,
+          52
+        ]
+      }
+    },
+    "collected": 1,
+    "returncode": 0,
+    "output": ".                                                                        [100%]\n1 passed in 0.12s\n"
+  },
+  "eligible_nodes": [
+    "test_generated.py::test_partial_update_preserves_other_fields"
+  ],
+  "mutants": [
+    {
+      "mutant_id": "F1-ignore-price",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_partial_update_preserves_other_fields": {
+            "setup": {
+              "nodeid": "test_generated.py::test_partial_update_preserves_other_fields",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_partial_update_preserves_other_fields",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_partial_update_preserves_other_fields",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              47
+            ]
+          }
+        },
+        "collected": 1,
+        "returncode": 1,
+        "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n__________________ test_partial_update_preserves_other_fields __________________\ntest_generated.py:47: in test_partial_update_preserves_other_fields\n    assert updated_item[\"price\"] == new_price, \"Price was not updated correctly\"\nE   AssertionError: Price was not updated correctly\nE   assert 50.2 == 99.99\n=========================== short test summary info ============================\nFAILED test_generated.py::test_partial_update_preserves_other_fields - Assert...\n1 failed in 0.12s\n"
+      },
+      "detecting_nodes": [
+        "test_generated.py::test_partial_update_preserves_other_fields"
+      ]
+    },
+    {
+      "mutant_id": "F1-reset-omitted",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_partial_update_preserves_other_fields": {
+            "setup": {
+              "nodeid": "test_generated.py::test_partial_update_preserves_other_fields",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_partial_update_preserves_other_fields",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_partial_update_preserves_other_fields",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              47,
+              52
+            ]
+          }
+        },
+        "collected": 1,
+        "returncode": 1,
+        "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n__________________ test_partial_update_preserves_other_fields __________________\ntest_generated.py:52: in test_partial_update_preserves_other_fields\n    assert updated_item[key] == original_item[key], (\nE   AssertionError: Field 'name' was altered during partial update\nE   assert None == 'Foo'\n=========================== short test summary info ============================\nFAILED test_generated.py::test_partial_update_preserves_other_fields - Assert...\n1 failed in 0.17s\n"
+      },
+      "detecting_nodes": [
+        "test_generated.py::test_partial_update_preserves_other_fields"
+      ]
+    }
+  ],
+  "listed_mutants": 2
+}

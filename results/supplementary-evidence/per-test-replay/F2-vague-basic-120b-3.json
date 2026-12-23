@@ -1,0 +1,50 @@
+{
+  "id": "F2-vague-basic-120b-3",
+  "case_id": "F2",
+  "source_sha256": "359b7555f8225a6ceb613691e309a605c7c54ae5def61e5834d202269c0d6b02",
+  "reference": {
+    "status": "captured",
+    "nodes": {
+      "test_generated.py::test_partial_update_tags_preserves_description": {
+        "setup": {
+          "nodeid": "test_generated.py::test_partial_update_tags_preserves_description",
+          "when": "setup",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": true
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_partial_update_tags_preserves_description",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": []
+      },
+      "test_generated.py::test_patch_without_tags_keeps_existing_tags": {
+        "setup": {
+          "nodeid": "test_generated.py::test_patch_without_tags_keeps_existing_tags",
+          "when": "setup",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": true
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_patch_without_tags_keeps_existing_tags",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": []
+      }
+    },
+    "collected": 2,
+    "returncode": 1,
+    "output": "EE                                                                       [100%]\n==================================== ERRORS ====================================\n_______ ERROR at setup of test_partial_update_tags_preserves_description _______\ntest_generated.py:20: in original_item\n    assert resp.status_code == 200, f\"Failed to fetch item {item_id}: {resp.text}\"\nE   AssertionError: Failed to fetch item 1: Internal Server Error\nE   assert 500 == 200\nE    +  where 500 = <Response [500]>.status_code\n________ ERROR at setup of test_patch_without_tags_keeps_existing_tags _________\ntest_generated.py:20: in original_item\n    assert resp.status_code == 200, f\"Failed to fetch item {item_id}: {resp.text}\"\nE   AssertionError: Failed to fetch item 1: Internal Server Error\nE   assert 500 == 200\nE    +  where 500 = <Response [500]>.status_code\n=========================== short test summary info ============================\nERROR test_generated.py::test_partial_update_tags_preserves_description - Ass...\nERROR test_generated.py::test_patch_without_tags_keeps_existing_tags - Assert...\n2 errors in 0.17s\n"
+  },
+  "eligible_nodes": [],
+  "mutants": [],
+  "listed_mutants": 2
+}

@@ -1,0 +1,212 @@
+{
+  "id": "T2-precise-basic-20b-2",
+  "case_id": "T2",
+  "source_sha256": "14974820418337c64a7847b197b6d112eada1228adb8d1419dbd659eef014aa0",
+  "reference": {
+    "status": "captured",
+    "nodes": {
+      "test_generated.py::test_put_updates_task": {
+        "setup": {
+          "nodeid": "test_generated.py::test_put_updates_task",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_put_updates_task",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_put_updates_task",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          39,
+          41
+        ]
+      },
+      "test_generated.py::test_get_updated_and_unchanged": {
+        "setup": {
+          "nodeid": "test_generated.py::test_get_updated_and_unchanged",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_get_updated_and_unchanged",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_get_updated_and_unchanged",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          50,
+          52,
+          57,
+          59
+        ]
+      }
+    },
+    "collected": 2,
+    "returncode": 0,
+    "output": "..                                                                       [100%]\n2 passed in 0.10s\n"
+  },
+  "eligible_nodes": [
+    "test_generated.py::test_get_updated_and_unchanged",
+    "test_generated.py::test_put_updates_task"
+  ],
+  "mutants": [
+    {
+      "mutant_id": "T2-no-store",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_put_updates_task": {
+            "setup": {
+              "nodeid": "test_generated.py::test_put_updates_task",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_put_updates_task",
+              "when": "call",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_put_updates_task",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              39,
+              41
+            ]
+          },
+          "test_generated.py::test_get_updated_and_unchanged": {
+            "setup": {
+              "nodeid": "test_generated.py::test_get_updated_and_unchanged",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_get_updated_and_unchanged",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_get_updated_and_unchanged",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              50,
+              52
+            ]
+          }
+        },
+        "collected": 2,
+        "returncode": 1,
+        "output": ".F                                                                       [100%]\n=================================== FAILURES ===================================\n________________________ test_get_updated_and_unchanged ________________________\ntest_generated.py:52: in test_get_updated_and_unchanged\n    assert todo1[\"task\"] == \"Review budget\"\nE   AssertionError: assert 'Initial task 1' == 'Review budget'\nE     \nE     - Review budget\nE     + Initial task 1\n=========================== short test summary info ============================\nFAILED test_generated.py::test_get_updated_and_unchanged - AssertionError: as...\n1 failed, 1 passed in 0.14s\n"
+      },
+      "detecting_nodes": [
+        "test_generated.py::test_get_updated_and_unchanged"
+      ]
+    },
+    {
+      "mutant_id": "T2-overwrite-other",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_put_updates_task": {
+            "setup": {
+              "nodeid": "test_generated.py::test_put_updates_task",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_put_updates_task",
+              "when": "call",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_put_updates_task",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              39,
+              41
+            ]
+          },
+          "test_generated.py::test_get_updated_and_unchanged": {
+            "setup": {
+              "nodeid": "test_generated.py::test_get_updated_and_unchanged",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_get_updated_and_unchanged",
+              "when": "call",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_get_updated_and_unchanged",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              50,
+              52,
+              57,
+              59
+            ]
+          }
+        },
+        "collected": 2,
+        "returncode": 0,
+        "output": "..                                                                       [100%]\n2 passed in 0.14s\n"
+      },
+      "detecting_nodes": []
+    }
+  ],
+  "listed_mutants": 2
+}

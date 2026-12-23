@@ -1,0 +1,42 @@
+{
+  "id": "F4-vague-published_prompt-120b-1",
+  "case_id": "F4",
+  "source_sha256": "7eca3ce9e82505025ff31ba5630f5f7ef3c2578f3cdfc068483e20f49b0b56d7",
+  "reference": {
+    "status": "captured",
+    "nodes": {
+      "test_generated.py::test_read_item_returns_default_tax_and_empty_tags": {
+        "setup": {
+          "nodeid": "test_generated.py::test_read_item_returns_default_tax_and_empty_tags",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_read_item_returns_default_tax_and_empty_tags",
+          "when": "call",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": true
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_read_item_returns_default_tax_and_empty_tags",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          23
+        ]
+      }
+    },
+    "collected": 1,
+    "returncode": 1,
+    "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n______________ test_read_item_returns_default_tax_and_empty_tags _______________\ntest_generated.py:23: in test_read_item_returns_default_tax_and_empty_tags\n    assert patch_resp.status_code == 200, f\"PATCH failed: {patch_resp.text}\"\nE   AssertionError: PATCH failed: Internal Server Error\nE   assert 500 == 200\nE    +  where 500 = <Response [500]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_read_item_returns_default_tax_and_empty_tags\n1 failed in 0.16s\n"
+  },
+  "eligible_nodes": [],
+  "mutants": [],
+  "listed_mutants": 2
+}

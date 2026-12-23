@@ -1,0 +1,88 @@
+{
+  "id": "F3-vague-traceable-20b-1",
+  "case_id": "F3",
+  "source_sha256": "60d0b73319354f27615614cdf70a0c5857b1331f9ffc7e85c68196ae5a521343",
+  "reference": {
+    "status": "captured",
+    "nodes": {
+      "test_generated.py::test_partial_update_clears_description": {
+        "setup": {
+          "nodeid": "test_generated.py::test_partial_update_clears_description",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_partial_update_clears_description",
+          "when": "call",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_partial_update_clears_description",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": []
+      },
+      "test_generated.py::test_partial_update_preserves_other_fields": {
+        "setup": {
+          "nodeid": "test_generated.py::test_partial_update_preserves_other_fields",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_partial_update_preserves_other_fields",
+          "when": "call",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_partial_update_preserves_other_fields",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": []
+      },
+      "test_generated.py::test_partial_update_with_null_name_and_price": {
+        "setup": {
+          "nodeid": "test_generated.py::test_partial_update_with_null_name_and_price",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_partial_update_with_null_name_and_price",
+          "when": "call",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_partial_update_with_null_name_and_price",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": []
+      }
+    },
+    "collected": 3,
+    "returncode": 1,
+    "output": "FFF                                                                      [100%]\n=================================== FAILURES ===================================\n____________________ test_partial_update_clears_description ____________________\ntest_generated.py:44: in test_partial_update_clears_description\n    created = create_item(item_id, initial_payload)\ntest_generated.py:15: in create_item\n    resp.raise_for_status()\n/usr/local/lib/python3.11/site-packages/requests/models.py:1024: in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nE   requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: http://127.0.0.1:8000/items/test-item-123\n__________________ test_partial_update_preserves_other_fields __________________\ntest_generated.py:78: in test_partial_update_preserves_other_fields\n    create_item(item_id, payload)\ntest_generated.py:15: in create_item\n    resp.raise_for_status()\n/usr/local/lib/python3.11/site-packages/requests/models.py:1024: in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nE   requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: http://127.0.0.1:8000/items/test-item-123\n_________________ test_partial_update_with_null_name_and_price _________________\ntest_generated.py:104: in test_partial_update_with_null_name_and_price\n    create_item(item_id, payload)\ntest_generated.py:15: in create_item\n    resp.raise_for_status()\n/usr/local/lib/python3.11/site-packages/requests/models.py:1024: in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nE   requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: http://127.0.0.1:8000/items/test-item-123\n=========================== short test summary info ============================\nFAILED test_generated.py::test_partial_update_clears_description - requests.e...\nFAILED test_generated.py::test_partial_update_preserves_other_fields - reques...\nFAILED test_generated.py::test_partial_update_with_null_name_and_price - requ...\n3 failed in 0.18s\n"
+  },
+  "eligible_nodes": [],
+  "mutants": [],
+  "listed_mutants": 2
+}

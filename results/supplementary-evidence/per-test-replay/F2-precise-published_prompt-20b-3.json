@@ -1,0 +1,160 @@
+{
+  "id": "F2-precise-published_prompt-20b-3",
+  "case_id": "F2",
+  "source_sha256": "6dae79818ec2a22dc699d5e4cd490493af3809cc5ddfed8c525552234195a754",
+  "reference": {
+    "status": "captured",
+    "nodes": {
+      "test_generated.py::test_patch_item_tags_preserve_description": {
+        "setup": {
+          "nodeid": "test_generated.py::test_patch_item_tags_preserve_description",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_patch_item_tags_preserve_description",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_patch_item_tags_preserve_description",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          14,
+          16,
+          17,
+          18,
+          27,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          38,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45
+        ]
+      }
+    },
+    "collected": 1,
+    "returncode": 0,
+    "output": ".                                                                        [100%]\n1 passed in 0.20s\n"
+  },
+  "eligible_nodes": [
+    "test_generated.py::test_patch_item_tags_preserve_description"
+  ],
+  "mutants": [
+    {
+      "mutant_id": "F2-ignore-tags",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_patch_item_tags_preserve_description": {
+            "setup": {
+              "nodeid": "test_generated.py::test_patch_item_tags_preserve_description",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_patch_item_tags_preserve_description",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_patch_item_tags_preserve_description",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              14,
+              16,
+              17,
+              18,
+              27,
+              29,
+              30,
+              31,
+              32
+            ]
+          }
+        },
+        "collected": 1,
+        "returncode": 1,
+        "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n__________________ test_patch_item_tags_preserve_description ___________________\ntest_generated.py:32: in test_patch_item_tags_preserve_description\n    assert patched_item[\"tags\"] == [\"sale\", \"new\"], f\"Tags not updated correctly: {patched_item['tags']}\"\nE   AssertionError: Tags not updated correctly: []\nE   assert [] == ['sale', 'new']\nE     \nE     Right contains 2 more items, first extra item: 'sale'\nE     Use -v to get more diff\n=========================== short test summary info ============================\nFAILED test_generated.py::test_patch_item_tags_preserve_description - Asserti...\n1 failed in 0.13s\n"
+      },
+      "detecting_nodes": [
+        "test_generated.py::test_patch_item_tags_preserve_description"
+      ]
+    },
+    {
+      "mutant_id": "F2-reset-description",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_patch_item_tags_preserve_description": {
+            "setup": {
+              "nodeid": "test_generated.py::test_patch_item_tags_preserve_description",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_patch_item_tags_preserve_description",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_patch_item_tags_preserve_description",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              14,
+              16,
+              17,
+              18,
+              27,
+              29,
+              30,
+              31,
+              32,
+              33,
+              34
+            ]
+          }
+        },
+        "collected": 1,
+        "returncode": 1,
+        "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n__________________ test_patch_item_tags_preserve_description ___________________\ntest_generated.py:34: in test_patch_item_tags_preserve_description\n    assert patched_item[\"description\"] == \"The bartenders\", f\"Description changed after PATCH: {patched_item['description']}\"\nE   AssertionError: Description changed after PATCH: None\nE   assert None == 'The bartenders'\n=========================== short test summary info ============================\nFAILED test_generated.py::test_patch_item_tags_preserve_description - Asserti...\n1 failed in 0.14s\n"
+      },
+      "detecting_nodes": [
+        "test_generated.py::test_patch_item_tags_preserve_description"
+      ]
+    }
+  ],
+  "listed_mutants": 2
+}

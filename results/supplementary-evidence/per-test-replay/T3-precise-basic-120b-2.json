@@ -1,0 +1,42 @@
+{
+  "id": "T3-precise-basic-120b-2",
+  "case_id": "T3",
+  "source_sha256": "fdf17fdd37d3f17a126a0416cb607771fa91ecf3f0d8fb0f06e0a2a99769aefe",
+  "reference": {
+    "status": "captured",
+    "nodes": {
+      "test_generated.py::test_delete_todo_returns_204_and_is_removed": {
+        "setup": {
+          "nodeid": "test_generated.py::test_delete_todo_returns_204_and_is_removed",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_delete_todo_returns_204_and_is_removed",
+          "when": "call",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": true
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_delete_todo_returns_204_and_is_removed",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          65
+        ]
+      }
+    },
+    "collected": 1,
+    "returncode": 1,
+    "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_________________ test_delete_todo_returns_204_and_is_removed __________________\ntest_generated.py:65: in test_delete_todo_returns_204_and_is_removed\n    assert del_resp.status_code == 204, f\"Expected 204, got {del_resp.status_code}\"\nE   AssertionError: Expected 204, got 404\nE   assert 404 == 204\nE    +  where 404 = <Response [404]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_delete_todo_returns_204_and_is_removed - Asser...\n1 failed in 0.24s\n"
+  },
+  "eligible_nodes": [],
+  "mutants": [],
+  "listed_mutants": 2
+}

@@ -1,0 +1,42 @@
+{
+  "id": "A041",
+  "model": "openai/gpt-oss-20b",
+  "timestamp_utc": "2026-12-23T21:19:53.858033+00:00",
+  "prompt_sha256": "8dfc8f04a0ca39258e47f20da25ae0247465e783705cd60e72045c7d7f0ffb4d",
+  "raw": "{\"reference_status\":\"reference_pass\",\"strict_pass\":true,\"mutant_status\":\"assertion_failure\",\"credit\":true,\"notes\":\"Mutant fails due to mismatched todo ID assertion.\"}",
+  "metadata": {
+    "latency_seconds": 0.9799154999200255,
+    "usage": {
+      "queue_time": 0.016524965,
+      "prompt_tokens": 1337,
+      "prompt_time": 0.067456046,
+      "completion_tokens": 80,
+      "completion_time": 0.090102826,
+      "total_tokens": 1417,
+      "total_time": 0.157558872,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 33
+      }
+    },
+    "finish_reason": "stop",
+    "message_fields": [
+      "content",
+      "reasoning",
+      "role"
+    ],
+    "reasoning_effort": "low",
+    "json_mode": true,
+    "json_schema": false,
+    "estimated_cost_usd": 0.00025609000000000005
+  },
+  "label": {
+    "reference_status": "reference_pass",
+    "strict_pass": true,
+    "mutant_status": "assertion_failure",
+    "credit": true,
+    "notes": "Mutant fails due to mismatched todo ID assertion."
+  }
+}

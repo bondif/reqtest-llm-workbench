@@ -1,0 +1,39 @@
+{
+  "id": "A068",
+  "model": "openai/gpt-oss-20b",
+  "timestamp_utc": "2026-12-23T21:18:56.931798+00:00",
+  "prompt_sha256": "6a0607f1f4f56513351486bec63f9a07b7af4064c509407cf115bf9683e70045",
+  "raw": "{\"reference_status\":\"assertion_failure\",\"strict_pass\":false,\"mutant_status\":null,\"credit\":null,\"notes\":\"KeyError 'article' during article creation caused test failure.\"}",
+  "metadata": {
+    "latency_seconds": 0.7999283999670297,
+    "usage": {
+      "queue_time": 0.003492055,
+      "prompt_tokens": 1779,
+      "prompt_time": 0.094465938,
+      "completion_tokens": 78,
+      "completion_time": 0.082485983,
+      "total_tokens": 1857,
+      "total_time": 0.176951921,
+      "completion_tokens_details": {
+        "reasoning_tokens": 31
+      }
+    },
+    "finish_reason": "stop",
+    "message_fields": [
+      "content",
+      "reasoning",
+      "role"
+    ],
+    "reasoning_effort": "low",
+    "json_mode": true,
+    "json_schema": false,
+    "estimated_cost_usd": 0.00033051
+  },
+  "label": {
+    "reference_status": "assertion_failure",
+    "strict_pass": false,
+    "mutant_status": null,
+    "credit": null,
+    "notes": "KeyError 'article' during article creation caused test failure."
+  }
+}

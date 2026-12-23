@@ -1,0 +1,90 @@
+{
+  "id": "F3-vague-basic-120b-1",
+  "case_id": "F3",
+  "source_sha256": "50c6a53063606ef1461f633254ae06d0cd8706bf663b228b3ca4dd49567ca0e4",
+  "reference": {
+    "status": "captured",
+    "nodes": {
+      "test_generated.py::test_description_is_cleared_by_null_patch": {
+        "setup": {
+          "nodeid": "test_generated.py::test_description_is_cleared_by_null_patch",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_description_is_cleared_by_null_patch",
+          "when": "call",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_description_is_cleared_by_null_patch",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": []
+      },
+      "test_generated.py::test_partial_update_preserves_other_fields": {
+        "setup": {
+          "nodeid": "test_generated.py::test_partial_update_preserves_other_fields",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_partial_update_preserves_other_fields",
+          "when": "call",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_partial_update_preserves_other_fields",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": []
+      },
+      "test_generated.py::test_invalid_item_id_returns_422": {
+        "setup": {
+          "nodeid": "test_generated.py::test_invalid_item_id_returns_422",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_invalid_item_id_returns_422",
+          "when": "call",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": true
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_invalid_item_id_returns_422",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          104
+        ]
+      }
+    },
+    "collected": 3,
+    "returncode": 1,
+    "output": "FFF                                                                      [100%]\n=================================== FAILURES ===================================\n__________________ test_description_is_cleared_by_null_patch ___________________\ntest_generated.py:51: in test_description_is_cleared_by_null_patch\n    original = get_item(existing_item_id)\ntest_generated.py:14: in get_item\n    resp.raise_for_status()\n/usr/local/lib/python3.11/site-packages/requests/models.py:1024: in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nE   requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: http://127.0.0.1:8000/items/test-item\n__________________ test_partial_update_preserves_other_fields __________________\ntest_generated.py:78: in test_partial_update_preserves_other_fields\n    before = get_item(existing_item_id)\ntest_generated.py:14: in get_item\n    resp.raise_for_status()\n/usr/local/lib/python3.11/site-packages/requests/models.py:1024: in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nE   requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: http://127.0.0.1:8000/items/test-item\n_______________________ test_invalid_item_id_returns_422 _______________________\ntest_generated.py:104: in test_invalid_item_id_returns_422\n    assert resp.status_code == 422\nE   assert 500 == 422\nE    +  where 500 = <Response [500]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_description_is_cleared_by_null_patch - request...\nFAILED test_generated.py::test_partial_update_preserves_other_fields - reques...\nFAILED test_generated.py::test_invalid_item_id_returns_422 - assert 500 == 422\n3 failed in 0.17s\n"
+  },
+  "eligible_nodes": [],
+  "mutants": [],
+  "listed_mutants": 2
+}

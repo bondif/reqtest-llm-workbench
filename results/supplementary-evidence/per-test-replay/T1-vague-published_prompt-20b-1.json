@@ -1,0 +1,124 @@
+{
+  "id": "T1-vague-published_prompt-20b-1",
+  "case_id": "T1",
+  "source_sha256": "9d9e7bd11bf664081e1e9e0f65d0ae7e2bc0da9fadbd2e23001162e08da61cb1",
+  "reference": {
+    "status": "captured",
+    "nodes": {
+      "test_generated.py::test_create_and_list_todo_visible": {
+        "setup": {
+          "nodeid": "test_generated.py::test_create_and_list_todo_visible",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_create_and_list_todo_visible",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_create_and_list_todo_visible",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          27,
+          29,
+          33,
+          36,
+          37,
+          38,
+          39,
+          40,
+          42
+        ]
+      }
+    },
+    "collected": 1,
+    "returncode": 0,
+    "output": ".                                                                        [100%]\n1 passed in 0.13s\n"
+  },
+  "eligible_nodes": [
+    "test_generated.py::test_create_and_list_todo_visible"
+  ],
+  "mutants": [
+    {
+      "mutant_id": "T1-no-store",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_create_and_list_todo_visible": {
+            "setup": {
+              "nodeid": "test_generated.py::test_create_and_list_todo_visible",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_create_and_list_todo_visible",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_create_and_list_todo_visible",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              27,
+              29,
+              33
+            ]
+          }
+        },
+        "collected": 1,
+        "returncode": 1,
+        "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n______________________ test_create_and_list_todo_visible _______________________\ntest_generated.py:33: in test_create_and_list_todo_visible\n    assert matching, \"Created todo not found in list\"\nE   AssertionError: Created todo not found in list\nE   assert []\n=========================== short test summary info ============================\nFAILED test_generated.py::test_create_and_list_todo_visible - AssertionError:...\n1 failed in 0.11s\n"
+      },
+      "detecting_nodes": [
+        "test_generated.py::test_create_and_list_todo_visible"
+      ]
+    },
+    {
+      "mutant_id": "T1-wrong-status",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_create_and_list_todo_visible": {
+            "setup": {
+              "nodeid": "test_generated.py::test_create_and_list_todo_visible",
+              "when": "setup",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_create_and_list_todo_visible",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": []
+          }
+        },
+        "collected": 1,
+        "returncode": 1,
+        "output": "E                                                                        [100%]\n==================================== ERRORS ====================================\n_____________ ERROR at setup of test_create_and_list_todo_visible ______________\ntest_generated.py:16: in create_todo\n    assert response.status_code == 201, f\"Expected 201, got {response.status_code}\"\nE   AssertionError: Expected 201, got 200\nE   assert 200 == 201\nE    +  where 200 = <Response [200]>.status_code\n=========================== short test summary info ============================\nERROR test_generated.py::test_create_and_list_todo_visible - AssertionError: ...\n1 error in 0.13s\n"
+      },
+      "detecting_nodes": []
+    }
+  ],
+  "listed_mutants": 2
+}

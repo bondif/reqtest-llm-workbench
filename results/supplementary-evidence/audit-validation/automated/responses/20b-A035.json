@@ -1,0 +1,42 @@
+{
+  "id": "A035",
+  "model": "openai/gpt-oss-20b",
+  "timestamp_utc": "2026-12-23T21:19:21.340341+00:00",
+  "prompt_sha256": "7ed95267b1b1aacbca2c9a6a1a89214bfe25ba485ec1ba035c34a9fc53ec78a3",
+  "raw": "{\"reference_status\":\"assertion_failure\",\"strict_pass\":false,\"mutant_status\":null,\"credit\":null,\"notes\":\"Login endpoint returned 404 causing assertion failure.\"}",
+  "metadata": {
+    "latency_seconds": 1.171479200012982,
+    "usage": {
+      "queue_time": 0.002865205,
+      "prompt_tokens": 1472,
+      "prompt_time": 0.090334757,
+      "completion_tokens": 78,
+      "completion_time": 0.082799836,
+      "total_tokens": 1550,
+      "total_time": 0.173134593,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 34
+      }
+    },
+    "finish_reason": "stop",
+    "message_fields": [
+      "content",
+      "reasoning",
+      "role"
+    ],
+    "reasoning_effort": "low",
+    "json_mode": true,
+    "json_schema": false,
+    "estimated_cost_usd": 0.00027832
+  },
+  "label": {
+    "reference_status": "assertion_failure",
+    "strict_pass": false,
+    "mutant_status": null,
+    "credit": null,
+    "notes": "Login endpoint returned 404 causing assertion failure."
+  }
+}

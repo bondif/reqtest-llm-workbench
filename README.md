@@ -1,6 +1,6 @@
 # ReqTest
 
-ReqTest is an inference only Python workbench for experiments that turn natural language software requirements into test specifications and executable REST API tests. It provides a command line interface, a local browser interface, saved per requirement artifacts, structural evaluation, and a RESTestBench adapter. Structural metrics are proxies; executable tests must also pass on the unmodified service before their fault detection is scored.
+ReqTest is an inference-only Python workbench for experiments that turn natural language software requirements into test specifications and executable REST API tests. It provides a command line interface, a local browser interface, saved per requirement artifacts, structural evaluation, and a RESTestBench adapter. Structural metrics are proxies; executable tests must also pass on the unmodified service before their fault detection is scored.
 
 The software supports research on diagnostic evaluation of generated requirements tests. The manuscript is maintained separately. The workbench records where evidence changes between source structure, reference execution, assertion execution and attributable fault detection. The saved results include both favorable and unfavorable prompt comparisons.
 
@@ -15,6 +15,8 @@ reqtest diagnose test_api.py --requirement-id F1 --pytest-output pytest.txt --re
 The strict gate requires valid Python, a recorded passing test, successful exit, and absence of failures, errors or unexpected successes. Add --strict to the saved candidate selection commands to use it. The historical gate remains available for exact replay of earlier studies.
 
 The [prospective diagnostic study](evaluation/prospective/README.md) freezes two public API tutorial services, eight intents, two wordings, four matched prompt conditions, two Groq models, and three calls per condition. It records execution of assertion sites and fault outcomes on the same artifacts. The [legacy diagnostic audit](results/legacy-diagnostic-audit.json) systematically reclassifies 330 earlier generated suites. These studies make the distinction between structural compliance and execution empirically inspectable.
+
+The [supplementary evidence](results/supplementary-evidence/README.md) includes the matched-test sensitivity replay, paired exact sign-flip checks, mixed-effects estimates, automated audit classifications, and commands to reconstruct the paper's tabular data and figures.
 
 ## Install and start
 
@@ -50,7 +52,7 @@ Open the Evaluation view to inspect the saved output and its report. The Require
 | [`results/`](results/) | Selected saved artifacts and machine readable results for the paper and its sensitivity analyses |
 | [`data/cache/`](data/cache/) | Original synthetic demonstration data only |
 
-The full Req2Test corpus and upstream benchmark implementations are **not** redistributed here. Obtain them from their original publishers using the revisions and setup instructions in the relevant protocol. Local environment installations, benchmark clones, temporary outputs, and unpublished review keys were excluded from this source release.
+The full Req2Test corpus and upstream benchmark implementations are **not** redistributed here. Obtain them from their original publishers using the revisions and setup instructions in the relevant protocol. Local environment installations, benchmark clones, and temporary outputs were excluded from this source release. The public unlabeled review packets and separate keys are included for reproducibility; withhold the keys from reviewers during rating.
 
 ## Evaluation and claims
 

@@ -1,0 +1,216 @@
+{
+  "id": "T1-precise-traceable-120b-3",
+  "case_id": "T1",
+  "source_sha256": "6994add69937429b8af4aed0e019befab50e193c65252aed8c0532b576b64070",
+  "reference": {
+    "status": "captured",
+    "nodes": {
+      "test_generated.py::test_create_todo_returns_201_and_correct_body": {
+        "setup": {
+          "nodeid": "test_generated.py::test_create_todo_returns_201_and_correct_body",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_create_todo_returns_201_and_correct_body",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_create_todo_returns_201_and_correct_body",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          27,
+          35,
+          36
+        ]
+      },
+      "test_generated.py::test_get_todos_includes_created_item": {
+        "setup": {
+          "nodeid": "test_generated.py::test_get_todos_includes_created_item",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_get_todos_includes_created_item",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_get_todos_includes_created_item",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          52,
+          59,
+          67,
+          77,
+          80
+        ]
+      }
+    },
+    "collected": 2,
+    "returncode": 0,
+    "output": "..                                                                       [100%]\n2 passed in 0.13s\n"
+  },
+  "eligible_nodes": [
+    "test_generated.py::test_create_todo_returns_201_and_correct_body",
+    "test_generated.py::test_get_todos_includes_created_item"
+  ],
+  "mutants": [
+    {
+      "mutant_id": "T1-no-store",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_create_todo_returns_201_and_correct_body": {
+            "setup": {
+              "nodeid": "test_generated.py::test_create_todo_returns_201_and_correct_body",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_create_todo_returns_201_and_correct_body",
+              "when": "call",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_create_todo_returns_201_and_correct_body",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              27,
+              35,
+              36
+            ]
+          },
+          "test_generated.py::test_get_todos_includes_created_item": {
+            "setup": {
+              "nodeid": "test_generated.py::test_get_todos_includes_created_item",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_get_todos_includes_created_item",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_get_todos_includes_created_item",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              52,
+              59,
+              67,
+              77
+            ]
+          }
+        },
+        "collected": 2,
+        "returncode": 1,
+        "output": ".F                                                                       [100%]\n=================================== FAILURES ===================================\n_____________________ test_get_todos_includes_created_item _____________________\ntest_generated.py:77: in test_get_todos_includes_created_item\n    assert matching, \"Created todo not found in GET /todos/ response\"\nE   AssertionError: Created todo not found in GET /todos/ response\nE   assert []\n=========================== short test summary info ============================\nFAILED test_generated.py::test_get_todos_includes_created_item - AssertionErr...\n1 failed, 1 passed in 0.13s\n"
+      },
+      "detecting_nodes": [
+        "test_generated.py::test_get_todos_includes_created_item"
+      ]
+    },
+    {
+      "mutant_id": "T1-wrong-status",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_create_todo_returns_201_and_correct_body": {
+            "setup": {
+              "nodeid": "test_generated.py::test_create_todo_returns_201_and_correct_body",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_create_todo_returns_201_and_correct_body",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_create_todo_returns_201_and_correct_body",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              27
+            ]
+          },
+          "test_generated.py::test_get_todos_includes_created_item": {
+            "setup": {
+              "nodeid": "test_generated.py::test_get_todos_includes_created_item",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_get_todos_includes_created_item",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_get_todos_includes_created_item",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              52
+            ]
+          }
+        },
+        "collected": 2,
+        "returncode": 1,
+        "output": "FF                                                                       [100%]\n=================================== FAILURES ===================================\n________________ test_create_todo_returns_201_and_correct_body _________________\ntest_generated.py:27: in test_create_todo_returns_201_and_correct_body\n    assert response.status_code == 201, f\"Expected 201, got {response.status_code}\"\nE   AssertionError: Expected 201, got 200\nE   assert 200 == 201\nE    +  where 200 = <Response [200]>.status_code\n_____________________ test_get_todos_includes_created_item _____________________\ntest_generated.py:52: in test_get_todos_includes_created_item\n    assert create_resp.status_code == 201, \"Setup failed: could not create todo\"\nE   AssertionError: Setup failed: could not create todo\nE   assert 200 == 201\nE    +  where 200 = <Response [200]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_create_todo_returns_201_and_correct_body - Ass...\nFAILED test_generated.py::test_get_todos_includes_created_item - AssertionErr...\n2 failed in 0.14s\n"
+      },
+      "detecting_nodes": [
+        "test_generated.py::test_create_todo_returns_201_and_correct_body",
+        "test_generated.py::test_get_todos_includes_created_item"
+      ]
+    }
+  ],
+  "listed_mutants": 2
+}

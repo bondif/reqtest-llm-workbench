@@ -1,0 +1,137 @@
+{
+  "id": "T3-vague-basic-20b-3",
+  "case_id": "T3",
+  "source_sha256": "e9b9c3a982df8382841f0fe3b2e5b6df5e1a82972fde23fd63e47d6767aafdc3",
+  "reference": {
+    "status": "captured",
+    "nodes": {
+      "test_generated.py::test_delete_existing_todo_removes_from_collection_and_individual": {
+        "setup": {
+          "nodeid": "test_generated.py::test_delete_existing_todo_removes_from_collection_and_individual",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_delete_existing_todo_removes_from_collection_and_individual",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_delete_existing_todo_removes_from_collection_and_individual",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          55,
+          59,
+          60,
+          64,
+          68,
+          72
+        ]
+      }
+    },
+    "collected": 1,
+    "returncode": 0,
+    "output": ".                                                                        [100%]\n1 passed in 0.13s\n"
+  },
+  "eligible_nodes": [
+    "test_generated.py::test_delete_existing_todo_removes_from_collection_and_individual"
+  ],
+  "mutants": [
+    {
+      "mutant_id": "T3-no-delete",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_delete_existing_todo_removes_from_collection_and_individual": {
+            "setup": {
+              "nodeid": "test_generated.py::test_delete_existing_todo_removes_from_collection_and_individual",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_delete_existing_todo_removes_from_collection_and_individual",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_delete_existing_todo_removes_from_collection_and_individual",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              55,
+              59,
+              60,
+              64,
+              68
+            ]
+          }
+        },
+        "collected": 1,
+        "returncode": 1,
+        "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_______ test_delete_existing_todo_removes_from_collection_and_individual _______\ntest_generated.py:68: in test_delete_existing_todo_removes_from_collection_and_individual\n    assert not any(t[\"id\"] == todo_id for t in todos_after), \"Todo still present in list after deletion\"\nE   AssertionError: Todo still present in list after deletion\nE   assert not True\nE    +  where True = any(<generator object test_delete_existing_todo_removes_from_collection_and_individual.<locals>.<genexpr> at 0x7637c5b71c40>)\n=========================== short test summary info ============================\nFAILED test_generated.py::test_delete_existing_todo_removes_from_collection_and_individual\n1 failed in 0.19s\n"
+      },
+      "detecting_nodes": [
+        "test_generated.py::test_delete_existing_todo_removes_from_collection_and_individual"
+      ]
+    },
+    {
+      "mutant_id": "T3-wrong-status",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_delete_existing_todo_removes_from_collection_and_individual": {
+            "setup": {
+              "nodeid": "test_generated.py::test_delete_existing_todo_removes_from_collection_and_individual",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_delete_existing_todo_removes_from_collection_and_individual",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_delete_existing_todo_removes_from_collection_and_individual",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              55,
+              59,
+              60,
+              64
+            ]
+          }
+        },
+        "collected": 1,
+        "returncode": 1,
+        "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_______ test_delete_existing_todo_removes_from_collection_and_individual _______\ntest_generated.py:64: in test_delete_existing_todo_removes_from_collection_and_individual\n    assert status == 204, f\"Expected 204 on delete, got {status}\"\nE   AssertionError: Expected 204 on delete, got 200\nE   assert 200 == 204\n=========================== short test summary info ============================\nFAILED test_generated.py::test_delete_existing_todo_removes_from_collection_and_individual\n1 failed in 0.20s\n"
+      },
+      "detecting_nodes": [
+        "test_generated.py::test_delete_existing_todo_removes_from_collection_and_individual"
+      ]
+    }
+  ],
+  "listed_mutants": 2
+}

@@ -1,0 +1,39 @@
+{
+  "id": "A028",
+  "model": "openai/gpt-oss-20b",
+  "timestamp_utc": "2026-12-23T21:17:28.816507+00:00",
+  "prompt_sha256": "432eada24e6716158c73560747917f1f70f6dda15a785c65eaef8fe062c72296",
+  "raw": "{\"reference_status\":\"reference_pass\",\"strict_pass\":true,\"mutant_status\":null,\"credit\":null,\"notes\":\"Valid source, test passed, no failures.\"}",
+  "metadata": {
+    "latency_seconds": 1.036846400005743,
+    "usage": {
+      "queue_time": 0.086066259,
+      "prompt_tokens": 1212,
+      "prompt_time": 0.06856585,
+      "completion_tokens": 80,
+      "completion_time": 0.084822799,
+      "total_tokens": 1292,
+      "total_time": 0.153388649,
+      "completion_tokens_details": {
+        "reasoning_tokens": 37
+      }
+    },
+    "finish_reason": "stop",
+    "message_fields": [
+      "content",
+      "reasoning",
+      "role"
+    ],
+    "reasoning_effort": "low",
+    "json_mode": true,
+    "json_schema": false,
+    "estimated_cost_usd": 0.00023484000000000002
+  },
+  "label": {
+    "reference_status": "reference_pass",
+    "strict_pass": true,
+    "mutant_status": null,
+    "credit": null,
+    "notes": "Valid source, test passed, no failures."
+  }
+}

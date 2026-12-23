@@ -1,0 +1,228 @@
+{
+  "id": "F3-precise-contract-20b-2",
+  "case_id": "F3",
+  "source_sha256": "dd69010237a9fc76ee3cd4d66dcd53c15dd726c4671ba1f14b744b160242119f",
+  "reference": {
+    "status": "captured",
+    "nodes": {
+      "test_generated.py::test_patch_item_description_null": {
+        "setup": {
+          "nodeid": "test_generated.py::test_patch_item_description_null",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_patch_item_description_null",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_patch_item_description_null",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          30,
+          34,
+          35,
+          38,
+          39
+        ]
+      },
+      "test_generated.py::test_get_item_after_patch": {
+        "setup": {
+          "nodeid": "test_generated.py::test_get_item_after_patch",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_get_item_after_patch",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_get_item_after_patch",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          50,
+          54,
+          55,
+          58,
+          62,
+          63
+        ]
+      }
+    },
+    "collected": 2,
+    "returncode": 0,
+    "output": "..                                                                       [100%]\n2 passed in 0.14s\n"
+  },
+  "eligible_nodes": [
+    "test_generated.py::test_get_item_after_patch",
+    "test_generated.py::test_patch_item_description_null"
+  ],
+  "mutants": [
+    {
+      "mutant_id": "F3-ignore-null",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_patch_item_description_null": {
+            "setup": {
+              "nodeid": "test_generated.py::test_patch_item_description_null",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_patch_item_description_null",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_patch_item_description_null",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              30,
+              34,
+              35
+            ]
+          },
+          "test_generated.py::test_get_item_after_patch": {
+            "setup": {
+              "nodeid": "test_generated.py::test_get_item_after_patch",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_get_item_after_patch",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_get_item_after_patch",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              50,
+              54,
+              55,
+              58
+            ]
+          }
+        },
+        "collected": 2,
+        "returncode": 1,
+        "output": "FF                                                                       [100%]\n=================================== FAILURES ===================================\n_______________________ test_patch_item_description_null _______________________\ntest_generated.py:35: in test_patch_item_description_null\n    assert patch_data[\"description\"] is None, \"Description should be null\"\nE   AssertionError: Description should be null\nE   assert 'The bartenders' is None\n__________________________ test_get_item_after_patch ___________________________\ntest_generated.py:58: in test_get_item_after_patch\n    assert get_data[\"description\"] is None, \"Description should be null after PATCH\"\nE   AssertionError: Description should be null after PATCH\nE   assert 'The bartenders' is None\n=========================== short test summary info ============================\nFAILED test_generated.py::test_patch_item_description_null - AssertionError: ...\nFAILED test_generated.py::test_get_item_after_patch - AssertionError: Descrip...\n2 failed in 0.16s\n"
+      },
+      "detecting_nodes": [
+        "test_generated.py::test_get_item_after_patch",
+        "test_generated.py::test_patch_item_description_null"
+      ]
+    },
+    {
+      "mutant_id": "F3-reset-name",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_patch_item_description_null": {
+            "setup": {
+              "nodeid": "test_generated.py::test_patch_item_description_null",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_patch_item_description_null",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_patch_item_description_null",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              30,
+              34,
+              35,
+              38,
+              39
+            ]
+          },
+          "test_generated.py::test_get_item_after_patch": {
+            "setup": {
+              "nodeid": "test_generated.py::test_get_item_after_patch",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_get_item_after_patch",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_get_item_after_patch",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              50,
+              54,
+              55,
+              58,
+              62
+            ]
+          }
+        },
+        "collected": 2,
+        "returncode": 1,
+        "output": "FF                                                                       [100%]\n=================================== FAILURES ===================================\n_______________________ test_patch_item_description_null _______________________\ntest_generated.py:39: in test_patch_item_description_null\n    assert isinstance(patch_data[\"name\"], str), \"Name should be a string\"\nE   AssertionError: Name should be a string\nE   assert False\nE    +  where False = isinstance(None, str)\n__________________________ test_get_item_after_patch ___________________________\ntest_generated.py:62: in test_get_item_after_patch\n    assert isinstance(get_data[\"name\"], str), \"Name should be a string\"\nE   AssertionError: Name should be a string\nE   assert False\nE    +  where False = isinstance(None, str)\n=========================== short test summary info ============================\nFAILED test_generated.py::test_patch_item_description_null - AssertionError: ...\nFAILED test_generated.py::test_get_item_after_patch - AssertionError: Name sh...\n2 failed in 0.17s\n"
+      },
+      "detecting_nodes": [
+        "test_generated.py::test_get_item_after_patch",
+        "test_generated.py::test_patch_item_description_null"
+      ]
+    }
+  ],
+  "listed_mutants": 2
+}

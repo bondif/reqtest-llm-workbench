@@ -1,0 +1,39 @@
+{
+  "id": "A048",
+  "model": "openai/gpt-oss-20b",
+  "timestamp_utc": "2026-12-23T21:18:42.803555+00:00",
+  "prompt_sha256": "69518d95b35e3f7281f5d7cc12e3bfb530081d4f2f8617581848b0a8b5b23de3",
+  "raw": "{\"reference_status\":\"reference_pass\",\"strict_pass\":true,\"mutant_status\":\"assertion_failure\",\"credit\":true,\"notes\":\"Reference test passed; mutant failed due to assertion error.\"}",
+  "metadata": {
+    "latency_seconds": 0.9763624999905005,
+    "usage": {
+      "queue_time": 0.136213959,
+      "prompt_tokens": 1082,
+      "prompt_time": 0.074763798,
+      "completion_tokens": 109,
+      "completion_time": 0.129403522,
+      "total_tokens": 1191,
+      "total_time": 0.20416732,
+      "completion_tokens_details": {
+        "reasoning_tokens": 62
+      }
+    },
+    "finish_reason": "stop",
+    "message_fields": [
+      "content",
+      "reasoning",
+      "role"
+    ],
+    "reasoning_effort": "low",
+    "json_mode": true,
+    "json_schema": false,
+    "estimated_cost_usd": 0.00022318000000000004
+  },
+  "label": {
+    "reference_status": "reference_pass",
+    "strict_pass": true,
+    "mutant_status": "assertion_failure",
+    "credit": true,
+    "notes": "Reference test passed; mutant failed due to assertion error."
+  }
+}

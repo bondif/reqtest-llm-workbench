@@ -1,0 +1,39 @@
+{
+  "id": "A007",
+  "model": "openai/gpt-oss-120b",
+  "timestamp_utc": "2026-12-23T21:17:37.104086+00:00",
+  "prompt_sha256": "659a871f6dd91e77dc554a2ed566e52b369264e5a8ad32af02f60c6b0b7f5555",
+  "raw": "{\"reference_status\":\"assertion_failure\",\"strict_pass\":false,\"mutant_status\":null,\"credit\":null,\"notes\":\"The test ran and failed with an AssertionError, indicating an assertion_failure.\"}",
+  "metadata": {
+    "latency_seconds": 0.7360368999652565,
+    "usage": {
+      "queue_time": 0.017633386,
+      "prompt_tokens": 1658,
+      "prompt_time": 0.05014078,
+      "completion_tokens": 98,
+      "completion_time": 0.129429959,
+      "total_tokens": 1756,
+      "total_time": 0.179570739,
+      "completion_tokens_details": {
+        "reasoning_tokens": 48
+      }
+    },
+    "finish_reason": "stop",
+    "message_fields": [
+      "content",
+      "reasoning",
+      "role"
+    ],
+    "reasoning_effort": "low",
+    "json_mode": true,
+    "json_schema": false,
+    "estimated_cost_usd": 0.0006167200000000001
+  },
+  "label": {
+    "reference_status": "assertion_failure",
+    "strict_pass": false,
+    "mutant_status": null,
+    "credit": null,
+    "notes": "The test ran and failed with an AssertionError, indicating an assertion_failure."
+  }
+}

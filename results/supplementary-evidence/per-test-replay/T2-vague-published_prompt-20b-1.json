@@ -1,0 +1,55 @@
+{
+  "id": "T2-vague-published_prompt-20b-1",
+  "case_id": "T2",
+  "source_sha256": "4c205c0825bb5bc8e30347d122e163570448357013d24bf645bd4d72c007c0d0",
+  "reference": {
+    "status": "captured",
+    "nodes": {
+      "test_generated.py::test_update_task_persists_without_affecting_other_todos": {
+        "setup": {
+          "nodeid": "test_generated.py::test_update_task_persists_without_affecting_other_todos",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_update_task_persists_without_affecting_other_todos",
+          "when": "call",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_update_task_persists_without_affecting_other_todos",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          13,
+          15,
+          16,
+          17,
+          20,
+          31,
+          39,
+          46,
+          60,
+          61,
+          66,
+          73,
+          74,
+          77
+        ]
+      }
+    },
+    "collected": 1,
+    "returncode": 1,
+    "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n___________ test_update_task_persists_without_affecting_other_todos ____________\ntest_generated.py:77: in test_update_task_persists_without_affecting_other_todos\n    assert todo_a_after[\"id\"] == id_a, \"Todo A ID changed\"\nE   KeyError: 'id'\n=============================== warnings summary ===============================\ntest_generated.py:48\n  /tmp/reqtest-node-6e2ibpbs/test_generated.py:48: PytestUnknownMarkWarning: Unknown pytest.mark.timeout - is this a typo?  You can register custom marks to avoid this warning - for details, see https://docs.pytest.org/en/stable/how-to/mark.html\n    @pytest.mark.timeout(10)\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ============================\nFAILED test_generated.py::test_update_task_persists_without_affecting_other_todos\n1 failed, 1 warning in 0.22s\n"
+  },
+  "eligible_nodes": [],
+  "mutants": [],
+  "listed_mutants": 2
+}

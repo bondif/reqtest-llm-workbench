@@ -1,0 +1,39 @@
+{
+  "id": "A020",
+  "model": "openai/gpt-oss-20b",
+  "timestamp_utc": "2026-12-23T21:17:44.078964+00:00",
+  "prompt_sha256": "be2f0031037ec395d4289e2673bd75e268ab48eb84b9090fa23a304f78926060",
+  "raw": "{\"reference_status\":\"reference_pass\",\"strict_pass\":true,\"mutant_status\":\"assertion_failure\",\"credit\":true,\"notes\":\"Reference test passed; mutant failed with AssertionError due to 500 status.\"}",
+  "metadata": {
+    "latency_seconds": 1.1236278999131173,
+    "usage": {
+      "queue_time": 0.036604843,
+      "prompt_tokens": 1108,
+      "prompt_time": 0.060098891,
+      "completion_tokens": 83,
+      "completion_time": 0.084954356,
+      "total_tokens": 1191,
+      "total_time": 0.145053247,
+      "completion_tokens_details": {
+        "reasoning_tokens": 32
+      }
+    },
+    "finish_reason": "stop",
+    "message_fields": [
+      "content",
+      "reasoning",
+      "role"
+    ],
+    "reasoning_effort": "low",
+    "json_mode": true,
+    "json_schema": false,
+    "estimated_cost_usd": 0.00021824
+  },
+  "label": {
+    "reference_status": "reference_pass",
+    "strict_pass": true,
+    "mutant_status": "assertion_failure",
+    "credit": true,
+    "notes": "Reference test passed; mutant failed with AssertionError due to 500 status."
+  }
+}

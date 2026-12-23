@@ -1,0 +1,298 @@
+{
+  "id": "F1-vague-basic-120b-1",
+  "case_id": "F1",
+  "source_sha256": "92dd37fd82b46c79f3753bb94ffa1c2f2cf412a8e4a1a7887238008a0ab9d7b2",
+  "reference": {
+    "status": "captured",
+    "nodes": {
+      "test_generated.py::test_partial_price_update_persists_and_preserves_other_fields": {
+        "setup": {
+          "nodeid": "test_generated.py::test_partial_price_update_persists_and_preserves_other_fields",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_partial_price_update_persists_and_preserves_other_fields",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_partial_price_update_persists_and_preserves_other_fields",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          52,
+          56,
+          59,
+          63,
+          67,
+          69
+        ]
+      },
+      "test_generated.py::test_price_update_is_idempotent": {
+        "setup": {
+          "nodeid": "test_generated.py::test_price_update_is_idempotent",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_price_update_is_idempotent",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_price_update_is_idempotent",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          85,
+          90
+        ]
+      },
+      "test_generated.py::test_invalid_price_type_returns_422": {
+        "setup": {
+          "nodeid": "test_generated.py::test_invalid_price_type_returns_422",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_invalid_price_type_returns_422",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_invalid_price_type_returns_422",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          102,
+          105
+        ]
+      }
+    },
+    "collected": 3,
+    "returncode": 0,
+    "output": "...                                                                      [100%]\n3 passed in 0.15s\n"
+  },
+  "eligible_nodes": [
+    "test_generated.py::test_invalid_price_type_returns_422",
+    "test_generated.py::test_partial_price_update_persists_and_preserves_other_fields",
+    "test_generated.py::test_price_update_is_idempotent"
+  ],
+  "mutants": [
+    {
+      "mutant_id": "F1-ignore-price",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_partial_price_update_persists_and_preserves_other_fields": {
+            "setup": {
+              "nodeid": "test_generated.py::test_partial_price_update_persists_and_preserves_other_fields",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_partial_price_update_persists_and_preserves_other_fields",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_partial_price_update_persists_and_preserves_other_fields",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              52,
+              56
+            ]
+          },
+          "test_generated.py::test_price_update_is_idempotent": {
+            "setup": {
+              "nodeid": "test_generated.py::test_price_update_is_idempotent",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_price_update_is_idempotent",
+              "when": "call",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_price_update_is_idempotent",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              85,
+              90
+            ]
+          },
+          "test_generated.py::test_invalid_price_type_returns_422": {
+            "setup": {
+              "nodeid": "test_generated.py::test_invalid_price_type_returns_422",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_invalid_price_type_returns_422",
+              "when": "call",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_invalid_price_type_returns_422",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              102,
+              105
+            ]
+          }
+        },
+        "collected": 3,
+        "returncode": 1,
+        "output": "F..                                                                      [100%]\n=================================== FAILURES ===================================\n________ test_partial_price_update_persists_and_preserves_other_fields _________\ntest_generated.py:56: in test_partial_price_update_persists_and_preserves_other_fields\n    assert patched_item[\"price\"] == pytest.approx(new_price), \"Price not updated in response\"\nE   AssertionError: Price not updated in response\nE   assert 50.2 == 51.43 ± 5.1e-05\nE     \nE     comparison failed\nE     Obtained: 50.2\nE     Expected: 51.43 ± 5.1e-05\n=========================== short test summary info ============================\nFAILED test_generated.py::test_partial_price_update_persists_and_preserves_other_fields\n1 failed, 2 passed in 0.21s\n"
+      },
+      "detecting_nodes": [
+        "test_generated.py::test_partial_price_update_persists_and_preserves_other_fields"
+      ]
+    },
+    {
+      "mutant_id": "F1-reset-omitted",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_partial_price_update_persists_and_preserves_other_fields": {
+            "setup": {
+              "nodeid": "test_generated.py::test_partial_price_update_persists_and_preserves_other_fields",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_partial_price_update_persists_and_preserves_other_fields",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_partial_price_update_persists_and_preserves_other_fields",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              52,
+              56,
+              59
+            ]
+          },
+          "test_generated.py::test_price_update_is_idempotent": {
+            "setup": {
+              "nodeid": "test_generated.py::test_price_update_is_idempotent",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_price_update_is_idempotent",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_price_update_is_idempotent",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              85,
+              90
+            ]
+          },
+          "test_generated.py::test_invalid_price_type_returns_422": {
+            "setup": {
+              "nodeid": "test_generated.py::test_invalid_price_type_returns_422",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_invalid_price_type_returns_422",
+              "when": "call",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_invalid_price_type_returns_422",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              102,
+              105
+            ]
+          }
+        },
+        "collected": 3,
+        "returncode": 1,
+        "output": "FF.                                                                      [100%]\n=================================== FAILURES ===================================\n________ test_partial_price_update_persists_and_preserves_other_fields _________\ntest_generated.py:59: in test_partial_price_update_persists_and_preserves_other_fields\n    assert patched_item.get(field) == original.get(field), f\"Field '{field}' was altered\"\nE   AssertionError: Field 'name' was altered\nE   assert None == 'Foo'\nE    +  where None = <built-in method get of dict object at 0x7c991b189e40>('name')\nE    +    where <built-in method get of dict object at 0x7c991b189e40> = {'description': None, 'name': None, 'price': 51.43, 'tags': [], ...}.get\nE    +  and   'Foo' = <built-in method get of dict object at 0x7c991b189e80>('name')\nE    +    where <built-in method get of dict object at 0x7c991b189e80> = {'description': None, 'name': 'Foo', 'price': 50.2, 'tags': [], ...}.get\n_______________________ test_price_update_is_idempotent ________________________\ntest_generated.py:90: in test_price_update_is_idempotent\n    assert updated.get(key) == value, f\"Field '{key}' changed on idempotent PATCH\"\nE   AssertionError: Field 'name' changed on idempotent PATCH\nE   assert None == 'Foo'\nE    +  where None = <built-in method get of dict object at 0x7c991b1e5600>('name')\nE    +    where <built-in method get of dict object at 0x7c991b1e5600> = {'description': None, 'name': None, 'price': 50.2, 'tags': [], ...}.get\n=========================== short test summary info ============================\nFAILED test_generated.py::test_partial_price_update_persists_and_preserves_other_fields\nFAILED test_generated.py::test_price_update_is_idempotent - AssertionError: F...\n2 failed, 1 passed in 0.17s\n"
+      },
+      "detecting_nodes": [
+        "test_generated.py::test_partial_price_update_persists_and_preserves_other_fields",
+        "test_generated.py::test_price_update_is_idempotent"
+      ]
+    }
+  ],
+  "listed_mutants": 2
+}

@@ -1,0 +1,42 @@
+{
+  "id": "A053",
+  "model": "openai/gpt-oss-120b",
+  "timestamp_utc": "2026-12-23T21:18:27.034446+00:00",
+  "prompt_sha256": "89c896f4f7f55e81a466935534ce7e1e0fd4dc6cbb9f10fce9f39c18f8d4cdbd",
+  "raw": "{\"reference_status\":\"reference_pass\",\"strict_pass\":true,\"mutant_status\":null,\"credit\":null,\"notes\":\"The test source ran without errors, exit code 0, and reported 1 passed test.\"}",
+  "metadata": {
+    "latency_seconds": 0.8275162000209093,
+    "usage": {
+      "queue_time": 0.017535521,
+      "prompt_tokens": 1075,
+      "prompt_time": 0.020626084,
+      "completion_tokens": 109,
+      "completion_time": 0.151271338,
+      "total_tokens": 1184,
+      "total_time": 0.171897422,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 56
+      }
+    },
+    "finish_reason": "stop",
+    "message_fields": [
+      "content",
+      "reasoning",
+      "role"
+    ],
+    "reasoning_effort": "low",
+    "json_mode": true,
+    "json_schema": false,
+    "estimated_cost_usd": 0.00043213999999999997
+  },
+  "label": {
+    "reference_status": "reference_pass",
+    "strict_pass": true,
+    "mutant_status": null,
+    "credit": null,
+    "notes": "The test source ran without errors, exit code 0, and reported 1 passed test."
+  }
+}

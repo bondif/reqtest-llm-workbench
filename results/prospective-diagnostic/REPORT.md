@@ -14,7 +14,9 @@ Eight intents from pinned FastAPI and Flask-RESTX public tutorial services, two 
 | At least one assertion mutant kill | 245 |
 | Both listed mutants | 228 |
 | One listed mutant | 17 |
-| Reference failures, including one syntax error | 139 |
+| Syntax error before reference execution | 1 |
+| Reference failures among 383 structurally admissible suites | 138 |
+| Total suites excluded by the strict gate | 139 |
 
 The strict effective score is **61.59%** (473/768 listed suite-mutant pairs), whereas counting all nonzero mutant process exits among accepted suites produces 62.11% (477/768). In the 490 actually executed mutant cases, 473 failed in a test-call assertion, 13 passed, and four errored during a fixture assertion. The four fixture errors receive no credit in the frozen primary definition. All strict reference passes had an observed assertion site and at least one kill. The extra gate and assertion trace do not improve the acceptance count over exit zero in this sample; they locate and qualify the evidence. The conditional mean among qualifying suites is 96.53%, suggesting the mutant pairs are relatively easy once the tests execute.
 

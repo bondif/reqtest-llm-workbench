@@ -1,0 +1,154 @@
+{
+  "id": "T2-precise-published_prompt-20b-2",
+  "case_id": "T2",
+  "source_sha256": "9c0e99a434cab7fa9c1f76cdaa41983af97f1e5a1a9ca0d760ed61c227dcd3d5",
+  "reference": {
+    "status": "captured",
+    "nodes": {
+      "test_generated.py::test_put_and_get_todos": {
+        "setup": {
+          "nodeid": "test_generated.py::test_put_and_get_todos",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_put_and_get_todos",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_put_and_get_todos",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          42,
+          44,
+          45,
+          46,
+          50,
+          52,
+          53,
+          54,
+          58,
+          60,
+          61,
+          62
+        ]
+      }
+    },
+    "collected": 1,
+    "returncode": 0,
+    "output": ".                                                                        [100%]\n1 passed in 0.12s\n"
+  },
+  "eligible_nodes": [
+    "test_generated.py::test_put_and_get_todos"
+  ],
+  "mutants": [
+    {
+      "mutant_id": "T2-no-store",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_put_and_get_todos": {
+            "setup": {
+              "nodeid": "test_generated.py::test_put_and_get_todos",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_put_and_get_todos",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_put_and_get_todos",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              42,
+              44,
+              45,
+              46,
+              50,
+              52,
+              53,
+              54
+            ]
+          }
+        },
+        "collected": 1,
+        "returncode": 1,
+        "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n____________________________ test_put_and_get_todos ____________________________\ntest_generated.py:54: in test_put_and_get_todos\n    assert get1_json[\"task\"] == \"Review budget\", \"GET todo1 task not updated\"\nE   AssertionError: GET todo1 task not updated\nE   assert 'build an API' == 'Review budget'\nE     \nE     - Review budget\nE     + build an API\n=========================== short test summary info ============================\nFAILED test_generated.py::test_put_and_get_todos - AssertionError: GET todo1 ...\n1 failed in 0.18s\n"
+      },
+      "detecting_nodes": [
+        "test_generated.py::test_put_and_get_todos"
+      ]
+    },
+    {
+      "mutant_id": "T2-overwrite-other",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_put_and_get_todos": {
+            "setup": {
+              "nodeid": "test_generated.py::test_put_and_get_todos",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_put_and_get_todos",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_put_and_get_todos",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              42,
+              44,
+              45,
+              46,
+              50,
+              52,
+              53,
+              54,
+              58,
+              60,
+              61,
+              62
+            ]
+          }
+        },
+        "collected": 1,
+        "returncode": 1,
+        "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n____________________________ test_put_and_get_todos ____________________________\ntest_generated.py:62: in test_put_and_get_todos\n    assert get2_json[\"task\"] == \"?????\", \"GET todo2 task was unexpectedly changed\"\nE   AssertionError: GET todo2 task was unexpectedly changed\nE   assert 'Review budget' == '?????'\nE     \nE     - ?????\nE     + Review budget\n=========================== short test summary info ============================\nFAILED test_generated.py::test_put_and_get_todos - AssertionError: GET todo2 ...\n1 failed in 0.19s\n"
+      },
+      "detecting_nodes": [
+        "test_generated.py::test_put_and_get_todos"
+      ]
+    }
+  ],
+  "listed_mutants": 2
+}

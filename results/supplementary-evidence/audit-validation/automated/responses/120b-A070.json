@@ -1,0 +1,39 @@
+{
+  "id": "A070",
+  "model": "openai/gpt-oss-120b",
+  "timestamp_utc": "2026-12-23T21:17:47.323710+00:00",
+  "prompt_sha256": "608ba8caf572e787585cf07eafe660897bb8e24f03eb4897c23c18b02396bec8",
+  "raw": "{\"reference_status\":\"reference_pass\",\"strict_pass\":true,\"mutant_status\":null,\"credit\":null,\"notes\":\"The source compiled, pytest ran without errors and reported 1 passed test.\"}",
+  "metadata": {
+    "latency_seconds": 0.7547085999976844,
+    "usage": {
+      "queue_time": 0.048497049,
+      "prompt_tokens": 1087,
+      "prompt_time": 0.025792571,
+      "completion_tokens": 98,
+      "completion_time": 0.138627147,
+      "total_tokens": 1185,
+      "total_time": 0.164419718,
+      "completion_tokens_details": {
+        "reasoning_tokens": 49
+      }
+    },
+    "finish_reason": "stop",
+    "message_fields": [
+      "content",
+      "reasoning",
+      "role"
+    ],
+    "reasoning_effort": "low",
+    "json_mode": true,
+    "json_schema": false,
+    "estimated_cost_usd": 0.00042829
+  },
+  "label": {
+    "reference_status": "reference_pass",
+    "strict_pass": true,
+    "mutant_status": null,
+    "credit": null,
+    "notes": "The source compiled, pytest ran without errors and reported 1 passed test."
+  }
+}

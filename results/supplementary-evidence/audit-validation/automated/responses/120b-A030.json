@@ -1,0 +1,42 @@
+{
+  "id": "A030",
+  "model": "openai/gpt-oss-120b",
+  "timestamp_utc": "2026-12-23T21:19:42.446706+00:00",
+  "prompt_sha256": "eb36fad94007418bad9a87959443fca148c5c9b225389c48b95bd4577f1a4c6d",
+  "raw": "{\"reference_status\":\"assertion_failure\",\"strict_pass\":false,\"mutant_status\":null,\"credit\":null,\"notes\":\"Test failed with an AssertionError on user creation (expected 201, got 404).\"}",
+  "metadata": {
+    "latency_seconds": 1.1529887000797316,
+    "usage": {
+      "queue_time": 0.017864445,
+      "prompt_tokens": 1377,
+      "prompt_time": 0.325120315,
+      "completion_tokens": 94,
+      "completion_time": 0.128917645,
+      "total_tokens": 1471,
+      "total_time": 0.45403796,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 41
+      }
+    },
+    "finish_reason": "stop",
+    "message_fields": [
+      "content",
+      "reasoning",
+      "role"
+    ],
+    "reasoning_effort": "low",
+    "json_mode": true,
+    "json_schema": false,
+    "estimated_cost_usd": 0.00052115
+  },
+  "label": {
+    "reference_status": "assertion_failure",
+    "strict_pass": false,
+    "mutant_status": null,
+    "credit": null,
+    "notes": "Test failed with an AssertionError on user creation (expected 201, got 404)."
+  }
+}

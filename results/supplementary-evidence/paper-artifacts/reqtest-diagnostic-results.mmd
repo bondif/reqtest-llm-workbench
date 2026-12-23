@@ -1,0 +1,13 @@
+flowchart LR
+    A["384 suites<br/>planned and returned"] --> B["383 valid Python<br/>with assertion sites"]
+    A --> X["1 syntax failure"]
+    B --> C["245 strict passes<br/>all with observed asserts"]
+    B --> Y["138 reference failures"]
+    C --> D["228 suites<br/>both mutants"]
+    C --> E["17 suites<br/>one mutant"]
+    classDef neutral fill:#E8EEF6,stroke:#52677E,color:#1B3248;
+    classDef pass fill:#E4F0E8,stroke:#588265,color:#173D28;
+    classDef fail fill:#FAECE8,stroke:#A85B49,color:#722F1F;
+    class A,B neutral;
+    class C,D,E pass;
+    class X,Y fail;

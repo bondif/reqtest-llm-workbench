@@ -1,0 +1,146 @@
+{
+  "id": "T2-vague-traceable-120b-1",
+  "case_id": "T2",
+  "source_sha256": "87a4a9c9611d487be198e9d51a2644036044dde75fd59017ee5af28acb459b16",
+  "reference": {
+    "status": "captured",
+    "nodes": {
+      "test_generated.py::test_update_one_todo_persists_without_affecting_others": {
+        "setup": {
+          "nodeid": "test_generated.py::test_update_one_todo_persists_without_affecting_others",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_update_one_todo_persists_without_affecting_others",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_update_one_todo_persists_without_affecting_others",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          37,
+          43,
+          53,
+          54,
+          58,
+          59,
+          66,
+          67,
+          73,
+          77
+        ]
+      }
+    },
+    "collected": 1,
+    "returncode": 0,
+    "output": ".                                                                        [100%]\n1 passed in 0.22s\n"
+  },
+  "eligible_nodes": [
+    "test_generated.py::test_update_one_todo_persists_without_affecting_others"
+  ],
+  "mutants": [
+    {
+      "mutant_id": "T2-no-store",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_update_one_todo_persists_without_affecting_others": {
+            "setup": {
+              "nodeid": "test_generated.py::test_update_one_todo_persists_without_affecting_others",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_update_one_todo_persists_without_affecting_others",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_update_one_todo_persists_without_affecting_others",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              37,
+              43,
+              53,
+              54,
+              58,
+              59
+            ]
+          }
+        },
+        "collected": 1,
+        "returncode": 1,
+        "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n____________ test_update_one_todo_persists_without_affecting_others ____________\ntest_generated.py:59: in test_update_one_todo_persists_without_affecting_others\n    assert get_updated.json()[\"task\"] == new_task, \"Updated todo not persisted\"\nE   AssertionError: Updated todo not persisted\nE   assert 'initial task 2' == 'updated task for second todo'\nE     \nE     - updated task for second todo\nE     + initial task 2\n=========================== short test summary info ============================\nFAILED test_generated.py::test_update_one_todo_persists_without_affecting_others\n1 failed in 0.18s\n"
+      },
+      "detecting_nodes": [
+        "test_generated.py::test_update_one_todo_persists_without_affecting_others"
+      ]
+    },
+    {
+      "mutant_id": "T2-overwrite-other",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_update_one_todo_persists_without_affecting_others": {
+            "setup": {
+              "nodeid": "test_generated.py::test_update_one_todo_persists_without_affecting_others",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_update_one_todo_persists_without_affecting_others",
+              "when": "call",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_update_one_todo_persists_without_affecting_others",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              37,
+              43,
+              53,
+              54,
+              58,
+              59,
+              66,
+              67,
+              73,
+              77
+            ]
+          }
+        },
+        "collected": 1,
+        "returncode": 0,
+        "output": ".                                                                        [100%]\n1 passed in 0.14s\n"
+      },
+      "detecting_nodes": []
+    }
+  ],
+  "listed_mutants": 2
+}

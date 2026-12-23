@@ -1,0 +1,150 @@
+{
+  "id": "F4-precise-published_prompt-120b-1",
+  "case_id": "F4",
+  "source_sha256": "aff53540aa76a626728f1fe9b12c6c600e242730b287fe18a75dad6249a2b52b",
+  "reference": {
+    "status": "captured",
+    "nodes": {
+      "test_generated.py::test_get_existing_item_foo_returns_default_values": {
+        "setup": {
+          "nodeid": "test_generated.py::test_get_existing_item_foo_returns_default_values",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_get_existing_item_foo_returns_default_values",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_get_existing_item_foo_returns_default_values",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          19,
+          22,
+          34,
+          38,
+          40,
+          42,
+          44,
+          45,
+          47,
+          48
+        ]
+      }
+    },
+    "collected": 1,
+    "returncode": 0,
+    "output": ".                                                                        [100%]\n1 passed in 0.13s\n"
+  },
+  "eligible_nodes": [
+    "test_generated.py::test_get_existing_item_foo_returns_default_values"
+  ],
+  "mutants": [
+    {
+      "mutant_id": "F4-tax",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_get_existing_item_foo_returns_default_values": {
+            "setup": {
+              "nodeid": "test_generated.py::test_get_existing_item_foo_returns_default_values",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_get_existing_item_foo_returns_default_values",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_get_existing_item_foo_returns_default_values",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              19,
+              22,
+              34,
+              38,
+              40,
+              42,
+              44,
+              45
+            ]
+          }
+        },
+        "collected": 1,
+        "returncode": 1,
+        "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n______________ test_get_existing_item_foo_returns_default_values _______________\ntest_generated.py:45: in test_get_existing_item_foo_returns_default_values\n    assert data[\"tax\"] == 10.5, f\"Expected default tax 10.5, got {data['tax']}\"\nE   AssertionError: Expected default tax 10.5, got 0.0\nE   assert 0.0 == 10.5\n=========================== short test summary info ============================\nFAILED test_generated.py::test_get_existing_item_foo_returns_default_values\n1 failed in 0.19s\n"
+      },
+      "detecting_nodes": [
+        "test_generated.py::test_get_existing_item_foo_returns_default_values"
+      ]
+    },
+    {
+      "mutant_id": "F4-tags",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_get_existing_item_foo_returns_default_values": {
+            "setup": {
+              "nodeid": "test_generated.py::test_get_existing_item_foo_returns_default_values",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_get_existing_item_foo_returns_default_values",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_get_existing_item_foo_returns_default_values",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              19,
+              22,
+              34,
+              38,
+              40,
+              42,
+              44,
+              45,
+              47,
+              48
+            ]
+          }
+        },
+        "collected": 1,
+        "returncode": 1,
+        "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n______________ test_get_existing_item_foo_returns_default_values _______________\ntest_generated.py:48: in test_get_existing_item_foo_returns_default_values\n    assert data[\"tags\"] == [], f\"Expected empty tags list, got {data['tags']}\"\nE   AssertionError: Expected empty tags list, got ['default']\nE   assert ['default'] == []\nE     \nE     Left contains one more item: 'default'\nE     Use -v to get more diff\n=========================== short test summary info ============================\nFAILED test_generated.py::test_get_existing_item_foo_returns_default_values\n1 failed in 0.14s\n"
+      },
+      "detecting_nodes": [
+        "test_generated.py::test_get_existing_item_foo_returns_default_values"
+      ]
+    }
+  ],
+  "listed_mutants": 2
+}

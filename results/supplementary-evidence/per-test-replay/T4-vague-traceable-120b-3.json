@@ -1,0 +1,212 @@
+{
+  "id": "T4-vague-traceable-120b-3",
+  "case_id": "T4",
+  "source_sha256": "2d67d4a8f9125749d7384b3e7cd7571e84a3c645f36138db44fb738122dba1e2",
+  "reference": {
+    "status": "captured",
+    "nodes": {
+      "test_generated.py::test_get_missing_todo_returns_404": {
+        "setup": {
+          "nodeid": "test_generated.py::test_get_missing_todo_returns_404",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_get_missing_todo_returns_404",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_get_missing_todo_returns_404",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          59,
+          71
+        ]
+      },
+      "test_generated.py::test_missing_todo_error_message_is_specific": {
+        "setup": {
+          "nodeid": "test_generated.py::test_missing_todo_error_message_is_specific",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_missing_todo_error_message_is_specific",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_missing_todo_error_message_is_specific",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          83,
+          88,
+          97
+        ]
+      }
+    },
+    "collected": 2,
+    "returncode": 0,
+    "output": "..                                                                       [100%]\n2 passed in 0.07s\n"
+  },
+  "eligible_nodes": [
+    "test_generated.py::test_get_missing_todo_returns_404",
+    "test_generated.py::test_missing_todo_error_message_is_specific"
+  ],
+  "mutants": [
+    {
+      "mutant_id": "T4-wrong-status",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_get_missing_todo_returns_404": {
+            "setup": {
+              "nodeid": "test_generated.py::test_get_missing_todo_returns_404",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_get_missing_todo_returns_404",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_get_missing_todo_returns_404",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              59
+            ]
+          },
+          "test_generated.py::test_missing_todo_error_message_is_specific": {
+            "setup": {
+              "nodeid": "test_generated.py::test_missing_todo_error_message_is_specific",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_missing_todo_error_message_is_specific",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_missing_todo_error_message_is_specific",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              83,
+              88
+            ]
+          }
+        },
+        "collected": 2,
+        "returncode": 1,
+        "output": "FF                                                                       [100%]\n=================================== FAILURES ===================================\n______________________ test_get_missing_todo_returns_404 _______________________\ntest_generated.py:59: in test_get_missing_todo_returns_404\n    assert resp.status_code == 404, f\"Expected 404 for missing todo, got {resp.status_code}\"\nE   AssertionError: Expected 404 for missing todo, got 400\nE   assert 400 == 404\nE    +  where 400 = <Response [400]>.status_code\n_________________ test_missing_todo_error_message_is_specific __________________\ntest_generated.py:88: in test_missing_todo_error_message_is_specific\n    assert resp.status_code == 404, \"Expected 404 after deleting the todo\"\nE   AssertionError: Expected 404 after deleting the todo\nE   assert 400 == 404\nE    +  where 400 = <Response [400]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_get_missing_todo_returns_404 - AssertionError:...\nFAILED test_generated.py::test_missing_todo_error_message_is_specific - Asser...\n2 failed in 0.09s\n"
+      },
+      "detecting_nodes": [
+        "test_generated.py::test_get_missing_todo_returns_404",
+        "test_generated.py::test_missing_todo_error_message_is_specific"
+      ]
+    },
+    {
+      "mutant_id": "T4-no-id",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_get_missing_todo_returns_404": {
+            "setup": {
+              "nodeid": "test_generated.py::test_get_missing_todo_returns_404",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_get_missing_todo_returns_404",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_get_missing_todo_returns_404",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              59,
+              71
+            ]
+          },
+          "test_generated.py::test_missing_todo_error_message_is_specific": {
+            "setup": {
+              "nodeid": "test_generated.py::test_missing_todo_error_message_is_specific",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_missing_todo_error_message_is_specific",
+              "when": "call",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_missing_todo_error_message_is_specific",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              83,
+              88,
+              97
+            ]
+          }
+        },
+        "collected": 2,
+        "returncode": 1,
+        "output": "F.                                                                       [100%]\n=================================== FAILURES ===================================\n______________________ test_get_missing_todo_returns_404 _______________________\ntest_generated.py:71: in test_get_missing_todo_returns_404\n    assert missing_id.lower() in payload_str, (\nE   AssertionError: The missing todo ID 'todo-does-not-exist-12345' was not mentioned in the error payload: {'message': 'Missing item'}\nE   assert 'todo-does-not-exist-12345' in '{\"message\": \"missing item\"}'\nE    +  where 'todo-does-not-exist-12345' = <built-in method lower of str object at 0x7e837efbf230>()\nE    +    where <built-in method lower of str object at 0x7e837efbf230> = 'todo-does-not-exist-12345'.lower\n=========================== short test summary info ============================\nFAILED test_generated.py::test_get_missing_todo_returns_404 - AssertionError:...\n1 failed, 1 passed in 0.09s\n"
+      },
+      "detecting_nodes": [
+        "test_generated.py::test_get_missing_todo_returns_404"
+      ]
+    }
+  ],
+  "listed_mutants": 2
+}

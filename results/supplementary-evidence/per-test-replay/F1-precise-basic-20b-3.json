@@ -1,0 +1,138 @@
+{
+  "id": "F1-precise-basic-20b-3",
+  "case_id": "F1",
+  "source_sha256": "a7167ca89665aa26df0038ce9cd9bac686fde4bfc5e7fdec061f539ad672fafc",
+  "reference": {
+    "status": "captured",
+    "nodes": {
+      "test_generated.py::test_patch_item_updates_price_only": {
+        "setup": {
+          "nodeid": "test_generated.py::test_patch_item_updates_price_only",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_patch_item_updates_price_only",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_patch_item_updates_price_only",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          17,
+          21,
+          22,
+          26,
+          27,
+          31,
+          35,
+          36,
+          37
+        ]
+      }
+    },
+    "collected": 1,
+    "returncode": 0,
+    "output": ".                                                                        [100%]\n1 passed in 0.10s\n"
+  },
+  "eligible_nodes": [
+    "test_generated.py::test_patch_item_updates_price_only"
+  ],
+  "mutants": [
+    {
+      "mutant_id": "F1-ignore-price",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_patch_item_updates_price_only": {
+            "setup": {
+              "nodeid": "test_generated.py::test_patch_item_updates_price_only",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_patch_item_updates_price_only",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_patch_item_updates_price_only",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              17,
+              21,
+              22
+            ]
+          }
+        },
+        "collected": 1,
+        "returncode": 1,
+        "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n______________________ test_patch_item_updates_price_only ______________________\ntest_generated.py:22: in test_patch_item_updates_price_only\n    assert patched_item[\"price\"] == 12.75, f\"Expected price 12.75, got {patched_item['price']}\"\nE   AssertionError: Expected price 12.75, got 62.0\nE   assert 62.0 == 12.75\n=========================== short test summary info ============================\nFAILED test_generated.py::test_patch_item_updates_price_only - AssertionError...\n1 failed in 0.10s\n"
+      },
+      "detecting_nodes": [
+        "test_generated.py::test_patch_item_updates_price_only"
+      ]
+    },
+    {
+      "mutant_id": "F1-reset-omitted",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_patch_item_updates_price_only": {
+            "setup": {
+              "nodeid": "test_generated.py::test_patch_item_updates_price_only",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_patch_item_updates_price_only",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_patch_item_updates_price_only",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              17,
+              21,
+              22,
+              26
+            ]
+          }
+        },
+        "collected": 1,
+        "returncode": 1,
+        "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n______________________ test_patch_item_updates_price_only ______________________\ntest_generated.py:26: in test_patch_item_updates_price_only\n    assert patched_item.get(\"name\") == \"Bar\", f\"Name changed: {patched_item.get('name')}\"\nE   AssertionError: Name changed: None\nE   assert None == 'Bar'\nE    +  where None = <built-in method get of dict object at 0x7e370dec1700>('name')\nE    +    where <built-in method get of dict object at 0x7e370dec1700> = {'description': None, 'name': None, 'price': 12.75, 'tags': [], ...}.get\n=========================== short test summary info ============================\nFAILED test_generated.py::test_patch_item_updates_price_only - AssertionError...\n1 failed in 0.09s\n"
+      },
+      "detecting_nodes": [
+        "test_generated.py::test_patch_item_updates_price_only"
+      ]
+    }
+  ],
+  "listed_mutants": 2
+}

@@ -1,0 +1,33 @@
+{
+  "id": "T2-vague-contract-20b-1",
+  "case_id": "T2",
+  "source_sha256": "4543089f4bad951f6e9e3104d5cac6327edeec514aefdd85b7ebbb03687df3de",
+  "reference": {
+    "status": "captured",
+    "nodes": {
+      "test_generated.py::test_update_persists_change_and_maintains_other_todos": {
+        "setup": {
+          "nodeid": "test_generated.py::test_update_persists_change_and_maintains_other_todos",
+          "when": "setup",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_update_persists_change_and_maintains_other_todos",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": []
+      }
+    },
+    "collected": 1,
+    "returncode": 1,
+    "output": "E                                                                        [100%]\n==================================== ERRORS ====================================\n___ ERROR at setup of test_update_persists_change_and_maintains_other_todos ____\ntest_generated.py:50: in initial_todos\n    ids.append(todo[\"id\"])\nE   KeyError: 'id'\n=========================== short test summary info ============================\nERROR test_generated.py::test_update_persists_change_and_maintains_other_todos\n1 error in 0.11s\n"
+  },
+  "eligible_nodes": [],
+  "mutants": [],
+  "listed_mutants": 2
+}

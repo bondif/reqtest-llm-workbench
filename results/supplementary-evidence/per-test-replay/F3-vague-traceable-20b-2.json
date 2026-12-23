@@ -1,0 +1,33 @@
+{
+  "id": "F3-vague-traceable-20b-2",
+  "case_id": "F3",
+  "source_sha256": "09f59e38744b37d1636e7daed9f395c49d8523de206c7f73281ae2f91c023640",
+  "reference": {
+    "status": "captured",
+    "nodes": {
+      "test_generated.py::test_null_description_clears_description": {
+        "setup": {
+          "nodeid": "test_generated.py::test_null_description_clears_description",
+          "when": "setup",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_null_description_clears_description",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": []
+      }
+    },
+    "collected": 1,
+    "returncode": 1,
+    "output": "E                                                                        [100%]\n==================================== ERRORS ====================================\n__________ ERROR at setup of test_null_description_clears_description __________\ntest_generated.py:39: in initial_item\n    return create_item(\ntest_generated.py:18: in create_item\n    resp.raise_for_status()\n/usr/local/lib/python3.11/site-packages/requests/models.py:1024: in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nE   requests.exceptions.HTTPError: 405 Client Error: Method Not Allowed for url: http://127.0.0.1:8000/items/test-item-123\n=========================== short test summary info ============================\nERROR test_generated.py::test_null_description_clears_description - requests....\n1 error in 0.17s\n"
+  },
+  "eligible_nodes": [],
+  "mutants": [],
+  "listed_mutants": 2
+}

@@ -1,0 +1,39 @@
+{
+  "id": "A040",
+  "model": "openai/gpt-oss-20b",
+  "timestamp_utc": "2026-12-23T21:18:23.779545+00:00",
+  "prompt_sha256": "99e8f36f7219b4703001e1c8d5ceeca16af6dab3bc7ac63a5b0da471e5c5051c",
+  "raw": "{\"reference_status\":\"reference_pass\",\"strict_pass\":true,\"mutant_status\":\"assertion_failure\",\"credit\":true,\"notes\":\"Reference test passed; mutant failed due to 500 status instead of expected 409.\"}",
+  "metadata": {
+    "latency_seconds": 0.9746739999391139,
+    "usage": {
+      "queue_time": 0.122490395,
+      "prompt_tokens": 1565,
+      "prompt_time": 0.099209933,
+      "completion_tokens": 90,
+      "completion_time": 0.100146852,
+      "total_tokens": 1655,
+      "total_time": 0.199356785,
+      "completion_tokens_details": {
+        "reasoning_tokens": 37
+      }
+    },
+    "finish_reason": "stop",
+    "message_fields": [
+      "content",
+      "reasoning",
+      "role"
+    ],
+    "reasoning_effort": "low",
+    "json_mode": true,
+    "json_schema": false,
+    "estimated_cost_usd": 0.00029844999999999996
+  },
+  "label": {
+    "reference_status": "reference_pass",
+    "strict_pass": true,
+    "mutant_status": "assertion_failure",
+    "credit": true,
+    "notes": "Reference test passed; mutant failed due to 500 status instead of expected 409."
+  }
+}

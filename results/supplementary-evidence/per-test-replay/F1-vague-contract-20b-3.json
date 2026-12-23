@@ -1,0 +1,40 @@
+{
+  "id": "F1-vague-contract-20b-3",
+  "case_id": "F1",
+  "source_sha256": "498be9de23e54c54a0b0d1bbacaf7b62df29035490b21d768abd7a39b676b357",
+  "reference": {
+    "status": "captured",
+    "nodes": {
+      "test_generated.py::test_partial_update_price_persists_and_preserves_other_fields": {
+        "setup": {
+          "nodeid": "test_generated.py::test_partial_update_price_persists_and_preserves_other_fields",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_partial_update_price_persists_and_preserves_other_fields",
+          "when": "call",
+          "outcome": "failed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_partial_update_price_persists_and_preserves_other_fields",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": []
+      }
+    },
+    "collected": 1,
+    "returncode": 1,
+    "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n________ test_partial_update_price_persists_and_preserves_other_fields _________\ntest_generated.py:44: in test_partial_update_price_persists_and_preserves_other_fields\n    original = get_item(existing_item_id)\ntest_generated.py:14: in get_item\n    resp.raise_for_status()\n/usr/local/lib/python3.11/site-packages/requests/models.py:1024: in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nE   requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: http://127.0.0.1:8000/items/1\n=========================== short test summary info ============================\nFAILED test_generated.py::test_partial_update_price_persists_and_preserves_other_fields\n1 failed in 0.13s\n"
+  },
+  "eligible_nodes": [],
+  "mutants": [],
+  "listed_mutants": 2
+}

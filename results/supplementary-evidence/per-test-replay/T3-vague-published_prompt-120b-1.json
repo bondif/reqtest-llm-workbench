@@ -1,0 +1,163 @@
+{
+  "id": "T3-vague-published_prompt-120b-1",
+  "case_id": "T3",
+  "source_sha256": "c6d35a64f9ab0eabe09258431de52fb4e68476cdfa5c6a1ffb1fca73aed27645",
+  "reference": {
+    "status": "captured",
+    "nodes": {
+      "test_generated.py::test_delete_todo_removes_it_from_get_and_list": {
+        "setup": {
+          "nodeid": "test_generated.py::test_delete_todo_removes_it_from_get_and_list",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_delete_todo_removes_it_from_get_and_list",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_delete_todo_removes_it_from_get_and_list",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          14,
+          16,
+          17,
+          18,
+          25,
+          27,
+          30,
+          32,
+          39,
+          41,
+          42,
+          46,
+          53,
+          62,
+          64,
+          66
+        ]
+      }
+    },
+    "collected": 1,
+    "returncode": 0,
+    "output": ".                                                                        [100%]\n1 passed in 0.10s\n"
+  },
+  "eligible_nodes": [
+    "test_generated.py::test_delete_todo_removes_it_from_get_and_list"
+  ],
+  "mutants": [
+    {
+      "mutant_id": "T3-no-delete",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_delete_todo_removes_it_from_get_and_list": {
+            "setup": {
+              "nodeid": "test_generated.py::test_delete_todo_removes_it_from_get_and_list",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_delete_todo_removes_it_from_get_and_list",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_delete_todo_removes_it_from_get_and_list",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              14,
+              16,
+              17,
+              18,
+              25,
+              27,
+              30,
+              32,
+              39,
+              41,
+              42,
+              46,
+              53
+            ]
+          }
+        },
+        "collected": 1,
+        "returncode": 1,
+        "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n________________ test_delete_todo_removes_it_from_get_and_list _________________\ntest_generated.py:53: in test_delete_todo_removes_it_from_get_and_list\n    assert get_after_del.status_code == 404, (\nE   AssertionError: Expected 404 after deletion, got 200\nE   assert 200 == 404\nE    +  where 200 = <Response [200]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_delete_todo_removes_it_from_get_and_list - Ass...\n1 failed in 0.12s\n"
+      },
+      "detecting_nodes": [
+        "test_generated.py::test_delete_todo_removes_it_from_get_and_list"
+      ]
+    },
+    {
+      "mutant_id": "T3-wrong-status",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_delete_todo_removes_it_from_get_and_list": {
+            "setup": {
+              "nodeid": "test_generated.py::test_delete_todo_removes_it_from_get_and_list",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_delete_todo_removes_it_from_get_and_list",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_delete_todo_removes_it_from_get_and_list",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              14,
+              16,
+              17,
+              18,
+              25,
+              27,
+              30,
+              32,
+              39,
+              41,
+              42,
+              46
+            ]
+          }
+        },
+        "collected": 1,
+        "returncode": 1,
+        "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n________________ test_delete_todo_removes_it_from_get_and_list _________________\ntest_generated.py:46: in test_delete_todo_removes_it_from_get_and_list\n    assert del_resp.status_code == 204, f\"Delete failed: {del_resp.text}\"\nE   AssertionError: Delete failed: \"\"\nE     \nE   assert 200 == 204\nE    +  where 200 = <Response [200]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_delete_todo_removes_it_from_get_and_list - Ass...\n1 failed in 0.12s\n"
+      },
+      "detecting_nodes": [
+        "test_generated.py::test_delete_todo_removes_it_from_get_and_list"
+      ]
+    }
+  ],
+  "listed_mutants": 2
+}

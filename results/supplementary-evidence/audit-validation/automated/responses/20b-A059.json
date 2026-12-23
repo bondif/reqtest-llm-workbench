@@ -1,0 +1,42 @@
+{
+  "id": "A059",
+  "model": "openai/gpt-oss-20b",
+  "timestamp_utc": "2026-12-23T21:17:24.377298+00:00",
+  "prompt_sha256": "4ff3d35b3d1748f7b4d6f5cfa9dc48321bc861efccf631114b3a7a5150be3414",
+  "raw": "{\"reference_status\":\"reference_pass\",\"strict_pass\":true,\"mutant_status\":null,\"credit\":null,\"notes\":\"Reference test passed with one successful assertion.\"}",
+  "metadata": {
+    "latency_seconds": 0.7617783999303356,
+    "usage": {
+      "queue_time": 0.017906278,
+      "prompt_tokens": 779,
+      "prompt_time": 0.032825527,
+      "completion_tokens": 78,
+      "completion_time": 0.081539779,
+      "total_tokens": 857,
+      "total_time": 0.114365306,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 36
+      }
+    },
+    "finish_reason": "stop",
+    "message_fields": [
+      "content",
+      "reasoning",
+      "role"
+    ],
+    "reasoning_effort": "low",
+    "json_mode": true,
+    "json_schema": false,
+    "estimated_cost_usd": 0.00016051
+  },
+  "label": {
+    "reference_status": "reference_pass",
+    "strict_pass": true,
+    "mutant_status": null,
+    "credit": null,
+    "notes": "Reference test passed with one successful assertion."
+  }
+}

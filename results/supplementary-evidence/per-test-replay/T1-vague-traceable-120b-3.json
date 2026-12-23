@@ -1,0 +1,135 @@
+{
+  "id": "T1-vague-traceable-120b-3",
+  "case_id": "T1",
+  "source_sha256": "dd25882465d3cc3af29eeae3a6b70b4ff8696447b097404065035bbb2a878cd0",
+  "reference": {
+    "status": "captured",
+    "nodes": {
+      "test_generated.py::test_create_todo_and_see_it_in_collection": {
+        "setup": {
+          "nodeid": "test_generated.py::test_create_todo_and_see_it_in_collection",
+          "when": "setup",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "call": {
+          "nodeid": "test_generated.py::test_create_todo_and_see_it_in_collection",
+          "when": "call",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "teardown": {
+          "nodeid": "test_generated.py::test_create_todo_and_see_it_in_collection",
+          "when": "teardown",
+          "outcome": "passed",
+          "wasxfail": false,
+          "assertion_exception": false
+        },
+        "assertion_lines": [
+          13,
+          24,
+          47,
+          52,
+          55,
+          56,
+          57,
+          58
+        ]
+      }
+    },
+    "collected": 1,
+    "returncode": 0,
+    "output": ".                                                                        [100%]\n1 passed in 0.12s\n"
+  },
+  "eligible_nodes": [
+    "test_generated.py::test_create_todo_and_see_it_in_collection"
+  ],
+  "mutants": [
+    {
+      "mutant_id": "T1-no-store",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_create_todo_and_see_it_in_collection": {
+            "setup": {
+              "nodeid": "test_generated.py::test_create_todo_and_see_it_in_collection",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_create_todo_and_see_it_in_collection",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_create_todo_and_see_it_in_collection",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              13,
+              24,
+              47,
+              52
+            ]
+          }
+        },
+        "collected": 1,
+        "returncode": 1,
+        "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n__________________ test_create_todo_and_see_it_in_collection ___________________\ntest_generated.py:52: in test_create_todo_and_see_it_in_collection\n    assert found is not None, \"Newly created todo is not present in the collection\"\nE   AssertionError: Newly created todo is not present in the collection\nE   assert None is not None\n=========================== short test summary info ============================\nFAILED test_generated.py::test_create_todo_and_see_it_in_collection - Asserti...\n1 failed in 0.13s\n"
+      },
+      "detecting_nodes": [
+        "test_generated.py::test_create_todo_and_see_it_in_collection"
+      ]
+    },
+    {
+      "mutant_id": "T1-wrong-status",
+      "evidence": {
+        "status": "captured",
+        "nodes": {
+          "test_generated.py::test_create_todo_and_see_it_in_collection": {
+            "setup": {
+              "nodeid": "test_generated.py::test_create_todo_and_see_it_in_collection",
+              "when": "setup",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "call": {
+              "nodeid": "test_generated.py::test_create_todo_and_see_it_in_collection",
+              "when": "call",
+              "outcome": "failed",
+              "wasxfail": false,
+              "assertion_exception": true
+            },
+            "teardown": {
+              "nodeid": "test_generated.py::test_create_todo_and_see_it_in_collection",
+              "when": "teardown",
+              "outcome": "passed",
+              "wasxfail": false,
+              "assertion_exception": false
+            },
+            "assertion_lines": [
+              24
+            ]
+          }
+        },
+        "collected": 1,
+        "returncode": 1,
+        "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n__________________ test_create_todo_and_see_it_in_collection ___________________\ntest_generated.py:45: in test_create_todo_and_see_it_in_collection\n    created = _create_todo(new_task)\ntest_generated.py:24: in _create_todo\n    assert resp.status_code == 201, f\"Create todo failed: {resp.text}\"\nE   AssertionError: Create todo failed: {\"task\": \"Write integration test for todo API\"}\nE     \nE   assert 200 == 201\nE    +  where 200 = <Response [200]>.status_code\n=========================== short test summary info ============================\nFAILED test_generated.py::test_create_todo_and_see_it_in_collection - Asserti...\n1 failed in 0.15s\n"
+      },
+      "detecting_nodes": [
+        "test_generated.py::test_create_todo_and_see_it_in_collection"
+      ]
+    }
+  ],
+  "listed_mutants": 2
+}

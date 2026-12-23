@@ -1,0 +1,328 @@
+{
+  "method": "Automated model labels, no human ground truth. Fixed random sample of 40 references and 40 credited mutants; independent passes per model.",
+  "models": [
+    "openai/gpt-oss-120b",
+    "openai/gpt-oss-20b"
+  ],
+  "invalid_labels": {
+    "openai/gpt-oss-120b": 0,
+    "openai/gpt-oss-20b": 1
+  },
+  "comparisons": {
+    "classifier vs openai/gpt-oss-20b": {
+      "reference_status": {
+        "n": 40,
+        "agree": 39,
+        "agreement": 0.975,
+        "cohen_kappa": 0.9263351749539595,
+        "disagreements": [
+          {
+            "id": "A068",
+            "left": "test_failure_other",
+            "right": "assertion_failure"
+          }
+        ],
+        "confusion": [
+          {
+            "left": "reference_pass",
+            "right": "reference_pass",
+            "n": 32
+          },
+          {
+            "left": "assertion_failure",
+            "right": "assertion_failure",
+            "n": 5
+          },
+          {
+            "left": "test_failure_other",
+            "right": "test_failure_other",
+            "n": 1
+          },
+          {
+            "left": "test_failure_other",
+            "right": "assertion_failure",
+            "n": 1
+          },
+          {
+            "left": "empty_source",
+            "right": "empty_source",
+            "n": 1
+          }
+        ]
+      },
+      "strict_pass": {
+        "n": 40,
+        "agree": 40,
+        "agreement": 1.0,
+        "cohen_kappa": 1.0,
+        "disagreements": [],
+        "confusion": [
+          {
+            "left": true,
+            "right": true,
+            "n": 32
+          },
+          {
+            "left": false,
+            "right": false,
+            "n": 8
+          }
+        ]
+      },
+      "mutant_status": {
+        "n": 39,
+        "agree": 38,
+        "agreement": 0.9743589743589743,
+        "cohen_kappa": 0.4935064935064931,
+        "disagreements": [
+          {
+            "id": "A006",
+            "left": "unknown_execution",
+            "right": "test_failure_other"
+          }
+        ],
+        "confusion": [
+          {
+            "left": "assertion_failure",
+            "right": "assertion_failure",
+            "n": 38
+          },
+          {
+            "left": "unknown_execution",
+            "right": "test_failure_other",
+            "n": 1
+          }
+        ]
+      },
+      "credit": {
+        "n": 39,
+        "agree": 38,
+        "agreement": 0.9743589743589743,
+        "cohen_kappa": 0.0,
+        "disagreements": [
+          {
+            "id": "A006",
+            "left": false,
+            "right": true
+          }
+        ],
+        "confusion": [
+          {
+            "left": true,
+            "right": true,
+            "n": 38
+          },
+          {
+            "left": false,
+            "right": true,
+            "n": 1
+          }
+        ]
+      }
+    },
+    "classifier vs openai/gpt-oss-120b": {
+      "reference_status": {
+        "n": 40,
+        "agree": 40,
+        "agreement": 1.0,
+        "cohen_kappa": 1.0,
+        "disagreements": [],
+        "confusion": [
+          {
+            "left": "reference_pass",
+            "right": "reference_pass",
+            "n": 32
+          },
+          {
+            "left": "assertion_failure",
+            "right": "assertion_failure",
+            "n": 5
+          },
+          {
+            "left": "test_failure_other",
+            "right": "test_failure_other",
+            "n": 2
+          },
+          {
+            "left": "empty_source",
+            "right": "empty_source",
+            "n": 1
+          }
+        ]
+      },
+      "strict_pass": {
+        "n": 40,
+        "agree": 40,
+        "agreement": 1.0,
+        "cohen_kappa": 1.0,
+        "disagreements": [],
+        "confusion": [
+          {
+            "left": true,
+            "right": true,
+            "n": 32
+          },
+          {
+            "left": false,
+            "right": false,
+            "n": 8
+          }
+        ]
+      },
+      "mutant_status": {
+        "n": 40,
+        "agree": 38,
+        "agreement": 0.95,
+        "cohen_kappa": 0.4871794871794869,
+        "disagreements": [
+          {
+            "id": "A006",
+            "left": "unknown_execution",
+            "right": "test_failure_other"
+          },
+          {
+            "id": "A065",
+            "left": "unknown_execution",
+            "right": "test_failure_other"
+          }
+        ],
+        "confusion": [
+          {
+            "left": "assertion_failure",
+            "right": "assertion_failure",
+            "n": 38
+          },
+          {
+            "left": "unknown_execution",
+            "right": "test_failure_other",
+            "n": 2
+          }
+        ]
+      },
+      "credit": {
+        "n": 40,
+        "agree": 40,
+        "agreement": 1.0,
+        "cohen_kappa": 1.0,
+        "disagreements": [],
+        "confusion": [
+          {
+            "left": true,
+            "right": true,
+            "n": 38
+          },
+          {
+            "left": false,
+            "right": false,
+            "n": 2
+          }
+        ]
+      }
+    },
+    "openai/gpt-oss-20b vs openai/gpt-oss-120b": {
+      "reference_status": {
+        "n": 40,
+        "agree": 39,
+        "agreement": 0.975,
+        "cohen_kappa": 0.9263351749539595,
+        "disagreements": [
+          {
+            "id": "A068",
+            "left": "assertion_failure",
+            "right": "test_failure_other"
+          }
+        ],
+        "confusion": [
+          {
+            "left": "reference_pass",
+            "right": "reference_pass",
+            "n": 32
+          },
+          {
+            "left": "assertion_failure",
+            "right": "assertion_failure",
+            "n": 5
+          },
+          {
+            "left": "test_failure_other",
+            "right": "test_failure_other",
+            "n": 1
+          },
+          {
+            "left": "assertion_failure",
+            "right": "test_failure_other",
+            "n": 1
+          },
+          {
+            "left": "empty_source",
+            "right": "empty_source",
+            "n": 1
+          }
+        ]
+      },
+      "strict_pass": {
+        "n": 40,
+        "agree": 40,
+        "agreement": 1.0,
+        "cohen_kappa": 1.0,
+        "disagreements": [],
+        "confusion": [
+          {
+            "left": true,
+            "right": true,
+            "n": 32
+          },
+          {
+            "left": false,
+            "right": false,
+            "n": 8
+          }
+        ]
+      },
+      "mutant_status": {
+        "n": 39,
+        "agree": 39,
+        "agreement": 1.0,
+        "cohen_kappa": 1.0,
+        "disagreements": [],
+        "confusion": [
+          {
+            "left": "assertion_failure",
+            "right": "assertion_failure",
+            "n": 38
+          },
+          {
+            "left": "test_failure_other",
+            "right": "test_failure_other",
+            "n": 1
+          }
+        ]
+      },
+      "credit": {
+        "n": 39,
+        "agree": 38,
+        "agreement": 0.9743589743589743,
+        "cohen_kappa": 0.0,
+        "disagreements": [
+          {
+            "id": "A006",
+            "left": true,
+            "right": false
+          }
+        ],
+        "confusion": [
+          {
+            "left": true,
+            "right": true,
+            "n": 38
+          },
+          {
+            "left": true,
+            "right": false,
+            "n": 1
+          }
+        ]
+      }
+    }
+  }
+}

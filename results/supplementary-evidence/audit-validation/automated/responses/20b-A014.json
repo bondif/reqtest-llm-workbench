@@ -1,0 +1,42 @@
+{
+  "id": "A014",
+  "model": "openai/gpt-oss-20b",
+  "timestamp_utc": "2026-12-23T21:19:44.635115+00:00",
+  "prompt_sha256": "ab5f4d18558fc6d7a8749f1e8b5e71445a7871a91f27d6c522e39e89e34272e2",
+  "raw": "{\"reference_status\":\"reference_pass\",\"strict_pass\":true,\"mutant_status\":\"assertion_failure\",\"credit\":true,\"notes\":\"Mutant fails due to missing todo for User A, indicating a bug in user isolation.\"}",
+  "metadata": {
+    "latency_seconds": 1.0244711000705138,
+    "usage": {
+      "queue_time": 0.015473287,
+      "prompt_tokens": 1483,
+      "prompt_time": 0.089552951,
+      "completion_tokens": 89,
+      "completion_time": 0.094373231,
+      "total_tokens": 1572,
+      "total_time": 0.183926182,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 35
+      }
+    },
+    "finish_reason": "stop",
+    "message_fields": [
+      "content",
+      "reasoning",
+      "role"
+    ],
+    "reasoning_effort": "low",
+    "json_mode": true,
+    "json_schema": false,
+    "estimated_cost_usd": 0.00028415000000000005
+  },
+  "label": {
+    "reference_status": "reference_pass",
+    "strict_pass": true,
+    "mutant_status": "assertion_failure",
+    "credit": true,
+    "notes": "Mutant fails due to missing todo for User A, indicating a bug in user isolation."
+  }
+}

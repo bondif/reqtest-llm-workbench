@@ -1,0 +1,39 @@
+{
+  "id": "A069",
+  "model": "openai/gpt-oss-20b",
+  "timestamp_utc": "2026-12-23T21:18:12.437160+00:00",
+  "prompt_sha256": "58733b71986dff39efa7ba801e28b55f4c149ff0e0e5ccc1da2ba253bf69119d",
+  "raw": "{\"reference_status\":\"reference_pass\",\"strict_pass\":true,\"mutant_status\":\"assertion_failure\",\"credit\":true,\"notes\":\"Reference test passed; mutant failed with AssertionError on 400 response.\"}",
+  "metadata": {
+    "latency_seconds": 0.8819122000131756,
+    "usage": {
+      "queue_time": 0.12320554,
+      "prompt_tokens": 1779,
+      "prompt_time": 0.097060336,
+      "completion_tokens": 83,
+      "completion_time": 0.087902689,
+      "total_tokens": 1862,
+      "total_time": 0.184963025,
+      "completion_tokens_details": {
+        "reasoning_tokens": 33
+      }
+    },
+    "finish_reason": "stop",
+    "message_fields": [
+      "content",
+      "reasoning",
+      "role"
+    ],
+    "reasoning_effort": "low",
+    "json_mode": true,
+    "json_schema": false,
+    "estimated_cost_usd": 0.00033231
+  },
+  "label": {
+    "reference_status": "reference_pass",
+    "strict_pass": true,
+    "mutant_status": "assertion_failure",
+    "credit": true,
+    "notes": "Reference test passed; mutant failed with AssertionError on 400 response."
+  }
+}
