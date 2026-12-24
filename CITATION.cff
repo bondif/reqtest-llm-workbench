@@ -3,7 +3,7 @@ message: "If you use ReqTest, please cite the software and the version you used.
 repository-code: "https://github.com/bondif/reqtest-llm-workbench"
 title: "ReqTest: A reproducible workbench for requirement guided test generation and evaluation"
 type: software
-version: 0.1.0
+version: 0.2.0
 license: MIT
 authors:
   - family-names: Boukhlif

@@ -117,6 +117,38 @@ def test_inspection_rules_and_isolation_units():
     assert sum(r["test_mutant_outcomes"]["reproduced"] for r in blocks) == 52
 
 
+def test_first_lead_by_service_and_omission():
+    data = json.loads((ROOT/"results/candidate-analysis/summary.json").read_text())
+    thresholds = data["business"]["threshold_sensitivity"]
+    for criterion, pooled, library, counts in (
+        ("expected", 3, 4, {"2": 8, "3": 24}),
+        ("isolated", 3, 6, {"2": 2, "3": 29, "4": 1}),
+        ("isolated_direct", 4, None, {"3": 8, "4": 22, "5": 2}),
+    ):
+        row = thresholds[criterion]
+        assert row["pooled"]["first_lead"] == pooled
+        assert row["services"]["warehouse"]["first_lead"] == 0
+        assert row["services"]["library"]["first_lead"] == library
+        assert row["omission_counts"] == counts and len(row["omit_one"]) == 32
+        for k, gap in enumerate(row["pooled"]["gap_by_limit"]):
+            total = data["business"]["pooled"]["basic"][criterion][str(k)]
+            assert abs(32*gap - (16 - total)) < 1e-10
+    assert thresholds["isolated_direct"]["services"]["library"]["exhaustive_gap"] == "0"
+    assert thresholds["isolated"]["omit_one"]["L11"] == 4
+
+
+def test_equal_service_weights_after_omission(monkeypatch):
+    monkeypatch.syspath_prepend(str(ROOT / "evaluation/prospective"))
+    from candidate_limits import threshold_sensitivity
+    # After omitting a2, a1 wins and b1, b2 lose. Equal service weights give a tie.
+    rows = [dict(service=c[0], case_id=c, strategy=arm, strict=True, n=0, listed=1,
+                 kills=int((c[0] == "a") == (arm == "basic")))
+            for c in ("a1", "a2", "b1", "b2") for arm in ("basic", "published_prompt")]
+    result = threshold_sensitivity(rows)["expected"]
+    assert result["omission_counts"] == {"none": 4}
+    assert result["services"]["a"]["first_lead"] == 0
+
+
 def test_mixture_and_repeated_sources():
     data = json.loads((ROOT/"results/candidate-analysis/summary.json").read_text())
     assert data["mixture"]["strict"] == {"intercept": 11, "slope": -19, "tie_weight": "11/19"}

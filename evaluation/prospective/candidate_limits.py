@@ -74,6 +74,53 @@ def model_mixture(summary):
     return contrasts
 
 
+def threshold_sensitivity(rows):
+    """First strict advantage for basic. The Qwen design pairs one fault per intent."""
+    services = sorted({r["service"] for r in rows})
+    keys = sorted({(r["service"], r["case_id"]) for r in rows})
+    arms = {(r["service"], r["case_id"], r["strategy"]): r for r in rows}
+    if (not rows or len(arms) != len(rows) or len(rows) != 2 * len(keys)
+            or len({case for _, case in keys}) != len(keys)
+            or any(r["listed"] != 1 for r in rows)
+            or any((s, c, a) not in arms for s, c in keys for a in ("basic", PUBLISHED))
+            or any(sum(s == service for s, _ in keys) < 2 for service in services)):
+        raise ValueError("Expected one paired observation per intent and multiple intents per service")
+    limit = max((r["n"] for r in rows if not r["strict"]), default=0)
+
+    def value(row, criterion, k):
+        if row["strict"] or not row["n"]:
+            return Fraction(row["kills"])
+        return credit(row["n"], row["d"][0][criterion], k)
+
+    results = {}
+    for i, label in enumerate(("expected", "isolated", "isolated_direct")):
+        curves = {
+            (s, c): [value(arms[s, c, PUBLISHED], i, k) - value(arms[s, c, "basic"], i, k)
+                     for k in range(limit + 1)]
+            for s, c in keys
+        }
+
+        def compare(selected, omit=None):
+            # Normalize within each service before averaging, including after omission.
+            groups = [[v for (s, c), v in curves.items() if s == service and c != omit]
+                      for service in selected]
+            gaps = [sum(sum(v[k] for v in group) / len(group) for group in groups)
+                    / len(groups) for k in range(limit + 1)]
+            return {"first_lead": next((k for k, gap in enumerate(gaps) if gap < 0), None),
+                    "exhaustive_gap": str(gaps[-1]),
+                    "gap_by_limit": [float(g) for g in gaps]}
+
+        omitted = {c: compare(services, c)["first_lead"] for _, c in keys}
+        counts = Counter("none" if k is None else str(k) for k in omitted.values())
+        results[label] = {
+            "pooled": compare(services),
+            "services": {s: compare([s]) for s in services},
+            "omit_one": omitted,
+            "omission_counts": dict(sorted(counts.items())),
+        }
+    return results
+
+
 def analyze(data, study, evidence_index):
     original = study == "original"
     replay = RESULTS / ("supplementary-evidence/per-test-replay" if original else "extensions/business/replay")
@@ -115,6 +162,7 @@ def analyze(data, study, evidence_index):
     summary = {key: {strategy: group([r for r in block if r["strategy"] == strategy])
                      for strategy in sorted({r["strategy"] for r in block})} for key, block in groups.items()}
     if not original:
+        summary["threshold_sensitivity"] = threshold_sensitivity(rows)
         paired = {arm: {r["case_id"]: r["kills"] for r in rows if r["strategy"] == arm}
                   for arm in (PUBLISHED, "basic")}
         assert paired[PUBLISHED].keys() == paired["basic"].keys() and len(paired["basic"]) == 32

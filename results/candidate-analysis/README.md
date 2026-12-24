@@ -30,6 +30,24 @@ The published prompt stays at 16 Qwen detections. For basic, keep the nine stric
 
 Each inspection count sums min(k,n) across rejected files, counting each test once. The original and isolated totals first exceed 16 at three. Requiring a direct classification as well moves this to four. Counts describe uniform sampling of recorded outcomes. They exclude the effort of handling accepted files and do not measure time or performance at equal effort.
 
+### How the inspection threshold depends on the service
+
+For Qwen, the threshold is the smallest limit per rejected file at which basic has a higher expected detection rate than the published prompt. A zero means basic already leads before inspection. A tie never counts as a lead. The two prompts use the same set of intents. The following exploratory analysis uses the saved test outcomes.
+
+| Criteria for additional credit | Pooled | Warehouse | Library | Thresholds after omitting one intent |
+| --- | ---: | ---: | ---: | --- |
+| Recorded order | 3 | 0 | 4 | 2 in 8 omissions, 3 in 24 |
+| Also reproduced alone | 3 | 0 | 6 | 2 in 2, 3 in 29, 4 in 1 |
+| Also reproduced alone and screened direct | 4 | 0 | No lead | 3 in 8, 4 in 22, 5 in 2 |
+
+On Warehouse, basic led by 9 to 8 under strict scoring. On Library, it began at 0 against 8. With both extra checks it could only tie at 8 after exhaustive inspection. The pooled threshold of four therefore cannot serve as an inspection rule for a new application.
+
+Each of the 32 omissions removes the same intent from both prompts. We average the remaining rates within each service and give each service half the weight. The counts describe sensitivity to this sample. They are not probabilities for a future application.
+
+In `business.threshold_sensitivity` in [summary.json](summary.json), `first_lead` is null when basic never leads. The arrays `gap_by_limit` start at zero inspections and give the published rate minus the basic rate as a fraction of planned pairs. A negative gap indicates a basic lead. The script tests the sign using exact fractions. The `omit_one` entries give the threshold for each omitted intent.
+
+### From tests to detections
+
 Across 32 calls per prompt, published produced 32 recognized test definitions, no file with multiple definitions, 17 strict passes and 16 strict detections. Basic produced 325 definitions, 31 files with multiple definitions, nine strict passes and nine strict detections. Only basic had eligible tests in rejected files. All 16 gains therefore come from the pool of 155 eligible tests.
 
 Across both experiments 50 distinct tests in rejected files detected at least one mutant. These tests made 60 test and mutant combinations in 47 credited file and mutant pairs. Of the 60 combinations, 52 reproduced, seven failed the isolated reference check and one missed the mutant. At least one original detecting test reproduced in 43 pairs and reached the same failing line in 42. A line can execute with different values. In W05 the duplicate order assertion expecting 409 reproduced. The other user's order assertion expecting 201 only exposed the fault in the full file. W05 therefore has one qualifying detector in isolation and two in the recorded order.

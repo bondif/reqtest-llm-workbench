@@ -23,7 +23,7 @@ The [extension analysis](../extensions/README.md) supplies the paired and factor
 | --- | --- |
 | III | legacy-diagnostic-audit.json |
 | IV | extensions/analysis.json, ordered decisions on the original suites |
-| V | candidate-analysis/summary.json, model totals, inspection counts and expectations with three criteria for credit |
+| V | candidate-analysis/summary.json, model totals, inspection counts, expected detections, thresholds per service and all 32 intent omissions under three criteria |
 | VI | extensions/analysis.json for function counts and paired prompt contrasts, scoring-sensitivity/summary.json for service totals and candidate-analysis/summary.json for Qwen counts |
 | VII | extensions/analysis.json, controlled fixture experiment |
 | VIII | supplementary-evidence/cluster-sensitivity.json, eight original strict score sign flips, Holm adjustment and omission analysis |

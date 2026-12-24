@@ -10,7 +10,7 @@ The distributed logs use a period for the original workspace root. The saved RAI
 
 ## Candidate limits and model contrasts
 
-The [candidate analysis](results/candidate-analysis/README.md) reconstructs Table V, the Qwen panel of Table VI, model mixture boundaries, repeated source counts and the evidence for each of the 47 additional detections. The three inspection curves keep the original eligible pool fixed and differ only in which detecting tests qualify. Run from this directory without credentials.
+The [candidate analysis](results/candidate-analysis/README.md) reconstructs Table V, the Qwen panel of Table VI, model mixture boundaries, repeated source counts and the evidence for each of the 47 additional detections. The three inspection curves keep the original eligible pool fixed and differ only in which detecting tests qualify. The third panel of Table 5 uses `business.threshold_sensitivity` in [summary.json](results/candidate-analysis/summary.json). It records exact comparisons before rounding, each service separately and all 32 paired omissions with equal service weights. The second panel of Table 6 gives Qwen file and test counts. Run from this directory without credentials.
 
 ~~~bash
 python evaluation/prospective/candidate_limits.py --out results/candidate-analysis
@@ -19,7 +19,7 @@ python evaluation/prospective/verify_artifacts.py --out results/candidate-analys
 
 ## Scoring by service and isolated replay
 
-The [scoring sensitivity archive](results/scoring-sensitivity/README.md) covers the second panel of Table 6, the joint bootstrap, intent omission, the T4 wording breakdown and fresh service checks of additional detections. Run the following without inference.
+The [scoring sensitivity archive](results/scoring-sensitivity/README.md) covers the third panel of Table 6 with service totals, the joint bootstrap, intent omission, the T4 wording breakdown and fresh service checks of additional detections. Run the following without inference.
 
 ~~~bash
 python evaluation/prospective/scoring_sensitivity.py --out results/scoring-sensitivity/summary.json

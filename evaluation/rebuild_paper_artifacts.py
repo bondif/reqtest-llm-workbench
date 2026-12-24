@@ -131,6 +131,17 @@ def main():
         limits.append(line([label,*[str(int(v)) if key=="inspected" or i in (0,5) else f"{v:.2f}"
                                    for i,v in enumerate(values)]]))
     save(out/"table5-limits-rows.tex",limits)
+    threshold_rows=[]
+    for key,label in (("expected","Recorded order"),("isolated","Also reproduced alone"),
+                      ("isolated_direct","Also reproduced alone and screened direct")):
+        result=candidates["business"]["threshold_sensitivity"][key]
+        cells=[result["pooled"],result["services"]["warehouse"],result["services"]["library"]]
+        leads=[r["first_lead"] if r["first_lead"] is not None else "None" for r in cells]
+        counts=result["omission_counts"]
+        bins=[counts.get(str(k),0) for k in range(2,6)]
+        assert sum(bins)==len(result["omit_one"])==32
+        threshold_rows.append(line([label,*leads,*bins]))
+    save(out/"table5-thresholds-rows.tex",threshold_rows)
     outputs=[]
     for key,label in (("published_prompt","Published"),("basic","Basic")):
         arm=qwen[key]

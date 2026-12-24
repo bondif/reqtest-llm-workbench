@@ -1,6 +1,6 @@
 # ReqTest software claim audit
 
-Updated 2026-10-12. This is an evidence audit for the active software/evaluation objective, not a manuscript. It separates a testable performance claim from a novelty claim.
+Historical snapshot of version 0.1.0, dated 2026-10-12. For the current release see the [reproduction map](../REPRODUCIBILITY.md). This is an evidence audit for the active software/evaluation objective, not a manuscript. It separates a testable performance claim from a novelty claim.
 
 ## Fresh package verification (2026-10-12)
 

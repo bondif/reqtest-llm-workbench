@@ -1,5 +1,7 @@
 # ReqTest
 
+**Release v0.2.0** adds [inspection thresholds by application and omitted requirement](results/candidate-analysis/README.md#how-the-inspection-threshold-depends-on-the-service). The analysis uses the existing Qwen runs. The original scores and generated suites are unchanged. See the [reproduction map](REPRODUCIBILITY.md) for commands and [CITATION.cff](CITATION.cff) for citation metadata.
+
 ReqTest is an inference-only Python workbench for experiments that turn natural language software requirements into test specifications and executable REST API tests. It provides a command line interface, a local browser interface, saved per requirement artifacts, structural evaluation, and a RESTestBench adapter. Structural metrics are proxies; executable tests must also pass on the unmodified service before their fault detection is scored.
 
 The software supports research on diagnostic evaluation of generated requirements tests. The manuscript is maintained separately. The workbench records where evidence changes between source structure, reference execution, assertion execution and attributable fault detection. The saved results include both favorable and unfavorable prompt comparisons.
