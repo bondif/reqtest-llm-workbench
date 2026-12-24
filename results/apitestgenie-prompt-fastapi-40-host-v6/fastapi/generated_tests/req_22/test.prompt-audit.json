@@ -1,6 +1,6 @@
 {
   "baseline": "APITestGenie public prompt adapted to Python/pytest; not the complete APITestGenie system",
-  "prompt_source": "C:\\Users\\Mohamed\\Desktop\\softwarex_st_llm_paper\\integrations\\apitestgenie\\src\\generate.py",
+  "prompt_source": ".\\integrations\\apitestgenie\\src\\generate.py",
   "model": "openai/gpt-oss-20b",
   "temperature": 0.0,
   "prompt_sha256": "6ed185f00f2b648e559ce8eca99903e5000edfa48ab27a5af0d458728125c0f4",

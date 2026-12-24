@@ -8,9 +8,9 @@
     <UnitTestResult executionId="99b1f732-a00c-414d-b50e-c91b574cda97" testId="97e808b9-3058-dff4-5ca2-1f3f5c8556e9" testName="ReqTestCategoryBridge.GeneratedPytestBridge.GeneratedPythonTestRunsAgainstApi" computerName="UNNAMED" duration="00:00:02.2342996" startTime="2026-10-12T11:39:13.0344992+00:00" endTime="2026-10-12T11:39:15.2762272+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="99b1f732-a00c-414d-b50e-c91b574cda97" />
   </Results>
   <TestDefinitions>
-    <UnitTest name="ReqTestCategoryBridge.GeneratedPytestBridge.GeneratedPythonTestRunsAgainstApi" storage="c:\users\mohamed\desktop\softwarex_st_llm_paper\evaluation\reqtest-category-bridge\bin\debug\net8.0\categorybridge.dll" id="97e808b9-3058-dff4-5ca2-1f3f5c8556e9">
+    <UnitTest name="ReqTestCategoryBridge.GeneratedPytestBridge.GeneratedPythonTestRunsAgainstApi" storage=".\evaluation\reqtest-category-bridge\bin\debug\net8.0\categorybridge.dll" id="97e808b9-3058-dff4-5ca2-1f3f5c8556e9">
       <Execution id="99b1f732-a00c-414d-b50e-c91b574cda97" />
-      <TestMethod codeBase="C:\Users\Mohamed\Desktop\softwarex_st_llm_paper\evaluation\reqtest-category-bridge\bin\Debug\net8.0\CategoryBridge.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="ReqTestCategoryBridge.GeneratedPytestBridge" name="GeneratedPythonTestRunsAgainstApi" />
+      <TestMethod codeBase=".\evaluation\reqtest-category-bridge\bin\Debug\net8.0\CategoryBridge.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="ReqTestCategoryBridge.GeneratedPytestBridge" name="GeneratedPythonTestRunsAgainstApi" />
     </UnitTest>
   </TestDefinitions>
   <TestEntries>

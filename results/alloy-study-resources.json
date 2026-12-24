@@ -24,7 +24,7 @@
     "swap_available_gb": 12.7
   },
   "disk": {
-    "path": "C:\\Users\\Mohamed\\Desktop\\softwarex_st_llm_paper",
+    "path": ".",
     "total_gb": 498.77,
     "available_gb": 1.3,
     "used_gb": 497.47,

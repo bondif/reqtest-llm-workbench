@@ -4,5 +4,5 @@
   "error": [
     "Generated Python must define at least one pytest function whose name starts with test_."
   ],
-  "spec_path": "C:\\Users\\Mohamed\\Desktop\\softwarex_st_llm_paper\\results\\fastapi-restful-confirmation\\openapi.json"
+  "spec_path": ".\\results\\fastapi-restful-confirmation\\openapi.json"
 }

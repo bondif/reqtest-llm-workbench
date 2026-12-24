@@ -4,5 +4,5 @@
   "error": [
     "Generated source is empty."
   ],
-  "spec_path": "C:\\Users\\Mohamed\\Desktop\\softwarex_st_llm_paper\\data\\cache\\RESTestBench\\services\\nestjs-realworld\\spec.json"
+  "spec_path": ".\\data\\cache\\RESTestBench\\services\\nestjs-realworld\\spec.json"
 }

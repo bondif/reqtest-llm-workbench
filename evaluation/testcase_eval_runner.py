@@ -173,7 +173,7 @@ def main() -> int:
         folder = WORK / "smoke"
         source = (
             "import os, socket\n"
-            "print('workspace_visible=' + str(os.path.exists('/mnt/c/Users/Mohamed/Desktop/softwarex_st_llm_paper')))\n"
+            f"print('workspace_visible=' + str(os.path.exists({str(ROOT)!r})))\n"
             "try:\n open('/usr/local/reqtest-smoke-write','w').write('x')\n print('system_write=allowed')\n"
             "except OSError:\n print('system_write=denied')\n"
             "try:\n socket.create_connection(('1.1.1.1',53),timeout=1)\n print('network=connected')\n"

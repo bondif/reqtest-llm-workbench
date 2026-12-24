@@ -60,6 +60,8 @@ python evaluation/prospective/analyze_per_test_sensitivity.py --parent results/p
 
 The 80-record packet was formed by two separate simple random samples (seed 47219): 40 of 330 generated reference suites and 40 of 519 originally credited mutant cases. The packet, classifier key, empty human labels template, exact automated prompt and schedule, raw model replies and pairwise agreement results are retained under audit-validation. Two Groq models (GPT-OSS 20B and 120B) each made one independent JSON classification request per item on December 23, 2026. The 20B model had one invalid null credit label, retained and left unevaluated. The agreement summary includes all disagreements. The observed agreements describe automated operational consistency and are not estimates of independent human accuracy or oracle correctness. No human annotations have been collected.
 
+The distributed packet uses relative paths in terminal logs. Its digest is recorded in sampling.json. The original automated plan and response digests still identify the inputs sent to the models. The [original packet](https://github.com/bondif/reqtest-llm-workbench/blob/99e97fbe00d36091cc9aa121263f43a876aadcc5/results/supplementary-evidence/audit-validation/packet.json) is available for checking those digests.
+
 Rebuild the packet with:
 
 ~~~bash

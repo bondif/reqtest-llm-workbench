@@ -1,6 +1,8 @@
 import os, sys, socket
 socket.setdefaulttimeout(10)
-SUT = 'C:\\Users\\Mohamed\\Desktop\\softwarex_st_llm_paper\\results\\raitg-four-app-comparison\\suts\\sut4_fastapi_task_manager'
+from pathlib import Path as _Path
+_results = next(parent for parent in _Path(__file__).resolve().parents if parent.name == "results")
+SUT = str(_results / "raitg-four-app-comparison" / "suts" / "sut4_fastapi_task_manager")
 if SUT not in sys.path:
     sys.path.insert(0, SUT)
 HARNESS = os.path.dirname(os.path.abspath(__file__))

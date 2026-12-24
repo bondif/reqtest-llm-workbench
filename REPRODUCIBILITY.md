@@ -4,6 +4,10 @@ The saved reports below can be inspected without an API key. Repeating model gen
 
 The cross study synthesis is in [`results/evidence-analysis.md`](results/evidence-analysis.md), with [machine readable values](results/evidence-matrix.json) and a [rebuild script](evaluation/build_evidence_matrix.py). Run `python evaluation/build_evidence_matrix.py --check` to verify the matrix against saved input hashes without model inference.
 
+## Paths in archived results
+
+The distributed logs use a period for the original workspace root. The saved RAITG harnesses resolve their service paths relative to the results directory. Checksums for the distributed copies reflect these path changes. The [original snapshot](https://github.com/bondif/reqtest-llm-workbench/tree/99e97fbe00d36091cc9aa121263f43a876aadcc5) retains the exact files used for execution and automated classification. Use that snapshot when comparing original prompt hashes.
+
 ## Candidate limits and model contrasts
 
 The [candidate analysis](results/candidate-analysis/README.md) reconstructs Table V, the Qwen panel of Table VI, model mixture boundaries, repeated source counts and the evidence for each of the 47 additional detections. The three inspection curves keep the original eligible pool fixed and differ only in which detecting tests qualify. Run from this directory without credentials.

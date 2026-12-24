@@ -59,7 +59,7 @@
         "invalid_details": {
           "R-HTTPBIN-001": {
             "returncode": 1,
-            "diagnostic_tail": "'\\ '\n    \\  .-\"`  `\"-.  /\n\nhttpbin\\helpers.py:438\n  C:\\Users\\Mohamed\\Desktop\\softwarex_st_llm_paper\\results\\raitg-four-app-comparison\\suts\\sut1_httpbin\\httpbin\\helpers.py:438: SyntaxWarning: invalid escape sequence '\\s'\n    match = re.search('\\s*(W/)?\\\"?([^\"]*)\\\"?\\s*', part)\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nFAILED ..\\..\\..\\raitg-four-service-120b\\suites\\httpbin\\reqtest_traceable\\test_r-httpbin-001.py::test_get_endpoint_returns_expected_fields\n1 failed, 2744 warnings in 0.25s\n"
+            "diagnostic_tail": "'\\ '\n    \\  .-\"`  `\"-.  /\n\nhttpbin\\helpers.py:438\n  .\\results\\raitg-four-app-comparison\\suts\\sut1_httpbin\\httpbin\\helpers.py:438: SyntaxWarning: invalid escape sequence '\\s'\n    match = re.search('\\s*(W/)?\\\"?([^\"]*)\\\"?\\s*', part)\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nFAILED ..\\..\\..\\raitg-four-service-120b\\suites\\httpbin\\reqtest_traceable\\test_r-httpbin-001.py::test_get_endpoint_returns_expected_fields\n1 failed, 2744 warnings in 0.25s\n"
           },
           "R-HTTPBIN-003": {
             "returncode": 1,
@@ -728,7 +728,7 @@
         "invalid_details": {
           "R-HTTPBIN-001": {
             "returncode": 5,
-            "diagnostic_tail": "d escape sequence '\\_'\n    \\_;`\"---\"`|//\n\nhttpbin\\helpers.py:78\n  C:\\Users\\Mohamed\\Desktop\\softwarex_st_llm_paper\\results\\raitg-four-app-comparison\\suts\\sut1_httpbin\\httpbin\\helpers.py:78: SyntaxWarning: invalid escape sequence '\\ '\n    \\  .-\"`  `\"-.  /\n\nhttpbin\\helpers.py:438\n  C:\\Users\\Mohamed\\Desktop\\softwarex_st_llm_paper\\results\\raitg-four-app-comparison\\suts\\sut1_httpbin\\httpbin\\helpers.py:438: SyntaxWarning: invalid escape sequence '\\s'\n    match = re.search('\\s*(W/)?\\\"?([^\"]*)\\\"?\\s*', part)\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n2744 warnings in 0.17s\n"
+            "diagnostic_tail": "d escape sequence '\\_'\n    \\_;`\"---\"`|//\n\nhttpbin\\helpers.py:78\n  .\\results\\raitg-four-app-comparison\\suts\\sut1_httpbin\\httpbin\\helpers.py:78: SyntaxWarning: invalid escape sequence '\\ '\n    \\  .-\"`  `\"-.  /\n\nhttpbin\\helpers.py:438\n  .\\results\\raitg-four-app-comparison\\suts\\sut1_httpbin\\httpbin\\helpers.py:438: SyntaxWarning: invalid escape sequence '\\s'\n    match = re.search('\\s*(W/)?\\\"?([^\"]*)\\\"?\\s*', part)\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n2744 warnings in 0.17s\n"
           },
           "R-HTTPBIN-002": {
             "returncode": 5,
@@ -1651,7 +1651,7 @@
         "invalid_details": {
           "R-HTTPBIN-001": {
             "returncode": 5,
-            "diagnostic_tail": "d escape sequence '\\_'\n    \\_;`\"---\"`|//\n\nhttpbin\\helpers.py:78\n  C:\\Users\\Mohamed\\Desktop\\softwarex_st_llm_paper\\results\\raitg-four-app-comparison\\suts\\sut1_httpbin\\httpbin\\helpers.py:78: SyntaxWarning: invalid escape sequence '\\ '\n    \\  .-\"`  `\"-.  /\n\nhttpbin\\helpers.py:438\n  C:\\Users\\Mohamed\\Desktop\\softwarex_st_llm_paper\\results\\raitg-four-app-comparison\\suts\\sut1_httpbin\\httpbin\\helpers.py:438: SyntaxWarning: invalid escape sequence '\\s'\n    match = re.search('\\s*(W/)?\\\"?([^\"]*)\\\"?\\s*', part)\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n2744 warnings in 0.18s\n"
+            "diagnostic_tail": "d escape sequence '\\_'\n    \\_;`\"---\"`|//\n\nhttpbin\\helpers.py:78\n  .\\results\\raitg-four-app-comparison\\suts\\sut1_httpbin\\httpbin\\helpers.py:78: SyntaxWarning: invalid escape sequence '\\ '\n    \\  .-\"`  `\"-.  /\n\nhttpbin\\helpers.py:438\n  .\\results\\raitg-four-app-comparison\\suts\\sut1_httpbin\\httpbin\\helpers.py:438: SyntaxWarning: invalid escape sequence '\\s'\n    match = re.search('\\s*(W/)?\\\"?([^\"]*)\\\"?\\s*', part)\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n2744 warnings in 0.18s\n"
           },
           "R-HTTPBIN-002": {
             "returncode": 5,

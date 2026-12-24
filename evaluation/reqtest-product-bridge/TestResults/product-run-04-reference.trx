@@ -19,7 +19,7 @@ E   assert 400 == 200&#xD;
 E    +  where 400 = &lt;Response [400]&gt;.status_code&#xD;
 ============================== warnings summary ===============================&#xD;
 test_reqtest_contract_products.py:8&#xD;
-  C:\Users\Mohamed\Desktop\softwarex_st_llm_paper\results\reqtest-resttsllm-product-slice-20261012\replicates\temperature-0.2\run-04\test_reqtest_contract_products.py:8: PytestUnknownMarkWarning: Unknown pytest.mark.timeout - is this a typo?  You can register custom marks to avoid this warning - for details, see https://docs.pytest.org/en/stable/how-to/mark.html&#xD;
+  .\results\reqtest-resttsllm-product-slice-20261012\replicates\temperature-0.2\run-04\test_reqtest_contract_products.py:8: PytestUnknownMarkWarning: Unknown pytest.mark.timeout - is this a typo?  You can register custom marks to avoid this warning - for details, see https://docs.pytest.org/en/stable/how-to/mark.html&#xD;
     @pytest.mark.timeout(TIMEOUT)&#xD;
 &#xD;
 -- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html&#xD;
@@ -28,17 +28,17 @@ FAILED test_reqtest_contract_products.py::test_product_lifecycle_and_validation&
 1 failed, 1 warning in 0.31s&#xD;
 
 </Message>
-          <StackTrace>   at ReqTestProductBridge.GeneratedPytestBridge.GeneratedPythonTestRunsAgainstApi() in C:\Users\Mohamed\Desktop\softwarex_st_llm_paper\evaluation\reqtest-product-bridge\GeneratedPytestBridge.cs:line 41&#xD;
-   at ReqTestProductBridge.GeneratedPytestBridge.GeneratedPythonTestRunsAgainstApi() in C:\Users\Mohamed\Desktop\softwarex_st_llm_paper\evaluation\reqtest-product-bridge\GeneratedPytestBridge.cs:line 47&#xD;
+          <StackTrace>   at ReqTestProductBridge.GeneratedPytestBridge.GeneratedPythonTestRunsAgainstApi() in .\evaluation\reqtest-product-bridge\GeneratedPytestBridge.cs:line 41&#xD;
+   at ReqTestProductBridge.GeneratedPytestBridge.GeneratedPythonTestRunsAgainstApi() in .\evaluation\reqtest-product-bridge\GeneratedPytestBridge.cs:line 47&#xD;
 --- End of stack trace from previous location ---</StackTrace>
         </ErrorInfo>
       </Output>
     </UnitTestResult>
   </Results>
   <TestDefinitions>
-    <UnitTest name="ReqTestProductBridge.GeneratedPytestBridge.GeneratedPythonTestRunsAgainstApi" storage="c:\users\mohamed\desktop\softwarex_st_llm_paper\evaluation\reqtest-product-bridge\bin\debug\net8.0\productbridge.dll" id="2ee8e5e6-65ed-d4e6-eae9-2e55359b96ae">
+    <UnitTest name="ReqTestProductBridge.GeneratedPytestBridge.GeneratedPythonTestRunsAgainstApi" storage=".\evaluation\reqtest-product-bridge\bin\debug\net8.0\productbridge.dll" id="2ee8e5e6-65ed-d4e6-eae9-2e55359b96ae">
       <Execution id="c18daa81-ed39-4653-b4f5-c0b785a99b21" />
-      <TestMethod codeBase="C:\Users\Mohamed\Desktop\softwarex_st_llm_paper\evaluation\reqtest-product-bridge\bin\Debug\net8.0\ProductBridge.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="ReqTestProductBridge.GeneratedPytestBridge" name="GeneratedPythonTestRunsAgainstApi" />
+      <TestMethod codeBase=".\evaluation\reqtest-product-bridge\bin\Debug\net8.0\ProductBridge.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="ReqTestProductBridge.GeneratedPytestBridge" name="GeneratedPythonTestRunsAgainstApi" />
     </UnitTest>
   </TestDefinitions>
   <TestEntries>
@@ -66,7 +66,7 @@ F                                                                        [100%]&
 [xUnit.net 00:00:01.65]       E    +  where 400 = &lt;Response [400]&gt;.status_code&#xD;
 [xUnit.net 00:00:01.65]       ============================== warnings summary ===============================&#xD;
 [xUnit.net 00:00:01.65]       test_reqtest_contract_products.py:8&#xD;
-[xUnit.net 00:00:01.65]         C:\Users\Mohamed\Desktop\softwarex_st_llm_paper\results\reqtest-resttsllm-product-slice-20261012\replicates\temperature-0.2\run-04\test_reqtest_contract_products.py:8: PytestUnknownMarkWarning: Unknown pytest.mark.timeout - is this a typo?  You can register custom marks to avoid this warning - for details, see https://docs.pytest.org/en/stable/how-to/mark.html&#xD;
+[xUnit.net 00:00:01.65]         .\results\reqtest-resttsllm-product-slice-20261012\replicates\temperature-0.2\run-04\test_reqtest_contract_products.py:8: PytestUnknownMarkWarning: Unknown pytest.mark.timeout - is this a typo?  You can register custom marks to avoid this warning - for details, see https://docs.pytest.org/en/stable/how-to/mark.html&#xD;
 [xUnit.net 00:00:01.65]           @pytest.mark.timeout(TIMEOUT)&#xD;
 [xUnit.net 00:00:01.65]       &#xD;
 [xUnit.net 00:00:01.65]       -- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html&#xD;
@@ -76,8 +76,8 @@ F                                                                        [100%]&
 [xUnit.net 00:00:01.65]       
 &#xD;
 [xUnit.net 00:00:01.65]       Stack Trace:&#xD;
-[xUnit.net 00:00:01.65]         C:\Users\Mohamed\Desktop\softwarex_st_llm_paper\evaluation\reqtest-product-bridge\GeneratedPytestBridge.cs(41,0): at ReqTestProductBridge.GeneratedPytestBridge.GeneratedPythonTestRunsAgainstApi()&#xD;
-[xUnit.net 00:00:01.65]         C:\Users\Mohamed\Desktop\softwarex_st_llm_paper\evaluation\reqtest-product-bridge\GeneratedPytestBridge.cs(47,0): at ReqTestProductBridge.GeneratedPytestBridge.GeneratedPythonTestRunsAgainstApi()&#xD;
+[xUnit.net 00:00:01.65]         .\evaluation\reqtest-product-bridge\GeneratedPytestBridge.cs(41,0): at ReqTestProductBridge.GeneratedPytestBridge.GeneratedPythonTestRunsAgainstApi()&#xD;
+[xUnit.net 00:00:01.65]         .\evaluation\reqtest-product-bridge\GeneratedPytestBridge.cs(47,0): at ReqTestProductBridge.GeneratedPytestBridge.GeneratedPythonTestRunsAgainstApi()&#xD;
 [xUnit.net 00:00:01.65]         --- End of stack trace from previous location ---&#xD;
 [xUnit.net 00:00:01.65]   Finished:    ProductBridge&#xD;
 </StdOut>

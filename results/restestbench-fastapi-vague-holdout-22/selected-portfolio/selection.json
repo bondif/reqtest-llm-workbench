@@ -18,24 +18,24 @@
   "candidate_runs": [
     {
       "label": "candidate_1",
-      "run_dir": "C:\\Users\\Mohamed\\Desktop\\softwarex_st_llm_paper\\results\\restestbench-fastapi-vague-holdout-22\\traceable",
+      "run_dir": ".\\results\\restestbench-fastapi-vague-holdout-22\\traceable",
       "config_sha256": "b659c052a07207130ec01435681e54e3cfaf33949ccd498ff6deabbcfccbdba9",
       "generation_manifest_sha256": "2d1629ca2dcaa24adca6df82d4ac16dd441ee022bf671e205481db9d161b9496",
-      "execution_results_sha256": "2795bd50edb26a60532ebeed14489c1de2ded29bf43ec41014321768a1da0ac1"
+      "execution_results_sha256": "5fcd6f822336ee2b09077c0c669ba846abae96fb2adcac27d62cbafd8aea029a"
     },
     {
       "label": "candidate_2",
-      "run_dir": "C:\\Users\\Mohamed\\Desktop\\softwarex_st_llm_paper\\results\\restestbench-fastapi-vague-holdout-22\\contract",
+      "run_dir": ".\\results\\restestbench-fastapi-vague-holdout-22\\contract",
       "config_sha256": "05137a3491dcecfb3564e755bef2eb877d14c462d645fcd3ad01c987b3109ff7",
       "generation_manifest_sha256": "86ace133e29e755fe05f4373757144bffce4bdf872d26bd37a4f9a826c85f448",
-      "execution_results_sha256": "c44c5722821ac7fd95cf3a56f47d6aae2e1ba9ff294cb2d014d2602414c8200b"
+      "execution_results_sha256": "4d82a3ae122b04853c87387c0c2e4de1c48c80037606dc58131d82fad5996dd9"
     },
     {
       "label": "candidate_3",
-      "run_dir": "C:\\Users\\Mohamed\\Desktop\\softwarex_st_llm_paper\\results\\restestbench-fastapi-vague-holdout-22\\apitestgenie-prompt",
+      "run_dir": ".\\results\\restestbench-fastapi-vague-holdout-22\\apitestgenie-prompt",
       "config_sha256": "f014d8a0de039dc182a24ded1838821131c38c3ff94cdbc08973ee9ae637f2fd",
       "generation_manifest_sha256": "834d4d92141d9654a70d42de8cd37df40cd8f50ea1a9741586f75d2be5430bec",
-      "execution_results_sha256": "47812dc374d9ec40c70c0821cfa4ea10c62a7ecaf514e3fdfd1ed3bbec130fda"
+      "execution_results_sha256": "876727ca2ea10fa6a4af384f9ad0e9e07995b568200c5b55804d81d5980b9add"
     }
   ],
   "tests": [

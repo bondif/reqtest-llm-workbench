@@ -3486,7 +3486,7 @@
       ],
       "inputs_sha256": {
         "results/restestbench-fastapi-unscored-40/reqtest_traceable20/fastapi/evaluation_results.json": "309ac4168fa381b808a95bbd691f72bd98c5b4f0e3d6587d1feceb0655704420",
-        "results/restestbench-fastapi-unscored-40/reqtest_traceable20/fastapi/execution_results.json": "5a02e17a640ab5aaae2e8b2c25f3624b4498001001d310d6630fbcbdf3fd6863",
+        "results/restestbench-fastapi-unscored-40/reqtest_traceable20/fastapi/execution_results.json": "c2c069a6b92c9d31c4e23baf68e0a9ef457e20e0ca0b4b017803fcd77b7f2468",
         "results/restestbench-fastapi-unscored-40/reqtest_traceable20/fastapi/generation_manifest.json": "0c3bf9fa6fa3f9c5672bfa01193ba2c997b5da8e2accd9875d1e559c1b9ad828",
         "results/restestbench-fastapi-unscored-40/reqtest_traceable20/fastapi/generated_tests/req_6/test_api.py": "94ed64b3d4ab84c64f1435fee779c81514aa4ac71af774543528c67af57774ac",
         "results/restestbench-fastapi-unscored-40/reqtest_traceable20/fastapi/generated_tests/req_7/test_api.py": "9e3ab8d7450ac9302b4cf120a0363d7571d9a333f775bb9bf9df4018e3caef31",
@@ -6712,7 +6712,7 @@
       ],
       "inputs_sha256": {
         "results/restestbench-fastapi-unscored-40/reqtest_contract20/fastapi/evaluation_results.json": "383f257a6d25280e0643e38c3e89e34bbba1c7c8feb89d216a4584fc0b8df273",
-        "results/restestbench-fastapi-unscored-40/reqtest_contract20/fastapi/execution_results.json": "08b7f26f304d7563088631f352dd4f603535163980b3397d1aaef35e2b47a625",
+        "results/restestbench-fastapi-unscored-40/reqtest_contract20/fastapi/execution_results.json": "133ac122021d27f73eaffe0e77ee62469bb6109d1c29a4926d2c1e76902486f1",
         "results/restestbench-fastapi-unscored-40/reqtest_contract20/fastapi/generation_manifest.json": "92d361686ffed82a4188a6a52f56dd343acc0fdb0123c48cac256a68d5e3b8a3",
         "results/restestbench-fastapi-unscored-40/reqtest_contract20/fastapi/generated_tests/req_6/test_api.py": "0dc6826f5c52a10f7fb31e4a2e40a0d78a1aff71212a6e1e1569a802022503df",
         "results/restestbench-fastapi-unscored-40/reqtest_contract20/fastapi/generated_tests/req_7/test_api.py": "07ad6f4c014620b45d1dc83a4c1d4b01241b767b53706a77b1401bf389c3e411",
@@ -10170,7 +10170,7 @@
       ],
       "inputs_sha256": {
         "results/restestbench-fastapi-unscored-40/golden_tests/fastapi/evaluation_results.json": "8adc7d09af1bacf231bf595a99dab5e51ae3b195dc6bdcce4bc09d2bde1615df",
-        "results/restestbench-fastapi-unscored-40/golden_tests/fastapi/execution_results.json": "79ba40714ade3759435d125f1a3fdd3707dbb09dddf8784a865bb7c0adbd42ef",
+        "results/restestbench-fastapi-unscored-40/golden_tests/fastapi/execution_results.json": "1c4e422b9c2ced6e67d8f4ae95cc1c064d3b0a934cc2f24cf90fbdb41835b538",
         "results/restestbench-fastapi-unscored-40/golden_tests/fastapi/generation_manifest.json": "32eacc86f50ccfb30368ea0db50e7d5a957da7aaffed04ad434148b2fc418120",
         "results/restestbench-fastapi-unscored-40/golden_tests/fastapi/generated_tests/req_6/test.py": "e7f0a80b7f99ceb44c67ee4e3fd4bcfa59156fb018078591eaf4505d15b962b5",
         "results/restestbench-fastapi-unscored-40/golden_tests/fastapi/generated_tests/req_7/test.py": "64eeb265dde369e09b2b7282e043a602c17e19de4b3d5f951da999e76d523467",
@@ -11444,7 +11444,7 @@
       ],
       "inputs_sha256": {
         "results/restestbench-nestjs-holdout-18/reqtest_traceable20/nestjs-realworld/evaluation_results.json": "6878adbdb918251d0dbb495efd797158fb76b70b909e0ea56f8ffa8c8ff21397",
-        "results/restestbench-nestjs-holdout-18/reqtest_traceable20/nestjs-realworld/execution_results.json": "53411b29aac1b4f6880927dfe05b897f89cd352009bafb7e1ea0df84470ec112",
+        "results/restestbench-nestjs-holdout-18/reqtest_traceable20/nestjs-realworld/execution_results.json": "2985ce05cf46ff7f3fb8387b9abc16eb68c261ed54531389c72ec5f6ae00a3c6",
         "results/restestbench-nestjs-holdout-18/reqtest_traceable20/nestjs-realworld/generation_manifest.json": "994744870dd3a960919895212b8207c0e2d8b46f187944d326e5968a3df24818",
         "results/restestbench-nestjs-holdout-18/reqtest_traceable20/nestjs-realworld/generated_tests/req_2/test_api.py": "4cc9b6ce07e29ae69f4aa8a90a53a1d39715d8893c1b86e71984cc3ac0b3deb5",
         "results/restestbench-nestjs-holdout-18/reqtest_traceable20/nestjs-realworld/generated_tests/req_4/test_api.py": "39e29377f51aea00230ff4208eea4daff70d815d70bf2e3866cf90840636e65b",
@@ -12564,7 +12564,7 @@
       ],
       "inputs_sha256": {
         "results/restestbench-nestjs-holdout-18/reqtest_contract20/nestjs-realworld/evaluation_results.json": "44422d0edec625753486ae75e215fd64138258bbadb1998427b58da53aaf0054",
-        "results/restestbench-nestjs-holdout-18/reqtest_contract20/nestjs-realworld/execution_results.json": "c41ea7f4dddf5f315920e3523d279fa94569c131067b926fd620386d6a2ef31b",
+        "results/restestbench-nestjs-holdout-18/reqtest_contract20/nestjs-realworld/execution_results.json": "457786573d11dafbe68adc546f381d268c54d9b30f1b461f099dc745bb91d25e",
         "results/restestbench-nestjs-holdout-18/reqtest_contract20/nestjs-realworld/generation_manifest.json": "8e79f8a458e16f3685085db6b3d8bc27f10eda6ebb9c0ed4511ff11666887e4e",
         "results/restestbench-nestjs-holdout-18/reqtest_contract20/nestjs-realworld/generated_tests/req_2/test_api.py": "9782c6bd8b2337b84a2d3141f1d36edeb9c6db4d490ae59bbffa87bc8f082142",
         "results/restestbench-nestjs-holdout-18/reqtest_contract20/nestjs-realworld/generated_tests/req_4/test_api.py": "fa64038b43eb876117ff75b5539e5d0ef7bfe5cef0ff4215b6488c77e34c2920",
@@ -13563,7 +13563,7 @@
       ],
       "inputs_sha256": {
         "results/restestbench-todoapp-comparison-14/reqtest_traceable20/todoapp/evaluation_results.json": "f7face33275a23e9468c67b29bc435b763b0f6ffd78256e0a9dd0d6f7752b055",
-        "results/restestbench-todoapp-comparison-14/reqtest_traceable20/todoapp/execution_results.json": "b0063c2d7eae5435217c0638370bc9f2423f04e94b3dee9f75ab463225b8eed0",
+        "results/restestbench-todoapp-comparison-14/reqtest_traceable20/todoapp/execution_results.json": "9478855d5c0d7b96decf025f39533210a2d4890e1f0bb4bd7feaf9dbab30bf41",
         "results/restestbench-todoapp-comparison-14/reqtest_traceable20/todoapp/generation_manifest.json": "2b7e03c1e6df6dcf91bc0f6f7167b7c597ec607f75148d4933ea42c65a5fbcf3",
         "results/restestbench-todoapp-comparison-14/reqtest_traceable20/todoapp/generated_tests/req_1/test_api.py": "c4950453363a7cf65d8b4106f231fe5805b7cfad33d48507f20ff787e38ec6f8",
         "results/restestbench-todoapp-comparison-14/reqtest_traceable20/todoapp/generated_tests/req_2/test_api.py": "7878a598686231099951ab788c2991ca6bcfa081aa51071b28def023f5291c37",
@@ -14585,7 +14585,7 @@
       ],
       "inputs_sha256": {
         "results/restestbench-todoapp-comparison-14/reqtest_contract20/todoapp/evaluation_results.json": "bf4872deac1d614e84b47a42fb0d7b3682f1053a5e55e05e702eecdf7efde65c",
-        "results/restestbench-todoapp-comparison-14/reqtest_contract20/todoapp/execution_results.json": "d35ca72f677de11cffe0cb445280176248ef6461077845cb87af90f037630b49",
+        "results/restestbench-todoapp-comparison-14/reqtest_contract20/todoapp/execution_results.json": "92bf4110facbfbb59bef75e9b72e5cbc43ec02182b8fcbb9a2b3f196cde2c0a6",
         "results/restestbench-todoapp-comparison-14/reqtest_contract20/todoapp/generation_manifest.json": "925fce57fcbc8a0a1a561f6b6cf54c052101a55eccd191ca2fdde442a2fe814a",
         "results/restestbench-todoapp-comparison-14/reqtest_contract20/todoapp/generated_tests/req_1/test_api.py": "d83c16751557d791ec62b8bd73dcda8c27f86d46b556d61a3faa4696d02bfbaf",
         "results/restestbench-todoapp-comparison-14/reqtest_contract20/todoapp/generated_tests/req_2/test_api.py": "c42d4b10be889f17bc95ce863574d88ec8202711e6001a53c3e4688915a9a856",
@@ -15652,7 +15652,7 @@
       ],
       "inputs_sha256": {
         "results/restestbench-todoapp-comparison-14/golden_tests/todoapp/evaluation_results.json": "8f558ac4109978918a403ff34c5099d08c2fb4ae3fa58ee7a3ac75212c8a19b3",
-        "results/restestbench-todoapp-comparison-14/golden_tests/todoapp/execution_results.json": "e1c52476430c6209ba3bc89d64a7ac37fd2e36219c56511a43ad979d51c78ac5",
+        "results/restestbench-todoapp-comparison-14/golden_tests/todoapp/execution_results.json": "b89ebb92d6457233b5e2c1fe304a54ffca284f32a722d03a6355460a0483ba78",
         "results/restestbench-todoapp-comparison-14/golden_tests/todoapp/generation_manifest.json": "d7147dc73a1c9f199c9e95019a73b28b1bdaba5b5d64063bb62454a630cd7082",
         "results/restestbench-todoapp-comparison-14/golden_tests/todoapp/generated_tests/req_1/test.py": "522350a8e5635d5aed152030b42729869c430d1640ea6f31758f6d8451edc7b2",
         "results/restestbench-todoapp-comparison-14/golden_tests/todoapp/generated_tests/req_2/test.py": "b3eb8ab0e02be763d6fd27c4e9bd5885460b72614e3500497fe70ff2fa862cce",
@@ -17249,7 +17249,7 @@
       ],
       "inputs_sha256": {
         "results/restestbench-fastapi-vague-holdout-22/traceable/fastapi/evaluation_results.json": "01641bd0697908aaa1c9ecb4bee29e5b6adc8bc3ef94fa4606a7fbb68453f8e1",
-        "results/restestbench-fastapi-vague-holdout-22/traceable/fastapi/execution_results.json": "2795bd50edb26a60532ebeed14489c1de2ded29bf43ec41014321768a1da0ac1",
+        "results/restestbench-fastapi-vague-holdout-22/traceable/fastapi/execution_results.json": "5fcd6f822336ee2b09077c0c669ba846abae96fb2adcac27d62cbafd8aea029a",
         "results/restestbench-fastapi-vague-holdout-22/traceable/fastapi/generation_manifest.json": "2d1629ca2dcaa24adca6df82d4ac16dd441ee022bf671e205481db9d161b9496",
         "results/restestbench-fastapi-vague-holdout-22/traceable/fastapi/generated_tests/req_2/test_api.py": "3507dbe6dd88767981b6557499c19b01b4f4ddb4e67cea8c3d4c3903711c39e3",
         "results/restestbench-fastapi-vague-holdout-22/traceable/fastapi/generated_tests/req_3/test_api.py": "fb274ddafc7ebab64c4fc8f594e9e629065b1ce536df97a1637b7b994b6bca58",
@@ -18850,7 +18850,7 @@
       ],
       "inputs_sha256": {
         "results/restestbench-fastapi-vague-holdout-22/contract/fastapi/evaluation_results.json": "f49277ac36dde550bd1fa3d5a7b2a6027d355c3bfd62585ffd5703bb6ad5ce81",
-        "results/restestbench-fastapi-vague-holdout-22/contract/fastapi/execution_results.json": "c44c5722821ac7fd95cf3a56f47d6aae2e1ba9ff294cb2d014d2602414c8200b",
+        "results/restestbench-fastapi-vague-holdout-22/contract/fastapi/execution_results.json": "4d82a3ae122b04853c87387c0c2e4de1c48c80037606dc58131d82fad5996dd9",
         "results/restestbench-fastapi-vague-holdout-22/contract/fastapi/generation_manifest.json": "86ace133e29e755fe05f4373757144bffce4bdf872d26bd37a4f9a826c85f448",
         "results/restestbench-fastapi-vague-holdout-22/contract/fastapi/generated_tests/req_2/test_api.py": "e44a7f0f06e53a821cac22fb42f8eb94bbdc86aa5dcb229f0b67ca6ca9583bb6",
         "results/restestbench-fastapi-vague-holdout-22/contract/fastapi/generated_tests/req_3/test_api.py": "2cf7298f0d0f663bb789a856a254e02f9bcbdb3cd61eb051fe5a1e80d04babe0",
@@ -20407,7 +20407,7 @@
       ],
       "inputs_sha256": {
         "results/restestbench-fastapi-vague-holdout-22/apitestgenie-prompt/fastapi/evaluation_results.json": "ee7d579dcb22b84a30eb06f66d87217fd6c3c8b0c76a4fdfd67462491e918bfc",
-        "results/restestbench-fastapi-vague-holdout-22/apitestgenie-prompt/fastapi/execution_results.json": "47812dc374d9ec40c70c0821cfa4ea10c62a7ecaf514e3fdfd1ed3bbec130fda",
+        "results/restestbench-fastapi-vague-holdout-22/apitestgenie-prompt/fastapi/execution_results.json": "876727ca2ea10fa6a4af384f9ad0e9e07995b568200c5b55804d81d5980b9add",
         "results/restestbench-fastapi-vague-holdout-22/apitestgenie-prompt/fastapi/generation_manifest.json": "834d4d92141d9654a70d42de8cd37df40cd8f50ea1a9741586f75d2be5430bec",
         "results/restestbench-fastapi-vague-holdout-22/apitestgenie-prompt/fastapi/generated_tests/req_2/test.py": "613fd6a981920e5b84ecf06caf317ef7519d15595ddeaf1029a1a7c12427aa76",
         "results/restestbench-fastapi-vague-holdout-22/apitestgenie-prompt/fastapi/generated_tests/req_3/test.py": "afe13f7de6d28c434f517e43e91c732c8a86f9f6c5291c0f71bcc77addb03ac3",
@@ -22313,7 +22313,7 @@
       ],
       "inputs_sha256": {
         "results/restestbench-fastapi-vague-holdout-22/golden/fastapi/evaluation_results.json": "f27601a0420019e5cfc06079f6092e625050705789d6ffdc656c634ae4c37d7a",
-        "results/restestbench-fastapi-vague-holdout-22/golden/fastapi/execution_results.json": "cc4aebd526e72a3c172516fb96fa793c57ba8d1cf01d5e939cca2eaa7fd732f3",
+        "results/restestbench-fastapi-vague-holdout-22/golden/fastapi/execution_results.json": "e71ee97eb2cf5d7fe7683871ed6b203925587e643186285242cd08508c9e5ba6",
         "results/restestbench-fastapi-vague-holdout-22/golden/fastapi/generation_manifest.json": "0a0fc0815f4fd6fccca0f1d825e1811d943c4736cacd21cf55268edb433de9a2",
         "results/restestbench-fastapi-vague-holdout-22/golden/fastapi/generated_tests/req_2/test.py": "eccb11673c64ce1d146808fa1c552a66509211d3f13a4449bdcefb3a370cc8d2",
         "results/restestbench-fastapi-vague-holdout-22/golden/fastapi/generated_tests/req_3/test.py": "7512269d8edffc51dec578b4bb9d70b9ea11dd0d5272586e4da34c7884ea5346",
@@ -23941,7 +23941,7 @@
       ],
       "inputs_sha256": {
         "results/restestbench-fastapi-vague-holdout-22/selected-replay/fastapi/evaluation_results.json": "7b7a0ac12dd42674f6bc266cec98f07e5e088cfe6a8a3015f0da9dc8d32ace76",
-        "results/restestbench-fastapi-vague-holdout-22/selected-replay/fastapi/execution_results.json": "52246027915e099cc9086e02e28f516424b9d8cd1645203ef150c6124904a83e",
+        "results/restestbench-fastapi-vague-holdout-22/selected-replay/fastapi/execution_results.json": "5d70c2e8e1ab2ed2e913e3ff03a8a72b78d9d574aba84973ff5c8fcda2b7da5e",
         "results/restestbench-fastapi-vague-holdout-22/selected-replay/fastapi/generation_manifest.json": "8f8a7345b608da5f5f568c38114a8dbbbd174e9b7d2a080f56eda68b9cfe85bd",
         "results/restestbench-fastapi-vague-holdout-22/selected-replay/fastapi/generated_tests/req_2/test_api.py": "3507dbe6dd88767981b6557499c19b01b4f4ddb4e67cea8c3d4c3903711c39e3",
         "results/restestbench-fastapi-vague-holdout-22/selected-replay/fastapi/generated_tests/req_3/test_api.py": "fb274ddafc7ebab64c4fc8f594e9e629065b1ce536df97a1637b7b994b6bca58",
@@ -27094,7 +27094,7 @@
       ],
       "inputs_sha256": {
         "results/apitestgenie-prompt-fastapi-40-host-v4/fastapi/evaluation_results.json": "ff16116c87f0f165e488915e88727d72ddcf84d8ba7cf9db7b3fabadb5635ebf",
-        "results/apitestgenie-prompt-fastapi-40-host-v4/fastapi/execution_results.json": "1681d1a55d4bdafca44f528169eb33a4ced84240fccc2584346cf3b2392f8f6d",
+        "results/apitestgenie-prompt-fastapi-40-host-v4/fastapi/execution_results.json": "7da2351783b2697b681eda99cff3bc92fe73a21af24310fc1870871e90b0c70f",
         "results/apitestgenie-prompt-fastapi-40-host-v4/fastapi/generation_manifest.json": "5bf862540a3a9ec4fd7cf43b0f67244936c451b769cbf393634be46c580fb83f",
         "results/apitestgenie-prompt-fastapi-40-host-v4/fastapi/generated_tests/req_6/test.py": "d93aedfcf196b4ecc6df21939633ea89bb83e8a4fa53425a9de955133820e864",
         "results/apitestgenie-prompt-fastapi-40-host-v4/fastapi/generated_tests/req_7/test.py": "a2056c89c654ed14b5c6f05fb1304ade50479a843bb29b308cecda4e44f29dc4",
@@ -30442,7 +30442,7 @@
       ],
       "inputs_sha256": {
         "results/apitestgenie-prompt-fastapi-40-host-v5/fastapi/evaluation_results.json": "628b9d5749b7c8070544bd014ae0393b989ac5afb91be18f26b9bb7ed8153778",
-        "results/apitestgenie-prompt-fastapi-40-host-v5/fastapi/execution_results.json": "612258ba34ebd10d3a977204f7e6185e627bda8bb61a53c48395a054d3ade6be",
+        "results/apitestgenie-prompt-fastapi-40-host-v5/fastapi/execution_results.json": "a8eb44237d47b884252a9b35da65d16dfc66769210486f3e7910bc60a606ae38",
         "results/apitestgenie-prompt-fastapi-40-host-v5/fastapi/generation_manifest.json": "95196fd2bc948043d79cacc356d521da92cc43fa36d19b3596ab62e6debe1976",
         "results/apitestgenie-prompt-fastapi-40-host-v5/fastapi/generated_tests/req_6/test.py": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
         "results/apitestgenie-prompt-fastapi-40-host-v5/fastapi/generated_tests/req_7/test.py": "9a79013bf2d05332d4f250c45c2161413e7526393659cccccef1e06f1ec9b6c4",
@@ -33680,7 +33680,7 @@
       ],
       "inputs_sha256": {
         "results/apitestgenie-prompt-fastapi-40-host-v6/fastapi/evaluation_results.json": "3b210036cc9effd6624ca939c8877698ca3d3922e0be20889c6d2565bc42fdc3",
-        "results/apitestgenie-prompt-fastapi-40-host-v6/fastapi/execution_results.json": "cc8f5c34d764bf8d5685ae95589149bb2bc260b95e94b0d81afb312bfa03b509",
+        "results/apitestgenie-prompt-fastapi-40-host-v6/fastapi/execution_results.json": "88bbfec5ee96286cf4ce8b205a0bb5f215328d9a76e046df957433a17cfa058c",
         "results/apitestgenie-prompt-fastapi-40-host-v6/fastapi/generation_manifest.json": "b2e7f89028f5a436cbc6e6df68456943f5d9dae3b93e574b0cdc8a9f8a775a72",
         "results/apitestgenie-prompt-fastapi-40-host-v6/fastapi/generated_tests/req_6/test.py": "7f96addf0bff05bfa18fe8fbdd1e60c3650c322e09a646cb13e116945f8181e1",
         "results/apitestgenie-prompt-fastapi-40-host-v6/fastapi/generated_tests/req_7/test.py": "cb974ee8a738bdf3762ee1a8f1d8bcdd8245075e4678f772176a8a6b8aaedc30",

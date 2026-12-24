@@ -1,8 +1,8 @@
 {
   "design": "Exploratory two-level bootstrap: resample generation runs and requirements separately.",
   "run_directories": [
-    "C:\\Users\\Mohamed\\Desktop\\softwarex_st_llm_paper\\results\\raitg-task-manager-comparison",
-    "C:\\Users\\Mohamed\\Desktop\\softwarex_st_llm_paper\\results\\raitg-task-manager-repeat-20b"
+    ".\\results\\raitg-task-manager-comparison",
+    ".\\results\\raitg-task-manager-repeat-20b"
   ],
   "model": "openai/gpt-oss-20b",
   "n_runs": 2,

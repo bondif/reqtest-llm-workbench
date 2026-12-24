@@ -4,5 +4,5 @@
   "error": [
     "Generated Python has a syntax error at line 31: unterminated f-string literal (detected at line 31)."
   ],
-  "spec_path": "C:\\Users\\Mohamed\\Desktop\\softwarex_st_llm_paper\\results\\fastapi-restful-confirmation\\openapi.json"
+  "spec_path": ".\\results\\fastapi-restful-confirmation\\openapi.json"
 }
