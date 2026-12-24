@@ -27,18 +27,54 @@ def group(rows):
     rejected = [r for r in rows if not r["strict"]]
     strict = sum(r["kills"] for r in rows)
     matched = sum(r["matched"] for r in rows)
-    curve = {}
-    for k in range(1 + max([3] + [r["n"] for r in rejected])):
-        estimate = strict + sum(credit(r["n"], d, k) for r in rejected for d in r["d"])
-        curve[str(k)] = float(estimate)
-    assert curve["0"] == strict and estimate == matched
+    curves = {key: {} for key in ("expected", "isolated", "isolated_direct")}
+    inspections = {}
+    for k in range(1 + max([4] + [r["n"] for r in rejected])):
+        # Keep the original pool fixed. Eligibility cannot depend on the selected outcome.
+        inspections[str(k)] = sum(min(k, r["n"]) for r in rejected)
+        for i, curve in enumerate(curves.values()):
+            estimate = strict + sum(credit(r["n"], counts[i], k)
+                                    for r in rejected for counts in r["d"])
+            curve[str(k)] = float(estimate)
+    assert curves["expected"][str(k)] == matched
     return dict(planned=sum(r["listed"] for r in rows), strict=strict, matched=matched,
-                rejected=len(rejected), with_candidates=sum(r["n"] > 0 for r in rejected),
-                candidates=sum(r["n"] for r in rejected), expected=curve,
+                functions=sum(r["functions"] for r in rows), multi=sum(r["functions"] > 1 for r in rows),
+                passes=len(rows)-len(rejected), rejected=len(rejected),
+                with_candidates=sum(r["n"] > 0 for r in rejected),
+                candidates=sum(r["n"] for r in rejected), inspected=inspections, **curves,
                 distinct=sorted(set().union(*(r["strict_ids"] for r in rows))))
 
 
-def analyze(data, study):
+def repeat_summary(rows):
+    cells = {}
+    for r in rows:
+        key = tuple(r[k] for k in ("model", "case_id", "strategy", "wording"))
+        source = load(RESULTS/"prospective-diagnostic/generations"/(r["id"]+".json"))["source"]
+        digest = sha(source)
+        assert digest == load(RESULTS/"prospective-diagnostic/executions"/(r["id"]+".json"))["source_sha256"]
+        cells.setdefault(key, []).append((r["repeat"], digest, r["score"]))
+    assert len(cells) == 128 and all(sorted(x[0] for x in cell) == [1, 2, 3] for cell in cells.values())
+    counts = Counter(len({x[1] for x in cell}) for cell in cells.values())
+    return dict(distinct_sources={str(k): counts[k] for k in sorted(counts)},
+                varying_scores=sum(len({x[2] for x in cell}) > 1 for cell in cells.values()))
+
+
+def model_mixture(summary):
+    # Counts per 96 opportunities. The coefficient is the change from 120B to 20B.
+    contrasts = {}
+    for rule in ("strict", "matched"):
+        gaps = []
+        for model in ("120b", "20b"):
+            arms = summary[model]
+            assert arms[PUBLISHED]["planned"] == arms["basic"]["planned"] == 96
+            gaps.append(arms[PUBLISHED][rule] - arms["basic"][rule])
+        slope = gaps[1] - gaps[0]
+        contrasts[rule] = dict(intercept=gaps[0], slope=slope,
+                               tie_weight=str(Fraction(-gaps[0], slope)) if slope else None)
+    return contrasts
+
+
+def analyze(data, study, evidence_index):
     original = study == "original"
     replay = RESULTS / ("supplementary-evidence/per-test-replay" if original else "extensions/business/replay")
     rows = []
@@ -54,7 +90,13 @@ def analyze(data, study):
         for m in saved["mutants"]:
             nodes = set(m["detecting_nodes"])
             assert nodes <= eligible and len(nodes) == len(m["detecting_nodes"])
-            r["d"].append(len(nodes))
+            solo = direct = 0
+            if nodes and not r["strict"]:
+                record = evidence_index[r["id"], m["mutant_id"]]
+                assert set(record["tests"]) == nodes
+                solo = sum(value == "reproduced" for value in record["tests"].values())
+                direct = solo if record["screen"] == "direct" else 0
+            r["d"].append((len(nodes), solo, direct))
             if nodes:
                 hits.add(m["mutant_id"])
         assert len(hits) == r["matched"] and (not eligible or len(r["d"]) == r["listed"])
@@ -123,6 +165,7 @@ def audit(out):
     packet = load(ARCHIVE/"packet.json")
     assert packet == dict(rubric=RUBRIC, models=MODELS, pairs=evidence())
     rows = []
+    index = {}
     for item in packet["pairs"]:
         e = item["evidence"]
         prompt = RUBRIC + "\n" + json.dumps(e, ensure_ascii=False)
@@ -149,6 +192,9 @@ def audit(out):
             output = solo["variants"][item["mutant"]]["output"]
             solo_lines.append(str(failure(output, n["node"], e["source"])["line"]))
         row["isolated_lines"] = " | ".join(solo_lines)
+        row["same_line"] = any(str(node["line"]) == line for node, line in zip(nodes, solo_lines))
+        index[row["suite"], row["mutant"]] = dict(
+            screen=row["screen"], tests={n["node"]: n["isolation"] for n in nodes})
         rows.append(row)
     with (out/"pairs.csv").open("w", encoding="utf8", newline="") as f:
         writer = csv.DictWriter(f, fieldnames=list(rows[0]), lineterminator="\n")
@@ -159,6 +205,11 @@ def audit(out):
         block = [r for r in rows if r["study"] == study]
         summary[study] = {key: dict(Counter(r[key] for r in block)) for key in ("screen", "20b", "120b")}
         summary[study]["isolated"] = dict(Counter(r["strategy"] for r in block if r["reproduced"]))
+        summary[study]["same_line_pairs"] = sum(r["same_line"] for r in block)
+        outcomes = [value for r in block for value in index[r["suite"], r["mutant"]]["tests"].values()]
+        summary[study]["test_mutant_outcomes"] = dict(Counter(outcomes))
+        summary[study]["detecting_tests"] = len({(r["suite"], node) for r in block
+                                               for node in index[r["suite"], r["mutant"]]["tests"]})
         summary[study]["lost"] = [r["id"] for r in block if not r["reproduced"]]
     probes = [load(f) for f in sorted((ARCHIVE/"recovered-message").glob("*.json"))]
     expected = {(r["suite"], r["node"]) for r in rows if r["mutant"] == "T4-no-id"}
@@ -167,7 +218,7 @@ def audit(out):
         assert passed(p["reference"]) and passed(p["mutant"]) and p["outcome"] == "survived"
         assert p["variant"] == load(RESULTS/"extensions/message-probe/calibration.json")["variant"]
     summary["probe"] = dict(Counter(p["outcome"] for p in probes))
-    return summary
+    return summary, index
 
 
 if __name__ == "__main__":
@@ -176,7 +227,10 @@ if __name__ == "__main__":
     out = parser.parse_args().out
     out.mkdir(parents=True, exist_ok=True)
     data = load(RESULTS/"extensions/analysis.json")
-    summary = {s: analyze(data, s) for s in ("original", "business")}
-    summary["audit"] = audit(out)
+    report, index = audit(out)
+    summary = {s: analyze(data, s, index) for s in ("original", "business")}
+    summary["audit"] = report
+    summary["repeats"] = repeat_summary(data["original"]["rows"])
+    summary["mixture"] = model_mixture(summary["original"])
     save(out/"summary.json", summary)
     print(summary["audit"], summary["business"]["paired_strict"])

@@ -1,14 +1,16 @@
 flowchart LR
-    A["Reference run<br/>Trace assertion sites"] --> B{"Gate passes<br/>and site reached?"}
-    B -->|Yes| C["Run mutants<br/>Classify call failures<br/>by report text"]
-    C --> D["Strict score<br/>per suite"]
+    A["Reference run<br/>Record test outcomes<br/>and assertion sites"] --> B{"File passes<br/>gate g?"}
+    B -->|Yes| C{"Trace indicator<br/>a = 1?"}
     B -->|No| E["Zero strict credit"]
-    A --> F["Select eligible<br/>test identities"]
-    F --> G["Replay full files in order<br/>Match call exceptions<br/>by type and test ID"]
-    G --> H["Matched score<br/>per suite"]
+    C -->|No| E
+    C -->|Yes| D["Classify mutant calls<br/>by failure text"]
+    D --> I["Strict score"]
+    A --> F["Select passing tests<br/>with traced sites"]
+    F --> G["Replay files in order<br/>Match test IDs and<br/>assertion exceptions"]
+    G --> H["Matched score"]
     classDef input fill:#E8EEF6,stroke:#52677E,color:#1B3248;
     classDef check fill:#E4F0E8,stroke:#588265,color:#173D28;
     classDef fail fill:#FAECE8,stroke:#A85B49,color:#722F1F;
-    class A,B,F input;
-    class C,D,G,H check;
+    class A,B,C,F input;
+    class D,G,H,I check;
     class E fail;

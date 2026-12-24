@@ -6,7 +6,7 @@ The cross study synthesis is in [`results/evidence-analysis.md`](results/evidenc
 
 ## Candidate limits and model contrasts
 
-The [candidate analysis](results/candidate-analysis/README.md) reconstructs Table V, the paired Qwen counts and the evidence for each of the 47 additional detections. Run from this directory without credentials.
+The [candidate analysis](results/candidate-analysis/README.md) reconstructs Table V, the Qwen panel of Table VI, model mixture boundaries, repeated source counts and the evidence for each of the 47 additional detections. The three inspection curves keep the original eligible pool fixed and differ only in which detecting tests qualify. Run from this directory without credentials.
 
 ~~~bash
 python evaluation/prospective/candidate_limits.py --out results/candidate-analysis

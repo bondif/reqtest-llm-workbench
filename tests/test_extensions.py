@@ -96,3 +96,29 @@ def test_uniform_selection_boundaries(monkeypatch):
     assert credit(0, 0, 4) == credit(3, 0, 1) == credit(3, 1, 0) == 0
     assert credit(3, 2, 2) == credit(3, 1, 4) == 1
     assert 6 * credit(4, 2, 2) == 5
+
+
+def test_inspection_rules_and_isolation_units():
+    data = json.loads((ROOT/"results/candidate-analysis/summary.json").read_text())
+    basic = data["business"]["pooled"]["basic"]
+    for key, expected in (("expected", [15.68, 18.04, 19.77, 25]),
+                          ("isolated", [14.91, 17.05, 18.64, 24]),
+                          ("isolated_direct", [13.81, 15.55, 16.84, 22]),
+                          ("inspected", [43, 64, 84, 155])):
+        assert [round(basic[key][str(k)], 2) for k in (2, 3, 4, 16)] == expected
+    for study in ("original", "business"):
+        for arm in data[study]["pooled"].values():
+            for k, total in arm["expected"].items():
+                assert arm["strict"] <= arm["isolated_direct"][k] <= arm["isolated"][k] <= total
+            assert max(arm["inspected"].values()) == arm["candidates"]
+    blocks = [data["audit"][study] for study in ("original", "business")]
+    assert sum(r["same_line_pairs"] for r in blocks) == 42
+    assert sum(sum(r["test_mutant_outcomes"].values()) for r in blocks) == 60
+    assert sum(r["test_mutant_outcomes"]["reproduced"] for r in blocks) == 52
+
+
+def test_mixture_and_repeated_sources():
+    data = json.loads((ROOT/"results/candidate-analysis/summary.json").read_text())
+    assert data["mixture"]["strict"] == {"intercept": 11, "slope": -19, "tie_weight": "11/19"}
+    assert data["mixture"]["matched"] == {"intercept": 7, "slope": -29, "tie_weight": "7/29"}
+    assert data["repeats"] == {"distinct_sources": {"1": 12, "2": 30, "3": 86}, "varying_scores": 34}

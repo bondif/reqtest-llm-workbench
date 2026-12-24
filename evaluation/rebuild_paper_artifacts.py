@@ -120,6 +120,23 @@ def main():
                               f'{b["with_candidates"]}/{b["rejected"]}',b["candidates"],
                               *[f'{b["expected"][str(k)]:.2f}' for k in (1,2,3)],b["matched"]]))
     save(out/"table5-candidates-rows.tex",by_model)
+    qwen=candidates["business"]["pooled"]
+    basic=qwen["basic"]
+    limits=[]
+    for key,label in (("expected","Recorded order"),("isolated","Also reproduced alone"),
+                      ("isolated_direct","Also reproduced alone and screened direct"),
+                      ("inspected","Tests inspected across rejected files")):
+        curve=basic[key]
+        values=[curve[str(k)] for k in (0,1,2,3,4,max(map(int,curve)))]
+        limits.append(line([label,*[str(int(v)) if key=="inspected" or i in (0,5) else f"{v:.2f}"
+                                   for i,v in enumerate(values)]]))
+    save(out/"table5-limits-rows.tex",limits)
+    outputs=[]
+    for key,label in (("published_prompt","Published"),("basic","Basic")):
+        arm=qwen[key]
+        outputs.append(line([label,arm["functions"],arm["multi"],arm["passes"],arm["strict"],
+                             arm["candidates"],arm["matched"]-arm["strict"]]))
+    save(out/"table6-qwen-rows.tex",outputs)
     prompt_rows=[]
     for key,label in (("published_prompt","Published"),("basic","Basic"),("traceable","Traceable"),("contract","Contract")):
         row=original["strategy"][key]
@@ -187,6 +204,9 @@ def main():
     values=[s["planned"],s["syntax"],s["planned"]-s["syntax"],s["strict"],s["syntax"]-s["strict"],s["full"],s["positive"]-s["full"]]
     n,valid,syntax,passed,failed,both,one=values
     assert s["observed"]==passed==both+one
+    planned=sum(r["listed"] for r in original["rows"])
+    detected=both*2+one
+    assert mut["attributable"]==detected and mut["executed"]==passed*2
     figure2=f'''flowchart LR
     A["{n} suites returned<br/>100% of plan"] --> B["{valid} valid · {100*valid/n:.1f}%<br/>Static sites found"]
     A --> X["{syntax} syntax error<br/>{100*syntax/n:.1f}%"]
@@ -194,11 +214,14 @@ def main():
     B --> Y["{failed} fail · {100*failed/valid:.1f}%<br/>Reference check"]
     C --> D["{both} suites · {100*both/passed:.1f}%<br/>Detected both<br/>mutants"]
     C --> E["{one} suites · {100*one/passed:.1f}%<br/>Detected one<br/>mutant"]
+    D --> F["{detected} detections<br/>{mut['executed']} executed pairs<br/>{planned} planned pairs"]
+    E --> F
+    F --> G["Strict score<br/>{detected}/{planned} = {100*detected/planned:.2f}%"]
     classDef neutral fill:#E8EEF6,stroke:#52677E,color:#1B3248;
     classDef pass fill:#E4F0E8,stroke:#588265,color:#173D28;
     classDef fail fill:#FAECE8,stroke:#A85B49,color:#722F1F;
-    class A,B neutral;
-    class C,D,E pass;
+    class A,B,F neutral;
+    class C,D,E,G pass;
     class X,Y fail;'''
     save(out/"reqtest-diagnostic-results.mmd",figure2.splitlines())
     assert figure2.strip()==(DIAGRAMS/"reqtest-diagnostic-results.mmd").read_text(encoding="utf-8-sig").strip()

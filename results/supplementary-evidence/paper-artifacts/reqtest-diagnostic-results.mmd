@@ -5,9 +5,12 @@ flowchart LR
     B --> Y["138 fail · 36.0%<br/>Reference check"]
     C --> D["228 suites · 93.1%<br/>Detected both<br/>mutants"]
     C --> E["17 suites · 6.9%<br/>Detected one<br/>mutant"]
+    D --> F["473 detections<br/>490 executed pairs<br/>768 planned pairs"]
+    E --> F
+    F --> G["Strict score<br/>473/768 = 61.59%"]
     classDef neutral fill:#E8EEF6,stroke:#52677E,color:#1B3248;
     classDef pass fill:#E4F0E8,stroke:#588265,color:#173D28;
     classDef fail fill:#FAECE8,stroke:#A85B49,color:#722F1F;
-    class A,B neutral;
-    class C,D,E pass;
+    class A,B,F neutral;
+    class C,D,E,G pass;
     class X,Y fail;

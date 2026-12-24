@@ -23,15 +23,15 @@ The [extension analysis](../extensions/README.md) supplies the paired and factor
 | --- | --- |
 | III | legacy-diagnostic-audit.json |
 | IV | extensions/analysis.json, ordered decisions on the original suites |
-| V | candidate-analysis/summary.json, limits on eligible cases and totals by model |
-| VI | extensions/analysis.json for function counts and paired prompt contrasts, plus scoring-sensitivity/summary.json for service totals |
+| V | candidate-analysis/summary.json, model totals, inspection counts and expectations with three criteria for credit |
+| VI | extensions/analysis.json for function counts and paired prompt contrasts, scoring-sensitivity/summary.json for service totals and candidate-analysis/summary.json for Qwen counts |
 | VII | extensions/analysis.json, controlled fixture experiment |
 | VIII | supplementary-evidence/cluster-sensitivity.json, eight original strict score sign flips, Holm adjustment and omission analysis |
 | S1 and S2 | raitg-four-service-comparison/analysis.json and raitg-four-service-120b/analysis.json |
 | S3 | req2test-expanded-summary.json, paired Java and PHP comparisons |
 | S4 | prospective-diagnostic/summary.json and extensions/analysis.json, original and matched cells by model and wording |
 
-The cluster_sensitivity.py command above regenerates the Table VIII inputs. Figure 1 describes the protocol. Figure 2 uses the original transition counts with percentages conditional on each parent. To regenerate the figures, download the pinned Mermaid JS asset and use a local Chromium/Chrome executable:
+The cluster_sensitivity.py command above regenerates the Table VIII inputs. Figure 1 describes the protocol. Figure 2 uses the original transition counts with percentages conditional on each parent and a final score over all planned pairs. To regenerate the figures, download the pinned Mermaid JS asset and use a local Chromium/Chrome executable:
 
 ~~~bash
 curl -L https://cdn.jsdelivr.net/npm/mermaid@11.12.2/dist/mermaid.min.js -o mermaid.min.js

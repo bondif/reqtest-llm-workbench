@@ -13,9 +13,30 @@ The published prompt requests a single function. Basic requests a suite. Each al
 | GPT-OSS pooled | 192 | 124 | 121 | 16/33 | 33 | 133.08 | 137.50 | 138.25 | 139 |
 | Qwen on new services | 32 | 16 | 9 | 22/23 | 155 | 12.68 | 15.68 | 18.04 | 25 |
 
-None of the 32 original or 15 Qwen rejected published files had an eligible node. The published minus basic gap shifts toward basic by construction once only basic can add detections and strict passes retain the same hits. No GPT-OSS model changes leaders separately. Under equally weighted pooling, both original gaps are below ten points in absolute value. For Qwen the expected leader changes between two and three. The strict Qwen pair counts are 5 both, 11 published only, 4 basic only and 12 neither. Their paired sample deviation is 0.659.
+None of the 32 original or 15 Qwen rejected published files had an eligible node. The published minus basic gap shifts toward basic by construction once only basic can add detections and strict passes retain the same hits. No GPT-OSS model changes leaders separately. Under equally weighted pooling, both original gaps are below ten points in absolute value. For Qwen the expected leader under the recorded order changes between two and three. The strict Qwen pair counts are 5 both, 11 published only, 4 basic only and 12 neither. Their paired sample deviation is 0.659.
 
 For each rejected file, use the full replay to identify n nodes with a clean reference pass and an observed assertion. Sample b = min(k,n) without replacement before seeing any fault outcomes. For a mutant with d detecting nodes, the chance of selecting at least one is 1 − C(n−d,b)/C(n,b), with impossible draws counted as zero. Empty files contribute zero. Sum over mutants and add the fixed strict total. Calculations use exact fractions before conversion to JSON numbers. The same sample can expose multiple mutants. This is expected access to recorded detections in the original order. It does not simulate subset execution, informed selection or time spent reading tests.
+
+## Sensitivity to the evidence required
+
+The published prompt stays at 16 Qwen detections. For basic, keep the nine strict detections and every eligible test in the original pool. Change only the number of qualifying detectors per mutant. The last detection row requires the selected detector to reproduce alone and the **original pair** to have been screened as direct. That classification need not apply to each test in a pair.
+
+| Basic outcome | k = 1 | k = 2 | k = 3 | k = 4 | All |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Recorded order | 12.68 | 15.68 | 18.04 | 19.77 | 25 |
+| Also reproduced alone | 12.23 | 14.91 | 17.05 | 18.64 | 24 |
+| Also reproduced alone and screened direct | 11.63 | 13.81 | 15.55 | 16.84 | 22 |
+| Eligible tests inspected | 22 | 43 | 64 | 84 | 155 |
+
+Each inspection count sums min(k,n) across rejected files, counting each test once. The original and isolated totals first exceed 16 at three. Requiring a direct classification as well moves this to four. Counts describe uniform sampling of recorded outcomes. They exclude the effort of handling accepted files and do not measure time or performance at equal effort.
+
+Across 32 calls per prompt, published produced 32 recognized test definitions, no file with multiple definitions, 17 strict passes and 16 strict detections. Basic produced 325 definitions, 31 files with multiple definitions, nine strict passes and nine strict detections. Only basic had eligible tests in rejected files. All 16 gains therefore come from the pool of 155 eligible tests.
+
+Across both experiments 50 distinct tests in rejected files detected at least one mutant. These tests made 60 test and mutant combinations in 47 credited file and mutant pairs. Of the 60 combinations, 52 reproduced, seven failed the isolated reference check and one missed the mutant. At least one original detecting test reproduced in 43 pairs and reached the same failing line in 42. A line can execute with different values. In W05 the duplicate order assertion expecting 409 reproduced. The other user's order assertion expecting 201 only exposed the fault in the full file. W05 therefore has one qualifying detector in isolation and two in the recorded order.
+
+## Model weights and repeated calls
+
+With weight w on GPT-OSS 20B and the rest on 120B, the published minus basic differences per 96 pairs are 11 − 19w under strict scoring and 7 − 29w under matching. The leading prompt changes only for 7/29 < w < 11/19. One rule ties at each boundary. Across the 128 original groups of three calls, 86 produced three distinct source digests, 30 produced two and 12 produced one. Strict scores varied in 34 groups. All calls stay in the estimates and whole intents remain the resampling unit.
 
 ## Interpreting the evidence
 
