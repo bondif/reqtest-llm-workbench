@@ -1,0 +1,35 @@
+{
+  "model": "openai/gpt-oss-20b",
+  "id": "A39",
+  "prompt_sha256": "6c2b0fe72426047d3bca4b0a66c724310bab638951697f7afef9ceed872fd424",
+  "started": "2026-12-24T10:44:42.843108+00:00",
+  "raw": "{\"label\":\"direct\",\"reason\":\"Both failing tests directly assert the 409 status for a second renewal, matching the requirement.\"}",
+  "metadata": {
+    "latency_seconds": 0.7270113999256864,
+    "usage": {
+      "queue_time": 0.016202749,
+      "prompt_tokens": 1776,
+      "prompt_time": 0.274601419,
+      "completion_tokens": 104,
+      "completion_time": 0.115587143,
+      "total_tokens": 1880,
+      "total_time": 0.390188562,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 69
+      }
+    },
+    "finish_reason": "stop",
+    "message_fields": [
+      "content",
+      "reasoning",
+      "role"
+    ],
+    "reasoning_effort": "low",
+    "json_mode": true,
+    "json_schema": false,
+    "estimated_cost_usd": 0.00033936000000000003
+  }
+}

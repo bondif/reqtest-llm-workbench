@@ -1,0 +1,35 @@
+{
+  "model": "openai/gpt-oss-120b",
+  "id": "A23",
+  "prompt_sha256": "30ce52e355d485002bd14a78f89fe35115a3aaa90a7b43b70ca9183867810195",
+  "started": "2026-12-24T10:44:23.080547+00:00",
+  "raw": "{\"label\":\"direct\",\"reason\":\"The failing assertion directly checks that the updated todo's task persisted as required.\"}",
+  "metadata": {
+    "latency_seconds": 0.4275704000610858,
+    "usage": {
+      "queue_time": 0.018646887,
+      "prompt_tokens": 1653,
+      "prompt_time": 0.033217539,
+      "completion_tokens": 71,
+      "completion_time": 0.111091764,
+      "total_tokens": 1724,
+      "total_time": 0.144309303,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 36
+      }
+    },
+    "finish_reason": "stop",
+    "message_fields": [
+      "content",
+      "reasoning",
+      "role"
+    ],
+    "reasoning_effort": "low",
+    "json_mode": true,
+    "json_schema": false,
+    "estimated_cost_usd": 0.0005959
+  }
+}

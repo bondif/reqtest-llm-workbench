@@ -1,0 +1,35 @@
+{
+  "model": "openai/gpt-oss-20b",
+  "id": "A46",
+  "prompt_sha256": "5a97357d765bdae81dc849c36e31596d43c4cce0f158f47754b98bc3b8decc1b",
+  "started": "2026-12-24T10:44:51.870403+00:00",
+  "raw": "{\"label\":\"direct\",\"reason\":\"The duplicate‑order test directly asserts the 409 status, proving the fault is detected by a direct assertion.\"}",
+  "metadata": {
+    "latency_seconds": 0.8677935999585316,
+    "usage": {
+      "queue_time": 0.015915769,
+      "prompt_tokens": 3057,
+      "prompt_time": 0.204411306,
+      "completion_tokens": 304,
+      "completion_time": 0.316834748,
+      "total_tokens": 3361,
+      "total_time": 0.521246054,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 265
+      }
+    },
+    "finish_reason": "stop",
+    "message_fields": [
+      "content",
+      "reasoning",
+      "role"
+    ],
+    "reasoning_effort": "low",
+    "json_mode": true,
+    "json_schema": false,
+    "estimated_cost_usd": 0.0006291300000000001
+  }
+}

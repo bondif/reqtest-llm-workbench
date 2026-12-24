@@ -1,0 +1,35 @@
+{
+  "model": "openai/gpt-oss-20b",
+  "id": "A23",
+  "prompt_sha256": "30ce52e355d485002bd14a78f89fe35115a3aaa90a7b43b70ca9183867810195",
+  "started": "2026-12-24T10:44:22.451434+00:00",
+  "raw": "{\"label\":\"direct\",\"reason\":\"The failing assertion directly checks that the updated task value persists in the GET response.\"}",
+  "metadata": {
+    "latency_seconds": 0.576599899912253,
+    "usage": {
+      "queue_time": 0.015791326,
+      "prompt_tokens": 1653,
+      "prompt_time": 0.127121408,
+      "completion_tokens": 91,
+      "completion_time": 0.09557253,
+      "total_tokens": 1744,
+      "total_time": 0.222693938,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 55
+      }
+    },
+    "finish_reason": "stop",
+    "message_fields": [
+      "content",
+      "reasoning",
+      "role"
+    ],
+    "reasoning_effort": "low",
+    "json_mode": true,
+    "json_schema": false,
+    "estimated_cost_usd": 0.00031377000000000005
+  }
+}

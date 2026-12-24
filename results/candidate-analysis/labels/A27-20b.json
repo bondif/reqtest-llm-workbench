@@ -1,0 +1,35 @@
+{
+  "model": "openai/gpt-oss-20b",
+  "id": "A27",
+  "prompt_sha256": "51800aabfd7e84fc283f7058227cbc475d3cc0fd136b421a53a1d5970200cdb2",
+  "started": "2026-12-24T10:44:26.697798+00:00",
+  "raw": "{\"label\":\"direct\",\"reason\":\"The test directly asserts that the missing ID appears in the error message returned by the GET request.\"}",
+  "metadata": {
+    "latency_seconds": 0.5087731000967324,
+    "usage": {
+      "queue_time": 0.016457005,
+      "prompt_tokens": 1545,
+      "prompt_time": 0.139857678,
+      "completion_tokens": 57,
+      "completion_time": 0.102894013,
+      "total_tokens": 1602,
+      "total_time": 0.242751691,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 21
+      }
+    },
+    "finish_reason": "stop",
+    "message_fields": [
+      "content",
+      "reasoning",
+      "role"
+    ],
+    "reasoning_effort": "low",
+    "json_mode": true,
+    "json_schema": false,
+    "estimated_cost_usd": 0.00028317
+  }
+}

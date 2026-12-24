@@ -1,0 +1,32 @@
+{
+  "model": "openai/gpt-oss-120b",
+  "id": "A04",
+  "prompt_sha256": "369f655a630a8fe4eb6f9d859dc5c204779bdf3f3fae41475b633bf6b3ae5404",
+  "started": "2026-12-24T10:43:52.616968+00:00",
+  "raw": "{\"label\":\"direct\",\"reason\":\"The test directly asserts that the returned tax equals the documented default 10.5, matching the requirement.\"}",
+  "metadata": {
+    "latency_seconds": 0.7796435001073405,
+    "usage": {
+      "queue_time": 0.088017739,
+      "prompt_tokens": 1422,
+      "prompt_time": 0.035672464,
+      "completion_tokens": 80,
+      "completion_time": 0.121847199,
+      "total_tokens": 1502,
+      "total_time": 0.157519663,
+      "completion_tokens_details": {
+        "reasoning_tokens": 39
+      }
+    },
+    "finish_reason": "stop",
+    "message_fields": [
+      "content",
+      "reasoning",
+      "role"
+    ],
+    "reasoning_effort": "low",
+    "json_mode": true,
+    "json_schema": false,
+    "estimated_cost_usd": 0.0005260600000000001
+  }
+}

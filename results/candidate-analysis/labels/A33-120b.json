@@ -1,0 +1,35 @@
+{
+  "model": "openai/gpt-oss-120b",
+  "id": "A33",
+  "prompt_sha256": "1cd9f3ee804b4c95f57a7adc6bfb1f26ad7cd87a48fcb05c3b0f7c2cd1e4b829",
+  "started": "2026-12-24T10:44:34.949859+00:00",
+  "raw": "{\"label\":\"direct\",\"reason\":\"The failing tests directly assert that a checkout with an invalid or missing key returns HTTP 401, which is the explicitly requested property.\"}",
+  "metadata": {
+    "latency_seconds": 0.5416192999109626,
+    "usage": {
+      "queue_time": 0.018042636,
+      "prompt_tokens": 1650,
+      "prompt_time": 0.035073604,
+      "completion_tokens": 92,
+      "completion_time": 0.153310678,
+      "total_tokens": 1742,
+      "total_time": 0.188384282,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 46
+      }
+    },
+    "finish_reason": "stop",
+    "message_fields": [
+      "content",
+      "reasoning",
+      "role"
+    ],
+    "reasoning_effort": "low",
+    "json_mode": true,
+    "json_schema": false,
+    "estimated_cost_usd": 0.00060982
+  }
+}

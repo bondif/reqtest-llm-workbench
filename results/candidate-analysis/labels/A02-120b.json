@@ -1,0 +1,32 @@
+{
+  "model": "openai/gpt-oss-120b",
+  "id": "A02",
+  "prompt_sha256": "47585be04e952d7b720fa199ede578a28978b9649507967fbe519474aa6cdaca",
+  "started": "2026-12-24T10:43:49.967983+00:00",
+  "raw": "{\"label\":\"direct\",\"reason\":\"The failing assertion directly checks that the name field remains unchanged after the PATCH, which is an explicit requirement.\"}",
+  "metadata": {
+    "latency_seconds": 0.5046548000536859,
+    "usage": {
+      "queue_time": 0.048200807,
+      "prompt_tokens": 1525,
+      "prompt_time": 0.034973853,
+      "completion_tokens": 73,
+      "completion_time": 0.105056038,
+      "total_tokens": 1598,
+      "total_time": 0.140029891,
+      "completion_tokens_details": {
+        "reasoning_tokens": 32
+      }
+    },
+    "finish_reason": "stop",
+    "message_fields": [
+      "content",
+      "reasoning",
+      "role"
+    ],
+    "reasoning_effort": "low",
+    "json_mode": true,
+    "json_schema": false,
+    "estimated_cost_usd": 0.00055508
+  }
+}

@@ -46,7 +46,7 @@ def main():
         s=legacy[study][arm]["summary"]
         table1.append(line([name,condition,s["n"],s["syntax"],f'{s["official_pass"]} / {s["strict_pass"]}',
                             f'{s["official_kills"]} / {s["assertion_kills"]}',f'{s["mean_official"]*100:.2f}'+r"\%"]))
-    save(out/"table2-legacy-rows.tex",table1)
+    save(out/"table3-legacy-rows.tex",table1)
     structural=load(RESULTS/"req2test-expanded-summary.json")
     table2=[]
     for model, comparisons in (("120B",structural["languages"]),
@@ -62,7 +62,7 @@ def main():
                 lo,hi=[v*100 for v in contrast["bootstrap_95_ci"]]
                 entries.extend([f"{a:.2f} / {b:.2f}",f"${difference:+.2f}\\ [{lo:.2f},{hi:.2f}]$"])
             table2.append(line([model,language.upper() if language=="php" else "Java",*entries]))
-    save(out/"table3-structural-rows.tex",table2)
+    save(out/"supplement3-structural-rows.tex",table2)
     table3=[]
     table4=[]
     for folder,model,score_key in (("raitg-four-service-comparison","20B","equal_service_mean_requirement_mutant_score"),
@@ -108,7 +108,18 @@ def main():
                 assert c["strict"]==detail["passes"] and abs(c["score"]-detail["score"])<1e-9
                 entries.append(f'{c["strict"]} / {c["score"]*100:.2f} / {detail["matched_score"]*100:.2f}')
             table5.append(line([model.upper(),label,*entries]))
-    save(out/"table5-prospective-rows.tex",table5)
+    save(out/"supplement4-prospective-rows.tex",table5)
+    candidates=load(RESULTS/"candidate-analysis/summary.json")
+    by_model=[]
+    for study,model,label in (("original","20b","GPT-OSS 20B"),("original","120b","GPT-OSS 120B"),
+                              ("original","pooled","GPT-OSS pooled"),("business","pooled","Qwen")):
+        arms=candidates[study][model]
+        p,b=arms["published_prompt"],arms["basic"]
+        assert p["planned"]==b["planned"] and p["candidates"]==0 and p["strict"]==p["matched"]
+        by_model.append(line([label,b["planned"],p["strict"],b["strict"],
+                              f'{b["with_candidates"]}/{b["rejected"]}',b["candidates"],
+                              *[f'{b["expected"][str(k)]:.2f}' for k in (1,2,3)],b["matched"]]))
+    save(out/"table5-candidates-rows.tex",by_model)
     prompt_rows=[]
     for key,label in (("published_prompt","Published"),("basic","Basic"),("traceable","Traceable"),("contract","Contract")):
         row=original["strategy"][key]
@@ -143,6 +154,11 @@ def main():
         factorial.append(line([key.split("-")[0].title(),"Given" if key.endswith("1") else "Absent",
                                f'{row["passes"]}/{row["n"]}', f'{row["kills"]}/{2*row["n"]}', f'{100*row["score"]:.2f}']))
     save(out/"table7-factorial-rows.tex",factorial)
+    effects=[]
+    for key,label in (("fixture","Identifier"),("detail","Detail")):
+        values=more["factorial"][key]["intents"]["fastapi_items"]
+        effects.append(line([label,*[f'{100*values[i]:+.2f}' for i in ("F1","F2","F3","F4")]]))
+    save(out/"table7-intents-rows.tex",effects)
     cluster=load(RESULTS/"supplementary-evidence/cluster-sensitivity.json")
     table6=[]
     for key,label in (

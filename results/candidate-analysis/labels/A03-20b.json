@@ -1,0 +1,32 @@
+{
+  "model": "openai/gpt-oss-20b",
+  "id": "A03",
+  "prompt_sha256": "4c74e99a88932079048bb7d077ddaf3aa923d3a8c9bacbed4a953867f28b8a02",
+  "started": "2026-12-24T10:43:50.572794+00:00",
+  "raw": "{\"label\":\"direct\",\"reason\":\"The failing test directly asserts that the tags field remains unchanged after a PATCH that omits tags, which is the target property of the requirement.\"}",
+  "metadata": {
+    "latency_seconds": 0.5993633000180125,
+    "usage": {
+      "queue_time": 0.015872715,
+      "prompt_tokens": 1455,
+      "prompt_time": 0.078444138,
+      "completion_tokens": 140,
+      "completion_time": 0.14391379,
+      "total_tokens": 1595,
+      "total_time": 0.222357928,
+      "completion_tokens_details": {
+        "reasoning_tokens": 92
+      }
+    },
+    "finish_reason": "stop",
+    "message_fields": [
+      "content",
+      "reasoning",
+      "role"
+    ],
+    "reasoning_effort": "low",
+    "json_mode": true,
+    "json_schema": false,
+    "estimated_cost_usd": 0.00029775
+  }
+}

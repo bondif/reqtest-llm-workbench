@@ -1,0 +1,35 @@
+{
+  "model": "openai/gpt-oss-20b",
+  "id": "A24",
+  "prompt_sha256": "f7ddb37e01dfdf46540c0860e762fa18435cf1eef576343d1fb42192885a2c9f",
+  "started": "2026-12-24T10:44:23.540940+00:00",
+  "raw": "{\"label\":\"direct\",\"reason\":\"Both failing tests directly assert the expected properties (404 status and absence of the id in the list).\"}",
+  "metadata": {
+    "latency_seconds": 0.5634617999894544,
+    "usage": {
+      "queue_time": 0.015621345,
+      "prompt_tokens": 1433,
+      "prompt_time": 0.071499074,
+      "completion_tokens": 84,
+      "completion_time": 0.084680355,
+      "total_tokens": 1517,
+      "total_time": 0.156179429,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 47
+      }
+    },
+    "finish_reason": "stop",
+    "message_fields": [
+      "content",
+      "reasoning",
+      "role"
+    ],
+    "reasoning_effort": "low",
+    "json_mode": true,
+    "json_schema": false,
+    "estimated_cost_usd": 0.00027385
+  }
+}

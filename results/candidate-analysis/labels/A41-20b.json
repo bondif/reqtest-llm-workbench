@@ -1,0 +1,35 @@
+{
+  "model": "openai/gpt-oss-20b",
+  "id": "A41",
+  "prompt_sha256": "c931fd6c53f6964a990219d14488ee10587214c4ccd07262c79e17466c57c160",
+  "started": "2026-12-24T10:44:45.347173+00:00",
+  "raw": "{\"label\":\"direct\",\"reason\":\"The failing test directly asserts the HTTP status code should be 201 after Sam borrows the book.\"}",
+  "metadata": {
+    "latency_seconds": 0.49432680010795593,
+    "usage": {
+      "queue_time": 0.015834448,
+      "prompt_tokens": 1400,
+      "prompt_time": 0.106284868,
+      "completion_tokens": 79,
+      "completion_time": 0.081552054,
+      "total_tokens": 1479,
+      "total_time": 0.187836922,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 39
+      }
+    },
+    "finish_reason": "stop",
+    "message_fields": [
+      "content",
+      "reasoning",
+      "role"
+    ],
+    "reasoning_effort": "low",
+    "json_mode": true,
+    "json_schema": false,
+    "estimated_cost_usd": 0.00026644000000000006
+  }
+}

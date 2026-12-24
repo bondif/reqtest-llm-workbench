@@ -34,3 +34,5 @@ results/supplementary-evidence/**/*.tmp
 
 results/extensions/**/*.lock
 results/extensions/**/*.tmp
+results/candidate-analysis/**/*.lock
+results/candidate-analysis/**/*.tmp

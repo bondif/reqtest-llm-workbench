@@ -1,0 +1,32 @@
+{
+  "model": "openai/gpt-oss-20b",
+  "id": "A01",
+  "prompt_sha256": "1f1522c9da54f42e2d9caf8c63a090299f6c97977d0e2bd0184c17c68d961f7a",
+  "started": "2026-12-24T10:43:47.388820+00:00",
+  "raw": "{\"label\":\"direct\",\"reason\":\"The failing assertion directly checks that the patched item's price equals the expected new price.\"}",
+  "metadata": {
+    "latency_seconds": 0.9359249999979511,
+    "usage": {
+      "queue_time": 0.122591604,
+      "prompt_tokens": 1587,
+      "prompt_time": 0.122598698,
+      "completion_tokens": 70,
+      "completion_time": 0.086312458,
+      "total_tokens": 1657,
+      "total_time": 0.208911156,
+      "completion_tokens_details": {
+        "reasoning_tokens": 37
+      }
+    },
+    "finish_reason": "stop",
+    "message_fields": [
+      "content",
+      "reasoning",
+      "role"
+    ],
+    "reasoning_effort": "low",
+    "json_mode": true,
+    "json_schema": false,
+    "estimated_cost_usd": 0.00029499
+  }
+}

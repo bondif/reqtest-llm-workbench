@@ -1,0 +1,35 @@
+{
+  "model": "openai/gpt-oss-120b",
+  "id": "A03",
+  "prompt_sha256": "4c74e99a88932079048bb7d077ddaf3aa923d3a8c9bacbed4a953867f28b8a02",
+  "started": "2026-12-24T10:43:51.227617+00:00",
+  "raw": "{\"label\":\"direct\",\"reason\":\"The failing test directly asserts the tags field after the PATCH, checking the property the requirement specifies.\"}",
+  "metadata": {
+    "latency_seconds": 0.5896283999318257,
+    "usage": {
+      "queue_time": 0.017912845,
+      "prompt_tokens": 1455,
+      "prompt_time": 0.029947047,
+      "completion_tokens": 95,
+      "completion_time": 0.169658298,
+      "total_tokens": 1550,
+      "total_time": 0.199605345,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 56
+      }
+    },
+    "finish_reason": "stop",
+    "message_fields": [
+      "content",
+      "reasoning",
+      "role"
+    ],
+    "reasoning_effort": "low",
+    "json_mode": true,
+    "json_schema": false,
+    "estimated_cost_usd": 0.0005476
+  }
+}

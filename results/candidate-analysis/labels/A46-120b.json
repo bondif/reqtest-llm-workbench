@@ -1,0 +1,35 @@
+{
+  "model": "openai/gpt-oss-120b",
+  "id": "A46",
+  "prompt_sha256": "5a97357d765bdae81dc849c36e31596d43c4cce0f158f47754b98bc3b8decc1b",
+  "started": "2026-12-24T10:44:52.804418+00:00",
+  "raw": "{\"label\":\"direct\",\"reason\":\"Both failing assertions directly check the HTTP status of POST requests for duplicate order handling, which is the property under test.\"}",
+  "metadata": {
+    "latency_seconds": 0.7333645999897271,
+    "usage": {
+      "queue_time": 0.019299801,
+      "prompt_tokens": 3057,
+      "prompt_time": 0.074444291,
+      "completion_tokens": 190,
+      "completion_time": 0.337850435,
+      "total_tokens": 3247,
+      "total_time": 0.412294726,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 146
+      }
+    },
+    "finish_reason": "stop",
+    "message_fields": [
+      "content",
+      "reasoning",
+      "role"
+    ],
+    "reasoning_effort": "low",
+    "json_mode": true,
+    "json_schema": false,
+    "estimated_cost_usd": 0.00114371
+  }
+}

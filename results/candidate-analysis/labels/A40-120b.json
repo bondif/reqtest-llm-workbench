@@ -1,0 +1,35 @@
+{
+  "model": "openai/gpt-oss-120b",
+  "id": "A40",
+  "prompt_sha256": "1ec2bcc1918a359f2ec781be6c776dfb0e99ed7d83e08d04d5ba6501e5c9ce34",
+  "started": "2026-12-24T10:44:44.793979+00:00",
+  "raw": "{\"label\":\"direct\",\"reason\":\"The test directly asserts that the PATCH renewal returns HTTP 409, which is the required property.\"}",
+  "metadata": {
+    "latency_seconds": 0.4968102000420913,
+    "usage": {
+      "queue_time": 0.019042071,
+      "prompt_tokens": 1614,
+      "prompt_time": 0.032619926,
+      "completion_tokens": 77,
+      "completion_time": 0.135914252,
+      "total_tokens": 1691,
+      "total_time": 0.168534178,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 37
+      }
+    },
+    "finish_reason": "stop",
+    "message_fields": [
+      "content",
+      "reasoning",
+      "role"
+    ],
+    "reasoning_effort": "low",
+    "json_mode": true,
+    "json_schema": false,
+    "estimated_cost_usd": 0.00058729
+  }
+}

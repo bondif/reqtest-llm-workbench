@@ -1,0 +1,35 @@
+{
+  "model": "openai/gpt-oss-20b",
+  "id": "A38",
+  "prompt_sha256": "6b267dce91f4ec7810f69389c7d3adb5612d321932fab1dbe8dafec8797d7a70",
+  "started": "2026-12-24T10:44:41.287058+00:00",
+  "raw": "{\"label\":\"direct\",\"reason\":\"The test directly asserts that the third concurrent checkout returns HTTP 409.\"}",
+  "metadata": {
+    "latency_seconds": 0.6253558999160305,
+    "usage": {
+      "queue_time": 0.015980695,
+      "prompt_tokens": 3248,
+      "prompt_time": 0.260655235,
+      "completion_tokens": 85,
+      "completion_time": 0.09035831,
+      "total_tokens": 3333,
+      "total_time": 0.351013545,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 51
+      }
+    },
+    "finish_reason": "stop",
+    "message_fields": [
+      "content",
+      "reasoning",
+      "role"
+    ],
+    "reasoning_effort": "low",
+    "json_mode": true,
+    "json_schema": false,
+    "estimated_cost_usd": 0.0005827600000000001
+  }
+}

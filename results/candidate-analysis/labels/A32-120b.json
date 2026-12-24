@@ -1,0 +1,35 @@
+{
+  "model": "openai/gpt-oss-120b",
+  "id": "A32",
+  "prompt_sha256": "4469c44865f0328d9b26be1833b119c8a238308496fb27abcb773fe6d0906e79",
+  "started": "2026-12-24T10:44:33.473239+00:00",
+  "raw": "{\"label\":\"direct\",\"reason\":\"The failing tests directly assert the HTTP 403 status for borrower POST /clock, which is the property violated by the fault.\"}",
+  "metadata": {
+    "latency_seconds": 0.7273971000686288,
+    "usage": {
+      "queue_time": 0.144863541,
+      "prompt_tokens": 1610,
+      "prompt_time": 0.04814454,
+      "completion_tokens": 100,
+      "completion_time": 0.161680235,
+      "total_tokens": 1710,
+      "total_time": 0.209824775,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 55
+      }
+    },
+    "finish_reason": "stop",
+    "message_fields": [
+      "content",
+      "reasoning",
+      "role"
+    ],
+    "reasoning_effort": "low",
+    "json_mode": true,
+    "json_schema": false,
+    "estimated_cost_usd": 0.0006023000000000001
+  }
+}

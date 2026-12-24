@@ -1,0 +1,35 @@
+{
+  "model": "openai/gpt-oss-20b",
+  "id": "A18",
+  "prompt_sha256": "64c90650838e63ae550f74882b2707cf8085ea70336f43f560cb909013568df2",
+  "started": "2026-12-24T10:44:15.303175+00:00",
+  "raw": "{\"label\":\"direct\",\"reason\":\"The failing assertion directly checks that the returned task equals the updated value \\\"Review budget\\\".\"}",
+  "metadata": {
+    "latency_seconds": 0.6183994000311941,
+    "usage": {
+      "queue_time": 0.015283461,
+      "prompt_tokens": 1132,
+      "prompt_time": 0.116472297,
+      "completion_tokens": 89,
+      "completion_time": 0.09240151,
+      "total_tokens": 1221,
+      "total_time": 0.208873807,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 54
+      }
+    },
+    "finish_reason": "stop",
+    "message_fields": [
+      "content",
+      "reasoning",
+      "role"
+    ],
+    "reasoning_effort": "low",
+    "json_mode": true,
+    "json_schema": false,
+    "estimated_cost_usd": 0.00022448000000000002
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "model": "openai/gpt-oss-20b",
+  "id": "A43",
+  "prompt_sha256": "f4ed1683f607ec386c7288e87c87b15d0f7774f269aba9c50eff5b35defcdce3",
+  "started": "2026-12-24T10:44:47.865952+00:00",
+  "raw": "{\"label\":\"direct\",\"reason\":\"The failing test directly asserts that a POST without an X-Key header must return HTTP 401, matching the requirement.\"}",
+  "metadata": {
+    "latency_seconds": 0.9719469000119716,
+    "usage": {
+      "queue_time": 0.01623085,
+      "prompt_tokens": 1790,
+      "prompt_time": 0.08214661,
+      "completion_tokens": 94,
+      "completion_time": 0.582301547,
+      "total_tokens": 1884,
+      "total_time": 0.664448157,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 54
+      }
+    },
+    "finish_reason": "stop",
+    "message_fields": [
+      "content",
+      "reasoning",
+      "role"
+    ],
+    "reasoning_effort": "low",
+    "json_mode": true,
+    "json_schema": false,
+    "estimated_cost_usd": 0.00033814
+  }
+}

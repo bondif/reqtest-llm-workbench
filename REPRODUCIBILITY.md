@@ -4,6 +4,15 @@ The saved reports below can be inspected without an API key. Repeating model gen
 
 The cross study synthesis is in [`results/evidence-analysis.md`](results/evidence-analysis.md), with [machine readable values](results/evidence-matrix.json) and a [rebuild script](evaluation/build_evidence_matrix.py). Run `python evaluation/build_evidence_matrix.py --check` to verify the matrix against saved input hashes without model inference.
 
+## Candidate limits and model contrasts
+
+The [candidate analysis](results/candidate-analysis/README.md) reconstructs Table V, the paired Qwen counts and the evidence for each of the 47 additional detections. Run from this directory without credentials.
+
+~~~bash
+python evaluation/prospective/candidate_limits.py --out results/candidate-analysis
+python evaluation/prospective/verify_artifacts.py --out results/candidate-analysis --check
+~~~
+
 ## Scoring by service and isolated replay
 
 The [scoring sensitivity archive](results/scoring-sensitivity/README.md) covers the second panel of Table 6, the joint bootstrap, intent omission, the T4 wording breakdown and fresh service checks of additional detections. Run the following without inference.
@@ -17,9 +26,9 @@ python evaluation/prospective/verify_artifacts.py --out results/scoring-sensitiv
 
 The original evidence releases e7a060b and 2b45e24 were checked from a fresh public HTTPS clone on 2026-12-23 under Python 3.13.14. The prospective manifest verified 879 files, the legacy audit and cross-study matrix rebuilt, and 114 tests passed with 6 upstream-dependent skips.
 
-The [supplementary evidence guide](results/supplementary-evidence/README.md) records the exact regeneration commands for numerical Tables II–VIII and Figures 1 and 2, the clustered sign-flip and mixed-effects sensitivity analysis, per-test gating replay, independent automated Groq audit checks, and verification of the original Req2Test held-out identities. The additional revision manifest is verified by python evaluation/prospective/verify_artifacts.py --out results/supplementary-evidence --check.
+The [supplementary evidence guide](results/supplementary-evidence/README.md) records the exact regeneration commands for numerical Tables III–VIII and Figures 1 and 2, the clustered sign-flip and mixed-effects sensitivity analysis, per-test gating replay, independent automated Groq audit checks, and verification of the original Req2Test held-out identities. The additional revision manifest is verified by python evaluation/prospective/verify_artifacts.py --out results/supplementary-evidence --check.
 
-Run `python evaluation/rebuild_paper_artifacts.py --out results/paper-artifacts` to regenerate the numerical rows of Tables II–VIII, both supplemental RAITG summaries and both Mermaid sources. Table I is a qualitative comparison of the cited protocols. Table VIII uses the cluster analysis rebuilt by `python evaluation/prospective/cluster_sensitivity.py --parent results/prospective-diagnostic --out results/supplementary-evidence`. The guide specifies the archived inputs to each table and the separate PNG rendering command.
+Run `python evaluation/rebuild_paper_artifacts.py --out results/paper-artifacts` to regenerate the numerical rows of Tables III–VIII, the four supplemental tables and both Mermaid sources. Table I is a qualitative comparison of the cited protocols. Table II specifies reference decisions for example pytest outcomes. Table VIII uses the cluster analysis rebuilt by `python evaluation/prospective/cluster_sensitivity.py --parent results/prospective-diagnostic --out results/supplementary-evidence`. The guide specifies the archived inputs to each table and the separate PNG rendering command.
 
 ## Scoring and stateful API extensions
 

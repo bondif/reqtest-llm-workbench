@@ -1,0 +1,35 @@
+{
+  "model": "openai/gpt-oss-20b",
+  "id": "A36",
+  "prompt_sha256": "a631b12c5d445dcba70cc842cd85ef860e02bcec340b22b2a7b47e382c63685c",
+  "started": "2026-12-24T10:44:38.230481+00:00",
+  "raw": "{\"label\":\"direct\",\"reason\":\"The test directly asserts that a checkout of a non‑catalog book returns HTTP 404, so the failure is a direct assertion.\"}",
+  "metadata": {
+    "latency_seconds": 0.8831537000369281,
+    "usage": {
+      "queue_time": 0.016201078,
+      "prompt_tokens": 2419,
+      "prompt_time": 0.216755662,
+      "completion_tokens": 91,
+      "completion_time": 0.094201207,
+      "total_tokens": 2510,
+      "total_time": 0.310956869,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 48
+      }
+    },
+    "finish_reason": "stop",
+    "message_fields": [
+      "content",
+      "reasoning",
+      "role"
+    ],
+    "reasoning_effort": "low",
+    "json_mode": true,
+    "json_schema": false,
+    "estimated_cost_usd": 0.00044399
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "model": "openai/gpt-oss-120b",
+  "id": "A41",
+  "prompt_sha256": "c931fd6c53f6964a990219d14488ee10587214c4ccd07262c79e17466c57c160",
+  "started": "2026-12-24T10:44:45.892661+00:00",
+  "raw": "{\"label\":\"direct\",\"reason\":\"The failing assertion directly checks the POST response status (201) for Sam's borrow, which is impacted by the faulty DELETE not returning the book.\"}",
+  "metadata": {
+    "latency_seconds": 0.5447343999985605,
+    "usage": {
+      "queue_time": 0.018188171,
+      "prompt_tokens": 1400,
+      "prompt_time": 0.030983382,
+      "completion_tokens": 113,
+      "completion_time": 0.177526501,
+      "total_tokens": 1513,
+      "total_time": 0.208509883,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 64
+      }
+    },
+    "finish_reason": "stop",
+    "message_fields": [
+      "content",
+      "reasoning",
+      "role"
+    ],
+    "reasoning_effort": "low",
+    "json_mode": true,
+    "json_schema": false,
+    "estimated_cost_usd": 0.00054223
+  }
+}

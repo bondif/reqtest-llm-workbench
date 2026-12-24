@@ -1,0 +1,35 @@
+{
+  "model": "openai/gpt-oss-20b",
+  "id": "A22",
+  "prompt_sha256": "57bcac9278f5b26a94f55dbe785f838e139ad0b2786ba8bb3ebfd3fb04459119",
+  "started": "2026-12-24T10:44:20.975592+00:00",
+  "raw": "{\"label\":\"direct\",\"reason\":\"The failing assertion directly checks that the updated todo’s task field equals the new task.\"}",
+  "metadata": {
+    "latency_seconds": 0.8407722000265494,
+    "usage": {
+      "queue_time": 0.015906393,
+      "prompt_tokens": 1667,
+      "prompt_time": 0.269146603,
+      "completion_tokens": 69,
+      "completion_time": 0.198287488,
+      "total_tokens": 1736,
+      "total_time": 0.467434091,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 32
+      }
+    },
+    "finish_reason": "stop",
+    "message_fields": [
+      "content",
+      "reasoning",
+      "role"
+    ],
+    "reasoning_effort": "low",
+    "json_mode": true,
+    "json_schema": false,
+    "estimated_cost_usd": 0.00030823
+  }
+}

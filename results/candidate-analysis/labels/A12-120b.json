@@ -1,0 +1,32 @@
+{
+  "model": "openai/gpt-oss-120b",
+  "id": "A12",
+  "prompt_sha256": "c37792768170c8c9423d475321225c39978500553910d70438916f02bfe5feb1",
+  "started": "2026-12-24T10:44:06.628763+00:00",
+  "raw": "{\"label\":\"direct\",\"reason\":\"The failing test directly asserts the tax field equals the documented default (10.5), which is the property altered by the fault.\"}",
+  "metadata": {
+    "latency_seconds": 0.8451516999630257,
+    "usage": {
+      "queue_time": 0.123742851,
+      "prompt_tokens": 1532,
+      "prompt_time": 0.053620847,
+      "completion_tokens": 91,
+      "completion_time": 0.143849501,
+      "total_tokens": 1623,
+      "total_time": 0.197470348,
+      "completion_tokens_details": {
+        "reasoning_tokens": 45
+      }
+    },
+    "finish_reason": "stop",
+    "message_fields": [
+      "content",
+      "reasoning",
+      "role"
+    ],
+    "reasoning_effort": "low",
+    "json_mode": true,
+    "json_schema": false,
+    "estimated_cost_usd": 0.0005701699999999999
+  }
+}

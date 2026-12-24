@@ -1,0 +1,35 @@
+{
+  "model": "openai/gpt-oss-20b",
+  "id": "A26",
+  "prompt_sha256": "3c70339be05293f750daf5918894bf7fbf049f457ecdd428b0331b8bc84803b5",
+  "started": "2026-12-24T10:44:25.643711+00:00",
+  "raw": "{\"label\":\"direct\",\"reason\":\"The failing test directly asserts that the response status code equals 404, which is the property specified in the requirement.\"}",
+  "metadata": {
+    "latency_seconds": 0.4484972999198362,
+    "usage": {
+      "queue_time": 0.017198879,
+      "prompt_tokens": 1546,
+      "prompt_time": 0.093504152,
+      "completion_tokens": 90,
+      "completion_time": 0.092927365,
+      "total_tokens": 1636,
+      "total_time": 0.186431517,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 50
+      }
+    },
+    "finish_reason": "stop",
+    "message_fields": [
+      "content",
+      "reasoning",
+      "role"
+    ],
+    "reasoning_effort": "low",
+    "json_mode": true,
+    "json_schema": false,
+    "estimated_cost_usd": 0.00029521999999999996
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "model": "openai/gpt-oss-120b",
+  "id": "A10",
+  "prompt_sha256": "24332c692eac61b95314e8c804dbf632f490bfe394fdad28a94c123d4e5acc9c",
+  "started": "2026-12-24T10:44:03.626233+00:00",
+  "raw": "{\"label\":\"direct\",\"reason\":\"The failing test directly asserts the tax field equals the required default value\"}",
+  "metadata": {
+    "latency_seconds": 0.5421754000708461,
+    "usage": {
+      "queue_time": 0.018473127,
+      "prompt_tokens": 1773,
+      "prompt_time": 0.041592039,
+      "completion_tokens": 75,
+      "completion_time": 0.111547272,
+      "total_tokens": 1848,
+      "total_time": 0.153139311,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 42
+      }
+    },
+    "finish_reason": "stop",
+    "message_fields": [
+      "content",
+      "reasoning",
+      "role"
+    ],
+    "reasoning_effort": "low",
+    "json_mode": true,
+    "json_schema": false,
+    "estimated_cost_usd": 0.00063834
+  }
+}

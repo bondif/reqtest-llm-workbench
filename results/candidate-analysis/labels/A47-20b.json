@@ -1,0 +1,35 @@
+{
+  "model": "openai/gpt-oss-20b",
+  "id": "A47",
+  "prompt_sha256": "1c76868a35795564a9359e68c8eb8385f071418afb5c529cece8dd487bda2e4d",
+  "started": "2026-12-24T10:44:53.578244+00:00",
+  "raw": "{\"label\":\"direct\",\"reason\":\"The test directly asserts that the second shipment returns HTTP 409.\"}",
+  "metadata": {
+    "latency_seconds": 1.699592599994503,
+    "usage": {
+      "queue_time": 0.015378421,
+      "prompt_tokens": 1984,
+      "prompt_time": 1.273925821,
+      "completion_tokens": 83,
+      "completion_time": 0.091120217,
+      "total_tokens": 2067,
+      "total_time": 1.365046038,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 50
+      }
+    },
+    "finish_reason": "stop",
+    "message_fields": [
+      "content",
+      "reasoning",
+      "role"
+    ],
+    "reasoning_effort": "low",
+    "json_mode": true,
+    "json_schema": false,
+    "estimated_cost_usd": 0.00036716
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "model": "openai/gpt-oss-20b",
+  "id": "A45",
+  "prompt_sha256": "b2426d5041777746064a5cfe981decd04eafe199767f1e7345addd1c6ede9549",
+  "started": "2026-12-24T10:44:50.509303+00:00",
+  "raw": "{\"label\":\"direct\",\"reason\":\"The test directly asserts that a GET on an unknown SKU returns HTTP 404.\"}",
+  "metadata": {
+    "latency_seconds": 0.679103400092572,
+    "usage": {
+      "queue_time": 0.016981991,
+      "prompt_tokens": 1733,
+      "prompt_time": 0.08086595,
+      "completion_tokens": 113,
+      "completion_time": 0.118077885,
+      "total_tokens": 1846,
+      "total_time": 0.198943835,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 77
+      }
+    },
+    "finish_reason": "stop",
+    "message_fields": [
+      "content",
+      "reasoning",
+      "role"
+    ],
+    "reasoning_effort": "low",
+    "json_mode": true,
+    "json_schema": false,
+    "estimated_cost_usd": 0.00033529
+  }
+}

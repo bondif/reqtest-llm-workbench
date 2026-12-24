@@ -1,0 +1,35 @@
+{
+  "model": "openai/gpt-oss-20b",
+  "id": "A40",
+  "prompt_sha256": "1ec2bcc1918a359f2ec781be6c776dfb0e99ed7d83e08d04d5ba6501e5c9ce34",
+  "started": "2026-12-24T10:44:44.202156+00:00",
+  "raw": "{\"label\":\"direct\",\"reason\":\"The test directly asserts the expected 409 status code for an overdue renewal.\"}",
+  "metadata": {
+    "latency_seconds": 0.5442654000362381,
+    "usage": {
+      "queue_time": 0.015753369,
+      "prompt_tokens": 1614,
+      "prompt_time": 0.164632571,
+      "completion_tokens": 74,
+      "completion_time": 0.075992688,
+      "total_tokens": 1688,
+      "total_time": 0.240625259,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 39
+      }
+    },
+    "finish_reason": "stop",
+    "message_fields": [
+      "content",
+      "reasoning",
+      "role"
+    ],
+    "reasoning_effort": "low",
+    "json_mode": true,
+    "json_schema": false,
+    "estimated_cost_usd": 0.00030102
+  }
+}

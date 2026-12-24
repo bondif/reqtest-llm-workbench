@@ -1,0 +1,32 @@
+{
+  "model": "openai/gpt-oss-20b",
+  "id": "A10",
+  "prompt_sha256": "24332c692eac61b95314e8c804dbf632f490bfe394fdad28a94c123d4e5acc9c",
+  "started": "2026-12-24T10:44:02.927194+00:00",
+  "raw": "{\"label\":\"direct\",\"reason\":\"The failing test directly asserts that the returned tax equals the documented default 10.5.\"}",
+  "metadata": {
+    "latency_seconds": 0.6130826000589877,
+    "usage": {
+      "queue_time": 0.016736558,
+      "prompt_tokens": 1773,
+      "prompt_time": 0.097681576,
+      "completion_tokens": 99,
+      "completion_time": 0.105764564,
+      "total_tokens": 1872,
+      "total_time": 0.20344614,
+      "completion_tokens_details": {
+        "reasoning_tokens": 64
+      }
+    },
+    "finish_reason": "stop",
+    "message_fields": [
+      "content",
+      "reasoning",
+      "role"
+    ],
+    "reasoning_effort": "low",
+    "json_mode": true,
+    "json_schema": false,
+    "estimated_cost_usd": 0.00033705000000000003
+  }
+}

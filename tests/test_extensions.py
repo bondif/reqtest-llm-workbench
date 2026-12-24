@@ -68,3 +68,31 @@ def test_joint_reversal_frequencies_and_isolated_replay(tmp_path):
     assert data["original"]["services"]["flaskrestx_todos"]["gap_counts"][1] == 0
     assert {i for i, (x, y) in data["original"]["omitted_gap_points"].items() if x < 0 and y < 0} == {"F4", "T2"}
     assert data["message_probe"] == {"precise": {"total":22, "detected":5}, "vague": {"total":17, "detected":6}}
+
+
+def test_candidate_analysis_rebuild(tmp_path):
+    folder = ROOT / "results/candidate-analysis"
+    subprocess.run([sys.executable, str(ROOT/"evaluation/prospective/candidate_limits.py"),
+                    "--out", str(tmp_path)], check=True, cwd=ROOT)
+    for name in ("summary.json", "pairs.csv"):
+        assert (tmp_path/name).read_bytes() == (folder/name).read_bytes()
+    data = json.loads((tmp_path/"summary.json").read_text())
+    for study, n, hits in (("original", 33, 139), ("business", 155, 25)):
+        arms = data[study]["pooled"]
+        assert arms["published_prompt"]["candidates"] == 0
+        assert arms["basic"]["candidates"] == n and arms["basic"]["matched"] == hits
+        for arm in arms.values():
+            curve = list(arm["expected"].values())
+            assert sorted(curve) == curve and curve[0] == arm["strict"] and curve[-1] == arm["matched"]
+    assert all(len(arm["distinct"]) == 16 for arm in data["original"]["pooled"].values())
+    assert data["audit"]["probe"] == {"survived": 3}
+    assert data["audit"]["business"]["screen"] == {"direct": 14, "indirect": 2}
+    assert data["audit"]["original"]["screen"] == {"direct": 27, "indirect": 1, "ambiguous": 3}
+
+
+def test_uniform_selection_boundaries(monkeypatch):
+    monkeypatch.syspath_prepend(str(ROOT / "evaluation/prospective"))
+    from candidate_limits import credit
+    assert credit(0, 0, 4) == credit(3, 0, 1) == credit(3, 1, 0) == 0
+    assert credit(3, 2, 2) == credit(3, 1, 4) == 1
+    assert 6 * credit(4, 2, 2) == 5

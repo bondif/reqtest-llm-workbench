@@ -1,0 +1,35 @@
+{
+  "model": "openai/gpt-oss-120b",
+  "id": "A43",
+  "prompt_sha256": "f4ed1683f607ec386c7288e87c87b15d0f7774f269aba9c50eff5b35defcdce3",
+  "started": "2026-12-24T10:44:48.888937+00:00",
+  "raw": "{\"label\":\"direct\",\"reason\":\"The failing test directly asserts the HTTP status code of a reservation request without a key, which is the required 401 behavior.\"}",
+  "metadata": {
+    "latency_seconds": 0.47519919998012483,
+    "usage": {
+      "queue_time": 0.018514833,
+      "prompt_tokens": 1790,
+      "prompt_time": 0.041743696,
+      "completion_tokens": 87,
+      "completion_time": 0.146404802,
+      "total_tokens": 1877,
+      "total_time": 0.188148498,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 42
+      }
+    },
+    "finish_reason": "stop",
+    "message_fields": [
+      "content",
+      "reasoning",
+      "role"
+    ],
+    "reasoning_effort": "low",
+    "json_mode": true,
+    "json_schema": false,
+    "estimated_cost_usd": 0.00065247
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "model": "openai/gpt-oss-20b",
+  "id": "A09",
+  "prompt_sha256": "7a219d2a939e6d37680d04d4dfac9e0c4c588a93280fea1fb4ec9b49b5b4ada5",
+  "started": "2026-12-24T10:44:01.457578+00:00",
+  "raw": "{\"label\":\"direct\",\"reason\":\"The failing assertion directly checks that the 'tags' field equals the empty list, matching the requirement.\"}",
+  "metadata": {
+    "latency_seconds": 0.706793799996376,
+    "usage": {
+      "queue_time": 0.018054369,
+      "prompt_tokens": 1432,
+      "prompt_time": 0.086926984,
+      "completion_tokens": 108,
+      "completion_time": 0.110875964,
+      "total_tokens": 1540,
+      "total_time": 0.197802948,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 68
+      }
+    },
+    "finish_reason": "stop",
+    "message_fields": [
+      "content",
+      "reasoning",
+      "role"
+    ],
+    "reasoning_effort": "low",
+    "json_mode": true,
+    "json_schema": false,
+    "estimated_cost_usd": 0.0002823200000000001
+  }
+}

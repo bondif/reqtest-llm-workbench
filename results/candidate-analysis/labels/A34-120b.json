@@ -1,0 +1,35 @@
+{
+  "model": "openai/gpt-oss-120b",
+  "id": "A34",
+  "prompt_sha256": "afa98f81d140f3e36903e6362c984215d5d1c4e6acb8e61a46040531083f5ce9",
+  "started": "2026-12-24T10:44:36.185721+00:00",
+  "raw": "{\"label\":\"direct\",\"reason\":\"Both failing tests directly assert that the response status code must be 404 for renew/return before checkout, making the fault a direct assertion failure.\"}",
+  "metadata": {
+    "latency_seconds": 0.507284100051038,
+    "usage": {
+      "queue_time": 0.018816431,
+      "prompt_tokens": 2340,
+      "prompt_time": 0.054261904,
+      "completion_tokens": 88,
+      "completion_time": 0.15141047,
+      "total_tokens": 2428,
+      "total_time": 0.205672374,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 39
+      }
+    },
+    "finish_reason": "stop",
+    "message_fields": [
+      "content",
+      "reasoning",
+      "role"
+    ],
+    "reasoning_effort": "low",
+    "json_mode": true,
+    "json_schema": false,
+    "estimated_cost_usd": 0.0008346800000000001
+  }
+}

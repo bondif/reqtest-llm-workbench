@@ -1,0 +1,32 @@
+{
+  "model": "openai/gpt-oss-20b",
+  "id": "A11",
+  "prompt_sha256": "b1a0f9245c24f2bada2d7bf06a4c3080223e7dfcf61b7619798724e6e7a88594",
+  "started": "2026-12-24T10:44:04.267780+00:00",
+  "raw": "{\"label\":\"direct\",\"reason\":\"The failing test directly asserts that the returned tags list equals the expected default []\"}",
+  "metadata": {
+    "latency_seconds": 0.5700303999474272,
+    "usage": {
+      "queue_time": 0.016302581,
+      "prompt_tokens": 1781,
+      "prompt_time": 0.101900401,
+      "completion_tokens": 68,
+      "completion_time": 0.075198143,
+      "total_tokens": 1849,
+      "total_time": 0.177098544,
+      "completion_tokens_details": {
+        "reasoning_tokens": 36
+      }
+    },
+    "finish_reason": "stop",
+    "message_fields": [
+      "content",
+      "reasoning",
+      "role"
+    ],
+    "reasoning_effort": "low",
+    "json_mode": true,
+    "json_schema": false,
+    "estimated_cost_usd": 0.00032725000000000007
+  }
+}

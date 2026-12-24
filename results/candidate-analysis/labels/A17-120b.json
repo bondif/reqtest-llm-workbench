@@ -1,0 +1,35 @@
+{
+  "model": "openai/gpt-oss-120b",
+  "id": "A17",
+  "prompt_sha256": "0c4b7d38d0f731e7be2068de6f28fc76b6aa60fdbc02042c4db2ad54464b302a",
+  "started": "2026-12-24T10:44:14.598430+00:00",
+  "raw": "{\"label\":\"direct\",\"reason\":\"The failing test directly asserts that GET /todos/todo1 returns the updated task, which is the explicit property required.\"}",
+  "metadata": {
+    "latency_seconds": 0.6604306000517681,
+    "usage": {
+      "queue_time": 0.018346217,
+      "prompt_tokens": 1530,
+      "prompt_time": 0.031110429,
+      "completion_tokens": 87,
+      "completion_time": 0.139018889,
+      "total_tokens": 1617,
+      "total_time": 0.170129318,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 42
+      }
+    },
+    "finish_reason": "stop",
+    "message_fields": [
+      "content",
+      "reasoning",
+      "role"
+    ],
+    "reasoning_effort": "low",
+    "json_mode": true,
+    "json_schema": false,
+    "estimated_cost_usd": 0.00056667
+  }
+}

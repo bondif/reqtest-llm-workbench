@@ -1,0 +1,35 @@
+{
+  "model": "openai/gpt-oss-120b",
+  "id": "A39",
+  "prompt_sha256": "6c2b0fe72426047d3bca4b0a66c724310bab638951697f7afef9ceed872fd424",
+  "started": "2026-12-24T10:44:43.637195+00:00",
+  "raw": "{\"label\":\"direct\",\"reason\":\"The failing tests directly assert that a second renewal returns HTTP 409, which is the property altered by the fault.\"}",
+  "metadata": {
+    "latency_seconds": 0.5026845000684261,
+    "usage": {
+      "queue_time": 0.017680267,
+      "prompt_tokens": 1776,
+      "prompt_time": 0.038022666,
+      "completion_tokens": 99,
+      "completion_time": 0.164590358,
+      "total_tokens": 1875,
+      "total_time": 0.202613024,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 56
+      }
+    },
+    "finish_reason": "stop",
+    "message_fields": [
+      "content",
+      "reasoning",
+      "role"
+    ],
+    "reasoning_effort": "low",
+    "json_mode": true,
+    "json_schema": false,
+    "estimated_cost_usd": 0.00065637
+  }
+}

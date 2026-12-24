@@ -6,6 +6,8 @@ The software supports research on diagnostic evaluation of generated requirement
 
 ## Comparison by scoring rule
 
+The [candidate analysis](results/candidate-analysis/README.md) separates model choice from pooled results and shows how limiting inspection of rejected files affects the expected number of detections. It includes the failing assertions, isolation outcomes and automatic checks for 47 additional pairs.
+
 The [service comparisons and isolated replay](results/scoring-sensitivity/README.md) show how prompt ordering varies by service and which additional detections survive a fresh start. The [extended evidence](results/extensions/README.md) shows how accepting a complete suite or crediting passing tests within it changes prompt comparisons. It includes a controlled fixture experiment, 32 additional requirements on two stateful services with Qwen, an extra message field fault and a file level RAITG audit. Use the [reproduction map](REPRODUCIBILITY.md) for offline analysis.
 
 ## Diagnostic evaluation

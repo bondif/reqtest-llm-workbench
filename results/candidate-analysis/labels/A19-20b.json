@@ -1,0 +1,35 @@
+{
+  "model": "openai/gpt-oss-20b",
+  "id": "A19",
+  "prompt_sha256": "0be0d4a4aacc833743d1113d3a91d884f4e14d93d7afca3b46a3ca8e808ade2b",
+  "started": "2026-12-24T10:44:16.847363+00:00",
+  "raw": "{\"label\":\"direct\",\"reason\":\"The failing assertion directly checks the updated task field of the specific todo.\"}",
+  "metadata": {
+    "latency_seconds": 0.668269700021483,
+    "usage": {
+      "queue_time": 0.017975193,
+      "prompt_tokens": 1555,
+      "prompt_time": 0.081828667,
+      "completion_tokens": 67,
+      "completion_time": 0.071643947,
+      "total_tokens": 1622,
+      "total_time": 0.153472614,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 33
+      }
+    },
+    "finish_reason": "stop",
+    "message_fields": [
+      "content",
+      "reasoning",
+      "role"
+    ],
+    "reasoning_effort": "low",
+    "json_mode": true,
+    "json_schema": false,
+    "estimated_cost_usd": 0.00028847000000000003
+  }
+}

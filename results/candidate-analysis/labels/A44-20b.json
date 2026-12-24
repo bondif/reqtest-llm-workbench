@@ -1,0 +1,35 @@
+{
+  "model": "openai/gpt-oss-20b",
+  "id": "A44",
+  "prompt_sha256": "eb16ba5895f0022bd99ea0d63a24f6e23ee277459cab99b445372b48265f4ae3",
+  "started": "2026-12-24T10:44:49.402791+00:00",
+  "raw": "{\"label\":\"direct\",\"reason\":\"The test directly asserts that a GET on a non‑existent order returns HTTP 404 as required.\"}",
+  "metadata": {
+    "latency_seconds": 0.5159606001107022,
+    "usage": {
+      "queue_time": 0.01577476,
+      "prompt_tokens": 1314,
+      "prompt_time": 0.066295883,
+      "completion_tokens": 104,
+      "completion_time": 0.164512396,
+      "total_tokens": 1418,
+      "total_time": 0.230808279,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 64
+      }
+    },
+    "finish_reason": "stop",
+    "message_fields": [
+      "content",
+      "reasoning",
+      "role"
+    ],
+    "reasoning_effort": "low",
+    "json_mode": true,
+    "json_schema": false,
+    "estimated_cost_usd": 0.00026082000000000004
+  }
+}

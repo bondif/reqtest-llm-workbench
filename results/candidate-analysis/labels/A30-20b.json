@@ -1,0 +1,35 @@
+{
+  "model": "openai/gpt-oss-20b",
+  "id": "A30",
+  "prompt_sha256": "cc3188d5ce9cd1da91ac1aef19578179b0ab64607de4497bdf2b9a080cbea949",
+  "started": "2026-12-24T10:44:30.446837+00:00",
+  "raw": "{\"label\":\"direct\",\"reason\":\"The test directly asserts the HTTP status code should be 404 for a missing todo.\"}",
+  "metadata": {
+    "latency_seconds": 0.4648776000831276,
+    "usage": {
+      "queue_time": 0.015259544,
+      "prompt_tokens": 1560,
+      "prompt_time": 0.097377528,
+      "completion_tokens": 52,
+      "completion_time": 0.05683873,
+      "total_tokens": 1612,
+      "total_time": 0.154216258,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 15
+      }
+    },
+    "finish_reason": "stop",
+    "message_fields": [
+      "content",
+      "reasoning",
+      "role"
+    ],
+    "reasoning_effort": "low",
+    "json_mode": true,
+    "json_schema": false,
+    "estimated_cost_usd": 0.00028392000000000006
+  }
+}

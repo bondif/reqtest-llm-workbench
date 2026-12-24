@@ -1,0 +1,35 @@
+{
+  "model": "openai/gpt-oss-120b",
+  "id": "A44",
+  "prompt_sha256": "eb16ba5895f0022bd99ea0d63a24f6e23ee277459cab99b445372b48265f4ae3",
+  "started": "2026-12-24T10:44:49.965130+00:00",
+  "raw": "{\"label\":\"direct\",\"reason\":\"The failing test directly checks the HTTP status code of the GET unknown order, which should be 404 but is 500 due to the fault.\"}",
+  "metadata": {
+    "latency_seconds": 0.480897199944593,
+    "usage": {
+      "queue_time": 0.018547703,
+      "prompt_tokens": 1314,
+      "prompt_time": 0.025762356,
+      "completion_tokens": 103,
+      "completion_time": 0.162627566,
+      "total_tokens": 1417,
+      "total_time": 0.188389922,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 54
+      }
+    },
+    "finish_reason": "stop",
+    "message_fields": [
+      "content",
+      "reasoning",
+      "role"
+    ],
+    "reasoning_effort": "low",
+    "json_mode": true,
+    "json_schema": false,
+    "estimated_cost_usd": 0.00050675
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "model": "openai/gpt-oss-120b",
+  "id": "A35",
+  "prompt_sha256": "8aea2d2c5aeb4b59cafa972e11b7db5e21cd6ebbea97de0f2d19f72bb3d86003",
+  "started": "2026-12-24T10:44:37.422103+00:00",
+  "raw": "{\"label\":\"direct\",\"reason\":\"The failing tests directly assert the HTTP status of the DELETE operation, which should enforce the 403 rule, so the fault causes a direct assertion failure.\"}",
+  "metadata": {
+    "latency_seconds": 0.661416899994947,
+    "usage": {
+      "queue_time": 0.018572813,
+      "prompt_tokens": 1850,
+      "prompt_time": 0.038816496,
+      "completion_tokens": 156,
+      "completion_time": 0.267865659,
+      "total_tokens": 2006,
+      "total_time": 0.306682155,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 105
+      }
+    },
+    "finish_reason": "stop",
+    "message_fields": [
+      "content",
+      "reasoning",
+      "role"
+    ],
+    "reasoning_effort": "low",
+    "json_mode": true,
+    "json_schema": false,
+    "estimated_cost_usd": 0.00072126
+  }
+}

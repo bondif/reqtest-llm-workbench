@@ -1,0 +1,35 @@
+{
+  "model": "openai/gpt-oss-20b",
+  "id": "A33",
+  "prompt_sha256": "1cd9f3ee804b4c95f57a7adc6bfb1f26ad7cd87a48fcb05c3b0f7c2cd1e4b829",
+  "started": "2026-12-24T10:44:34.269734+00:00",
+  "raw": "{\"label\":\"direct\",\"reason\":\"The failing tests directly assert the HTTP status code for the checkout operation with invalid or missing keys.\"}",
+  "metadata": {
+    "latency_seconds": 0.6273007000563666,
+    "usage": {
+      "queue_time": 0.015761374,
+      "prompt_tokens": 1650,
+      "prompt_time": 0.133763642,
+      "completion_tokens": 58,
+      "completion_time": 0.06051217,
+      "total_tokens": 1708,
+      "total_time": 0.194275812,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 19
+      }
+    },
+    "finish_reason": "stop",
+    "message_fields": [
+      "content",
+      "reasoning",
+      "role"
+    ],
+    "reasoning_effort": "low",
+    "json_mode": true,
+    "json_schema": false,
+    "estimated_cost_usd": 0.00030138
+  }
+}

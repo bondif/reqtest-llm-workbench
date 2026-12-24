@@ -1,0 +1,35 @@
+{
+  "model": "openai/gpt-oss-20b",
+  "id": "A29",
+  "prompt_sha256": "34b7699269abbd26c853bb1476c1757f30305f769e9123b97ede67aeaeef9bd7",
+  "started": "2026-12-24T10:44:29.399738+00:00",
+  "raw": "{\"label\":\"direct\",\"reason\":\"The failing test directly asserts that the missing todo identifier appears in the error payload of the GET response.\"}",
+  "metadata": {
+    "latency_seconds": 0.5177415999351069,
+    "usage": {
+      "queue_time": 0.015955774,
+      "prompt_tokens": 1876,
+      "prompt_time": 0.120046061,
+      "completion_tokens": 87,
+      "completion_time": 0.117985839,
+      "total_tokens": 1963,
+      "total_time": 0.2380319,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 50
+      }
+    },
+    "finish_reason": "stop",
+    "message_fields": [
+      "content",
+      "reasoning",
+      "role"
+    ],
+    "reasoning_effort": "low",
+    "json_mode": true,
+    "json_schema": false,
+    "estimated_cost_usd": 0.00035024000000000003
+  }
+}

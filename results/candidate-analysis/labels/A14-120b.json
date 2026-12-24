@@ -1,0 +1,35 @@
+{
+  "model": "openai/gpt-oss-120b",
+  "id": "A14",
+  "prompt_sha256": "2302fdbb95e7a41f707ba210c00eca50d840a286048797a86493b37f40bef340",
+  "started": "2026-12-24T10:44:09.984469+00:00",
+  "raw": "{\"label\":\"direct\",\"reason\":\"The failing test directly asserts that GET returns the updated task, matching the requirement.\"}",
+  "metadata": {
+    "latency_seconds": 0.6103697000071406,
+    "usage": {
+      "queue_time": 0.018120334,
+      "prompt_tokens": 1670,
+      "prompt_time": 0.033793505,
+      "completion_tokens": 83,
+      "completion_time": 0.135575861,
+      "total_tokens": 1753,
+      "total_time": 0.169369366,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 47
+      }
+    },
+    "finish_reason": "stop",
+    "message_fields": [
+      "content",
+      "reasoning",
+      "role"
+    ],
+    "reasoning_effort": "low",
+    "json_mode": true,
+    "json_schema": false,
+    "estimated_cost_usd": 0.00061003
+  }
+}

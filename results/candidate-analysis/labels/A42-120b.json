@@ -1,0 +1,32 @@
+{
+  "model": "openai/gpt-oss-120b",
+  "id": "A42",
+  "prompt_sha256": "46f2e9b7180eee2225d3126dd2667b761711fa3cc4dc288787df826491102158",
+  "started": "2026-12-24T10:44:47.162367+00:00",
+  "raw": "{\"label\":\"direct\",\"reason\":\"Both failing nodes directly assert the returned fee value, which is the property under test.\"}",
+  "metadata": {
+    "latency_seconds": 0.6364804001059383,
+    "usage": {
+      "queue_time": 0.142684687,
+      "prompt_tokens": 2001,
+      "prompt_time": 0.046991936,
+      "completion_tokens": 78,
+      "completion_time": 0.123971414,
+      "total_tokens": 2079,
+      "total_time": 0.17096335,
+      "completion_tokens_details": {
+        "reasoning_tokens": 41
+      }
+    },
+    "finish_reason": "stop",
+    "message_fields": [
+      "content",
+      "reasoning",
+      "role"
+    ],
+    "reasoning_effort": "low",
+    "json_mode": true,
+    "json_schema": false,
+    "estimated_cost_usd": 0.00071571
+  }
+}

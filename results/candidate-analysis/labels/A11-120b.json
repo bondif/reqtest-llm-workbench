@@ -1,0 +1,35 @@
+{
+  "model": "openai/gpt-oss-120b",
+  "id": "A11",
+  "prompt_sha256": "b1a0f9245c24f2bada2d7bf06a4c3080223e7dfcf61b7619798724e6e7a88594",
+  "started": "2026-12-24T10:44:04.957105+00:00",
+  "raw": "{\"label\":\"direct\",\"reason\":\"The failing test directly asserts that the returned tags list is empty, which is the explicitly required default.\"}",
+  "metadata": {
+    "latency_seconds": 0.6951327999122441,
+    "usage": {
+      "queue_time": 0.018502035,
+      "prompt_tokens": 1781,
+      "prompt_time": 0.038663509,
+      "completion_tokens": 77,
+      "completion_time": 0.128329123,
+      "total_tokens": 1858,
+      "total_time": 0.166992632,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 37
+      }
+    },
+    "finish_reason": "stop",
+    "message_fields": [
+      "content",
+      "reasoning",
+      "role"
+    ],
+    "reasoning_effort": "low",
+    "json_mode": true,
+    "json_schema": false,
+    "estimated_cost_usd": 0.0006424
+  }
+}

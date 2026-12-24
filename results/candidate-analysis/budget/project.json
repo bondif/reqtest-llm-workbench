@@ -1,0 +1,11 @@
+{
+  "provider": "Groq",
+  "total_cost_usd": 0.04380725,
+  "budget_limit_usd": 1.0,
+  "source_ledgers": [
+    "groq-budget-ledger.json",
+    "groq-budget-ledger-20b.json",
+    "groq-budget-ledger-qwen38.json"
+  ],
+  "pending_reservations": []
+}

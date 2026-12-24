@@ -1,0 +1,35 @@
+{
+  "model": "openai/gpt-oss-120b",
+  "id": "A47",
+  "prompt_sha256": "1c76868a35795564a9359e68c8eb8385f071418afb5c529cece8dd487bda2e4d",
+  "started": "2026-12-24T10:44:55.328025+00:00",
+  "raw": "{\"label\":\"direct\",\"reason\":\"The failing test directly asserts the HTTP status code of the second shipment should be 409, matching the requirement.\"}",
+  "metadata": {
+    "latency_seconds": 0.5175230000168085,
+    "usage": {
+      "queue_time": 0.018492543,
+      "prompt_tokens": 1984,
+      "prompt_time": 0.042995045,
+      "completion_tokens": 100,
+      "completion_time": 0.164715956,
+      "total_tokens": 2084,
+      "total_time": 0.207711001,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 58
+      }
+    },
+    "finish_reason": "stop",
+    "message_fields": [
+      "content",
+      "reasoning",
+      "role"
+    ],
+    "reasoning_effort": "low",
+    "json_mode": true,
+    "json_schema": false,
+    "estimated_cost_usd": 0.00072572
+  }
+}

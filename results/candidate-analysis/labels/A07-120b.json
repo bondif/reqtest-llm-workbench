@@ -1,0 +1,35 @@
+{
+  "model": "openai/gpt-oss-120b",
+  "id": "A07",
+  "prompt_sha256": "7ae05dfd881d22ab2a6b523e708cb855c42672be40909f726d8c9fe31cdf52d3",
+  "started": "2026-12-24T10:43:57.322056+00:00",
+  "raw": "{\"label\":\"direct\",\"reason\":\"Both failing nodes assert the tags field directly in the response, matching the requirement.\"}",
+  "metadata": {
+    "latency_seconds": 0.5271685000043362,
+    "usage": {
+      "queue_time": 0.020183009,
+      "prompt_tokens": 1640,
+      "prompt_time": 0.03232994,
+      "completion_tokens": 71,
+      "completion_time": 0.127179941,
+      "total_tokens": 1711,
+      "total_time": 0.159509881,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 35
+      }
+    },
+    "finish_reason": "stop",
+    "message_fields": [
+      "content",
+      "reasoning",
+      "role"
+    ],
+    "reasoning_effort": "low",
+    "json_mode": true,
+    "json_schema": false,
+    "estimated_cost_usd": 0.00059161
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "model": "openai/gpt-oss-120b",
+  "id": "A25",
+  "prompt_sha256": "ef0043053c7fddd4f186882e5e27b2ae91dd9fe763fb903387eb41c3d001e734",
+  "started": "2026-12-24T10:44:25.139420+00:00",
+  "raw": "{\"label\":\"direct\",\"reason\":\"Both failing tests directly assert the required post‑delete behavior (404 status and absence from the list), so the fault is detected by a direct assertion.\"}",
+  "metadata": {
+    "latency_seconds": 0.47203440009616315,
+    "usage": {
+      "queue_time": 0.017805027,
+      "prompt_tokens": 1197,
+      "prompt_time": 0.024417622,
+      "completion_tokens": 111,
+      "completion_time": 0.171813155,
+      "total_tokens": 1308,
+      "total_time": 0.196230777,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 60
+      }
+    },
+    "finish_reason": "stop",
+    "message_fields": [
+      "content",
+      "reasoning",
+      "role"
+    ],
+    "reasoning_effort": "low",
+    "json_mode": true,
+    "json_schema": false,
+    "estimated_cost_usd": 0.00047382
+  }
+}

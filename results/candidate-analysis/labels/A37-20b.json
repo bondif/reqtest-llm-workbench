@@ -1,0 +1,35 @@
+{
+  "model": "openai/gpt-oss-20b",
+  "id": "A37",
+  "prompt_sha256": "6c3d8eb90f7324448aeb7139a27c9f502bff1c91114d503891b12aa44eac526c",
+  "started": "2026-12-24T10:44:40.025672+00:00",
+  "raw": "{\"label\":\"direct\",\"reason\":\"The test directly asserts that Sam’s POST request returns HTTP 409 as required.\"}",
+  "metadata": {
+    "latency_seconds": 0.5643894000677392,
+    "usage": {
+      "queue_time": 0.015922403,
+      "prompt_tokens": 1846,
+      "prompt_time": 0.098607762,
+      "completion_tokens": 81,
+      "completion_time": 0.083396408,
+      "total_tokens": 1927,
+      "total_time": 0.18200417,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 48
+      }
+    },
+    "finish_reason": "stop",
+    "message_fields": [
+      "content",
+      "reasoning",
+      "role"
+    ],
+    "reasoning_effort": "low",
+    "json_mode": true,
+    "json_schema": false,
+    "estimated_cost_usd": 0.00034298000000000005
+  }
+}

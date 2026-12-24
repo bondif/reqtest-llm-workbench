@@ -1,0 +1,32 @@
+{
+  "model": "openai/gpt-oss-120b",
+  "id": "A45",
+  "prompt_sha256": "b2426d5041777746064a5cfe981decd04eafe199767f1e7345addd1c6ede9549",
+  "started": "2026-12-24T10:44:51.232680+00:00",
+  "raw": "{\"label\":\"direct\",\"reason\":\"The failing test directly asserts the HTTP status code for GET /stock/{unknown SKU}, which is the property the requirement specifies.\"}",
+  "metadata": {
+    "latency_seconds": 0.6041766999987885,
+    "usage": {
+      "queue_time": 0.125614855,
+      "prompt_tokens": 1733,
+      "prompt_time": 0.040848078,
+      "completion_tokens": 90,
+      "completion_time": 0.144128172,
+      "total_tokens": 1823,
+      "total_time": 0.18497625,
+      "completion_tokens_details": {
+        "reasoning_tokens": 45
+      }
+    },
+    "finish_reason": "stop",
+    "message_fields": [
+      "content",
+      "reasoning",
+      "role"
+    ],
+    "reasoning_effort": "low",
+    "json_mode": true,
+    "json_schema": false,
+    "estimated_cost_usd": 0.00063579
+  }
+}

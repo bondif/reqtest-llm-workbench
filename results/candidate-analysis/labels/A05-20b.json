@@ -1,0 +1,32 @@
+{
+  "model": "openai/gpt-oss-20b",
+  "id": "A05",
+  "prompt_sha256": "c4428e91a88ea8ec56d028d66c83fc516d7e771f717012d508f80650be3bb6e2",
+  "started": "2026-12-24T10:43:53.488010+00:00",
+  "raw": "{\"label\":\"direct\",\"reason\":\"The failing test directly asserts that the 'tags' field equals an empty list.\"}",
+  "metadata": {
+    "latency_seconds": 0.6946243999991566,
+    "usage": {
+      "queue_time": 0.046727868,
+      "prompt_tokens": 1432,
+      "prompt_time": 0.079322714,
+      "completion_tokens": 63,
+      "completion_time": 0.064540028,
+      "total_tokens": 1495,
+      "total_time": 0.143862742,
+      "completion_tokens_details": {
+        "reasoning_tokens": 30
+      }
+    },
+    "finish_reason": "stop",
+    "message_fields": [
+      "content",
+      "reasoning",
+      "role"
+    ],
+    "reasoning_effort": "low",
+    "json_mode": true,
+    "json_schema": false,
+    "estimated_cost_usd": 0.00026612
+  }
+}

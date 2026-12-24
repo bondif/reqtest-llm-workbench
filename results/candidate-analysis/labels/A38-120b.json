@@ -1,0 +1,35 @@
+{
+  "model": "openai/gpt-oss-120b",
+  "id": "A38",
+  "prompt_sha256": "6b267dce91f4ec7810f69389c7d3adb5612d321932fab1dbe8dafec8797d7a70",
+  "started": "2026-12-24T10:44:41.960238+00:00",
+  "raw": "{\"label\":\"direct\",\"reason\":\"The failing test directly asserts the HTTP status of the third POST loan request, which is the required 409 response for a third concurrent checkout.\"}",
+  "metadata": {
+    "latency_seconds": 0.8286698999581859,
+    "usage": {
+      "queue_time": 0.301811753,
+      "prompt_tokens": 3248,
+      "prompt_time": 0.081888502,
+      "completion_tokens": 102,
+      "completion_time": 0.161488468,
+      "total_tokens": 3350,
+      "total_time": 0.24337697,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 53
+      }
+    },
+    "finish_reason": "stop",
+    "message_fields": [
+      "content",
+      "reasoning",
+      "role"
+    ],
+    "reasoning_effort": "low",
+    "json_mode": true,
+    "json_schema": false,
+    "estimated_cost_usd": 0.0011442600000000002
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "suite": "T4-vague-contract-120b-2",
+  "node": "test_generated.py::test_missing_todo_returns_not_found_error",
+  "source_sha256": "6fc1a6abf0f591aaa0c214b12bb928876aa6a1f2002b49c37a9aa8495986fbf7",
+  "variant": {
+    "id": "T4-id-outside-message",
+    "old": "api.abort(404, \"Todo {} doesn't exist\".format(todo_id))",
+    "new": "api.abort(404, 'Missing item', request_id=todo_id)"
+  },
+  "reference": {
+    "exit": 0,
+    "phases": {
+      "setup": {
+        "nodeid": "test_generated.py::test_missing_todo_returns_not_found_error",
+        "when": "setup",
+        "outcome": "passed",
+        "wasxfail": false,
+        "assertion_exception": false
+      },
+      "call": {
+        "nodeid": "test_generated.py::test_missing_todo_returns_not_found_error",
+        "when": "call",
+        "outcome": "passed",
+        "wasxfail": false,
+        "assertion_exception": false
+      },
+      "teardown": {
+        "nodeid": "test_generated.py::test_missing_todo_returns_not_found_error",
+        "when": "teardown",
+        "outcome": "passed",
+        "wasxfail": false,
+        "assertion_exception": false
+      }
+    },
+    "lines": [
+      95,
+      97
+    ],
+    "output": ".                                                                        [100%]\n1 passed in 0.22s\n"
+  },
+  "mutant": {
+    "exit": 0,
+    "phases": {
+      "setup": {
+        "nodeid": "test_generated.py::test_missing_todo_returns_not_found_error",
+        "when": "setup",
+        "outcome": "passed",
+        "wasxfail": false,
+        "assertion_exception": false
+      },
+      "call": {
+        "nodeid": "test_generated.py::test_missing_todo_returns_not_found_error",
+        "when": "call",
+        "outcome": "passed",
+        "wasxfail": false,
+        "assertion_exception": false
+      },
+      "teardown": {
+        "nodeid": "test_generated.py::test_missing_todo_returns_not_found_error",
+        "when": "teardown",
+        "outcome": "passed",
+        "wasxfail": false,
+        "assertion_exception": false
+      }
+    },
+    "lines": [
+      95,
+      97
+    ],
+    "output": ".                                                                        [100%]\n1 passed in 0.20s\n"
+  },
+  "outcome": "survived"
+}

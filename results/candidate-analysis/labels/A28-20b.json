@@ -1,0 +1,35 @@
+{
+  "model": "openai/gpt-oss-20b",
+  "id": "A28",
+  "prompt_sha256": "0ed33c0a57f56cf2110e0196939bed65b0fd22b8d3f168384e5d7fe7a6b5f729",
+  "started": "2026-12-24T10:44:27.784012+00:00",
+  "raw": "{\"label\":\"direct\",\"reason\":\"The failing test directly asserts the HTTP status code must be 404.\"}",
+  "metadata": {
+    "latency_seconds": 0.9445469999918714,
+    "usage": {
+      "queue_time": 0.297987407,
+      "prompt_tokens": 1885,
+      "prompt_time": 0.272660083,
+      "completion_tokens": 65,
+      "completion_time": 0.068317564,
+      "total_tokens": 1950,
+      "total_time": 0.340977647,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 34
+      }
+    },
+    "finish_reason": "stop",
+    "message_fields": [
+      "content",
+      "reasoning",
+      "role"
+    ],
+    "reasoning_effort": "low",
+    "json_mode": true,
+    "json_schema": false,
+    "estimated_cost_usd": 0.00034385000000000004
+  }
+}

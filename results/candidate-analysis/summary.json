@@ -1,0 +1,520 @@
+{
+  "original": {
+    "pooled": {
+      "basic": {
+        "planned": 192,
+        "strict": 121,
+        "matched": 139,
+        "rejected": 33,
+        "with_candidates": 16,
+        "candidates": 33,
+        "expected": {
+          "0": 121.0,
+          "1": 133.08333333333334,
+          "2": 137.5,
+          "3": 138.25,
+          "4": 139.0
+        },
+        "distinct": [
+          "F1-ignore-price",
+          "F1-reset-omitted",
+          "F2-ignore-tags",
+          "F2-reset-description",
+          "F3-ignore-null",
+          "F3-reset-name",
+          "F4-tags",
+          "F4-tax",
+          "T1-no-store",
+          "T1-wrong-status",
+          "T2-no-store",
+          "T2-overwrite-other",
+          "T3-no-delete",
+          "T3-wrong-status",
+          "T4-no-id",
+          "T4-wrong-status"
+        ]
+      },
+      "contract": {
+        "planned": 192,
+        "strict": 112,
+        "matched": 121,
+        "rejected": 39,
+        "with_candidates": 7,
+        "candidates": 11,
+        "expected": {
+          "0": 112.0,
+          "1": 118.66666666666667,
+          "2": 120.33333333333333,
+          "3": 121.0
+        },
+        "distinct": [
+          "F1-ignore-price",
+          "F1-reset-omitted",
+          "F2-ignore-tags",
+          "F2-reset-description",
+          "F3-ignore-null",
+          "F3-reset-name",
+          "F4-tags",
+          "F4-tax",
+          "T1-no-store",
+          "T1-wrong-status",
+          "T2-no-store",
+          "T2-overwrite-other",
+          "T3-no-delete",
+          "T3-wrong-status",
+          "T4-no-id",
+          "T4-wrong-status"
+        ]
+      },
+      "published_prompt": {
+        "planned": 192,
+        "strict": 124,
+        "matched": 124,
+        "rejected": 32,
+        "with_candidates": 0,
+        "candidates": 0,
+        "expected": {
+          "0": 124.0,
+          "1": 124.0,
+          "2": 124.0,
+          "3": 124.0
+        },
+        "distinct": [
+          "F1-ignore-price",
+          "F1-reset-omitted",
+          "F2-ignore-tags",
+          "F2-reset-description",
+          "F3-ignore-null",
+          "F3-reset-name",
+          "F4-tags",
+          "F4-tax",
+          "T1-no-store",
+          "T1-wrong-status",
+          "T2-no-store",
+          "T2-overwrite-other",
+          "T3-no-delete",
+          "T3-wrong-status",
+          "T4-no-id",
+          "T4-wrong-status"
+        ]
+      },
+      "traceable": {
+        "planned": 192,
+        "strict": 116,
+        "matched": 120,
+        "rejected": 35,
+        "with_candidates": 9,
+        "candidates": 14,
+        "expected": {
+          "0": 116.0,
+          "1": 118.25,
+          "2": 119.5,
+          "3": 119.75,
+          "4": 120.0
+        },
+        "distinct": [
+          "F1-ignore-price",
+          "F1-reset-omitted",
+          "F2-ignore-tags",
+          "F2-reset-description",
+          "F3-ignore-null",
+          "F3-reset-name",
+          "F4-tags",
+          "F4-tax",
+          "T1-no-store",
+          "T1-wrong-status",
+          "T2-no-store",
+          "T2-overwrite-other",
+          "T3-no-delete",
+          "T3-wrong-status",
+          "T4-no-id",
+          "T4-wrong-status"
+        ]
+      }
+    },
+    "20b": {
+      "basic": {
+        "planned": 96,
+        "strict": 63,
+        "matched": 77,
+        "rejected": 16,
+        "with_candidates": 10,
+        "candidates": 25,
+        "expected": {
+          "0": 63.0,
+          "1": 71.08333333333333,
+          "2": 75.5,
+          "3": 76.25,
+          "4": 77.0
+        },
+        "distinct": [
+          "F1-ignore-price",
+          "F1-reset-omitted",
+          "F2-ignore-tags",
+          "F2-reset-description",
+          "F3-ignore-null",
+          "F3-reset-name",
+          "F4-tags",
+          "F4-tax",
+          "T1-no-store",
+          "T1-wrong-status",
+          "T2-no-store",
+          "T3-no-delete",
+          "T3-wrong-status",
+          "T4-no-id",
+          "T4-wrong-status"
+        ]
+      },
+      "contract": {
+        "planned": 96,
+        "strict": 57,
+        "matched": 61,
+        "rejected": 19,
+        "with_candidates": 2,
+        "candidates": 4,
+        "expected": {
+          "0": 57.0,
+          "1": 59.666666666666664,
+          "2": 60.333333333333336,
+          "3": 61.0
+        },
+        "distinct": [
+          "F1-ignore-price",
+          "F1-reset-omitted",
+          "F2-ignore-tags",
+          "F2-reset-description",
+          "F3-ignore-null",
+          "F3-reset-name",
+          "F4-tags",
+          "F4-tax",
+          "T1-no-store",
+          "T1-wrong-status",
+          "T3-no-delete",
+          "T3-wrong-status",
+          "T4-no-id",
+          "T4-wrong-status"
+        ]
+      },
+      "published_prompt": {
+        "planned": 96,
+        "strict": 55,
+        "matched": 55,
+        "rejected": 20,
+        "with_candidates": 0,
+        "candidates": 0,
+        "expected": {
+          "0": 55.0,
+          "1": 55.0,
+          "2": 55.0,
+          "3": 55.0
+        },
+        "distinct": [
+          "F1-ignore-price",
+          "F1-reset-omitted",
+          "F2-ignore-tags",
+          "F2-reset-description",
+          "F4-tags",
+          "F4-tax",
+          "T1-no-store",
+          "T1-wrong-status",
+          "T2-no-store",
+          "T2-overwrite-other",
+          "T3-no-delete",
+          "T3-wrong-status",
+          "T4-no-id",
+          "T4-wrong-status"
+        ]
+      },
+      "traceable": {
+        "planned": 96,
+        "strict": 61,
+        "matched": 62,
+        "rejected": 16,
+        "with_candidates": 2,
+        "candidates": 3,
+        "expected": {
+          "0": 61.0,
+          "1": 61.5,
+          "2": 62.0,
+          "3": 62.0
+        },
+        "distinct": [
+          "F1-ignore-price",
+          "F1-reset-omitted",
+          "F2-ignore-tags",
+          "F2-reset-description",
+          "F3-ignore-null",
+          "F3-reset-name",
+          "F4-tags",
+          "F4-tax",
+          "T1-no-store",
+          "T1-wrong-status",
+          "T2-no-store",
+          "T2-overwrite-other",
+          "T3-no-delete",
+          "T3-wrong-status",
+          "T4-no-id",
+          "T4-wrong-status"
+        ]
+      }
+    },
+    "120b": {
+      "basic": {
+        "planned": 96,
+        "strict": 58,
+        "matched": 62,
+        "rejected": 17,
+        "with_candidates": 6,
+        "candidates": 8,
+        "expected": {
+          "0": 58.0,
+          "1": 62.0,
+          "2": 62.0,
+          "3": 62.0
+        },
+        "distinct": [
+          "F1-ignore-price",
+          "F1-reset-omitted",
+          "F2-ignore-tags",
+          "F2-reset-description",
+          "F3-ignore-null",
+          "F3-reset-name",
+          "F4-tags",
+          "F4-tax",
+          "T1-no-store",
+          "T1-wrong-status",
+          "T2-no-store",
+          "T2-overwrite-other",
+          "T3-no-delete",
+          "T3-wrong-status",
+          "T4-no-id",
+          "T4-wrong-status"
+        ]
+      },
+      "contract": {
+        "planned": 96,
+        "strict": 55,
+        "matched": 60,
+        "rejected": 20,
+        "with_candidates": 5,
+        "candidates": 7,
+        "expected": {
+          "0": 55.0,
+          "1": 59.0,
+          "2": 60.0,
+          "3": 60.0
+        },
+        "distinct": [
+          "F1-ignore-price",
+          "F1-reset-omitted",
+          "F2-ignore-tags",
+          "F2-reset-description",
+          "F3-ignore-null",
+          "F3-reset-name",
+          "F4-tags",
+          "F4-tax",
+          "T1-no-store",
+          "T1-wrong-status",
+          "T2-no-store",
+          "T2-overwrite-other",
+          "T3-no-delete",
+          "T3-wrong-status",
+          "T4-no-id",
+          "T4-wrong-status"
+        ]
+      },
+      "published_prompt": {
+        "planned": 96,
+        "strict": 69,
+        "matched": 69,
+        "rejected": 12,
+        "with_candidates": 0,
+        "candidates": 0,
+        "expected": {
+          "0": 69.0,
+          "1": 69.0,
+          "2": 69.0,
+          "3": 69.0
+        },
+        "distinct": [
+          "F1-ignore-price",
+          "F1-reset-omitted",
+          "F2-ignore-tags",
+          "F2-reset-description",
+          "F3-ignore-null",
+          "F3-reset-name",
+          "F4-tags",
+          "F4-tax",
+          "T1-no-store",
+          "T1-wrong-status",
+          "T2-no-store",
+          "T2-overwrite-other",
+          "T3-no-delete",
+          "T3-wrong-status",
+          "T4-no-id",
+          "T4-wrong-status"
+        ]
+      },
+      "traceable": {
+        "planned": 96,
+        "strict": 55,
+        "matched": 58,
+        "rejected": 19,
+        "with_candidates": 7,
+        "candidates": 11,
+        "expected": {
+          "0": 55.0,
+          "1": 56.75,
+          "2": 57.5,
+          "3": 57.75,
+          "4": 58.0
+        },
+        "distinct": [
+          "F1-ignore-price",
+          "F1-reset-omitted",
+          "F2-ignore-tags",
+          "F2-reset-description",
+          "F3-ignore-null",
+          "F3-reset-name",
+          "F4-tags",
+          "F4-tax",
+          "T1-no-store",
+          "T1-wrong-status",
+          "T2-no-store",
+          "T2-overwrite-other",
+          "T3-no-delete",
+          "T3-wrong-status",
+          "T4-no-id",
+          "T4-wrong-status"
+        ]
+      }
+    }
+  },
+  "business": {
+    "pooled": {
+      "basic": {
+        "planned": 32,
+        "strict": 9,
+        "matched": 25,
+        "rejected": 23,
+        "with_candidates": 22,
+        "candidates": 155,
+        "expected": {
+          "0": 9.0,
+          "1": 12.677723665223665,
+          "2": 15.68358585858586,
+          "3": 18.041829004329003,
+          "4": 19.773665223665223,
+          "5": 21.23060966810967,
+          "6": 22.327813852813854,
+          "7": 23.344065656565657,
+          "8": 23.764646464646464,
+          "9": 24.167045454545455,
+          "10": 24.443181818181817,
+          "11": 24.604166666666668,
+          "12": 24.75,
+          "13": 24.8125,
+          "14": 24.875,
+          "15": 24.9375,
+          "16": 25.0
+        },
+        "distinct": [
+          "W02-fault",
+          "W06-fault",
+          "W07-fault",
+          "W09-fault",
+          "W10-fault",
+          "W11-fault",
+          "W13-fault",
+          "W14-fault",
+          "W16-fault"
+        ]
+      },
+      "published_prompt": {
+        "planned": 32,
+        "strict": 16,
+        "matched": 16,
+        "rejected": 15,
+        "with_candidates": 0,
+        "candidates": 0,
+        "expected": {
+          "0": 16.0,
+          "1": 16.0,
+          "2": 16.0,
+          "3": 16.0
+        },
+        "distinct": [
+          "L01-fault",
+          "L02-fault",
+          "L03-fault",
+          "L05-fault",
+          "L07-fault",
+          "L12-fault",
+          "L15-fault",
+          "L16-fault",
+          "W01-fault",
+          "W06-fault",
+          "W07-fault",
+          "W08-fault",
+          "W09-fault",
+          "W11-fault",
+          "W13-fault",
+          "W15-fault"
+        ]
+      }
+    },
+    "paired_strict": {
+      "both": 5,
+      "published_only": 11,
+      "basic_only": 4,
+      "neither": 12,
+      "sample_sd": 0.6591477880199651
+    }
+  },
+  "audit": {
+    "original": {
+      "screen": {
+        "direct": 27,
+        "indirect": 1,
+        "ambiguous": 3
+      },
+      "20b": {
+        "direct": 31
+      },
+      "120b": {
+        "direct": 31
+      },
+      "isolated": {
+        "basic": 18,
+        "contract": 9,
+        "traceable": 1
+      },
+      "lost": [
+        "A17",
+        "A18",
+        "A23"
+      ]
+    },
+    "business": {
+      "screen": {
+        "direct": 14,
+        "indirect": 2
+      },
+      "20b": {
+        "direct": 16
+      },
+      "120b": {
+        "direct": 16
+      },
+      "isolated": {
+        "basic": 15
+      },
+      "lost": [
+        "A35"
+      ]
+    },
+    "probe": {
+      "survived": 3
+    }
+  }
+}

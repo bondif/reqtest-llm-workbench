@@ -1,0 +1,35 @@
+{
+  "model": "openai/gpt-oss-120b",
+  "id": "A24",
+  "prompt_sha256": "f7ddb37e01dfdf46540c0860e762fa18435cf1eef576343d1fb42192885a2c9f",
+  "started": "2026-12-24T10:44:24.134065+00:00",
+  "raw": "{\n  \"label\": \"direct\",\n  \"reason\": \"Both failing tests directly assert the expected HTTP status and absence of the deleted ID, which are explicit requirements of the DELETE operation.\"\n}",
+  "metadata": {
+    "latency_seconds": 0.44853040005546063,
+    "usage": {
+      "queue_time": 0.01846859,
+      "prompt_tokens": 1433,
+      "prompt_time": 0.027818018,
+      "completion_tokens": 87,
+      "completion_time": 0.133574518,
+      "total_tokens": 1520,
+      "total_time": 0.161392536,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 35
+      }
+    },
+    "finish_reason": "stop",
+    "message_fields": [
+      "content",
+      "reasoning",
+      "role"
+    ],
+    "reasoning_effort": "low",
+    "json_mode": true,
+    "json_schema": false,
+    "estimated_cost_usd": 0.0005346600000000001
+  }
+}

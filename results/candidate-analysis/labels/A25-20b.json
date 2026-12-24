@@ -1,0 +1,35 @@
+{
+  "model": "openai/gpt-oss-20b",
+  "id": "A25",
+  "prompt_sha256": "ef0043053c7fddd4f186882e5e27b2ae91dd9fe763fb903387eb41c3d001e734",
+  "started": "2026-12-24T10:44:24.660543+00:00",
+  "raw": "{\"label\":\"direct\",\"reason\":\"Both failing tests directly assert the expected status code or list membership after deletion.\"}",
+  "metadata": {
+    "latency_seconds": 0.45015709998551756,
+    "usage": {
+      "queue_time": 0.016302035,
+      "prompt_tokens": 1197,
+      "prompt_time": 0.085725395,
+      "completion_tokens": 68,
+      "completion_time": 0.071744134,
+      "total_tokens": 1265,
+      "total_time": 0.157469529,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 36
+      }
+    },
+    "finish_reason": "stop",
+    "message_fields": [
+      "content",
+      "reasoning",
+      "role"
+    ],
+    "reasoning_effort": "low",
+    "json_mode": true,
+    "json_schema": false,
+    "estimated_cost_usd": 0.00022797
+  }
+}

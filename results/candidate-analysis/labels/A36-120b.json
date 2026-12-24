@@ -1,0 +1,35 @@
+{
+  "model": "openai/gpt-oss-120b",
+  "id": "A36",
+  "prompt_sha256": "a631b12c5d445dcba70cc842cd85ef860e02bcec340b22b2a7b47e382c63685c",
+  "started": "2026-12-24T10:44:39.202791+00:00",
+  "raw": "{\"label\":\"direct\",\"reason\":\"The failing test directly asserts the HTTP status code for checking out a non‑catalog book, which the fault changes from 404 to 422.\"}",
+  "metadata": {
+    "latency_seconds": 0.7322725000558421,
+    "usage": {
+      "queue_time": 0.017875823,
+      "prompt_tokens": 2419,
+      "prompt_time": 0.059557975,
+      "completion_tokens": 106,
+      "completion_time": 0.179408066,
+      "total_tokens": 2525,
+      "total_time": 0.238966041,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 57
+      }
+    },
+    "finish_reason": "stop",
+    "message_fields": [
+      "content",
+      "reasoning",
+      "role"
+    ],
+    "reasoning_effort": "low",
+    "json_mode": true,
+    "json_schema": false,
+    "estimated_cost_usd": 0.00087353
+  }
+}

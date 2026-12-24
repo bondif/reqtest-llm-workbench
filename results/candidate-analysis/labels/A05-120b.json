@@ -1,0 +1,35 @@
+{
+  "model": "openai/gpt-oss-120b",
+  "id": "A05",
+  "prompt_sha256": "c4428e91a88ea8ec56d028d66c83fc516d7e771f717012d508f80650be3bb6e2",
+  "started": "2026-12-24T10:43:54.293918+00:00",
+  "raw": "{\"label\":\"direct\",\"reason\":\"The failing test directly asserts that the GET response’s tags field equals an empty list, which is exactly the required default behavior.\"}",
+  "metadata": {
+    "latency_seconds": 0.6623215000145137,
+    "usage": {
+      "queue_time": 0.0184469,
+      "prompt_tokens": 1432,
+      "prompt_time": 0.028797114,
+      "completion_tokens": 74,
+      "completion_time": 0.130281066,
+      "total_tokens": 1506,
+      "total_time": 0.15907818,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 27
+      }
+    },
+    "finish_reason": "stop",
+    "message_fields": [
+      "content",
+      "reasoning",
+      "role"
+    ],
+    "reasoning_effort": "low",
+    "json_mode": true,
+    "json_schema": false,
+    "estimated_cost_usd": 0.0005251
+  }
+}

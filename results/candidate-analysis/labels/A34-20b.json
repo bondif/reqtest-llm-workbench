@@ -1,0 +1,35 @@
+{
+  "model": "openai/gpt-oss-20b",
+  "id": "A34",
+  "prompt_sha256": "afa98f81d140f3e36903e6362c984215d5d1c4e6acb8e61a46040531083f5ce9",
+  "started": "2026-12-24T10:44:35.538651+00:00",
+  "raw": "{\"label\":\"direct\",\"reason\":\"Both failing tests directly assert the HTTP status code should be 404 for renew and return operations before checkout, matching the requirement.\"}",
+  "metadata": {
+    "latency_seconds": 0.6083423999371007,
+    "usage": {
+      "queue_time": 0.015850204,
+      "prompt_tokens": 2340,
+      "prompt_time": 0.194143865,
+      "completion_tokens": 101,
+      "completion_time": 0.103733307,
+      "total_tokens": 2441,
+      "total_time": 0.297877172,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 59
+      }
+    },
+    "finish_reason": "stop",
+    "message_fields": [
+      "content",
+      "reasoning",
+      "role"
+    ],
+    "reasoning_effort": "low",
+    "json_mode": true,
+    "json_schema": false,
+    "estimated_cost_usd": 0.00043416
+  }
+}

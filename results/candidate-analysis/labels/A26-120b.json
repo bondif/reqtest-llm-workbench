@@ -1,0 +1,35 @@
+{
+  "model": "openai/gpt-oss-120b",
+  "id": "A26",
+  "prompt_sha256": "3c70339be05293f750daf5918894bf7fbf049f457ecdd428b0331b8bc84803b5",
+  "started": "2026-12-24T10:44:26.142614+00:00",
+  "raw": "{\"label\":\"direct\",\"reason\":\"The failing test directly asserts the expected HTTP 404 status for the missing todo, which is the property altered by the fault.\"}",
+  "metadata": {
+    "latency_seconds": 0.4925923999398947,
+    "usage": {
+      "queue_time": 0.018282033,
+      "prompt_tokens": 1546,
+      "prompt_time": 0.032145325,
+      "completion_tokens": 94,
+      "completion_time": 0.142679491,
+      "total_tokens": 1640,
+      "total_time": 0.174824816,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 49
+      }
+    },
+    "finish_reason": "stop",
+    "message_fields": [
+      "content",
+      "reasoning",
+      "role"
+    ],
+    "reasoning_effort": "low",
+    "json_mode": true,
+    "json_schema": false,
+    "estimated_cost_usd": 0.00057692
+  }
+}
